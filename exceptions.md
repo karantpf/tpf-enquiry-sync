@@ -25,3 +25,7 @@ The legacy template Quill Lane contains a broken /property/quil link (404); its 
 ## Review scope
 
 This change adds verified address links to existing enquiry templates. It does not re-certify all historical marketing copy, financial assumptions, or recipient merge results. No recipient was selected and no email was sent.
+
+## Observed public-page token exposure
+
+GitHub push protection detected an Airtable personal access token embedded in the public listing HTML captured as evidence. All captured copies and unpublished Git history are redacted before retrying. No value is recorded in this report. Karan must rotate/revoke it and remove browser-delivered Airtable credentials. The website was not changed. Alert key security:public-airtable-token is posted on the existing sync task. Original source hashes remain hashes of the received page; snapshot_sha256 records the redacted artifact separately.

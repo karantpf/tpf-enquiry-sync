@@ -32,7 +32,8 @@ def fetch(u):
   with urlopen(Request(u,headers={'User-Agent':'TPF enquiry register audit'}),timeout=35) as r:
    raw=r.read().decode('utf-8');status=r.status; final=r.url
   (ROOT/'evidence/listings').mkdir(parents=True,exist_ok=True)
-  (ROOT/'evidence/listings'/f'{slug}.html').write_text(raw)
+  redacted=re.sub(r'pat[A-Za-z0-9]{10,}\.[A-Za-z0-9]{20,}', '[REDACTED_AIRTABLE_TOKEN]', raw)
+  (ROOT/'evidence/listings'/f'{slug}.html').write_text(redacted)
   t=html.fromstring(raw); h=t.xpath('//h1'); title=' '.join(h[0].text_content().split()) if h else None
   side=t.xpath('//*[contains(concat(" ",normalize-space(@class)," ")," property-sidebar__block ") and contains(@class,"mod--first")]')
   side=side[0] if side else None
@@ -48,7 +49,7 @@ def fetch(u):
   sold=any('sold' in e.text_content().lower() and not e.xpath('ancestor-or-self::*[contains(@class,"w-condition-invisible")]') for e in sold_nodes)
   categories=t.xpath('//*[contains(@class,"breadcrumbs") or contains(@class,"breadcrumb")]')
   category_text=' '.join(e.text_content() for e in categories)
-  return {'url':u,'final_url':final,'checked_at':checked,'http_status':status,'title':title,'published_price':prices,'status':'sold_out' if sold else ('accessible' if title and side is not None else 'unknown'),'sale_status_evidence':'visible primary sidebar sold marker' if sold else 'No explicit primary sold marker; accessible is not unit-inventory confirmation','price_locator':'primary .property-sidebar__block.mod--first [fs-list-field=price/price-high]','primary_excerpt':own[:14000],'frozen_price':any(x in slug for x in FROZEN),'sha256':hashlib.sha256(raw.encode()).hexdigest()}
+  return {'url':u,'final_url':final,'checked_at':checked,'http_status':status,'title':title,'published_price':prices,'status':'sold_out' if sold else ('accessible' if title and side is not None else 'unknown'),'sale_status_evidence':'visible primary sidebar sold marker' if sold else 'No explicit primary sold marker; accessible is not unit-inventory confirmation','price_locator':'primary .property-sidebar__block.mod--first [fs-list-field=price/price-high]','primary_excerpt':own[:14000],'frozen_price':any(x in slug for x in FROZEN),'sha256':hashlib.sha256(raw.encode()).hexdigest(),'snapshot_sha256':hashlib.sha256(redacted.encode()).hexdigest(),'snapshot_redacted':redacted!=raw}
  except Exception as e:return {'url':u,'checked_at':checked,'status':'exception','error':str(e),'frozen_price':any(x in slug for x in FROZEN)}
 
 def build():

@@ -47,3 +47,7 @@
 - 3992739000120793001 — Completing Q2 2025: Legacy, multi-property or no exact current listing; manual match required before automated edits.
 - 3992739000111181108 — Property Factory Introduction email - Affordability Cal: Non-property referral/general template; no single primary listing.
 - 3992739000112745556 — Mortgage Broker - Todd Dixon: Non-property referral/general template; no single primary listing.
+
+## Public-page credential exposure
+
+GitHub blocked the first push because captured public TPF listing HTML embeds an Airtable token. The captured evidence and unpublished commit history were sanitized before retrying. Karan was alerted on the existing task to rotate/revoke it and remove the credential from browser-delivered code. No website changes were made. Future public-page capture redacts this token format before writing.

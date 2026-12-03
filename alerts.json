@@ -27,6 +27,11 @@
     "exception:legacy-identities": {
       "status": "held",
       "delivery": "existing_task_description"
+    },
+    "security:public-airtable-token": {
+      "status": "rotation_required",
+      "delivery": "existing_task_comment",
+      "comment_ts": "1796259547.323309"
     }
   },
   "last_successful_update_at": "2026-12-03T00:57:26.693687+00:00",
