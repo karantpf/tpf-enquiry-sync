@@ -1,0 +1,36 @@
+{
+  "status": "prepared_for_unsent_Zoho_creation",
+  "templates": [
+    {
+      "name": "Enquiry - Rolleston House & Land Packages - Generic",
+      "subject": "Your Rolleston house & land enquiry | Homes to compare",
+      "campaign_value": "Lot 49, Arbor Green | Christchurch",
+      "header_from": 699000,
+      "comparisons": 3,
+      "price_scope": "minimum Available stock price across price_slugs; Coe excluded from Rolleston headline",
+      "completion": "Omitted: mixed estimates and TBA/TBC; no guessed portfolio date",
+      "audience": "neutral generic; investor versions not requested"
+    },
+    {
+      "name": "Enquiry - Auckland New Builds - Generic",
+      "subject": "Your Auckland new-build enquiry | Homes to compare",
+      "campaign_value": "Auckland New Builds",
+      "header_from": 539000,
+      "comparisons": 4,
+      "price_scope": "minimum Available stock price across price_slugs; Coe excluded from Rolleston headline",
+      "completion": "Omitted: mixed estimates and TBA/TBC; no guessed portfolio date",
+      "audience": "neutral generic; investor versions not requested"
+    }
+  ],
+  "facts": "Exact live listing + explicit Available stock rows; Mangahoe current available range795000\u2013925000 rather than development header680000; Coronation available589000, not old sold-home879000 upper bound.",
+  "visual_checks": [
+    800,
+    375,
+    320,
+    414
+  ],
+  "merged_preview": "not performed; no real recipient selected",
+  "emails_sent": 0,
+  "sync_ownership": "pending confirmation for new IDs; existing17 unchanged",
+  "workflow_changes": 0
+}
