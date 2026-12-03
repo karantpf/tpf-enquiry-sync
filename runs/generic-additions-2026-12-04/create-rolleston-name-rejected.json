@@ -1,0 +1,22 @@
+{
+  "data": {
+    "email_templates": [
+      {
+        "code": "INVALID_DATA",
+        "details": {
+          "regex": "[^`~#%^&*()+=\";<>\\[\\]{}|\\\\]+$",
+          "api_name": "name",
+          "json_path": "$.email_templates[0].name"
+        },
+        "message": "invalid data",
+        "status": "error"
+      }
+    ]
+  },
+  "headers": {
+    "content-length": "202",
+    "content-type": "application/json;charset=UTF-8"
+  },
+  "status": "failure",
+  "error_code": "INVALID_ARGUMENT"
+}
