@@ -1,3 +1,7 @@
+# New generic additions held outside sync
+
+Rolleston generic 3992739000252019012 and Auckland generic 3992739000252046032 are saved and verified. Karan explicitly confirmed the other ChatGPT price job has not excluded them yet: keep sync_enabled=false and do not read/edit/alert on them during scheduled runs until ownership is confirmed. Register includes both for review/history, not as enabled sync targets. Auckland has FOUR comparison rows by explicit request. Rolleston has two Rolleston packages plus the named Halswell alternative; Coe must not set the Rolleston header price. Additional route mappings are inactive in additional-routing-drafts.json; do not alter the approved nine-rule union or generic fallback from this addition.
+
 # Current design and ownership gates
 
 Read approvals.md, STANDARD.md, design-review.json and sync.md. All nine neutral enquiry templates are approved and verified. Hobson investor is the ONLY rebuilt investor and awaits Karan approval; the other seven investor designs must remain untouched until approval. The cloud price schedule may run for exactly the 17 enabled IDs, maintaining existing unambiguous prices. Other templates belong to the separate ChatGPT job: exclude them from reads, edits and alerts. No emails, route creation/activation or generic fallback changes until explicit go live.

@@ -1,3 +1,11 @@
+# Added generic templates — Karan, 4 December 2026
+
+Create two neutral generic enquiry templates in Contacts/Dans Folder using STANDARD.md: (1) Campaign `Lot 49, Arbor Green | Christchurch` gets a generic Rolleston House and Land Packages email comparing Lot476, Coe Street in Halswell and Lot955; do not advertise Lot49 as the primary. (2) `Auckland New Builds` is generic and includes all four requested developments: Mangahoe, Coronation, William/Cole and BeachHaven. Four comparison rows are explicitly requested for Auckland. No investor variants or new routing activation are authorized by this addition.
+
+Saved IDs: Rolleston 3992739000252019012; Auckland 3992739000252046032. Karan explicitly replied that the other ChatGPT price job has NOT excluded them yet: keep both cloud sync flags FALSE pending ownership confirmation. Existing 17-ID schedule and prior investor/go-live gates remain unchanged. User requested individual Zoho review tabs and closing other tabs; browser control currently fails before connection, including after reset, so that UI action is incomplete.
+
+---
+
 # Latest rollout approval — Karan, 3 December 2026
 
 Hobson neutral design approved, with STANDARD.md amendments: tracked header logo, bold property name in intro, one MSO retry, every saved static link/image checked for HTTP 200 and correct landing, and 800px/375px renders. Apply neutral structure to all eight listing neutrals plus Spreydon now. Rebuild Hobson investor only with investor panel and approved copy, then stop for investor approval before other investor rebuilds. Resume the 12-hour cloud schedule after neutral rollout verification; keep investor redesign gated independently. No emails, activation or generic-rule changes. Only these 17 enquiry IDs are in scope; the other ChatGPT job excludes them and owns all other templates.

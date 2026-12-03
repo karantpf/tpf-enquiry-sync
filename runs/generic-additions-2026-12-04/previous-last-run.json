@@ -1,0 +1,182 @@
+{
+  "run_id": "neutral-rollout-2026-12-03",
+  "completed_at": "2026-12-03T20:07:17.919432+00:00",
+  "templates_changed": 10,
+  "neutral_templates_verified": 9,
+  "investor_pilot_verified": 1,
+  "other_investors_edited": 0,
+  "static_link_occurrences_passed": 110,
+  "image_occurrences_passed": 50,
+  "native_unsubscribe_destinations": 10,
+  "screenshots": 20,
+  "source_listings": 27,
+  "source_failures": [],
+  "sold_out_swaps": [],
+  "no_missing_required_photo_price_layout": true,
+  "mso_limitation": "Zoho stripped requested conditional 600px wrapper and mso styles on retry; documented and accepted fallback retained",
+  "transient_link_failure": "Golf Links header logo initially HTTP403; same URL passed200 on later recheck, evidence retained",
+  "routing_changes": 0,
+  "generic_rule_changes": 0,
+  "emails_sent": 0,
+  "decisions": [
+    "Approve Hobson investor pilot before seven other investor redesigns",
+    "Optional: choose a shorter sync cadence; 12 hours remains approved"
+  ],
+  "template_results": [
+    {
+      "id": "3992739000251792041",
+      "name": "Enquiry - Spreydon New Builds - Generic",
+      "audience": "neutral",
+      "header_price": 539000,
+      "link_check": "runs/neutral-rollout-2026-12-03/link-checks/saved/3992739000251792041.json",
+      "renders": [
+        "runs/neutral-rollout-2026-12-03/qa/saved/3992739000251792041-800.png",
+        "runs/neutral-rollout-2026-12-03/qa/saved/3992739000251792041-375.png"
+      ],
+      "sha256": "f40e78fea8ffc6db00d8b65b948ffd2ce624f12f075fa8c717833032337c5ab0"
+    },
+    {
+      "id": "3992739000251784049",
+      "name": "Enquiry - 300 and 310 Manchester Street - FHB and Owner-Occupier",
+      "audience": "neutral",
+      "header_price": 599000,
+      "link_check": "runs/neutral-rollout-2026-12-03/link-checks/saved/3992739000251784049.json",
+      "renders": [
+        "runs/neutral-rollout-2026-12-03/qa/saved/3992739000251784049-800.png",
+        "runs/neutral-rollout-2026-12-03/qa/saved/3992739000251784049-375.png"
+      ],
+      "sha256": "55086cbb2c4dc3f2c54e89e2a27a2f31520f8229895a9619c2a3a585b573a85e"
+    },
+    {
+      "id": "3992739000251807011",
+      "name": "Enquiry - 300 Hereford Street - FHB and Owner-Occupier",
+      "audience": "neutral",
+      "header_price": 459000,
+      "link_check": "runs/neutral-rollout-2026-12-03/link-checks/saved/3992739000251807011.json",
+      "renders": [
+        "runs/neutral-rollout-2026-12-03/qa/saved/3992739000251807011-800.png",
+        "runs/neutral-rollout-2026-12-03/qa/saved/3992739000251807011-375.png"
+      ],
+      "sha256": "77548c037bfc8a5e73ba4c318845a50d7048027d84bc9ed82e560135f42397e1"
+    },
+    {
+      "id": "3992739000251807006",
+      "name": "Enquiry - 46\u201348 Rosebery Street - FHB and Owner-Occupier",
+      "audience": "neutral",
+      "header_price": 539000,
+      "link_check": "runs/neutral-rollout-2026-12-03/link-checks/saved/3992739000251807006.json",
+      "renders": [
+        "runs/neutral-rollout-2026-12-03/qa/saved/3992739000251807006-800.png",
+        "runs/neutral-rollout-2026-12-03/qa/saved/3992739000251807006-375.png"
+      ],
+      "sha256": "2721e5c60c99acf511de7e93a6306d0d0b1a216c3d86d5aa3ecef7c5890c1189"
+    },
+    {
+      "id": "3992739000251782039",
+      "name": "Enquiry - 60 Division Street - FHB and Owner-Occupier",
+      "audience": "neutral",
+      "header_price": 550000,
+      "link_check": "runs/neutral-rollout-2026-12-03/link-checks/saved/3992739000251782039.json",
+      "renders": [
+        "runs/neutral-rollout-2026-12-03/qa/saved/3992739000251782039-800.png",
+        "runs/neutral-rollout-2026-12-03/qa/saved/3992739000251782039-375.png"
+      ],
+      "sha256": "10301b4bfabc1985df0bfae05478da1ad68a95943005eeb6152ec44bf9d378e6"
+    },
+    {
+      "id": "3992739000251789033",
+      "name": "Enquiry - 11 Hobson Street - FHB and Owner-Occupier",
+      "audience": "neutral",
+      "header_price": 599000,
+      "link_check": "runs/neutral-rollout-2026-12-03/link-checks/saved/3992739000251789033.json",
+      "renders": [
+        "runs/neutral-rollout-2026-12-03/qa/saved/3992739000251789033-800.png",
+        "runs/neutral-rollout-2026-12-03/qa/saved/3992739000251789033-375.png"
+      ],
+      "sha256": "4d87dabb0920836fed97b2014b6d58be9ff5d8303f539d13092967d9ba1049fb"
+    },
+    {
+      "id": "3992739000251776004",
+      "name": "Enquiry - 11 Hobson Street - Investor",
+      "audience": "investor",
+      "header_price": 599000,
+      "link_check": "runs/neutral-rollout-2026-12-03/link-checks/saved/3992739000251776004.json",
+      "renders": [
+        "runs/neutral-rollout-2026-12-03/qa/saved/3992739000251776004-800.png",
+        "runs/neutral-rollout-2026-12-03/qa/saved/3992739000251776004-375.png"
+      ],
+      "sha256": "736cb5b68f1295caf596ad95b918b8279a2bda9972560c64fab189a4d013b328"
+    },
+    {
+      "id": "3992739000251790036",
+      "name": "Enquiry - 332 Oxford Terrace - FHB and Owner-Occupier",
+      "audience": "neutral",
+      "header_price": 629000,
+      "link_check": "runs/neutral-rollout-2026-12-03/link-checks/saved/3992739000251790036.json",
+      "renders": [
+        "runs/neutral-rollout-2026-12-03/qa/saved/3992739000251790036-800.png",
+        "runs/neutral-rollout-2026-12-03/qa/saved/3992739000251790036-375.png"
+      ],
+      "sha256": "3f6e0099beae096e381ed1530bc4b8b58f73522fb35e432cb13ef0d974282136"
+    },
+    {
+      "id": "3992739000251809014",
+      "name": "Enquiry - 4 Oakridge Street - FHB and Owner-Occupier",
+      "audience": "neutral",
+      "header_price": 579000,
+      "link_check": "runs/neutral-rollout-2026-12-03/link-checks/saved/3992739000251809014.json",
+      "renders": [
+        "runs/neutral-rollout-2026-12-03/qa/saved/3992739000251809014-800.png",
+        "runs/neutral-rollout-2026-12-03/qa/saved/3992739000251809014-375.png"
+      ],
+      "sha256": "658a0a34d25ac341f5f2cb4a330efba008fc2bac61a14e2715d8b784066d0b81"
+    },
+    {
+      "id": "3992739000251769056",
+      "name": "Enquiry - 44 Golf Links Road - FHB and Owner-Occupier",
+      "audience": "neutral",
+      "header_price": 539000,
+      "link_check": "runs/neutral-rollout-2026-12-03/link-checks/saved/3992739000251769056.json",
+      "renders": [
+        "runs/neutral-rollout-2026-12-03/qa/saved/3992739000251769056-800.png",
+        "runs/neutral-rollout-2026-12-03/qa/saved/3992739000251769056-375.png"
+      ],
+      "sha256": "896fe9ebbe2eab77fd979c5cff0276a191472326deda279885924d4c4fc56fe2"
+    }
+  ],
+  "started_at": "2026-12-03T19:43:57.875132+00:00",
+  "branch": "main",
+  "schedule_status": "active_confirmed",
+  "source_evidence": "runs/neutral-rollout-2026-12-03/live.json",
+  "dry_run": "runs/neutral-rollout-2026-12-03/dry-run.json",
+  "pre_edit_snapshots": "snapshots/neutral-rollout-2026-12-03",
+  "snapshot_commits": [
+    "189f00e833ace39bcdcc1ce77a94716f44bc7ae1 Snapshot 3992739000251769056 before final reference typography",
+    "298b1230539d5c41e6df2fb2bf068fda57b96aea Snapshot 3992739000251809014 before final reference typography",
+    "daba3d5bc86ed7a2a09468cce246c21197956afe Snapshot 3992739000251790036 before final reference typography",
+    "e6a9bcee9c6a1bcf97ef868476da53a0044fa04a Snapshot 3992739000251782039 before final reference typography",
+    "83baac629ccd510ed4862e8a612c19386855f50b Snapshot 3992739000251807006 before final reference typography",
+    "d663154e974c7c92e7bf5855b38e4b8ecdcab6c7 Snapshot 3992739000251807011 before final reference typography",
+    "38e221bdadde53bb6ab36515289625ca770db0ee Snapshot 3992739000251784049 before final reference typography",
+    "f52f98aa1dcab9c7d1623d481b381c4a43cf0681 Snapshot 3992739000251792041 before final reference typography",
+    "a6dbeacdfcc9e7ded47eb4d737934f8ab3ec0d2a Snapshot 3992739000251789033 before final reference typography",
+    "d0c9440e498a3d00e3b1a6404acd2e848195cb75 Snapshot 3992739000251776004 before final reference typography",
+    "b8e97f19fa1e2c9227625459a2754cdc12906409 Snapshot 3992739000251769056 before reference design rebuild",
+    "f1fd5dee254be48c34d96f506b108ecd2ff8c5bf Snapshot 3992739000251809014 before reference design rebuild",
+    "13b1825be3c2c6e2bf9cf9d1d3d8761c9294b587 Snapshot 3992739000251790036 before reference design rebuild",
+    "614153e7f35aa1d2be9ebd6c76eef9059eb63e4d Snapshot 3992739000251782039 before reference design rebuild",
+    "f92652fbb453fe1aabcf5c678b617fbccc87051d Snapshot 3992739000251807006 before reference design rebuild",
+    "dc57458be3d087d41f2d8b9ef41f483bc1fa562a Snapshot Hereford before restoring unit-address image description",
+    "8bc742e034ff692d78b80cababf99034c0688e77 Snapshot 3992739000251807011 before reference design rebuild",
+    "2ad8ba0f6a0afb81afdbe762ea658b2c59cd0c5d Snapshot Manchester before restoring comparison alt text",
+    "4f2e96aa461eb51c20508f57f2f46a26a96bffaa Snapshot 3992739000251784049 before reference design rebuild",
+    "7f81f66c40b9ac622925a7cfd24907a8bd6e25ca Snapshot 3992739000251792041 before reference design rebuild",
+    "f66ae81edba55edb1140cd8cfb37c3681bdafb4b Snapshot 3992739000251776004 before reference design rebuild",
+    "b777cae9772bfe4c6fded97409b3a9bf646528b7 Snapshot Hobson before restoring stripped hero alt text",
+    "638c734ba665f27fb631f4d0b41e57c55db1fefc Snapshot Hobson neutral before approved design amendments"
+  ],
+  "unresolved_problems": [],
+  "next_run_time": "2026-12-04T14:30:00+13:00",
+  "schedule_evidence": "runs/neutral-rollout-2026-12-03/schedule-resumed-readback.json",
+  "rollout_commit": "27d0dc310e59e99c75af5f15d7f351aea939be29"
+}

@@ -1,0 +1,20 @@
+{
+  "status": "inactive; no rule creation or generic-rule edits authorized",
+  "approved_existing_union_changed": false,
+  "new_generic_mappings": [
+    {
+      "campaign": "Lot 49, Arbor Green | Christchurch",
+      "template_id": "3992739000252019012",
+      "name": "Enquiry - Rolleston House and Land Packages - Generic",
+      "buyer_intent": "unknown → neutral",
+      "sync_pending_other_job_exclusion": true
+    },
+    {
+      "campaign": "Auckland New Builds",
+      "template_id": "3992739000252046032",
+      "name": "Enquiry - Auckland New Builds - Generic",
+      "buyer_intent": "unknown → neutral",
+      "sync_pending_other_job_exclusion": true
+    }
+  ]
+}

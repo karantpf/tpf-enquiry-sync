@@ -1,5 +1,7 @@
 # TPF enquiry sync — approved cloud runbook
 
+ADDITIONS HOLD: Rolleston 3992739000252019012 and Auckland 3992739000252046032 are saved but explicitly sync_disabled until Karan confirms the other job excludes them. Keep the existing 17 enabled targets. Once that later ownership approval arrives, preserve their per-card Available-stock price scopes, Auckland’s four rows, and Rolleston’s separate headline minimum (two Rolleston lots only; Coe is a Halswell alternative). A sold Rolleston comparison must be replaced in Rolleston; Coe’s alternative remains in the Christchurch area. Never silently extend the already approved nine-route deployment from these inactive mappings.
+
 Authority: approvals.md and STANDARD.md (latest Karan design instruction, 3 Dec 2026). Run in the selected cloud environment, never the desktop. Use main only. No email sends. Do not create the nine rules or change Auto Generic SP Email Snapshot until the explicit instruction “go live”.
 
 DESIGN STATE: The nine neutral templates are approved, saved and verified. The cloud price schedule may resume. Hobson investor is saved/verified as a pilot awaiting Karan approval; do not redesign the other seven investors until that approval. Their existing unambiguous prices may be maintained, but do not insert the new header/cards/price fields before approval. Check design-review.json for the current gate on every run. Every edit follows STANDARD.md and the current exact blocks under standard/. Preserve subjects/folders/audiences and the native Zoho token forms.

@@ -13,7 +13,7 @@
     "folder_id": "3992739000110561098",
     "header_price": 699000,
     "header_price_xpath": "//h1/following-sibling::p[1]/span",
-    "header_price_scope": "minimum Available stock price across price_slugs; Coe excluded from Rolleston headline",
+    "header_price_scope": "minimum Available stock price across the two Rolleston lots; Coe Street excluded from the Rolleston headline",
     "price_slugs": [
       "lot-476-arbor-green-rolleston",
       "lot-955-arbor-green-rolleston"
@@ -295,7 +295,14 @@
       "outcome": "passed",
       "notes": "Generic areas are distinguished, hero identified, each layout description has sourced content, no TBC filler or unsupported investment claims."
     },
-    "saved": false
+    "saved": true,
+    "id": "3992739000252019012",
+    "saved_at": "2026-12-03T20:57:42.283314+00:00",
+    "saved_html": "runs/generic-additions-2026-12-04/saved/rolleston-house-land.html",
+    "saved_sha256": "8c53614bb5d869724b5cb8404720235dae1ec9325f8da52945b41d68e5fc0a53",
+    "sync_enabled": false,
+    "sync_pending_reason": "Karan confirmed the other ChatGPT job has NOT excluded these IDs yet; keep this cloud sync pending until ownership is confirmed.",
+    "browser_ui_verified": false
   },
   {
     "key": "auckland-new-builds",
@@ -311,7 +318,7 @@
     "folder_id": "3992739000110561098",
     "header_price": 539000,
     "header_price_xpath": "//h1/following-sibling::p[1]/span",
-    "header_price_scope": "minimum Available stock price across price_slugs; Coe excluded from Rolleston headline",
+    "header_price_scope": "minimum of explicit Available stock prices across all four featured Auckland developments",
     "price_slugs": [
       "1-mangahoe-road-mount-wellington-auckland",
       "114-coronation-road-mangere-bridge-auckland",
@@ -746,6 +753,13 @@
       "outcome": "passed",
       "notes": "Generic areas are distinguished, hero identified, each layout description has sourced content, no TBC filler or unsupported investment claims."
     },
-    "saved": false
+    "saved": true,
+    "id": "3992739000252046032",
+    "saved_at": "2026-12-03T20:57:42.283314+00:00",
+    "saved_html": "runs/generic-additions-2026-12-04/saved/auckland-new-builds.html",
+    "saved_sha256": "ce2577fcdee405f1b684227773dfb24530466b543455fc683dae867500df78cb",
+    "sync_enabled": false,
+    "sync_pending_reason": "Karan confirmed the other ChatGPT job has NOT excluded these IDs yet; keep this cloud sync pending until ownership is confirmed.",
+    "browser_ui_verified": false
   }
 ]

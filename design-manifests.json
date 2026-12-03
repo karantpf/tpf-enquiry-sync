@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T20:03:56.228950+00:00",
+  "updated_at": "2026-12-03T20:57:42.283314+00:00",
   "templates": [
     {
       "id": "3992739000251792041",
@@ -832,6 +832,769 @@
       ],
       "mso_wrapper_retained": false,
       "mso_properties_retained": false
+    },
+    {
+      "key": "rolleston-house-land",
+      "name": "Enquiry - Rolleston House and Land Packages - Generic",
+      "campaign_value": "Lot 49, Arbor Green | Christchurch",
+      "subject": "Your Rolleston house & land enquiry | Homes to compare",
+      "title": "Rolleston House & Land Packages",
+      "area": "Rolleston, Canterbury",
+      "city": "Christchurch",
+      "primary_cta": "https://www.thepropertyfactory.co.nz/property/arbor-green-house-and-land-rolleston",
+      "audience": "neutral_generic",
+      "category": "static",
+      "folder_id": "3992739000110561098",
+      "header_price": 699000,
+      "header_price_xpath": "//h1/following-sibling::p[1]/span",
+      "header_price_scope": "minimum Available stock price across the two Rolleston lots; Coe Street excluded from the Rolleston headline",
+      "price_slugs": [
+        "lot-476-arbor-green-rolleston",
+        "lot-955-arbor-green-rolleston"
+      ],
+      "layout_slugs": [
+        "lot-476-arbor-green-rolleston",
+        "lot-955-arbor-green-rolleston"
+      ],
+      "hero_slug": "lot-476-arbor-green-rolleston",
+      "layouts": [
+        {
+          "beds": 3.0,
+          "baths": "2",
+          "parking": "1 garage",
+          "description": "Lot 955 has a walk-in pantry off the kitchen."
+        },
+        {
+          "beds": 4.0,
+          "baths": "2",
+          "parking": "2 garages",
+          "description": "Lot 476 includes a family bathroom and an ensuite."
+        }
+      ],
+      "comparisons": [
+        {
+          "slug": "lot-476-arbor-green-rolleston",
+          "url": "https://www.thepropertyfactory.co.nz/property/lot-476-arbor-green-rolleston",
+          "city": "Rolleston",
+          "area": "Rolleston",
+          "price": "$809,000",
+          "price_scope": "minimum and maximum of explicit Available stock rows",
+          "stock_rows": [
+            {
+              "External": 420,
+              "Car Park": "2 GAR",
+              "Subdivision": "Arbor Green",
+              "Baths": "2 BA",
+              "Price": 809000,
+              "Beds": "4 BR",
+              "Lot#": "Lot 476",
+              "Internal": 158,
+              "Status": "Available"
+            }
+          ],
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11d4e30bbf70ca37e7196a_email-lot-476-arbor-green-rolleston-1b3de7f4.jpg",
+          "specs": "4 beds · 2 baths · 2 garages",
+          "text_placement": "compare-lot476",
+          "image_placement": "compare-lot476-image",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-lot476&\")]/following-sibling::p[2]"
+        },
+        {
+          "slug": "coe-street-halswell-christchurch",
+          "url": "https://www.thepropertyfactory.co.nz/property/coe-street-halswell-christchurch",
+          "city": "Christchurch",
+          "area": "Halswell, Christchurch",
+          "price": "$679,000–$929,000",
+          "price_scope": "minimum and maximum of explicit Available stock rows",
+          "stock_rows": [
+            {
+              "Price": 929000,
+              "Internal": 157.23,
+              "Status": "Available",
+              "Car Park": "2 Gar + Carpark",
+              "Baths": "2 BA",
+              "Beds": "3 BR",
+              "External": 312,
+              "Unit/Lot": "48"
+            },
+            {
+              "Price": 849000,
+              "Internal": 140.14,
+              "Status": "Available",
+              "Car Park": "1 Gar + Carpark",
+              "Baths": "2 BA",
+              "Beds": "3 BR",
+              "External": 278,
+              "Unit/Lot": "40"
+            },
+            {
+              "Price": 679000,
+              "Internal": 97.85,
+              "Status": "Available",
+              "Car Park": "1 Gar + Carpark",
+              "Baths": "1 BA",
+              "Beds": "2 BR",
+              "External": 193,
+              "Unit/Lot": "33"
+            },
+            {
+              "Price": 879000,
+              "Internal": 135.53,
+              "Status": "Available",
+              "Car Park": "1 Gar + Carpark",
+              "Baths": "2 BA",
+              "Beds": "3 BR",
+              "External": 288,
+              "Unit/Lot": "35"
+            },
+            {
+              "Price": 849000,
+              "Internal": 137.84,
+              "Status": "Available",
+              "Car Park": "1 Gar + Carpark",
+              "Baths": "2 BA",
+              "Beds": "3 BR",
+              "External": 270,
+              "Unit/Lot": "44"
+            },
+            {
+              "Price": 679000,
+              "Internal": 97.85,
+              "Status": "Available",
+              "Car Park": "1 Gar + Carpark",
+              "Baths": "1 BA",
+              "Beds": "2 BR",
+              "External": 193,
+              "Unit/Lot": "34"
+            },
+            {
+              "Price": 709000,
+              "Internal": 104.43,
+              "Status": "Available",
+              "Car Park": "1 Gar + Carpark",
+              "Baths": "2 BA",
+              "Beds": "2 BR",
+              "External": 183,
+              "Unit/Lot": "51"
+            },
+            {
+              "Price": 849000,
+              "Internal": 138,
+              "Status": "Available",
+              "Car Park": "1 Gar + Carpark",
+              "Baths": "2 BA",
+              "Beds": "3 BR",
+              "External": 278,
+              "Unit/Lot": "41"
+            },
+            {
+              "Price": 679000,
+              "Internal": 99.23,
+              "Status": "Available",
+              "Car Park": "1 Gar + Carpark",
+              "Baths": "1 BA",
+              "Beds": "2 BR",
+              "External": 193,
+              "Unit/Lot": "31"
+            },
+            {
+              "Price": 889000,
+              "Internal": 137.84,
+              "Status": "Available",
+              "Car Park": "1 Gar + Carpark",
+              "Baths": "2 BA",
+              "Beds": "3 BR",
+              "External": 332,
+              "Unit/Lot": "46"
+            },
+            {
+              "Price": 849000,
+              "Internal": 140.14,
+              "Status": "Available",
+              "Car Park": "1 Gar + Carpark",
+              "Baths": "2 BA",
+              "Beds": "3 BR",
+              "External": 278,
+              "Unit/Lot": "38"
+            },
+            {
+              "Price": 849000,
+              "Internal": 140.58,
+              "Status": "Available",
+              "Car Park": "1 Gar + Carpark",
+              "Baths": "2 BA",
+              "Beds": "3 BR",
+              "External": 270,
+              "Unit/Lot": "45"
+            },
+            {
+              "Price": 849000,
+              "Internal": 138,
+              "Status": "Available",
+              "Car Park": "1 Gar + Carpark",
+              "Baths": "2 BA",
+              "Beds": "3 BR",
+              "External": 278,
+              "Unit/Lot": "37"
+            },
+            {
+              "Price": 879000,
+              "Internal": 145.83,
+              "Status": "Available",
+              "Car Park": "1 Gar + Carpark",
+              "Baths": "2 BA",
+              "Beds": "3 BR",
+              "External": 349,
+              "Unit/Lot": "36"
+            },
+            {
+              "Price": 849000,
+              "Internal": 138,
+              "Status": "Available",
+              "Car Park": "1 Gar + Carpark",
+              "Baths": "2 BA",
+              "Beds": "3 BR",
+              "External": 278,
+              "Unit/Lot": "39"
+            },
+            {
+              "Price": 869000,
+              "Internal": 138.71,
+              "Status": "Available",
+              "Car Park": "1 Gar + Carpark",
+              "Baths": "2 BA",
+              "Beds": "3 BR",
+              "External": 277,
+              "Unit/Lot": "43"
+            },
+            {
+              "Price": 869000,
+              "Internal": 139.15,
+              "Status": "Available",
+              "Car Park": "1 Gar + Carpark",
+              "Baths": "2 BA",
+              "Beds": "3 BR",
+              "External": 271,
+              "Unit/Lot": "42"
+            }
+          ],
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62ddf6265ff4c546d5c_email-coe-street-halswell-christchurch-17c30e29.jpg",
+          "specs": "2–3 beds · 1–2 baths · 1 garage + car park / 2 garages + car park",
+          "text_placement": "compare-coe",
+          "image_placement": "compare-coe-image",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-coe&\")]/following-sibling::p[2]"
+        },
+        {
+          "slug": "lot-955-arbor-green-rolleston",
+          "url": "https://www.thepropertyfactory.co.nz/property/lot-955-arbor-green-rolleston",
+          "city": "Rolleston",
+          "area": "Rolleston",
+          "price": "$699,000",
+          "price_scope": "minimum and maximum of explicit Available stock rows",
+          "stock_rows": [
+            {
+              "External": 297,
+              "Car Park": "1 GAR",
+              "Subdivision": "Arbor Green",
+              "Baths": "2 BA",
+              "Price": 699000,
+              "Beds": "3 BR",
+              "Lot#": "Lot 955",
+              "Internal": 113,
+              "Status": "Available"
+            }
+          ],
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08b6cd70d0cb11b10d16f3_6b08b44aa3c53d6adf48625a_lot-955-arbor-green-rolleston-thumb.jpeg",
+          "specs": "3 beds · 2 baths · 1 garage",
+          "text_placement": "compare-lot955",
+          "image_placement": "compare-lot955-image",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-lot955&\")]/following-sibling::p[2]"
+        }
+      ],
+      "campaign": "enquiry-rolleston-house-land-generic",
+      "source_reference": "deliverables/hobson-neutral.html",
+      "source_sha256": "b25a8481d4761f2bf8997d4c70f20a2ac0226b32f778dec6957f74ae3a711ad3",
+      "completion_omitted": "mixed property estimates and TBA/TBC; no fabricated portfolio completion",
+      "buyer_brief": {
+        "purpose": "Compare requested new-build options; unknown buyer intent uses neutral copy",
+        "offer_scope": "generic collection, not Lot 49 or any single development",
+        "feature_evidence": "exact listing main copy and Available stock rows",
+        "unverified_claims_omitted": "investment returns, finance eligibility, travel times, availability counts"
+      },
+      "factual_review": {
+        "outcome": "passed",
+        "price_configuration_pairing": "Available stock rows only",
+        "unresolved_items": []
+      },
+      "editorial_review": {
+        "outcome": "passed",
+        "notes": "Generic areas are distinguished, hero identified, each layout description has sourced content, no TBC filler or unsupported investment claims."
+      },
+      "saved": true,
+      "id": "3992739000252019012",
+      "saved_at": "2026-12-03T20:57:42.283314+00:00",
+      "saved_html": "runs/generic-additions-2026-12-04/saved/rolleston-house-land.html",
+      "saved_sha256": "8c53614bb5d869724b5cb8404720235dae1ec9325f8da52945b41d68e5fc0a53",
+      "sync_enabled": false,
+      "sync_pending_reason": "Karan confirmed the other ChatGPT job has NOT excluded these IDs yet; keep this cloud sync pending until ownership is confirmed.",
+      "browser_ui_verified": false
+    },
+    {
+      "key": "auckland-new-builds",
+      "name": "Enquiry - Auckland New Builds - Generic",
+      "campaign_value": "Auckland New Builds",
+      "subject": "Your Auckland new-build enquiry | Homes to compare",
+      "title": "Auckland New Builds",
+      "area": "Auckland",
+      "city": "Auckland",
+      "primary_cta": "https://www.thepropertyfactory.co.nz/properties/auckland",
+      "audience": "neutral_generic",
+      "category": "static",
+      "folder_id": "3992739000110561098",
+      "header_price": 539000,
+      "header_price_xpath": "//h1/following-sibling::p[1]/span",
+      "header_price_scope": "minimum of explicit Available stock prices across all four featured Auckland developments",
+      "price_slugs": [
+        "1-mangahoe-road-mount-wellington-auckland",
+        "114-coronation-road-mangere-bridge-auckland",
+        "2-william-avenue-cole-place-manurewa-auckland",
+        "82-beach-haven-road-beach-haven-auckland"
+      ],
+      "layout_slugs": [
+        "1-mangahoe-road-mount-wellington-auckland",
+        "114-coronation-road-mangere-bridge-auckland",
+        "2-william-avenue-cole-place-manurewa-auckland",
+        "82-beach-haven-road-beach-haven-auckland"
+      ],
+      "hero_slug": "1-mangahoe-road-mount-wellington-auckland",
+      "layouts": [
+        {
+          "beds": 2.0,
+          "baths": "1.5–2",
+          "parking": "no dedicated park / 1 off-street car park",
+          "description": "Compare Manurewa, Māngere Bridge and Beach Haven."
+        },
+        {
+          "beds": 3.0,
+          "baths": "3",
+          "parking": "1 off-street car park / 1 garage",
+          "description": "Options in Mount Wellington and Beach Haven."
+        },
+        {
+          "beds": 4.0,
+          "baths": "3",
+          "parking": "1 off-street car park",
+          "description": "A four-bedroom option at Mangahoe Road."
+        }
+      ],
+      "comparisons": [
+        {
+          "slug": "1-mangahoe-road-mount-wellington-auckland",
+          "url": "https://www.thepropertyfactory.co.nz/property/1-mangahoe-road-mount-wellington-auckland",
+          "city": "Auckland",
+          "area": "Mount Wellington",
+          "price": "$795,000–$925,000",
+          "price_scope": "minimum and maximum of explicit Available stock rows",
+          "stock_rows": [
+            {
+              "Car Park": "1 Car",
+              "Beds": "3 BR",
+              "Unit/Lot": "86",
+              "Internal": 119,
+              "Status": "Available",
+              "Baths": "3 BA",
+              "Price": 833000,
+              "Land Size": 66
+            },
+            {
+              "Car Park": "1 Gar",
+              "Beds": "3 BR",
+              "Unit/Lot": "114",
+              "Internal": 131,
+              "Status": "Available",
+              "Baths": "3 BA",
+              "Price": 850000,
+              "Land Size": 60
+            },
+            {
+              "Car Park": "1 Car",
+              "Beds": "3 BR",
+              "Unit/Lot": "74",
+              "Internal": 120,
+              "Status": "Available",
+              "Baths": "3 BA",
+              "Price": 840000,
+              "Land Size": 103
+            },
+            {
+              "Car Park": "1 Car",
+              "Beds": "4 BR",
+              "Unit/Lot": "88",
+              "Internal": 133,
+              "Status": "Available",
+              "Baths": "3 BA",
+              "Price": 925000,
+              "Land Size": 124
+            },
+            {
+              "Car Park": "1 Car",
+              "Beds": "3 BR",
+              "Unit/Lot": "83",
+              "Internal": 117,
+              "Status": "Available",
+              "Baths": "3 BA",
+              "Price": 819000,
+              "Land Size": 66
+            },
+            {
+              "Car Park": "1 Car",
+              "Beds": "3 BR",
+              "Unit/Lot": "84",
+              "Internal": 119,
+              "Status": "Available",
+              "Baths": "3 BA",
+              "Price": 833000,
+              "Land Size": 66
+            },
+            {
+              "Car Park": "1 Car",
+              "Beds": "3 BR",
+              "Unit/Lot": "87",
+              "Internal": 117,
+              "Status": "Available",
+              "Baths": "3 BA",
+              "Price": 795000,
+              "Land Size": 66
+            },
+            {
+              "Car Park": "1 Car",
+              "Beds": "3 BR",
+              "Unit/Lot": "76",
+              "Internal": 124,
+              "Status": "Available",
+              "Baths": "3 BA",
+              "Price": 870000,
+              "Land Size": 129
+            },
+            {
+              "Car Park": "1 Car",
+              "Beds": "3 BR",
+              "Unit/Lot": "61",
+              "Internal": 117,
+              "Status": "Available",
+              "Baths": "3 BA",
+              "Price": 835000,
+              "Land Size": 83
+            },
+            {
+              "Car Park": "1 Car",
+              "Beds": "3 BR",
+              "Unit/Lot": "78",
+              "Internal": 120,
+              "Status": "Available",
+              "Baths": "3 BA",
+              "Price": 840000,
+              "Land Size": 103
+            },
+            {
+              "Car Park": "1 Car",
+              "Beds": "3 BR",
+              "Unit/Lot": "63",
+              "Internal": 117,
+              "Status": "Available",
+              "Baths": "3 BA",
+              "Price": 835000,
+              "Land Size": 83
+            },
+            {
+              "Car Park": "1 Car",
+              "Beds": "3 BR",
+              "Unit/Lot": "62",
+              "Internal": 120,
+              "Status": "Available",
+              "Baths": "3 BA",
+              "Price": 855000,
+              "Land Size": 83
+            },
+            {
+              "Car Park": "1 Car",
+              "Beds": "3 BR",
+              "Unit/Lot": "72",
+              "Internal": 120,
+              "Status": "Available",
+              "Baths": "3 BA",
+              "Price": 840000,
+              "Land Size": 103
+            },
+            {
+              "Car Park": "1 Car",
+              "Beds": "3 BR",
+              "Unit/Lot": "81",
+              "Internal": 120,
+              "Status": "Available",
+              "Baths": "3 BA",
+              "Price": 850000,
+              "Land Size": 68
+            },
+            {
+              "Car Park": "1 Car",
+              "Beds": "3 BR",
+              "Unit/Lot": "75",
+              "Internal": 116,
+              "Status": "Available",
+              "Baths": "3 BA",
+              "Price": 835000,
+              "Land Size": 109
+            }
+          ],
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b07ba2815c6c62b04a166d2_renders%202.jpg",
+          "specs": "3–4 beds · 3 baths · 1 off-street car park / 1 garage",
+          "text_placement": "compare-mangahoe",
+          "image_placement": "compare-mangahoe-image",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-mangahoe&\")]/following-sibling::p[2]"
+        },
+        {
+          "slug": "114-coronation-road-mangere-bridge-auckland",
+          "url": "https://www.thepropertyfactory.co.nz/property/114-coronation-road-mangere-bridge-auckland",
+          "city": "Auckland",
+          "area": "Mangere Bridge",
+          "price": "$589,000",
+          "price_scope": "minimum and maximum of explicit Available stock rows",
+          "stock_rows": [
+            {
+              "Beds": "2 BR",
+              "Baths": "1.5 BA",
+              "Price": 589000,
+              "Lot": 70,
+              "Unit/Lot": "6",
+              "Internal": 70.76,
+              "Status": "Available",
+              "Car Park": "0 Car"
+            },
+            {
+              "Beds": "2 BR",
+              "Baths": "1.5 BA",
+              "Price": 589000,
+              "Lot": 70,
+              "Unit/Lot": "4",
+              "Internal": 70.76,
+              "Status": "Available",
+              "Car Park": "0 Car"
+            },
+            {
+              "Beds": "2 BR",
+              "Baths": "1.5 BA",
+              "Price": 589000,
+              "Lot": 70,
+              "Unit/Lot": "5",
+              "Internal": 70.76,
+              "Status": "Available",
+              "Car Park": "0 Car"
+            },
+            {
+              "Beds": "2 BR",
+              "Baths": "1.5 BA",
+              "Price": 589000,
+              "Lot": 74,
+              "Unit/Lot": "3",
+              "Internal": 71.1,
+              "Status": "Available",
+              "Car Park": "0 Car"
+            }
+          ],
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08b6cd70d0cb11b10d16d0_6b08b44aaa4360eb8810e877_114-coronation-road-mangere-bridge-auckland-thumb.jpeg",
+          "specs": "2 beds · 1.5 baths · no dedicated park",
+          "text_placement": "compare-coronation",
+          "image_placement": "compare-coronation-image",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-coronation&\")]/following-sibling::p[2]"
+        },
+        {
+          "slug": "2-william-avenue-cole-place-manurewa-auckland",
+          "url": "https://www.thepropertyfactory.co.nz/property/2-william-avenue-cole-place-manurewa-auckland",
+          "city": "Auckland",
+          "area": "Manurewa",
+          "price": "$539,000–$579,000",
+          "price_scope": "minimum and maximum of explicit Available stock rows",
+          "stock_rows": [
+            {
+              "Car Park": "1 Car",
+              "Beds": "2 BR",
+              "Unit/Lot": "6",
+              "Internal": 70,
+              "Status": "Available",
+              "Baths": "1.5 BA",
+              "Price": 579000,
+              "Land": 218
+            },
+            {
+              "Car Park": "1 Car",
+              "Beds": "2 BR",
+              "Unit/Lot": "2",
+              "Internal": 80,
+              "Status": "Available",
+              "Baths": "1.5 BA",
+              "Price": 539000,
+              "Land": 71
+            }
+          ],
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11d4e4626083d026e2664f_email-2-william-avenue-cole-place-manurewa-auckland-c50e6457.jpg",
+          "specs": "2 beds · 1.5 baths · 1 off-street car park",
+          "text_placement": "compare-william",
+          "image_placement": "compare-william-image",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-william&\")]/following-sibling::p[2]"
+        },
+        {
+          "slug": "82-beach-haven-road-beach-haven-auckland",
+          "url": "https://www.thepropertyfactory.co.nz/property/82-beach-haven-road-beach-haven-auckland",
+          "city": "Auckland",
+          "area": "Beach Haven",
+          "price": "$699,000–$849,000",
+          "price_scope": "minimum and maximum of explicit Available stock rows",
+          "stock_rows": [
+            {
+              "Car Park": "1 Car",
+              "Baths": "3 BA",
+              "Lot": 101,
+              "Unit/Lot": "2",
+              "Internal": 120,
+              "Status": "Available",
+              "Price": 849000,
+              "Beds": "3 BR"
+            },
+            {
+              "Car Park": "1 Car",
+              "Baths": "3 BA",
+              "Lot": 55,
+              "Unit/Lot": "3",
+              "Internal": 115,
+              "Status": "Available",
+              "Price": 829000,
+              "Beds": "3 BR"
+            },
+            {
+              "Car Park": "1 Car",
+              "Baths": "2 BA",
+              "Lot": 57,
+              "Unit/Lot": "11",
+              "Internal": 70,
+              "Status": "Available",
+              "Price": 699000,
+              "Beds": "2 BR"
+            },
+            {
+              "Car Park": "1 Car",
+              "Baths": "3 BA",
+              "Lot": 56,
+              "Unit/Lot": "5",
+              "Internal": 115,
+              "Status": "Available",
+              "Price": 829000,
+              "Beds": "3 BR"
+            },
+            {
+              "Car Park": "1 Car",
+              "Baths": "3 BA",
+              "Lot": 56,
+              "Unit/Lot": "6",
+              "Internal": 115,
+              "Status": "Available",
+              "Price": 829000,
+              "Beds": "3 BR"
+            },
+            {
+              "Car Park": "1 Car",
+              "Baths": "3 BA",
+              "Lot": 62,
+              "Unit/Lot": "7",
+              "Internal": 117,
+              "Status": "Available",
+              "Price": 839000,
+              "Beds": "3 BR"
+            },
+            {
+              "Car Park": "1 Car",
+              "Baths": "2 BA",
+              "Lot": 91,
+              "Unit/Lot": "14",
+              "Internal": 72,
+              "Status": "Available",
+              "Price": 739000,
+              "Beds": "2 BR"
+            },
+            {
+              "Car Park": "1 Car",
+              "Baths": "2 BA",
+              "Lot": 57,
+              "Unit/Lot": "10",
+              "Internal": 70,
+              "Status": "Available",
+              "Price": 699000,
+              "Beds": "2 BR"
+            },
+            {
+              "Car Park": "1 Car",
+              "Baths": "2 BA",
+              "Lot": 57,
+              "Unit/Lot": "9",
+              "Internal": 78,
+              "Status": "Available",
+              "Price": 699000,
+              "Beds": "2 BR"
+            },
+            {
+              "Car Park": "1 Car",
+              "Baths": "3 BA",
+              "Lot": 55,
+              "Unit/Lot": "4",
+              "Internal": 115,
+              "Status": "Available",
+              "Price": 829000,
+              "Beds": "3 BR"
+            },
+            {
+              "Car Park": "1 Car",
+              "Baths": "2 BA",
+              "Lot": 57,
+              "Unit/Lot": "13",
+              "Internal": 70,
+              "Status": "Available",
+              "Price": 699000,
+              "Beds": "2 BR"
+            }
+          ],
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11d4e45fdc478024aefcd2_email-82-beach-haven-road-beach-haven-auckland-cf61cb5f.jpg",
+          "specs": "2–3 beds · 2–3 baths · 1 off-street car park",
+          "text_placement": "compare-beachhaven",
+          "image_placement": "compare-beachhaven-image",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-beachhaven&\")]/following-sibling::p[2]"
+        }
+      ],
+      "campaign": "enquiry-auckland-new-builds-generic",
+      "source_reference": "deliverables/hobson-neutral.html",
+      "source_sha256": "b25a8481d4761f2bf8997d4c70f20a2ac0226b32f778dec6957f74ae3a711ad3",
+      "completion_omitted": "mixed property estimates and TBA/TBC; no fabricated portfolio completion",
+      "buyer_brief": {
+        "purpose": "Compare requested new-build options; unknown buyer intent uses neutral copy",
+        "offer_scope": "generic collection, not Lot 49 or any single development",
+        "feature_evidence": "exact listing main copy and Available stock rows",
+        "unverified_claims_omitted": "investment returns, finance eligibility, travel times, availability counts"
+      },
+      "factual_review": {
+        "outcome": "passed",
+        "price_configuration_pairing": "Available stock rows only",
+        "unresolved_items": []
+      },
+      "editorial_review": {
+        "outcome": "passed",
+        "notes": "Generic areas are distinguished, hero identified, each layout description has sourced content, no TBC filler or unsupported investment claims."
+      },
+      "saved": true,
+      "id": "3992739000252046032",
+      "saved_at": "2026-12-03T20:57:42.283314+00:00",
+      "saved_html": "runs/generic-additions-2026-12-04/saved/auckland-new-builds.html",
+      "saved_sha256": "ce2577fcdee405f1b684227773dfb24530466b543455fc683dae867500df78cb",
+      "sync_enabled": false,
+      "sync_pending_reason": "Karan confirmed the other ChatGPT job has NOT excluded these IDs yet; keep this cloud sync pending until ownership is confirmed.",
+      "browser_ui_verified": false
     }
   ],
   "remaining_investor_ids": [
