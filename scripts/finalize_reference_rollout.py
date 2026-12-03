@@ -1,3 +1,4 @@
+"""Historical rollout evidence assembler. Never run during routine sync or after later approvals."""
 from pathlib import Path
 from lxml import html
 import json,datetime,shutil,subprocess,re

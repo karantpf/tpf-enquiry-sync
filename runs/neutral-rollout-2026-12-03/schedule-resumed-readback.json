@@ -1,0 +1,34 @@
+{
+  "id": "Automation_fa809b319f108191aae404bb4694b802",
+  "team_id": null,
+  "title": "TPF cloud enquiry sync",
+  "prompt": "Run the approved TPF property enquiry price sync from /workspace/tpf-enquiry-sync on main in the selected managed CLOUD environment only (saved configuration da1ec96a-56ab-4b00-8a7d-4d457d60fc88~asenvcfg_1663d62154b0819192e2317d3f4a38e4). Never substitute Karan's desktop. If the cloud environment or repo cannot be reached, report that blocker. Fetch origin/main, safely select/fast-forward main, preserve local work and use overlap protection. Read AGENTS.md, approvals.md, STANDARD.md, sync.md, design-review.json, design-manifests.json and register.json before acting.\n\nThe nine neutral enquiry designs are approved and verified. Resume their routine price maintenance. Hobson investor 3992739000251776004 is saved and verified as a pilot awaiting Karan approval. Do not redesign any of the remaining seven investor templates unless an explicit later Karan approval is recorded. Existing unambiguous investor prices may be maintained, but do not insert new design/header/card price fields before that approval. Never let the investor design gate pause approved neutral price maintenance.\n\nOwnership is EXACTLY the 17 sync_enabled enquiry IDs (16 listing templates and Spreydon generic 3992739000251792041). The other ChatGPT Sync Zoho Property Prices job excludes these 17 and owns EVERY other template. Do not read, edit or alert on out-of-scope templates, including the 15 legacy/referral/general exclusions. Vardon Road is excluded entirely. Use connected Zoho CRM and Slack tools; discover schemas before execution.\n\nFollow sync.md exactly: read the live TPF listing and its publicly rendered stock table for every in-scope primary and related property; live matched prices are authoritative including Warden, Coe and Forsyth. Keep the intentionally public stock read token in memory and redact captured evidence; never rotate/revoke or alert about it. Maintain header From-prices and every comparison-row price using the current saved HTML/manifest locators. Generic Spreydon's header is the minimum live starting price across its three current featured developments. Preserve unrelated copy, subjects/folders/names/audiences, native Zoho merge fields, tracking and the exact STANDARD.md design. Do not rerun historical rebuild scripts.\n\nSave a dry-run plan, apply authorized unambiguous changes, commit a fresh full snapshot on main BEFORE EACH remote edit, save/read back and verify. After every save GET EVERY static saved href and every image, require HTTP200 and the correct destination/content (not a soft404/homepage fallback); verify calculator#quiz. Only the header logo intentionally targets home. Use an inert Contact ID only for QA requests; preserve saved merge tokens and record the recipient-dependent native unsubscribe exemption. Broken links/images block that template. Render saved edits at 800px and 375px. Zoho's documented stripping of MSO properties/conditional Outlook wrapper is an accepted known limitation, not an instruction to loop on repairs.\n\nConfirmed sold-out related developments require a COMPLETE reference-style row replacement (photo, alt, name/arrow, suburb, price, beds/baths/parking, tracked image/text links) with a verified active same-city replacement suited to price/layout/buyer purpose; never plain links or Vardon. Update one deduplicated sold-out alert naming affected templates and replacement. If no complete verified replacement exists, report the blocker instead of guessing. For a confirmed sold-out primary, pause only its existing registered auto-email route and read back; if none exists, report it, never create a rule to pause it. Missing pages, timeouts, empty tables or failed requests are exceptions, never sales.\n\nUse only Slack Task List F0CJN2VCK63 / workspace TFNM2DMFE / canonical Rec0CPR5UT932 for deduplicated new/worsened problems, sold-out swaps and decisions. Rec0CNKAWLV46 is a completed merged pointer; create no third task. DM Karan only if list writes fail. Persist dedupe/delivery results. Routine successful/no-change runs are logged without repeat user notifications.\n\nNo emails. No routing creation/activation and no Auto Generic SP Email Snapshot changes before Karan explicitly says go live. That separate deployment must exclude only the approved ten exact Campaign values first, create the nine approved rules second, then read back criteria/templates and report IDs. Preserve this gate.\n\nCommit last-run.json and all state/evidence to main and push origin/main EVERY run, including no-change/failed runs. Report only new/worsened problems, sold-out swaps or decisions needed.",
+  "schedule": "BEGIN:VEVENT\nDTSTART;TZID=Pacific/Auckland:20261204T023000\nRRULE:FREQ=HOURLY;INTERVAL=12\nEND:VEVENT",
+  "timing_mode": "exact_schedule",
+  "display_schedule": null,
+  "is_enabled": true,
+  "schedule_status": "active",
+  "thread_mode": "existing_chat",
+  "conversation_id": null,
+  "thread_id": "6b10b6fa-6e58-83ec-9f8e-1dcc4136208f",
+  "is_self_owned_automation": true,
+  "default_timezone": "Pacific/Auckland",
+  "next_run_time": "2026-12-04T14:30:00+13:00",
+  "last_run_time": null,
+  "updated_at": "2026-12-03T20:06:13.357239+00:00",
+  "run_details": {
+    "last_run": null,
+    "latest_result": null,
+    "delivery_status": "unknown"
+  },
+  "environment_selection": "inherited",
+  "environments": [
+    {
+      "environmentConfigId": "da1ec96a-56ab-4b00-8a7d-4d457d60fc88~asenvcfg_1663d62154b0819192e2317d3f4a38e4",
+      "environmentId": "ccarenv_b64_Y2NhcmVudl83NTE1MDM1YTU2MDg4MTkxYjg2NjFmOTliZWVlMzgyMQ",
+      "cwd": "/workspace",
+      "displayName": "tpf-enquiry-sync"
+    }
+  ],
+  "confirmed_at": "2026-12-03 20:06:25 UTC"
+}

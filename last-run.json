@@ -1,6 +1,6 @@
 {
   "run_id": "neutral-rollout-2026-12-03",
-  "completed_at": "2026-12-03T20:03:56.228950+00:00",
+  "completed_at": "2026-12-03T20:07:17.919432+00:00",
   "templates_changed": 10,
   "neutral_templates_verified": 9,
   "investor_pilot_verified": 1,
@@ -146,7 +146,7 @@
   ],
   "started_at": "2026-12-03T19:43:57.875132+00:00",
   "branch": "main",
-  "schedule_status": "resume_pending_confirmation",
+  "schedule_status": "active_confirmed",
   "source_evidence": "runs/neutral-rollout-2026-12-03/live.json",
   "dry_run": "runs/neutral-rollout-2026-12-03/dry-run.json",
   "pre_edit_snapshots": "snapshots/neutral-rollout-2026-12-03",
@@ -175,5 +175,8 @@
     "b777cae9772bfe4c6fded97409b3a9bf646528b7 Snapshot Hobson before restoring stripped hero alt text",
     "638c734ba665f27fb631f4d0b41e57c55db1fefc Snapshot Hobson neutral before approved design amendments"
   ],
-  "unresolved_problems": []
+  "unresolved_problems": [],
+  "next_run_time": "2026-12-04T14:30:00+13:00",
+  "schedule_evidence": "runs/neutral-rollout-2026-12-03/schedule-resumed-readback.json",
+  "rollout_commit": "27d0dc310e59e99c75af5f15d7f351aea939be29"
 }
