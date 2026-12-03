@@ -8,20 +8,20 @@
       "route_key": "44 Golf Links Road",
       "name": "TPF Enquiry 44 Golf Links Road",
       "enabled": false,
-      "deployment": "local_review_draft_only",
+      "deployment": "approved_local_draft_awaiting_go_live",
       "module": {
         "api_name": "Contacts",
         "id": "3992739000000002179"
       },
       "trigger": {
-        "type": "create_or_edit",
-        "repeat": false,
-        "pre_activation_review": "Require stable enquiry event ID and atomic event claim; field updates must not resend"
+        "events": [
+          "Contact create",
+          "Campaign changes to an exact approved value"
+        ],
+        "execute_once_per_record": true,
+        "implementation": "standard Zoho workflow; no upstream event-ID or atomic claim ledger required"
       },
       "match": {
-        "Campaign_exact_reviewed_values": [
-          "44 Golf Links Road | Christchurch"
-        ],
         "candidate_aliases_require_approval": [
           "Info Pack | 44 Golf Links Road, Shirley, Christchurch",
           "Cashflow Analysis | 44 Golf Links Road, Shirley, Christchurch",
@@ -31,7 +31,11 @@
         "held_event_campaigns_do_not_route": [],
         "Email_Opt_Out": false,
         "Contact_Status_actual_value": "Campaign Follow Up",
-        "Contact_Status_display_value": "New Campaign Inquiry"
+        "Contact_Status_display_value": "New Campaign Inquiry",
+        "approved_Campaign_exact_values": [
+          "44 Golf Links Road | Christchurch"
+        ],
+        "aliases_enabled": false
       },
       "selection": {
         "investor": {
@@ -46,31 +50,34 @@
         "generic_spreydon_guard": "only exact generic Campaign and no resolved specific listing; explicit Rosebery takes precedence"
       },
       "preconditions": [
-        "Primary is not confirmed sold; unknown fetch status holds deployment",
-        "Approved Generic SP exclusions or approved retirement read back before activation",
-        "All aliases and source IDs approved",
-        "Atomic one-event-one-email claim and opt-out checks verified without sending"
+        "Explicit go live instruction",
+        "Exclude exact approved Campaign union from generic rule first, then create nine routes, then read back each criterion and template"
       ],
-      "recipient": "existing contact only after separately approved activation; no sends in setup"
+      "recipient": "existing contact only after separately approved activation; no sends in setup",
+      "approval": {
+        "approved_by": "Karan",
+        "date": "2026-12-03",
+        "deployment_gate": "explicit go live required"
+      }
     },
     {
       "route_key": "332 Oxford Terrace",
       "name": "TPF Enquiry 332 Oxford Terrace",
       "enabled": false,
-      "deployment": "local_review_draft_only",
+      "deployment": "approved_local_draft_awaiting_go_live",
       "module": {
         "api_name": "Contacts",
         "id": "3992739000000002179"
       },
       "trigger": {
-        "type": "create_or_edit",
-        "repeat": false,
-        "pre_activation_review": "Require stable enquiry event ID and atomic event claim; field updates must not resend"
+        "events": [
+          "Contact create",
+          "Campaign changes to an exact approved value"
+        ],
+        "execute_once_per_record": true,
+        "implementation": "standard Zoho workflow; no upstream event-ID or atomic claim ledger required"
       },
       "match": {
-        "Campaign_exact_reviewed_values": [
-          "332 Oxford Terrace | Christchurch"
-        ],
         "candidate_aliases_require_approval": [
           "Info Pack | 332 Oxford Terrace, Christchurch Central, Christchurch",
           "Trade Me - 332 Oxford Terrace",
@@ -95,7 +102,11 @@
         ],
         "Email_Opt_Out": false,
         "Contact_Status_actual_value": "Campaign Follow Up",
-        "Contact_Status_display_value": "New Campaign Inquiry"
+        "Contact_Status_display_value": "New Campaign Inquiry",
+        "approved_Campaign_exact_values": [
+          "332 Oxford Terrace | Christchurch"
+        ],
+        "aliases_enabled": false
       },
       "selection": {
         "investor": {
@@ -110,31 +121,34 @@
         "generic_spreydon_guard": "only exact generic Campaign and no resolved specific listing; explicit Rosebery takes precedence"
       },
       "preconditions": [
-        "Primary is not confirmed sold; unknown fetch status holds deployment",
-        "Approved Generic SP exclusions or approved retirement read back before activation",
-        "All aliases and source IDs approved",
-        "Atomic one-event-one-email claim and opt-out checks verified without sending"
+        "Explicit go live instruction",
+        "Exclude exact approved Campaign union from generic rule first, then create nine routes, then read back each criterion and template"
       ],
-      "recipient": "existing contact only after separately approved activation; no sends in setup"
+      "recipient": "existing contact only after separately approved activation; no sends in setup",
+      "approval": {
+        "approved_by": "Karan",
+        "date": "2026-12-03",
+        "deployment_gate": "explicit go live required"
+      }
     },
     {
       "route_key": "4 Oakridge Street",
       "name": "TPF Enquiry 4 Oakridge Street",
       "enabled": false,
-      "deployment": "local_review_draft_only",
+      "deployment": "approved_local_draft_awaiting_go_live",
       "module": {
         "api_name": "Contacts",
         "id": "3992739000000002179"
       },
       "trigger": {
-        "type": "create_or_edit",
-        "repeat": false,
-        "pre_activation_review": "Require stable enquiry event ID and atomic event claim; field updates must not resend"
+        "events": [
+          "Contact create",
+          "Campaign changes to an exact approved value"
+        ],
+        "execute_once_per_record": true,
+        "implementation": "standard Zoho workflow; no upstream event-ID or atomic claim ledger required"
       },
       "match": {
-        "Campaign_exact_reviewed_values": [
-          "4 Oakridge Street | Christchurch"
-        ],
         "candidate_aliases_require_approval": [
           "Info Pack | 4 Oakridge Street, Halswell, Christchurch",
           "Cashflow Analysis | 4 Oakridge Street, Halswell, Christchurch",
@@ -144,7 +158,11 @@
         "held_event_campaigns_do_not_route": [],
         "Email_Opt_Out": false,
         "Contact_Status_actual_value": "Campaign Follow Up",
-        "Contact_Status_display_value": "New Campaign Inquiry"
+        "Contact_Status_display_value": "New Campaign Inquiry",
+        "approved_Campaign_exact_values": [
+          "4 Oakridge Street | Christchurch"
+        ],
+        "aliases_enabled": false
       },
       "selection": {
         "investor": {
@@ -159,31 +177,34 @@
         "generic_spreydon_guard": "only exact generic Campaign and no resolved specific listing; explicit Rosebery takes precedence"
       },
       "preconditions": [
-        "Primary is not confirmed sold; unknown fetch status holds deployment",
-        "Approved Generic SP exclusions or approved retirement read back before activation",
-        "All aliases and source IDs approved",
-        "Atomic one-event-one-email claim and opt-out checks verified without sending"
+        "Explicit go live instruction",
+        "Exclude exact approved Campaign union from generic rule first, then create nine routes, then read back each criterion and template"
       ],
-      "recipient": "existing contact only after separately approved activation; no sends in setup"
+      "recipient": "existing contact only after separately approved activation; no sends in setup",
+      "approval": {
+        "approved_by": "Karan",
+        "date": "2026-12-03",
+        "deployment_gate": "explicit go live required"
+      }
     },
     {
       "route_key": "11 Hobson Street",
       "name": "TPF Enquiry 11 Hobson Street",
       "enabled": false,
-      "deployment": "local_review_draft_only",
+      "deployment": "approved_local_draft_awaiting_go_live",
       "module": {
         "api_name": "Contacts",
         "id": "3992739000000002179"
       },
       "trigger": {
-        "type": "create_or_edit",
-        "repeat": false,
-        "pre_activation_review": "Require stable enquiry event ID and atomic event claim; field updates must not resend"
+        "events": [
+          "Contact create",
+          "Campaign changes to an exact approved value"
+        ],
+        "execute_once_per_record": true,
+        "implementation": "standard Zoho workflow; no upstream event-ID or atomic claim ledger required"
       },
       "match": {
-        "Campaign_exact_reviewed_values": [
-          "11 Hobson Street | Hamilton"
-        ],
         "candidate_aliases_require_approval": [
           "Info Pack | 11 Hobson Street, Maeroa, Hamilton",
           "Cashflow Analysis | 11 Hobson Street, Maeroa, Hamilton",
@@ -195,7 +216,11 @@
         "held_event_campaigns_do_not_route": [],
         "Email_Opt_Out": false,
         "Contact_Status_actual_value": "Campaign Follow Up",
-        "Contact_Status_display_value": "New Campaign Inquiry"
+        "Contact_Status_display_value": "New Campaign Inquiry",
+        "approved_Campaign_exact_values": [
+          "11 Hobson Street | Hamilton"
+        ],
+        "aliases_enabled": false
       },
       "selection": {
         "investor": {
@@ -210,31 +235,34 @@
         "generic_spreydon_guard": "only exact generic Campaign and no resolved specific listing; explicit Rosebery takes precedence"
       },
       "preconditions": [
-        "Primary is not confirmed sold; unknown fetch status holds deployment",
-        "Approved Generic SP exclusions or approved retirement read back before activation",
-        "All aliases and source IDs approved",
-        "Atomic one-event-one-email claim and opt-out checks verified without sending"
+        "Explicit go live instruction",
+        "Exclude exact approved Campaign union from generic rule first, then create nine routes, then read back each criterion and template"
       ],
-      "recipient": "existing contact only after separately approved activation; no sends in setup"
+      "recipient": "existing contact only after separately approved activation; no sends in setup",
+      "approval": {
+        "approved_by": "Karan",
+        "date": "2026-12-03",
+        "deployment_gate": "explicit go live required"
+      }
     },
     {
       "route_key": "60 Division Street",
       "name": "TPF Enquiry 60 Division Street",
       "enabled": false,
-      "deployment": "local_review_draft_only",
+      "deployment": "approved_local_draft_awaiting_go_live",
       "module": {
         "api_name": "Contacts",
         "id": "3992739000000002179"
       },
       "trigger": {
-        "type": "create_or_edit",
-        "repeat": false,
-        "pre_activation_review": "Require stable enquiry event ID and atomic event claim; field updates must not resend"
+        "events": [
+          "Contact create",
+          "Campaign changes to an exact approved value"
+        ],
+        "execute_once_per_record": true,
+        "implementation": "standard Zoho workflow; no upstream event-ID or atomic claim ledger required"
       },
       "match": {
-        "Campaign_exact_reviewed_values": [
-          "60 Division Street | Christchurch"
-        ],
         "candidate_aliases_require_approval": [
           "Cashflow Analysis | 60 Division Street, Riccarton, Christchurch",
           "60 Division Street | Trade Me",
@@ -246,7 +274,11 @@
         ],
         "Email_Opt_Out": false,
         "Contact_Status_actual_value": "Campaign Follow Up",
-        "Contact_Status_display_value": "New Campaign Inquiry"
+        "Contact_Status_display_value": "New Campaign Inquiry",
+        "approved_Campaign_exact_values": [
+          "60 Division Street | Christchurch"
+        ],
+        "aliases_enabled": false
       },
       "selection": {
         "investor": {
@@ -261,31 +293,34 @@
         "generic_spreydon_guard": "only exact generic Campaign and no resolved specific listing; explicit Rosebery takes precedence"
       },
       "preconditions": [
-        "Primary is not confirmed sold; unknown fetch status holds deployment",
-        "Approved Generic SP exclusions or approved retirement read back before activation",
-        "All aliases and source IDs approved",
-        "Atomic one-event-one-email claim and opt-out checks verified without sending"
+        "Explicit go live instruction",
+        "Exclude exact approved Campaign union from generic rule first, then create nine routes, then read back each criterion and template"
       ],
-      "recipient": "existing contact only after separately approved activation; no sends in setup"
+      "recipient": "existing contact only after separately approved activation; no sends in setup",
+      "approval": {
+        "approved_by": "Karan",
+        "date": "2026-12-03",
+        "deployment_gate": "explicit go live required"
+      }
     },
     {
       "route_key": "46–48 Rosebery Street",
       "name": "TPF Enquiry 46–48 Rosebery Street",
       "enabled": false,
-      "deployment": "local_review_draft_only",
+      "deployment": "approved_local_draft_awaiting_go_live",
       "module": {
         "api_name": "Contacts",
         "id": "3992739000000002179"
       },
       "trigger": {
-        "type": "create_or_edit",
-        "repeat": false,
-        "pre_activation_review": "Require stable enquiry event ID and atomic event claim; field updates must not resend"
+        "events": [
+          "Contact create",
+          "Campaign changes to an exact approved value"
+        ],
+        "execute_once_per_record": true,
+        "implementation": "standard Zoho workflow; no upstream event-ID or atomic claim ledger required"
       },
       "match": {
-        "Campaign_exact_reviewed_values": [
-          "46 Rosebery Street | Christchurch"
-        ],
         "candidate_aliases_require_approval": [
           "Info Pack | 46-48 Rosebery Street, Spreydon, Christchurch",
           "Cashflow Analysis | 46-48 Rosebery Street, Spreydon, Christchurch",
@@ -296,7 +331,11 @@
         "held_event_campaigns_do_not_route": [],
         "Email_Opt_Out": false,
         "Contact_Status_actual_value": "Campaign Follow Up",
-        "Contact_Status_display_value": "New Campaign Inquiry"
+        "Contact_Status_display_value": "New Campaign Inquiry",
+        "approved_Campaign_exact_values": [
+          "46 Rosebery Street | Christchurch"
+        ],
+        "aliases_enabled": false
       },
       "selection": {
         "investor": {
@@ -311,31 +350,34 @@
         "generic_spreydon_guard": "only exact generic Campaign and no resolved specific listing; explicit Rosebery takes precedence"
       },
       "preconditions": [
-        "Primary is not confirmed sold; unknown fetch status holds deployment",
-        "Approved Generic SP exclusions or approved retirement read back before activation",
-        "All aliases and source IDs approved",
-        "Atomic one-event-one-email claim and opt-out checks verified without sending"
+        "Explicit go live instruction",
+        "Exclude exact approved Campaign union from generic rule first, then create nine routes, then read back each criterion and template"
       ],
-      "recipient": "existing contact only after separately approved activation; no sends in setup"
+      "recipient": "existing contact only after separately approved activation; no sends in setup",
+      "approval": {
+        "approved_by": "Karan",
+        "date": "2026-12-03",
+        "deployment_gate": "explicit go live required"
+      }
     },
     {
       "route_key": "300 Hereford Street",
       "name": "TPF Enquiry 300 Hereford Street",
       "enabled": false,
-      "deployment": "local_review_draft_only",
+      "deployment": "approved_local_draft_awaiting_go_live",
       "module": {
         "api_name": "Contacts",
         "id": "3992739000000002179"
       },
       "trigger": {
-        "type": "create_or_edit",
-        "repeat": false,
-        "pre_activation_review": "Require stable enquiry event ID and atomic event claim; field updates must not resend"
+        "events": [
+          "Contact create",
+          "Campaign changes to an exact approved value"
+        ],
+        "execute_once_per_record": true,
+        "implementation": "standard Zoho workflow; no upstream event-ID or atomic claim ledger required"
       },
       "match": {
-        "Campaign_exact_reviewed_values": [
-          "300 Hereford Street | Christchurch"
-        ],
         "candidate_aliases_require_approval": [
           "Info Pack | 300 Hereford Street, Christchurch Central, Christchurch",
           "Cashflow Analysis | 300 Hereford Street, Christchurch Central, Christchurch",
@@ -345,7 +387,11 @@
         "held_event_campaigns_do_not_route": [],
         "Email_Opt_Out": false,
         "Contact_Status_actual_value": "Campaign Follow Up",
-        "Contact_Status_display_value": "New Campaign Inquiry"
+        "Contact_Status_display_value": "New Campaign Inquiry",
+        "approved_Campaign_exact_values": [
+          "300 Hereford Street | Christchurch"
+        ],
+        "aliases_enabled": false
       },
       "selection": {
         "investor": {
@@ -360,32 +406,34 @@
         "generic_spreydon_guard": "only exact generic Campaign and no resolved specific listing; explicit Rosebery takes precedence"
       },
       "preconditions": [
-        "Primary is not confirmed sold; unknown fetch status holds deployment",
-        "Approved Generic SP exclusions or approved retirement read back before activation",
-        "All aliases and source IDs approved",
-        "Atomic one-event-one-email claim and opt-out checks verified without sending"
+        "Explicit go live instruction",
+        "Exclude exact approved Campaign union from generic rule first, then create nine routes, then read back each criterion and template"
       ],
-      "recipient": "existing contact only after separately approved activation; no sends in setup"
+      "recipient": "existing contact only after separately approved activation; no sends in setup",
+      "approval": {
+        "approved_by": "Karan",
+        "date": "2026-12-03",
+        "deployment_gate": "explicit go live required"
+      }
     },
     {
       "route_key": "300 and 310 Manchester Street",
       "name": "TPF Enquiry 300 and 310 Manchester Street",
       "enabled": false,
-      "deployment": "local_review_draft_only",
+      "deployment": "approved_local_draft_awaiting_go_live",
       "module": {
         "api_name": "Contacts",
         "id": "3992739000000002179"
       },
       "trigger": {
-        "type": "create_or_edit",
-        "repeat": false,
-        "pre_activation_review": "Require stable enquiry event ID and atomic event claim; field updates must not resend"
+        "events": [
+          "Contact create",
+          "Campaign changes to an exact approved value"
+        ],
+        "execute_once_per_record": true,
+        "implementation": "standard Zoho workflow; no upstream event-ID or atomic claim ledger required"
       },
       "match": {
-        "Campaign_exact_reviewed_values": [
-          "300 & 310 Manchester Street | Christchurch",
-          "300 Manchester Street | Christchurch"
-        ],
         "candidate_aliases_require_approval": [
           "Info Pack | 300 & 310 Manchester Street, Christchurch Central, Christchurch",
           "Cashflow Analysis | 300 & 310 Manchester Street, Christchurch Central, Christchurch",
@@ -396,7 +444,12 @@
         "held_event_campaigns_do_not_route": [],
         "Email_Opt_Out": false,
         "Contact_Status_actual_value": "Campaign Follow Up",
-        "Contact_Status_display_value": "New Campaign Inquiry"
+        "Contact_Status_display_value": "New Campaign Inquiry",
+        "approved_Campaign_exact_values": [
+          "300 & 310 Manchester Street | Christchurch",
+          "300 Manchester Street | Christchurch"
+        ],
+        "aliases_enabled": false
       },
       "selection": {
         "investor": {
@@ -411,36 +464,43 @@
         "generic_spreydon_guard": "only exact generic Campaign and no resolved specific listing; explicit Rosebery takes precedence"
       },
       "preconditions": [
-        "Primary is not confirmed sold; unknown fetch status holds deployment",
-        "Approved Generic SP exclusions or approved retirement read back before activation",
-        "All aliases and source IDs approved",
-        "Atomic one-event-one-email claim and opt-out checks verified without sending"
+        "Explicit go live instruction",
+        "Exclude exact approved Campaign union from generic rule first, then create nine routes, then read back each criterion and template"
       ],
-      "recipient": "existing contact only after separately approved activation; no sends in setup"
+      "recipient": "existing contact only after separately approved activation; no sends in setup",
+      "approval": {
+        "approved_by": "Karan",
+        "date": "2026-12-03",
+        "deployment_gate": "explicit go live required"
+      }
     },
     {
       "route_key": "Spreydon New Builds",
       "name": "TPF Enquiry Spreydon New Builds",
       "enabled": false,
-      "deployment": "local_review_draft_only",
+      "deployment": "approved_local_draft_awaiting_go_live",
       "module": {
         "api_name": "Contacts",
         "id": "3992739000000002179"
       },
       "trigger": {
-        "type": "create_or_edit",
-        "repeat": false,
-        "pre_activation_review": "Require stable enquiry event ID and atomic event claim; field updates must not resend"
+        "events": [
+          "Contact create",
+          "Campaign changes to an exact approved value"
+        ],
+        "execute_once_per_record": true,
+        "implementation": "standard Zoho workflow; no upstream event-ID or atomic claim ledger required"
       },
       "match": {
-        "Campaign_exact_reviewed_values": [
-          "Spreydon New Builds | Christchurch"
-        ],
         "candidate_aliases_require_approval": [],
         "held_event_campaigns_do_not_route": [],
         "Email_Opt_Out": false,
         "Contact_Status_actual_value": "Campaign Follow Up",
-        "Contact_Status_display_value": "New Campaign Inquiry"
+        "Contact_Status_display_value": "New Campaign Inquiry",
+        "approved_Campaign_exact_values": [
+          "Spreydon New Builds | Christchurch"
+        ],
+        "aliases_enabled": false
       },
       "selection": {
         "investor": {
@@ -455,29 +515,29 @@
         "generic_spreydon_guard": "only exact generic Campaign and no resolved specific listing; explicit Rosebery takes precedence"
       },
       "preconditions": [
-        "Primary is not confirmed sold; unknown fetch status holds deployment",
-        "Approved Generic SP exclusions or approved retirement read back before activation",
-        "All aliases and source IDs approved",
-        "Atomic one-event-one-email claim and opt-out checks verified without sending"
+        "Explicit go live instruction",
+        "Exclude exact approved Campaign union from generic rule first, then create nine routes, then read back each criterion and template"
       ],
-      "recipient": "existing contact only after separately approved activation; no sends in setup"
+      "recipient": "existing contact only after separately approved activation; no sends in setup",
+      "approval": {
+        "approved_by": "Karan",
+        "date": "2026-12-03",
+        "deployment_gate": "explicit go live required"
+      }
     }
   ],
   "generic_rule_proposal": {
     "rule_id": "3992739000062082200",
-    "recommended": "Retain fallback; AND existing criteria with Campaign not_equal exact union of approved route campaign values and aliases. Include routes that are paused so generic cannot send instead. For ambiguous or unknown route keys, hold for review.",
-    "alternative": "Retire only with Karan approval of loss of out-of-scope fallback.",
-    "applied": false
+    "decision": "retain fallback; append Campaign not_equal exact union of approved nine-route values, including both Manchester values; no additional aliases",
+    "approved_by": "Karan",
+    "approved_date": "2026-12-03",
+    "applied": false,
+    "deployment_gate": "explicit go live required"
   },
   "idempotency": {
-    "key": "upstream stable enquiry event ID + contact ID",
-    "implementation_status": "design only; no verified atomic ledger currently",
-    "on_retry": "skip claimed/sent event; ambiguous transport outcome requires reconciliation before retry",
-    "not_sufficient": [
-      "workflow execution order",
-      "contact ID alone",
-      "repeat=false alone",
-      "Last_Inquiry_Date alone"
-    ]
+    "implementation": "standard Zoho execute once per record, Contact create or Campaign changes to an approved value",
+    "approved_by": "Karan",
+    "date": "2026-12-03",
+    "event_id_and_atomic_ledger_required": false
   }
 }

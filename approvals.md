@@ -1,0 +1,26 @@
+# Current approvals — Karan, 3 December 2026
+
+These decisions supersede the original setup report and its approval gates.
+
+- Keep Auto Generic SP Email Snapshot as fallback. On explicit **go live**, first exclude ONLY the ten exact Campaign values listed below, then create the nine approved route/template pairs, then read back each rule's criteria and template. No other aliases are approved. Do not modify the generic rule or create the nine rules before go live.
+- Standard Zoho workflow semantics: Contact create or Campaign changes to the matching exact value; execute once per record. No upstream event ID or atomic claim ledger is required. Unknown intent selects only the neutral version. Rosebery precedes generic Spreydon through exclusive criteria. Open-home, event and EOI Campaign values stay excluded.
+- Merge duplicate task Rec0CNKAWLV46 into Rec0CPR5UT932. The duplicate may be retained as a completed pointer because the connector has no row deletion/merge primitive.
+- Current live TPF listing, with the same unit/configuration scope, is the source of truth for every run, including Warden, Coe and Forsyth. Release the prior special price holds after checking and applying any actual differences. Do not invent price text where none exists.
+- Clarification received: keep generic Spreydon in scope; exclude only the other 15 legacy/referral/general identity-exception templates from sync AND alerts. Their existing Zoho content and metadata are untouched.
+- The Airtable token is intentionally public, read-only and required by stock lists. Do not rotate or revoke it; no alert remains open. Karan will handle it separately. Keep redacting it in saved evidence and Git.
+- Use main as the single branch, commit and push every run there. No work-branch changes on future runs.
+- Run a dry run, show intended changes, then apply and verify without another approval. Schedule this cloud environment every 12 hours in Pacific/Auckland. Do not pause the old ChatGPT job: confirm the new schedule so Karan can pause it.
+- After setup, report only new/worsened problems, sold-out swaps and decisions needed. Log routine successful/no-change checks in the repo without repeat alerts. Never send email from a sync run.
+
+## Exact Campaign exclusion union (10 values / 9 routes)
+
+1. `44 Golf Links Road | Christchurch`
+2. `332 Oxford Terrace | Christchurch`
+3. `4 Oakridge Street | Christchurch`
+4. `11 Hobson Street | Hamilton`
+5. `60 Division Street | Christchurch`
+6. `46 Rosebery Street | Christchurch`
+7. `300 Hereford Street | Christchurch`
+8. `300 & 310 Manchester Street | Christchurch`
+9. `300 Manchester Street | Christchurch`
+10. `Spreydon New Builds | Christchurch`

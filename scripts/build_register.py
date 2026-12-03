@@ -18,7 +18,7 @@ RELATED={
  '300 Hereford Street':['29-berry','2-138-fitzgerald','14-whiteleigh'],
  '300 and 310 Manchester Street':['328-330-armagh','332-oxford','287-barbadoes'],
  'Spreydon New Builds':['34-hillier','138-simeon','46-48-rosebery','9-forsyth']}
-FROZEN=['103-warden','coe-street','9-forsyth']
+FROZEN=[]  # Released by Karan, 3 Dec 2026
 def now():return datetime.datetime.now(datetime.timezone.utc).isoformat()
 def dump(p,d):p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
 def exact_url(u):

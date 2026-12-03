@@ -1,0 +1,796 @@
+{
+  "run_id": "2026-12-03-approval-sync",
+  "mode": "dry_run",
+  "template_checks": [
+    {
+      "template_id": "3992739000251766044",
+      "name": "Enquiry - 300 and 310 Manchester Street - Investor",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/300-310-manchester-street-christchurch-central-christchurch",
+      "related_urls": [
+        "https://www.thepropertyfactory.co.nz/property/328-330-armagh-street-christchurch-central-christchurch",
+        "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
+        "https://www.thepropertyfactory.co.nz/property/287-barbadoes-street-christchurch-central-christchurch"
+      ],
+      "current_subject": "300 & 310 Manchester Street | investment enquiry",
+      "price_mentions_present": [],
+      "source_status": "active",
+      "outcome": "related_links_checked_no_price_text",
+      "source_price": {
+        "low": 599000,
+        "high": 1199000
+      }
+    },
+    {
+      "template_id": "3992739000251792041",
+      "name": "Enquiry - Spreydon New Builds - Generic",
+      "primary_url": null,
+      "related_urls": [
+        "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
+        "https://www.thepropertyfactory.co.nz/property/138-simeon-street-spreydon-christchurch",
+        "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch",
+        "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch"
+      ],
+      "current_subject": "Your enquiry about new builds in Spreydon",
+      "price_mentions_present": [],
+      "source_status": "generic_route",
+      "outcome": "related_links_checked_no_price_text",
+      "source_price": null
+    },
+    {
+      "template_id": "3992739000251784049",
+      "name": "Enquiry - 300 and 310 Manchester Street - FHB and Owner-Occupier",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/300-310-manchester-street-christchurch-central-christchurch",
+      "related_urls": [
+        "https://www.thepropertyfactory.co.nz/property/328-330-armagh-street-christchurch-central-christchurch",
+        "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
+        "https://www.thepropertyfactory.co.nz/property/287-barbadoes-street-christchurch-central-christchurch"
+      ],
+      "current_subject": "Your Manchester Street enquiry | city townhouses",
+      "price_mentions_present": [],
+      "source_status": "active",
+      "outcome": "related_links_checked_no_price_text",
+      "source_price": {
+        "low": 599000,
+        "high": 1199000
+      }
+    },
+    {
+      "template_id": "3992739000251793008",
+      "name": "Enquiry - 300 Hereford Street - Investor",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/300-hereford-street-christchurch-central-christchurch",
+      "related_urls": [
+        "https://www.thepropertyfactory.co.nz/property/29-berry-street-st-albans-christchurch",
+        "https://www.thepropertyfactory.co.nz/property/2-138-fitzgerald-avenue-christchurch-central-christchurch",
+        "https://www.thepropertyfactory.co.nz/property/14-whiteleigh-avenue-addington-christchurch"
+      ],
+      "current_subject": "300 Hereford Street | investment enquiry",
+      "price_mentions_present": [],
+      "source_status": "active",
+      "outcome": "related_links_checked_no_price_text",
+      "source_price": {
+        "low": 459000,
+        "high": 479000
+      }
+    },
+    {
+      "template_id": "3992739000251807011",
+      "name": "Enquiry - 300 Hereford Street - FHB and Owner-Occupier",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/300-hereford-street-christchurch-central-christchurch",
+      "related_urls": [
+        "https://www.thepropertyfactory.co.nz/property/29-berry-street-st-albans-christchurch",
+        "https://www.thepropertyfactory.co.nz/property/2-138-fitzgerald-avenue-christchurch-central-christchurch",
+        "https://www.thepropertyfactory.co.nz/property/14-whiteleigh-avenue-addington-christchurch"
+      ],
+      "current_subject": "Your 300 Hereford Street enquiry | city homes",
+      "price_mentions_present": [],
+      "source_status": "active",
+      "outcome": "related_links_checked_no_price_text",
+      "source_price": {
+        "low": 459000,
+        "high": 479000
+      }
+    },
+    {
+      "template_id": "3992739000251769061",
+      "name": "Enquiry - 46–48 Rosebery Street - Investor",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch",
+      "related_urls": [
+        "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
+        "https://www.thepropertyfactory.co.nz/property/138-simeon-street-spreydon-christchurch",
+        "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch"
+      ],
+      "current_subject": "46–48 Rosebery Street | investment enquiry",
+      "price_mentions_present": [],
+      "source_status": "active",
+      "outcome": "related_links_checked_no_price_text",
+      "source_price": {
+        "low": 539000,
+        "high": null
+      }
+    },
+    {
+      "template_id": "3992739000251789038",
+      "name": "Enquiry - 60 Division Street - Investor",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/60-division-street-riccarton-christchurch",
+      "related_urls": [
+        "https://www.thepropertyfactory.co.nz/property/27-29-kilmarnock-street-riccarton-christchurch",
+        "https://www.thepropertyfactory.co.nz/property/15-picton-avenue-riccarton-christchurch",
+        "https://www.thepropertyfactory.co.nz/property/canopy-55-deans-avenue-addington-christchurch"
+      ],
+      "current_subject": "60 Division Street | Riccarton investment enquiry",
+      "price_mentions_present": [],
+      "source_status": "active",
+      "outcome": "related_links_checked_no_price_text",
+      "source_price": {
+        "low": 550000,
+        "high": 575000
+      }
+    },
+    {
+      "template_id": "3992739000251807006",
+      "name": "Enquiry - 46–48 Rosebery Street - FHB and Owner-Occupier",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch",
+      "related_urls": [
+        "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
+        "https://www.thepropertyfactory.co.nz/property/138-simeon-street-spreydon-christchurch",
+        "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch"
+      ],
+      "current_subject": "Your Rosebery Street enquiry | Spreydon homes",
+      "price_mentions_present": [],
+      "source_status": "active",
+      "outcome": "related_links_checked_no_price_text",
+      "source_price": {
+        "low": 539000,
+        "high": null
+      }
+    },
+    {
+      "template_id": "3992739000251782039",
+      "name": "Enquiry - 60 Division Street - FHB and Owner-Occupier",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/60-division-street-riccarton-christchurch",
+      "related_urls": [
+        "https://www.thepropertyfactory.co.nz/property/27-29-kilmarnock-street-riccarton-christchurch",
+        "https://www.thepropertyfactory.co.nz/property/15-picton-avenue-riccarton-christchurch",
+        "https://www.thepropertyfactory.co.nz/property/canopy-55-deans-avenue-addington-christchurch"
+      ],
+      "current_subject": "Your 60 Division Street enquiry | Riccarton homes",
+      "price_mentions_present": [],
+      "source_status": "active",
+      "outcome": "related_links_checked_no_price_text",
+      "source_price": {
+        "low": 550000,
+        "high": 575000
+      }
+    },
+    {
+      "template_id": "3992739000251789033",
+      "name": "Enquiry - 11 Hobson Street - FHB and Owner-Occupier",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/11-hobson-street-maeroa-hamilton",
+      "related_urls": [
+        "https://www.thepropertyfactory.co.nz/property/54-rutherford-street-chedworth-hamilton",
+        "https://www.thepropertyfactory.co.nz/property/68-storey-avenue-forest-lake-hamilton"
+      ],
+      "current_subject": "Your 11 Hobson Street enquiry | Maeroa homes",
+      "price_mentions_present": [],
+      "source_status": "active",
+      "outcome": "related_links_checked_no_price_text",
+      "source_price": {
+        "low": 599000,
+        "high": 629000
+      }
+    },
+    {
+      "template_id": "3992739000251776004",
+      "name": "Enquiry - 11 Hobson Street - Investor",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/11-hobson-street-maeroa-hamilton",
+      "related_urls": [
+        "https://www.thepropertyfactory.co.nz/property/54-rutherford-street-chedworth-hamilton",
+        "https://www.thepropertyfactory.co.nz/property/68-storey-avenue-forest-lake-hamilton"
+      ],
+      "current_subject": "11 Hobson Street | Hamilton investment enquiry",
+      "price_mentions_present": [],
+      "source_status": "active",
+      "outcome": "related_links_checked_no_price_text",
+      "source_price": {
+        "low": 599000,
+        "high": 629000
+      }
+    },
+    {
+      "template_id": "3992739000251809019",
+      "name": "Enquiry - 4 Oakridge Street - Investor",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/4-oakridge-street-halswell-christchurch",
+      "related_urls": [
+        "https://www.thepropertyfactory.co.nz/property/coe-street-halswell-christchurch",
+        "https://www.thepropertyfactory.co.nz/property/52-creekside-drive-halswell-christchurch"
+      ],
+      "current_subject": "4 Oakridge Street | Halswell investment enquiry",
+      "price_mentions_present": [],
+      "source_status": "active",
+      "outcome": "related_links_checked_no_price_text",
+      "source_price": {
+        "low": 579000,
+        "high": 629000
+      }
+    },
+    {
+      "template_id": "3992739000251808032",
+      "name": "Enquiry - 332 Oxford Terrace - Investor",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
+      "related_urls": [
+        "https://www.thepropertyfactory.co.nz/property/300-310-manchester-street-christchurch-central-christchurch",
+        "https://www.thepropertyfactory.co.nz/property/328-330-armagh-street-christchurch-central-christchurch",
+        "https://www.thepropertyfactory.co.nz/property/300-hereford-street-christchurch-central-christchurch"
+      ],
+      "current_subject": "332 Oxford Terrace | investment enquiry",
+      "price_mentions_present": [],
+      "source_status": "active",
+      "outcome": "related_links_checked_no_price_text",
+      "source_price": {
+        "low": 629000,
+        "high": 829000
+      }
+    },
+    {
+      "template_id": "3992739000251790036",
+      "name": "Enquiry - 332 Oxford Terrace - FHB and Owner-Occupier",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
+      "related_urls": [
+        "https://www.thepropertyfactory.co.nz/property/300-310-manchester-street-christchurch-central-christchurch",
+        "https://www.thepropertyfactory.co.nz/property/328-330-armagh-street-christchurch-central-christchurch",
+        "https://www.thepropertyfactory.co.nz/property/300-hereford-street-christchurch-central-christchurch"
+      ],
+      "current_subject": "Your enquiry about riverside Oxford Terrace homes",
+      "price_mentions_present": [],
+      "source_status": "active",
+      "outcome": "related_links_checked_no_price_text",
+      "source_price": {
+        "low": 629000,
+        "high": 829000
+      }
+    },
+    {
+      "template_id": "3992739000251809014",
+      "name": "Enquiry - 4 Oakridge Street - FHB and Owner-Occupier",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/4-oakridge-street-halswell-christchurch",
+      "related_urls": [
+        "https://www.thepropertyfactory.co.nz/property/coe-street-halswell-christchurch",
+        "https://www.thepropertyfactory.co.nz/property/52-creekside-drive-halswell-christchurch"
+      ],
+      "current_subject": "Your enquiry about 4 Oakridge Street, Halswell",
+      "price_mentions_present": [],
+      "source_status": "active",
+      "outcome": "related_links_checked_no_price_text",
+      "source_price": {
+        "low": 579000,
+        "high": 629000
+      }
+    },
+    {
+      "template_id": "3992739000251784044",
+      "name": "Enquiry - 44 Golf Links Road - Investor",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/44-golf-links-road-shirley-christchurch",
+      "related_urls": [
+        "https://www.thepropertyfactory.co.nz/property/103-warden-street-richmond-christchurch",
+        "https://www.thepropertyfactory.co.nz/property/104-north-parade-richmond-christchurch",
+        "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch"
+      ],
+      "current_subject": "44 Golf Links Road | Shirley investment enquiry",
+      "price_mentions_present": [],
+      "source_status": "active",
+      "outcome": "related_links_checked_no_price_text",
+      "source_price": {
+        "low": 539000,
+        "high": null
+      }
+    },
+    {
+      "template_id": "3992739000251769056",
+      "name": "Enquiry - 44 Golf Links Road - FHB and Owner-Occupier",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/44-golf-links-road-shirley-christchurch",
+      "related_urls": [
+        "https://www.thepropertyfactory.co.nz/property/103-warden-street-richmond-christchurch",
+        "https://www.thepropertyfactory.co.nz/property/104-north-parade-richmond-christchurch",
+        "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch"
+      ],
+      "current_subject": "Open-plan Shirley homes at 44 Golf Links Road",
+      "price_mentions_present": [],
+      "source_status": "active",
+      "outcome": "related_links_checked_no_price_text",
+      "source_price": {
+        "low": 539000,
+        "high": null
+      }
+    },
+    {
+      "template_id": "3992739000248534066",
+      "name": "163 Deans Avenue Christchurch - Owner Occupier and FHB",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/163-deans-avenue-riccarton-christchurch",
+      "related_urls": [],
+      "current_subject": "Hagley Park opposite, a private lift at home",
+      "price_mentions_present": [
+        "$2,395,000",
+        "$2,395,000"
+      ],
+      "source_status": "active",
+      "outcome": "unchanged",
+      "source_price": {
+        "low": 2195000,
+        "high": 2395000
+      }
+    },
+    {
+      "template_id": "3992739000248517066",
+      "name": "163 Deans Avenue Christchurch - Investor",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/163-deans-avenue-riccarton-christchurch",
+      "related_urls": [],
+      "current_subject": "A Hagley Park address for your next investment",
+      "price_mentions_present": [
+        "$950",
+        "$2,195,000",
+        "$2,195,000",
+        "$950",
+        "$2,195,000",
+        "$950"
+      ],
+      "source_status": "active",
+      "outcome": "unchanged",
+      "source_price": {
+        "low": 2195000,
+        "high": 2395000
+      }
+    },
+    {
+      "template_id": "3992739000211967377",
+      "name": "Quill Lane, 550 Colombo Street, Christchurch - Marketing",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/quill-lane-550-colombo-street-christchurch-central-christchurch",
+      "related_urls": [
+        "https://www.thepropertyfactory.co.nz/property/quil"
+      ],
+      "current_subject": "NEW - Central City Christchurch Living | Investor-Grade Opportunity",
+      "price_mentions_present": [
+        "$719,000",
+        "$719,000",
+        "$1,079,000"
+      ],
+      "source_status": "active",
+      "outcome": "unchanged",
+      "source_price": {
+        "low": 719000,
+        "high": 1079000
+      }
+    },
+    {
+      "template_id": "3992739000249204003",
+      "name": "88 Office Road Merivale - Investor",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/88-office-road-merivale-christchurch",
+      "related_urls": [],
+      "current_subject": "A three-bedroom Merivale investment to consider",
+      "price_mentions_present": [
+        "$1,695,000,",
+        "$790",
+        "$1,695,000",
+        "$790",
+        "$1,695,000",
+        "$790"
+      ],
+      "source_status": "active",
+      "outcome": "unchanged",
+      "source_price": {
+        "low": 1695000,
+        "high": 2195000
+      }
+    },
+    {
+      "template_id": "3992739000249134010",
+      "name": "88 Office Road Merivale - Owner Occupier and FHB",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/88-office-road-merivale-christchurch",
+      "related_urls": [],
+      "current_subject": "Merivale living: three bedrooms and your own garage",
+      "price_mentions_present": [
+        "$1,695,000",
+        "$1,695,000",
+        "$1,695,000"
+      ],
+      "source_status": "active",
+      "outcome": "unchanged",
+      "source_price": {
+        "low": 1695000,
+        "high": 2195000
+      }
+    },
+    {
+      "template_id": "3992739000248319002",
+      "name": "245 Grange Road Tauranga - Investor",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/245-grange-road-otumoetai-tauranga",
+      "related_urls": [],
+      "current_subject": "Otūmoetai investment: two-bed homes from $719,000",
+      "price_mentions_present": [
+        "$680",
+        "$719,000",
+        "$680",
+        "$719,000",
+        "$680"
+      ],
+      "source_status": "active",
+      "outcome": "unchanged",
+      "source_price": {
+        "low": 719000,
+        "high": 809000
+      }
+    },
+    {
+      "template_id": "3992739000247669128",
+      "name": "68 Storey Avenue Hamilton - Investor",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/68-storey-avenue-forest-lake-hamilton",
+      "related_urls": [],
+      "current_subject": "Forest Lake investment: 2 beds + 2 baths from $599,000",
+      "price_mentions_present": [
+        "$599,000",
+        "$599,000"
+      ],
+      "source_status": "active",
+      "outcome": "unchanged",
+      "source_price": {
+        "low": 599000,
+        "high": 699000
+      }
+    },
+    {
+      "template_id": "3992739000247626152",
+      "name": "15 Picton Avenue Riccarton - Investor",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/15-picton-avenue-riccarton-christchurch",
+      "related_urls": [],
+      "current_subject": "Stand Out Riccarton Investment: 3 beds, 3 baths + garage",
+      "price_mentions_present": [
+        "$819,000,",
+        "$819,000",
+        "$819,000"
+      ],
+      "source_status": "active",
+      "outcome": "unchanged",
+      "source_price": {
+        "low": 639000,
+        "high": 859000
+      }
+    },
+    {
+      "template_id": "3992739000247556060",
+      "name": "15 Picton Avenue Riccarton - Owner Occupier and FHB",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/15-picton-avenue-riccarton-christchurch",
+      "related_urls": [],
+      "current_subject": "Picton Avenue: 3 beds, garage & north-facing living",
+      "price_mentions_present": [
+        "$819,000,",
+        "$819,000",
+        "$819,000"
+      ],
+      "source_status": "active",
+      "outcome": "unchanged",
+      "source_price": {
+        "low": 639000,
+        "high": 859000
+      }
+    },
+    {
+      "template_id": "3992739000246360062",
+      "name": "11 Cargill Place Richmond - Owner Occupier and FHB - Final",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/11-cargill-place-richmond-christchurch",
+      "related_urls": [],
+      "current_subject": "Richmond homes with two bathrooms, from $539,000",
+      "price_mentions_present": [
+        "$539,000",
+        "$539,000,"
+      ],
+      "source_status": "active",
+      "outcome": "unchanged",
+      "source_price": {
+        "low": 539000,
+        "high": null
+      }
+    },
+    {
+      "template_id": "3992739000246982095",
+      "name": "11 Cargill - First Home Buyers Dream",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/11-cargill-place-richmond-christchurch",
+      "related_urls": [],
+      "current_subject": "First Home Buyers Dream -  $539,000 -  Christchurch",
+      "price_mentions_present": [
+        "$539,000",
+        "$539,000",
+        "$539,000"
+      ],
+      "source_status": "active",
+      "outcome": "unchanged",
+      "source_price": {
+        "low": 539000,
+        "high": null
+      }
+    },
+    {
+      "template_id": "3992739000246688421",
+      "name": "11 Cargill - Excellent value",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/11-cargill-place-richmond-christchurch",
+      "related_urls": [],
+      "current_subject": "Standout Investment Property - Christchurch",
+      "price_mentions_present": [
+        "$550,000",
+        "$549,000,",
+        "$539,000",
+        "$10,000",
+        "$549,000",
+        "$549,000",
+        "$549,000",
+        "$520"
+      ],
+      "source_status": "active",
+      "outcome": "price_edit",
+      "source_price": {
+        "low": 539000,
+        "high": null
+      }
+    },
+    {
+      "template_id": "3992739000246455089",
+      "name": "Armagh Mews 328 Armagh Street - Owner Occupier and FHB",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/328-330-armagh-street-christchurch-central-christchurch",
+      "related_urls": [],
+      "current_subject": "Central-City Christchurch - 3 bedroom with a garage",
+      "price_mentions_present": [
+        "$899,000"
+      ],
+      "source_status": "active",
+      "outcome": "unchanged",
+      "source_price": {
+        "low": 899000,
+        "high": 919000
+      }
+    },
+    {
+      "template_id": "3992739000246434070",
+      "name": "Arbor Green Rolleston - Owner Occupier and FHB",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/arbor-green-house-and-land-rolleston",
+      "related_urls": [],
+      "current_subject": "Single-level homes at Arbor Green, from $749,000",
+      "price_mentions_present": [
+        "$749,000",
+        "$725,000"
+      ],
+      "source_status": "active",
+      "outcome": "unchanged",
+      "source_price": {
+        "low": 725000,
+        "high": 799000
+      }
+    },
+    {
+      "template_id": "3992739000179790609",
+      "name": "Owner Occupier - Frankleigh Street - Christchurch - Marketing Email",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/9-frankleigh-street-somerfield-christchurch",
+      "related_urls": [
+        "https://www.thepropertyfactory.co.nz/property/266-kilmore-street-christchurch-central-christchurch-c6136"
+      ],
+      "current_subject": "New Release - Stunning  Homes - Priced from $569,000 in Christchurch",
+      "price_mentions_present": [
+        "$569,000"
+      ],
+      "source_status": "sold_out",
+      "outcome": "sold_primary_alert_no_registered_route",
+      "source_price": {
+        "low": null,
+        "high": null
+      }
+    },
+    {
+      "template_id": "3992739000135018169",
+      "name": "867 Colombo Street - Marketing Email DANs",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/867-colombo-street-christchurch-central-christchurch-b25a7",
+      "related_urls": [
+        "https://www.thepropertyfactory.co.nz/property/266-kilmore-street-christchurch-central-christchurch-c6136"
+      ],
+      "current_subject": "Priced from $599,000 - Central location heritage style homes!",
+      "price_mentions_present": [
+        "$599,000",
+        "$799,000"
+      ],
+      "source_status": "sold_out",
+      "outcome": "sold_primary_alert_no_registered_route",
+      "source_price": {
+        "low": 599000,
+        "high": 799000
+      }
+    },
+    {
+      "template_id": "3992739000134739023",
+      "name": "13 Warrington Street- Marketing TEST Training",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/warrington-villas-13-warrington-street-st-albans-christchurch-f5750",
+      "related_urls": [],
+      "current_subject": "The Property Factory - Homes from $489,000",
+      "price_mentions_present": [
+        "$489,000"
+      ],
+      "source_status": "sold_out",
+      "outcome": "sold_primary_alert_no_registered_route",
+      "source_price": {
+        "low": 469000,
+        "high": 525000
+      }
+    },
+    {
+      "template_id": "3992739000126441079",
+      "name": "16 Sladden Street - Marketing Email_Training",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/16-sladden-street-naenae-lower-hutt-7c1e4",
+      "related_urls": [],
+      "current_subject": "Only 1 left at $565,000!!",
+      "price_mentions_present": [
+        "$565,000",
+        "$565,000",
+        "$599,000",
+        "$60,000",
+        "$60,000"
+      ],
+      "source_status": "sold_out",
+      "outcome": "sold_primary_alert_no_registered_route",
+      "source_price": {
+        "low": 529500,
+        "high": 575000
+      }
+    },
+    {
+      "template_id": "3992739000123975153",
+      "name": "9 Grant Street, Dunedin - Marketing",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/9-grant-street-central-dunedin-dunedin-ee083",
+      "related_urls": [],
+      "current_subject": "Have you considered Dunedin?",
+      "price_mentions_present": [
+        "$669,000",
+        "$5.3",
+        "$669,000",
+        "$865,000"
+      ],
+      "source_status": "sold_out",
+      "outcome": "sold_primary_alert_no_registered_route",
+      "source_price": {
+        "low": 669000,
+        "high": 895000
+      }
+    },
+    {
+      "template_id": "3992739000122574097",
+      "name": "266 Kilmore Street",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/266-kilmore-street-christchurch-central-christchurch-c6136",
+      "related_urls": [],
+      "current_subject": "3 bedroom for $819,000 - Central location heritage style buildings!",
+      "price_mentions_present": [
+        "$819,000,",
+        "$819,000",
+        "$825,000",
+        "$690,000,",
+        "$1,280,000",
+        "$802,000"
+      ],
+      "source_status": "sold_out",
+      "outcome": "sold_primary_alert_no_registered_route",
+      "source_price": {
+        "low": 799000,
+        "high": 825000
+      }
+    },
+    {
+      "template_id": "3992739000118303001",
+      "name": "888 Colombo Street - Pre-release",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/888-colombo-street-christchurch-central-christchurch",
+      "related_urls": [],
+      "current_subject": "Pre-release - Secure your next investment now!",
+      "price_mentions_present": [
+        "$699,000",
+        "$699,000",
+        "$799,000",
+        "$950,000"
+      ],
+      "source_status": "sold_out",
+      "outcome": "sold_primary_alert_no_registered_route",
+      "source_price": {
+        "low": 579000,
+        "high": 1099000
+      }
+    }
+  ],
+  "changes": [
+    {
+      "id": "3992739000246688421",
+      "name": "11 Cargill - Excellent value",
+      "old_price": 549000,
+      "new_price": 539000,
+      "subject_change": false,
+      "price_occurrences_changed": 4,
+      "copy_change": "Replace imminent-price-reduction wording with current listed-price wording; preserve hypothetical cashback request and rental estimate.",
+      "source_url": "https://www.thepropertyfactory.co.nz/property/11-cargill-place-richmond-christchurch",
+      "source_locator": "primary sidebar $539,000 and exact published stock rows Unit/Lot 2 and 4 = $539,000",
+      "source_rows": [
+        {
+          "Car Park": "1 Car",
+          "Beds": "2 BR",
+          "Unit/Lot": "4",
+          "Internal": 84,
+          "Status": "Under Contract",
+          "Baths": "2 BA",
+          "Price": 539000
+        },
+        {
+          "Car Park": "1 Car",
+          "Beds": "2 BR",
+          "Unit/Lot": "2",
+          "Internal": 84,
+          "Status": "Available",
+          "Baths": "2 BA",
+          "Price": 539000
+        }
+      ],
+      "before_content_sha256": "79a58a931e4a0846b797efbe8ee2e02512a56020f4874b0742ed938e0cf5091a",
+      "prepared_path": "runs/2026-12-03-approval-sync/prepared/3992739000246688421.html",
+      "new_subject": "Standout Investment Property - Christchurch"
+    }
+  ],
+  "related_sold_card_removals": [],
+  "primary_sold_alerts": [
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/16-sladden-street-naenae-lower-hutt-7c1e4",
+      "evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold"
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/266-kilmore-street-christchurch-central-christchurch-c6136",
+      "evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold"
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/867-colombo-street-christchurch-central-christchurch-b25a7",
+      "evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold"
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/888-colombo-street-christchurch-central-christchurch",
+      "evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold"
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/9-frankleigh-street-somerfield-christchurch",
+      "evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold"
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/9-grant-street-central-dunedin-dunedin-ee083",
+      "evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold"
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/warrington-villas-13-warrington-street-st-albans-christchurch-f5750",
+      "evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold"
+    }
+  ],
+  "exceptions": [
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/quil",
+      "error": "HTTP Error 404: Not Found"
+    }
+  ],
+  "special_price_holds_released": [
+    "103 Warden Street",
+    "Coe Street",
+    "9 Forsyth Street"
+  ],
+  "special_price_note": "No in-scope template contains a price for these three related properties; live values recorded, no price insertion or edit required.",
+  "excluded_template_ids": [
+    "3992739000251788094",
+    "3992739000251766105",
+    "3992739000062937011",
+    "3992739000191190650",
+    "3992739000163998239",
+    "3992739000138757001",
+    "3992739000131435228",
+    "3992739000117848191",
+    "3992739000127182066",
+    "3992739000123117502",
+    "3992739000121503260",
+    "3992739000120793026",
+    "3992739000120793001",
+    "3992739000111181108",
+    "3992739000112745556"
+  ],
+  "zoho_routing_changes": []
+}

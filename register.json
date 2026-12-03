@@ -15,11 +15,7 @@
     "83 Vardon Road",
     "84 Vardon Road"
   ],
-  "frozen_price_properties": [
-    "103-warden",
-    "coe-street",
-    "9-forsyth"
-  ],
+  "frozen_price_properties": [],
   "templates": [
     {
       "id": "3992739000251788094",
@@ -54,7 +50,9 @@
           "mapping_status": "requires unit/context verification"
         }
       ],
-      "related_published_prices": []
+      "related_published_prices": [],
+      "sync_enabled": false,
+      "exclusion_reason": "Karan 3 Dec: legacy/referral/general identity exception; no sync or alerts"
     },
     {
       "id": "3992739000251766105",
@@ -77,7 +75,9 @@
       "unresolved_legacy_links": [],
       "identity_exception": "Legacy, multi-property or no exact current listing; manual match required before automated edits",
       "price_locations": [],
-      "related_published_prices": []
+      "related_published_prices": [],
+      "sync_enabled": false,
+      "exclusion_reason": "Karan 3 Dec: legacy/referral/general identity exception; no sync or alerts"
     },
     {
       "id": "3992739000251766044",
@@ -137,7 +137,8 @@
       ],
       "current_snapshot": "snapshots/verified/3992739000251766044.html",
       "current_sha256": "9e016cfd33961f9437c45cbcd686252e5c0b23c64fc27ee858e66ddcd2845640",
-      "related_links_verified": true
+      "related_links_verified": true,
+      "sync_enabled": true
     },
     {
       "id": "3992739000251792041",
@@ -168,7 +169,6 @@
       "baseline_sha256": "cef3c6e546894adeb4b6e8cd5416be8f66b79f4ff65853f9bc90329c52c43693",
       "resolved_legacy_links": [],
       "unresolved_legacy_links": [],
-      "identity_exception": "Generic multi-property route",
       "price_locations": [],
       "related_published_prices": [
         {
@@ -203,7 +203,8 @@
           },
           "price_hold": true
         }
-      ]
+      ],
+      "sync_enabled": true
     },
     {
       "id": "3992739000251784049",
@@ -263,7 +264,8 @@
       ],
       "current_snapshot": "snapshots/verified/3992739000251784049.html",
       "current_sha256": "d0b97d923740b3a6e08dab5baf6022294d1957021ddeb8d0cd323272306bcd68",
-      "related_links_verified": true
+      "related_links_verified": true,
+      "sync_enabled": true
     },
     {
       "id": "3992739000251793008",
@@ -323,7 +325,8 @@
       ],
       "current_snapshot": "snapshots/verified/3992739000251793008.html",
       "current_sha256": "82ead3299af9f4a9d78d63a158a50ef791b78e7690c48d496e67ef3a802587c4",
-      "related_links_verified": true
+      "related_links_verified": true,
+      "sync_enabled": true
     },
     {
       "id": "3992739000251807011",
@@ -383,7 +386,8 @@
       ],
       "current_snapshot": "snapshots/verified/3992739000251807011.html",
       "current_sha256": "d5d0297aefb0ff014629e2b157b1b03de6b50214f06f5546750289fbd18d5798",
-      "related_links_verified": true
+      "related_links_verified": true,
+      "sync_enabled": true
     },
     {
       "id": "3992739000251769061",
@@ -443,7 +447,8 @@
       ],
       "current_snapshot": "snapshots/verified/3992739000251769061.html",
       "current_sha256": "623faa48dab4644f129519698cf47de0ad96dc8603b361a870f9bfc68125df61",
-      "related_links_verified": true
+      "related_links_verified": true,
+      "sync_enabled": true
     },
     {
       "id": "3992739000251789038",
@@ -503,7 +508,8 @@
       ],
       "current_snapshot": "snapshots/verified/3992739000251789038.html",
       "current_sha256": "0eacc2b438fa9f1d3051f703276f630e5a3a84ab58fc5974526a0907b231d86c",
-      "related_links_verified": true
+      "related_links_verified": true,
+      "sync_enabled": true
     },
     {
       "id": "3992739000251807006",
@@ -563,7 +569,8 @@
       ],
       "current_snapshot": "snapshots/verified/3992739000251807006.html",
       "current_sha256": "9a69f9f6595a75e406ba0c0f1cc2ea991deaff67b397316d55906f2ad18047d1",
-      "related_links_verified": true
+      "related_links_verified": true,
+      "sync_enabled": true
     },
     {
       "id": "3992739000251782039",
@@ -623,7 +630,8 @@
       ],
       "current_snapshot": "snapshots/verified/3992739000251782039.html",
       "current_sha256": "d1104eaef0675b2d5dda2685fb32ac82771e2ec652b8d61bbdb59f64b3e03b2d",
-      "related_links_verified": true
+      "related_links_verified": true,
+      "sync_enabled": true
     },
     {
       "id": "3992739000251789033",
@@ -674,7 +682,8 @@
       ],
       "current_snapshot": "snapshots/verified/3992739000251789033.html",
       "current_sha256": "47e7d13a7f78b538e5fab51fdec7e88f0e7a55fc6a243082695d6f7a91a3300e",
-      "related_links_verified": true
+      "related_links_verified": true,
+      "sync_enabled": true
     },
     {
       "id": "3992739000251776004",
@@ -725,7 +734,8 @@
       ],
       "current_snapshot": "snapshots/verified/3992739000251776004.html",
       "current_sha256": "2aede0ae284d67783614358b914b1d6332c6948ec55dff32bce2d3f9062aa08a",
-      "related_links_verified": true
+      "related_links_verified": true,
+      "sync_enabled": true
     },
     {
       "id": "3992739000251809019",
@@ -776,7 +786,8 @@
       ],
       "current_snapshot": "snapshots/verified/3992739000251809019.html",
       "current_sha256": "13149e36e2ef00930897fd08be082a20b29ad684a1f031ae02f078b1a5617293",
-      "related_links_verified": true
+      "related_links_verified": true,
+      "sync_enabled": true
     },
     {
       "id": "3992739000251808032",
@@ -836,7 +847,8 @@
       ],
       "current_snapshot": "snapshots/verified/3992739000251808032.html",
       "current_sha256": "f83bf4fd86b4611dc945523eb5bb65e380fe692ecd44ec213b24ff14517d4c0f",
-      "related_links_verified": true
+      "related_links_verified": true,
+      "sync_enabled": true
     },
     {
       "id": "3992739000251790036",
@@ -896,7 +908,8 @@
       ],
       "current_snapshot": "snapshots/verified/3992739000251790036.html",
       "current_sha256": "16fac1752a8c039dc6755f7ed579f720cd7327ffc916307fdf7f859e833b932d",
-      "related_links_verified": true
+      "related_links_verified": true,
+      "sync_enabled": true
     },
     {
       "id": "3992739000251809014",
@@ -947,7 +960,8 @@
       ],
       "current_snapshot": "snapshots/verified/3992739000251809014.html",
       "current_sha256": "adb159527dfaadc6e4c96cbd59b7d80481f03391a19d1c35d11e79dd148b6db6",
-      "related_links_verified": true
+      "related_links_verified": true,
+      "sync_enabled": true
     },
     {
       "id": "3992739000251784044",
@@ -1007,7 +1021,8 @@
       ],
       "current_snapshot": "snapshots/verified/3992739000251784044.html",
       "current_sha256": "411547cf552cd962ee9eb7ac17ef7a663fed27856c7cabfb2d53734c0b8a99a9",
-      "related_links_verified": true
+      "related_links_verified": true,
+      "sync_enabled": true
     },
     {
       "id": "3992739000251769056",
@@ -1067,7 +1082,8 @@
       ],
       "current_snapshot": "snapshots/verified/3992739000251769056.html",
       "current_sha256": "97c6c672442088f71fb4e2ec29c035c67cd65c30ca637f2cf74cbc6053f12c78",
-      "related_links_verified": true
+      "related_links_verified": true,
+      "sync_enabled": true
     },
     {
       "id": "3992739000248534066",
@@ -1117,7 +1133,8 @@
         "low": "2,195,000",
         "high": "2,395,000"
       },
-      "related_published_prices": []
+      "related_published_prices": [],
+      "sync_enabled": true
     },
     {
       "id": "3992739000248517066",
@@ -1199,7 +1216,8 @@
         "low": "2,195,000",
         "high": "2,395,000"
       },
-      "related_published_prices": []
+      "related_published_prices": [],
+      "sync_enabled": true
     },
     {
       "id": "3992739000211967377",
@@ -1260,7 +1278,8 @@
           "published_price": null,
           "price_hold": false
         }
-      ]
+      ],
+      "sync_enabled": true
     },
     {
       "id": "3992739000249204003",
@@ -1342,7 +1361,8 @@
         "low": "1,695,000",
         "high": "2,195,000"
       },
-      "related_published_prices": []
+      "related_published_prices": [],
+      "sync_enabled": true
     },
     {
       "id": "3992739000249134010",
@@ -1402,7 +1422,8 @@
         "low": "1,695,000",
         "high": "2,195,000"
       },
-      "related_published_prices": []
+      "related_published_prices": [],
+      "sync_enabled": true
     },
     {
       "id": "3992739000248319002",
@@ -1474,7 +1495,8 @@
         "low": "719,000",
         "high": "809,000"
       },
-      "related_published_prices": []
+      "related_published_prices": [],
+      "sync_enabled": true
     },
     {
       "id": "3992739000247669128",
@@ -1524,7 +1546,8 @@
         "low": "599,000",
         "high": "699,000"
       },
-      "related_published_prices": []
+      "related_published_prices": [],
+      "sync_enabled": true
     },
     {
       "id": "3992739000247626152",
@@ -1584,7 +1607,8 @@
         "low": "639,000",
         "high": "859,000"
       },
-      "related_published_prices": []
+      "related_published_prices": [],
+      "sync_enabled": true
     },
     {
       "id": "3992739000247556060",
@@ -1644,7 +1668,8 @@
         "low": "639,000",
         "high": "859,000"
       },
-      "related_published_prices": []
+      "related_published_prices": [],
+      "sync_enabled": true
     },
     {
       "id": "3992739000246360062",
@@ -1694,7 +1719,8 @@
         "low": "539,000",
         "high": ""
       },
-      "related_published_prices": []
+      "related_published_prices": [],
+      "sync_enabled": true
     },
     {
       "id": "3992739000246982095",
@@ -1754,7 +1780,8 @@
         "low": "539,000",
         "high": ""
       },
-      "related_published_prices": []
+      "related_published_prices": [],
+      "sync_enabled": true
     },
     {
       "id": "3992739000062937011",
@@ -1867,7 +1894,9 @@
           },
           "price_hold": false
         }
-      ]
+      ],
+      "sync_enabled": false,
+      "exclusion_reason": "Karan 3 Dec: legacy/referral/general identity exception; no sync or alerts"
     },
     {
       "id": "3992739000246688421",
@@ -1961,7 +1990,8 @@
         "low": "539,000",
         "high": ""
       },
-      "related_published_prices": []
+      "related_published_prices": [],
+      "sync_enabled": true
     },
     {
       "id": "3992739000246455089",
@@ -2001,7 +2031,8 @@
         "low": "899,000",
         "high": "919,000"
       },
-      "related_published_prices": []
+      "related_published_prices": [],
+      "sync_enabled": true
     },
     {
       "id": "3992739000246434070",
@@ -2051,7 +2082,8 @@
         "low": "725,000",
         "high": "799,000"
       },
-      "related_published_prices": []
+      "related_published_prices": [],
+      "sync_enabled": true
     },
     {
       "id": "3992739000191190650",
@@ -2074,7 +2106,9 @@
       "unresolved_legacy_links": [],
       "identity_exception": "Non-property referral/general template; no single primary listing",
       "price_locations": [],
-      "related_published_prices": []
+      "related_published_prices": [],
+      "sync_enabled": false,
+      "exclusion_reason": "Karan 3 Dec: legacy/referral/general identity exception; no sync or alerts"
     },
     {
       "id": "3992739000179790609",
@@ -2134,7 +2168,8 @@
           },
           "price_hold": false
         }
-      ]
+      ],
+      "sync_enabled": true
     },
     {
       "id": "3992739000163998239",
@@ -2189,7 +2224,9 @@
           "mapping_status": "requires unit/context verification"
         }
       ],
-      "related_published_prices": []
+      "related_published_prices": [],
+      "sync_enabled": false,
+      "exclusion_reason": "Karan 3 Dec: legacy/referral/general identity exception; no sync or alerts"
     },
     {
       "id": "3992739000138757001",
@@ -2212,7 +2249,9 @@
       "unresolved_legacy_links": [],
       "identity_exception": "Non-property referral/general template; no single primary listing",
       "price_locations": [],
-      "related_published_prices": []
+      "related_published_prices": [],
+      "sync_enabled": false,
+      "exclusion_reason": "Karan 3 Dec: legacy/referral/general identity exception; no sync or alerts"
     },
     {
       "id": "3992739000135018169",
@@ -2269,7 +2308,8 @@
           },
           "price_hold": false
         }
-      ]
+      ],
+      "sync_enabled": true
     },
     {
       "id": "3992739000134739023",
@@ -2313,7 +2353,8 @@
         "low": "469,000",
         "high": "525,000"
       },
-      "related_published_prices": []
+      "related_published_prices": [],
+      "sync_enabled": true
     },
     {
       "id": "3992739000131435228",
@@ -2384,7 +2425,9 @@
           "mapping_status": "requires unit/context verification"
         }
       ],
-      "related_published_prices": []
+      "related_published_prices": [],
+      "sync_enabled": false,
+      "exclusion_reason": "Karan 3 Dec: legacy/referral/general identity exception; no sync or alerts"
     },
     {
       "id": "3992739000117848191",
@@ -2503,7 +2546,9 @@
           },
           "price_hold": false
         }
-      ]
+      ],
+      "sync_enabled": false,
+      "exclusion_reason": "Karan 3 Dec: legacy/referral/general identity exception; no sync or alerts"
     },
     {
       "id": "3992739000127182066",
@@ -2526,7 +2571,9 @@
       "unresolved_legacy_links": [],
       "identity_exception": "Non-property referral/general template; no single primary listing",
       "price_locations": [],
-      "related_published_prices": []
+      "related_published_prices": [],
+      "sync_enabled": false,
+      "exclusion_reason": "Karan 3 Dec: legacy/referral/general identity exception; no sync or alerts"
     },
     {
       "id": "3992739000126441079",
@@ -2602,7 +2649,8 @@
         "low": "529,500",
         "high": "575,000"
       },
-      "related_published_prices": []
+      "related_published_prices": [],
+      "sync_enabled": true
     },
     {
       "id": "3992739000123975153",
@@ -2672,7 +2720,8 @@
         "low": "669,000",
         "high": "895,000"
       },
-      "related_published_prices": []
+      "related_published_prices": [],
+      "sync_enabled": true
     },
     {
       "id": "3992739000123117502",
@@ -2720,7 +2769,9 @@
           "mapping_status": "requires unit/context verification"
         }
       ],
-      "related_published_prices": []
+      "related_published_prices": [],
+      "sync_enabled": false,
+      "exclusion_reason": "Karan 3 Dec: legacy/referral/general identity exception; no sync or alerts"
     },
     {
       "id": "3992739000122574097",
@@ -2793,7 +2844,8 @@
         "low": "799,000",
         "high": "825,000"
       },
-      "related_published_prices": []
+      "related_published_prices": [],
+      "sync_enabled": true
     },
     {
       "id": "3992739000121503260",
@@ -2831,7 +2883,9 @@
           "mapping_status": "requires unit/context verification"
         }
       ],
-      "related_published_prices": []
+      "related_published_prices": [],
+      "sync_enabled": false,
+      "exclusion_reason": "Karan 3 Dec: legacy/referral/general identity exception; no sync or alerts"
     },
     {
       "id": "3992739000120793026",
@@ -2927,7 +2981,9 @@
           },
           "price_hold": false
         }
-      ]
+      ],
+      "sync_enabled": false,
+      "exclusion_reason": "Karan 3 Dec: legacy/referral/general identity exception; no sync or alerts"
     },
     {
       "id": "3992739000120793001",
@@ -3001,7 +3057,9 @@
           },
           "price_hold": false
         }
-      ]
+      ],
+      "sync_enabled": false,
+      "exclusion_reason": "Karan 3 Dec: legacy/referral/general identity exception; no sync or alerts"
     },
     {
       "id": "3992739000118303001",
@@ -3069,7 +3127,8 @@
         "low": "579,000",
         "high": "1,099,000"
       },
-      "related_published_prices": []
+      "related_published_prices": [],
+      "sync_enabled": true
     },
     {
       "id": "3992739000111181108",
@@ -3092,7 +3151,9 @@
       "unresolved_legacy_links": [],
       "identity_exception": "Non-property referral/general template; no single primary listing",
       "price_locations": [],
-      "related_published_prices": []
+      "related_published_prices": [],
+      "sync_enabled": false,
+      "exclusion_reason": "Karan 3 Dec: legacy/referral/general identity exception; no sync or alerts"
     },
     {
       "id": "3992739000112745556",
@@ -3115,7 +3176,9 @@
       "unresolved_legacy_links": [],
       "identity_exception": "Non-property referral/general template; no single primary listing",
       "price_locations": [],
-      "related_published_prices": []
+      "related_published_prices": [],
+      "sync_enabled": false,
+      "exclusion_reason": "Karan 3 Dec: legacy/referral/general identity exception; no sync or alerts"
     }
   ],
   "properties": [
@@ -3989,5 +4052,18 @@
       "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch",
       "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch"
     ]
-  }
+  },
+  "price_source_policy": {
+    "source": "current exact live TPF listing",
+    "approved_by": "Karan",
+    "approved_at": "2026-12-03",
+    "applies_to": [
+      "Warden",
+      "Coe",
+      "Forsyth",
+      "every future run"
+    ],
+    "scope": "same featured unit/configuration or development price; never substitute unrelated units"
+  },
+  "scope_note": "Karan confirmed 3 Dec: generic Spreydon stays in scope; only the other 15 identity-exception templates are excluded. No additional exclusion."
 }

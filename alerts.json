@@ -3,39 +3,16 @@
   "list_id": "F0CJN2VCK63",
   "record_id": "Rec0CPR5UT932",
   "fallback_karan_user_id": "U0BEDN1UV4L",
-  "open": {
-    "price-conflict:103-warden": {
-      "status": "held",
-      "delivery": "existing_task_description"
-    },
-    "price-conflict:coe-street": {
-      "status": "held",
-      "delivery": "existing_task_description"
-    },
-    "price-conflict:9-forsyth": {
-      "status": "held",
-      "delivery": "existing_task_description"
-    },
-    "approval:generic-rule-exclusions": {
-      "status": "awaiting_karan",
-      "delivery": "existing_task_description"
-    },
-    "approval:merge-overlapping-task": {
-      "status": "awaiting_karan",
-      "other_record_id": "Rec0CNKAWLV46"
-    },
-    "exception:legacy-identities": {
-      "status": "held",
-      "delivery": "existing_task_description"
-    },
-    "security:public-airtable-token": {
-      "status": "rotation_required",
-      "delivery": "existing_task_comment",
-      "comment_ts": "1796259547.323309"
-    }
-  },
+  "open": {},
   "last_successful_update_at": "2026-12-03T00:57:26.693687+00:00",
   "delivery_verified": true,
   "method": "existing_task_description_update_and_readback",
-  "last_content_hash": "9d62f383d1383822f677c95e4844e55e243b9e64e144e4f813b1b320c2ef999f"
+  "last_content_hash": "9d62f383d1383822f677c95e4844e55e243b9e64e144e4f813b1b320c2ef999f",
+  "closed_by_karan_2026_12_03": [
+    "three price holds: live page is source of truth",
+    "legacy identity exceptions: excluded",
+    "public read token: no rotation/revocation, Karan handles separately",
+    "merge approval granted",
+    "route approval granted; deployment still gated by go live"
+  ]
 }
