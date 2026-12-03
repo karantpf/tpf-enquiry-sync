@@ -1,0 +1,35 @@
+{
+  "run_id": "hobson-reference-review-2026-12-03",
+  "activity": "design_pilot",
+  "finished_at": "2026-12-03T01:43:49.746849+00:00",
+  "finished_at_nz": "2026-12-03T14:43:49.746849+13:00",
+  "outcome": "saved_verified_awaiting_karan_approval",
+  "reference": "reference/11-hobson-street-meta-enquiry.html",
+  "standard": "STANDARD.md",
+  "templates_changed": [
+    "3992739000251789033"
+  ],
+  "pre_edit_commit": "209e97b0fee18581078e6cbb76c16633aab0cd40",
+  "read_back_verified": true,
+  "metadata_and_native_tokens_preserved": true,
+  "rendered_saved_html_widths": [
+    800,
+    375
+  ],
+  "broken_images": 0,
+  "overflow": 0,
+  "header_price": 599000,
+  "available_layouts": 1,
+  "comparisons": [
+    "54-rutherford-street-chedworth-hamilton",
+    "68-storey-avenue-forest-lake-hamilton",
+    "43-raymond-street-fairview-downs-hamilton"
+  ],
+  "schedule_status": "paused_for_design_gate",
+  "routing_changes": [],
+  "sent_emails": 0,
+  "remaining_rollout_templates": 16,
+  "approval_required": "Karan must approve this Hobson neutral pilot before other rebuilds or schedule resumption",
+  "previous_sync_results": "runs/2026-12-03-approval-sync/results.json",
+  "repo_settings_blocker": "main contains all commits; default branch remains work because GitHub repository settings API returned integration 403, so remote work cannot yet be deleted"
+}

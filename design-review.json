@@ -1,5 +1,5 @@
 {
-  "status": "pilot_in_progress",
+  "status": "awaiting_karan_approval",
   "template_id": "3992739000251789033",
   "reference": "reference/11-hobson-street-meta-enquiry.html",
   "standard": "STANDARD.md",
@@ -7,5 +7,27 @@
   "remaining_generic_templates": 1,
   "schedule_paused": true,
   "routing_and_generic_untouched": true,
-  "approval_required": "Karan approval of saved Hobson neutral HTML and both screenshots before any other rebuild"
+  "approval_required": "Karan approval of saved Hobson neutral HTML and both screenshots before any other rebuild",
+  "saved_and_read_back": true,
+  "template_name": "Enquiry - 11 Hobson Street - FHB and Owner-Occupier",
+  "subject": "Your 11 Hobson Street enquiry | Maeroa homes",
+  "folder": {
+    "name": "Dans Folder",
+    "id": "3992739000110561098"
+  },
+  "native_merge_fields_preserved": true,
+  "html": "deliverables/hobson-neutral.html",
+  "screenshots": {
+    "800": "deliverables/hobson-neutral-800.png",
+    "375": "deliverables/hobson-neutral-375.png"
+  },
+  "header_price": 599000,
+  "available_layout_count": 1,
+  "comparison_properties": [
+    "54-rutherford-street-chedworth-hamilton",
+    "68-storey-avenue-forest-lake-hamilton",
+    "43-raymond-street-fairview-downs-hamilton"
+  ],
+  "pre_edit_commit": "209e97b0fee18581078e6cbb76c16633aab0cd40",
+  "completed_at": "2026-12-03T01:43:49.746849+00:00"
 }

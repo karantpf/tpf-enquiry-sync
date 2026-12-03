@@ -10,7 +10,7 @@
   "reference_sha256": "842f587465921e2775812c29ca6a959f95cfbdc0ed412e75336653061795f6ce",
   "primary_url": "https://www.thepropertyfactory.co.nz/property/11-hobson-street-maeroa-hamilton",
   "header_price": 599000,
-  "header_price_locator": "[data-sync-price=\"header\"]",
+  "header_price_locator": "//h1/following-sibling::p[1]/span",
   "layout_count": 1,
   "layout_reason": "All three-bedroom rows explicitly Sold; available rows are 2 beds / 2 baths / 1 car park",
   "intro_before": "Thanks for asking about 11 Hobson Street in Maeroa. The two- and three-bedroom designs both open from the living area to a private outdoor space.",
@@ -93,7 +93,8 @@
           "Internal": 71.6,
           "Status": "Available"
         }
-      ]
+      ],
+      "price_xpath": "//a[contains(@href,\"utm_content=compare-rutherford&\")]/following-sibling::p[2]"
     },
     {
       "slug": "68-storey-avenue-forest-lake-hamilton",
@@ -187,7 +188,8 @@
           "Baths": "2 BA",
           "Price": 699000
         }
-      ]
+      ],
+      "price_xpath": "//a[contains(@href,\"utm_content=compare-storey&\")]/following-sibling::p[2]"
     },
     {
       "slug": "43-raymond-street-fairview-downs-hamilton",
@@ -251,12 +253,16 @@
           "Price": 599000,
           "Land Size": 107
         }
-      ]
+      ],
+      "price_xpath": "//a[contains(@href,\"utm_content=compare-raymond&\")]/following-sibling::p[2]"
     }
   ],
-  "comparison_row_locator": "table[data-sync-comparison]",
-  "comparison_price_locator": "[data-sync-price=\"comparison\"]",
+  "comparison_row_locator": "outer comparison table selected by its unique compare-* image/text UTM placements",
+  "comparison_price_locator": "text link parent td, second following p",
   "campaign": "enquiry-11-hobson-street-maeroa-hamilton-home",
   "merge_tokens": "verified Zoho internal syntax retained",
-  "saved": false
+  "saved": true,
+  "saved_html": "deliverables/hobson-neutral.html",
+  "saved_sha256": "6dc22d8067a9e2c602868249e2588c46320c89339a97137f39de46a85d2dfc37",
+  "zoho_normalization": "Zoho removes data-* attributes and normalizes CSS; use persisted semantic/UTM locators and body-only normalized text verification"
 }

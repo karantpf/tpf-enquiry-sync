@@ -7,6 +7,7 @@ from lxml import html
 from build_register import ROOT,dump
 
 def prepare():
+ if (ROOT/"STANDARD.md").exists():raise RuntimeError("Legacy link-only renderer disabled; use Jonathan reference after pilot approval")
  r=json.loads((ROOT/'register.json').read_text()); facts={p['url']:p for p in r['properties']};out=[]
  for t in r['templates']:
   if t['scope']!='listing_enquiry':continue

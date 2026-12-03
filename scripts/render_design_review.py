@@ -15,7 +15,7 @@ async def main(stage):
    await page.set_content(path.read_text(),wait_until='load')
    image=ROOT/'deliverables'/f'hobson-neutral-{width}.png' if stage=='saved' else output/f'hobson-neutral-{width}.png'
    await page.screenshot(path=str(image),full_page=True)
-   check=await page.evaluate('({width:innerWidth,scroll:document.documentElement.scrollWidth,shell:document.querySelector(".email-shell").getBoundingClientRect().width,broken:[...document.images].filter(i=>!i.complete||i.naturalWidth===0).map(i=>i.src),images:[...document.images].map(i=>({url:i.src,naturalWidth:i.naturalWidth})),layouts:document.querySelectorAll("[data-layout]").length,comparisonRows:document.querySelectorAll("[data-sync-comparison]").length,buttons:[...document.querySelectorAll("a.button")].map(a=>({text:a.textContent,width:a.getBoundingClientRect().width})),headerPrice:document.querySelector("[data-sync-price=header]").textContent})')
+   check=await page.evaluate('({width:innerWidth,scroll:document.documentElement.scrollWidth,shell:document.querySelector(".email-shell").getBoundingClientRect().width,broken:[...document.images].filter(i=>!i.complete||i.naturalWidth===0).map(i=>i.src),images:[...document.images].map(i=>({url:i.src,naturalWidth:i.naturalWidth})),layouts:document.querySelectorAll(".layout-col").length,comparisonRows:document.querySelectorAll("a[href*=compare-]").length/2,buttons:[...document.querySelectorAll("a.button")].map(a=>({text:a.textContent,width:a.getBoundingClientRect().width})),headerPrice:document.querySelector("h1 + p span").textContent})')
    assert check['scroll']<=width,check
    assert not check['broken'],check
    assert check['layouts']==1 and check['comparisonRows']==3

@@ -2,6 +2,8 @@
 // Call applyPrepared with explicit reviewed manifest items. Never activates routes or sends email.
 async function applyPrepared(items) {
  const repo="/workspace/tpf-enquiry-sync";
+ const designGuard=await tools.exec_command({cmd:"test ! -f STANDARD.md",workdir:repo});
+ if(designGuard.exit_code!==0)throw Error("Legacy link-only rollout disabled after Jonathan reference adoption");
  const unpack=r=>r.structuredContent??JSON.parse(r.content[0].text);
  const exec=async cmd=>{const r=await tools.exec_command({cmd,workdir:repo,max_output_tokens:22000});if(r.exit_code!==0)throw Error("Command failed: "+r.output);return r.output;};
  const readTemplate=async id=>unpack(await tools.mcp__codex_apps__zoho_crm_zohomcp_executetool({body:{tool_name:"ZohoCRM_getEmailTemplateById",arguments:{path_variables:{emailTemplateIdentifier:id}}}})).data.email_templates[0];

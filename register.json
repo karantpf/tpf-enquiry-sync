@@ -140,7 +140,8 @@
       "related_links_verified": true,
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:22:56.243509+00:00",
-      "price_scope": "No quoted price: verify links and status only; do not invent new price text"
+      "price_scope": "No quoted price: verify links and status only; do not invent new price text",
+      "design_status": "pending_reference_rebuild_after_pilot_approval"
     },
     {
       "id": "3992739000251792041",
@@ -208,7 +209,8 @@
       ],
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:39.034038+00:00",
-      "price_scope": "No quoted price: verify links and status only; do not invent new price text"
+      "price_scope": "No quoted price: verify links and status only; do not invent new price text",
+      "design_status": "pending_reference_rebuild_after_pilot_approval"
     },
     {
       "id": "3992739000251784049",
@@ -271,7 +273,8 @@
       "related_links_verified": true,
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:22:56.243509+00:00",
-      "price_scope": "No quoted price: verify links and status only; do not invent new price text"
+      "price_scope": "No quoted price: verify links and status only; do not invent new price text",
+      "design_status": "pending_reference_rebuild_after_pilot_approval"
     },
     {
       "id": "3992739000251793008",
@@ -334,7 +337,8 @@
       "related_links_verified": true,
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:37.428594+00:00",
-      "price_scope": "No quoted price: verify links and status only; do not invent new price text"
+      "price_scope": "No quoted price: verify links and status only; do not invent new price text",
+      "design_status": "pending_reference_rebuild_after_pilot_approval"
     },
     {
       "id": "3992739000251807011",
@@ -397,7 +401,8 @@
       "related_links_verified": true,
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:37.428594+00:00",
-      "price_scope": "No quoted price: verify links and status only; do not invent new price text"
+      "price_scope": "No quoted price: verify links and status only; do not invent new price text",
+      "design_status": "pending_reference_rebuild_after_pilot_approval"
     },
     {
       "id": "3992739000251769061",
@@ -460,7 +465,8 @@
       "related_links_verified": true,
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:39.034038+00:00",
-      "price_scope": "No quoted price: verify links and status only; do not invent new price text"
+      "price_scope": "No quoted price: verify links and status only; do not invent new price text",
+      "design_status": "pending_reference_rebuild_after_pilot_approval"
     },
     {
       "id": "3992739000251789038",
@@ -523,7 +529,8 @@
       "related_links_verified": true,
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:39.490171+00:00",
-      "price_scope": "No quoted price: verify links and status only; do not invent new price text"
+      "price_scope": "No quoted price: verify links and status only; do not invent new price text",
+      "design_status": "pending_reference_rebuild_after_pilot_approval"
     },
     {
       "id": "3992739000251807006",
@@ -586,7 +593,8 @@
       "related_links_verified": true,
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:39.034038+00:00",
-      "price_scope": "No quoted price: verify links and status only; do not invent new price text"
+      "price_scope": "No quoted price: verify links and status only; do not invent new price text",
+      "design_status": "pending_reference_rebuild_after_pilot_approval"
     },
     {
       "id": "3992739000251782039",
@@ -649,7 +657,8 @@
       "related_links_verified": true,
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:39.490171+00:00",
-      "price_scope": "No quoted price: verify links and status only; do not invent new price text"
+      "price_scope": "No quoted price: verify links and status only; do not invent new price text",
+      "design_status": "pending_reference_rebuild_after_pilot_approval"
     },
     {
       "id": "3992739000251789033",
@@ -667,15 +676,40 @@
       ],
       "related_urls": [
         "https://www.thepropertyfactory.co.nz/property/54-rutherford-street-chedworth-hamilton",
-        "https://www.thepropertyfactory.co.nz/property/68-storey-avenue-forest-lake-hamilton"
+        "https://www.thepropertyfactory.co.nz/property/68-storey-avenue-forest-lake-hamilton",
+        "https://www.thepropertyfactory.co.nz/property/43-raymond-street-fairview-downs-hamilton"
       ],
       "route_key": "11 Hobson Street",
       "scope": "listing_enquiry",
-      "price_mentions": [],
+      "price_mentions": [
+        "$599,000",
+        "$599,000–$619,000",
+        "$599,000–$699,000",
+        "$599,000"
+      ],
       "baseline_sha256": "cea49fb0b055b1b81710ea9be709a41eda8a2c97d0190d6471e65907682298bf",
       "resolved_legacy_links": [],
       "unresolved_legacy_links": [],
-      "price_locations": [],
+      "price_locations": {
+        "header": "//h1/following-sibling::p[1]/span",
+        "comparisons": [
+          {
+            "property": "54-rutherford-street-chedworth-hamilton",
+            "xpath": "//a[contains(@href,\"utm_content=compare-rutherford&\")]/following-sibling::p[2]",
+            "price": "$599,000–$619,000"
+          },
+          {
+            "property": "68-storey-avenue-forest-lake-hamilton",
+            "xpath": "//a[contains(@href,\"utm_content=compare-storey&\")]/following-sibling::p[2]",
+            "price": "$599,000–$699,000"
+          },
+          {
+            "property": "43-raymond-street-fairview-downs-hamilton",
+            "xpath": "//a[contains(@href,\"utm_content=compare-raymond&\")]/following-sibling::p[2]",
+            "price": "$599,000"
+          }
+        ]
+      },
       "primary_published_price": {
         "low": "599,000",
         "high": "629,000"
@@ -698,12 +732,16 @@
           "price_hold": false
         }
       ],
-      "current_snapshot": "snapshots/verified/3992739000251789033.html",
-      "current_sha256": "47e7d13a7f78b538e5fab51fdec7e88f0e7a55fc6a243082695d6f7a91a3300e",
+      "current_snapshot": "deliverables/hobson-neutral.html",
+      "current_sha256": "6dc22d8067a9e2c602868249e2588c46320c89339a97137f39de46a85d2dfc37",
       "related_links_verified": true,
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:38.740894+00:00",
-      "price_scope": "No quoted price: verify links and status only; do not invent new price text"
+      "price_scope": "No quoted price: verify links and status only; do not invent new price text",
+      "design_status": "pilot_saved_awaiting_karan_approval",
+      "design_standard": "STANDARD.md",
+      "design_manifest": "runs/hobson-reference-review-2026-12-03/manifest.json",
+      "header_price": 599000
     },
     {
       "id": "3992739000251776004",
@@ -757,7 +795,8 @@
       "related_links_verified": true,
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:38.740894+00:00",
-      "price_scope": "No quoted price: verify links and status only; do not invent new price text"
+      "price_scope": "No quoted price: verify links and status only; do not invent new price text",
+      "design_status": "pending_reference_rebuild_after_pilot_approval"
     },
     {
       "id": "3992739000251809019",
@@ -811,7 +850,8 @@
       "related_links_verified": true,
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:39.507490+00:00",
-      "price_scope": "No quoted price: verify links and status only; do not invent new price text"
+      "price_scope": "No quoted price: verify links and status only; do not invent new price text",
+      "design_status": "pending_reference_rebuild_after_pilot_approval"
     },
     {
       "id": "3992739000251808032",
@@ -874,7 +914,8 @@
       "related_links_verified": true,
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:22:56.243509+00:00",
-      "price_scope": "No quoted price: verify links and status only; do not invent new price text"
+      "price_scope": "No quoted price: verify links and status only; do not invent new price text",
+      "design_status": "pending_reference_rebuild_after_pilot_approval"
     },
     {
       "id": "3992739000251790036",
@@ -937,7 +978,8 @@
       "related_links_verified": true,
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:22:56.243509+00:00",
-      "price_scope": "No quoted price: verify links and status only; do not invent new price text"
+      "price_scope": "No quoted price: verify links and status only; do not invent new price text",
+      "design_status": "pending_reference_rebuild_after_pilot_approval"
     },
     {
       "id": "3992739000251809014",
@@ -991,7 +1033,8 @@
       "related_links_verified": true,
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:39.507490+00:00",
-      "price_scope": "No quoted price: verify links and status only; do not invent new price text"
+      "price_scope": "No quoted price: verify links and status only; do not invent new price text",
+      "design_status": "pending_reference_rebuild_after_pilot_approval"
     },
     {
       "id": "3992739000251784044",
@@ -1054,7 +1097,8 @@
       "related_links_verified": true,
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:38.168742+00:00",
-      "price_scope": "No quoted price: verify links and status only; do not invent new price text"
+      "price_scope": "No quoted price: verify links and status only; do not invent new price text",
+      "design_status": "pending_reference_rebuild_after_pilot_approval"
     },
     {
       "id": "3992739000251769056",
@@ -1117,7 +1161,8 @@
       "related_links_verified": true,
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:38.168742+00:00",
-      "price_scope": "No quoted price: verify links and status only; do not invent new price text"
+      "price_scope": "No quoted price: verify links and status only; do not invent new price text",
+      "design_status": "pending_reference_rebuild_after_pilot_approval"
     },
     {
       "id": "3992739000248534066",
@@ -3549,7 +3594,7 @@
     {
       "url": "https://www.thepropertyfactory.co.nz/property/11-hobson-street-maeroa-hamilton",
       "final_url": "https://www.thepropertyfactory.co.nz/property/11-hobson-street-maeroa-hamilton",
-      "checked_at": "2026-12-03T01:18:35.450827+00:00",
+      "checked_at": "2026-12-03T01:32:45.518636+00:00",
       "title": "11 Hobson Street, Maeroa, Hamilton",
       "status": "active",
       "category": "investment-picks",
@@ -3646,12 +3691,7 @@
       "source_sha256": "2f88c7e55d94b6beb2ef1382bcc703ccb5eb2903426b5ab390446242b76b4fb6",
       "snapshot_sha256": "b6b5f42eec7312a27b128d048ee2683199eb2f25ffca153b6753012609960a03",
       "snapshot_redacted": true,
-      "snapshot": "runs/2026-12-03-approval-sync/listings/11-hobson-street-maeroa-hamilton.html",
-      "frozen_price": false,
-      "published_price": {
-        "low": "599,000",
-        "high": "629,000"
-      }
+      "snapshot": "runs/hobson-reference-review-2026-12-03/listings/11-hobson-street-maeroa-hamilton.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/138-simeon-street-spreydon-christchurch",
@@ -7695,7 +7735,7 @@
     {
       "url": "https://www.thepropertyfactory.co.nz/property/54-rutherford-street-chedworth-hamilton",
       "final_url": "https://www.thepropertyfactory.co.nz/property/54-rutherford-street-chedworth-hamilton",
-      "checked_at": "2026-12-03T01:18:38.592025+00:00",
+      "checked_at": "2026-12-03T01:32:45.519384+00:00",
       "title": "54 Rutherford Street, Chedworth, Hamilton",
       "status": "active",
       "category": "investment-picks",
@@ -7772,12 +7812,7 @@
       "source_sha256": "31d0aca419332d3421eb9513e02adb3990419ab37f385a754ad491156ca8e648",
       "snapshot_sha256": "f251a7a46d4399d6755bd77cd5e0a28dacac1043719cce34c4e2ffb07c571a2b",
       "snapshot_redacted": true,
-      "snapshot": "runs/2026-12-03-approval-sync/listings/54-rutherford-street-chedworth-hamilton.html",
-      "frozen_price": false,
-      "published_price": {
-        "low": "599,000",
-        "high": "619,000"
-      }
+      "snapshot": "runs/hobson-reference-review-2026-12-03/listings/54-rutherford-street-chedworth-hamilton.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/60-division-street-riccarton-christchurch",
@@ -7919,7 +7954,7 @@
     {
       "url": "https://www.thepropertyfactory.co.nz/property/68-storey-avenue-forest-lake-hamilton",
       "final_url": "https://www.thepropertyfactory.co.nz/property/68-storey-avenue-forest-lake-hamilton",
-      "checked_at": "2026-12-03T01:18:38.740894+00:00",
+      "checked_at": "2026-12-03T01:32:45.520861+00:00",
       "title": "68 Storey Avenue, Forest Lake, Hamilton",
       "status": "active",
       "category": "current-properties",
@@ -8016,12 +8051,7 @@
       "source_sha256": "e50bfdeda204dc3e10ccc640bedf566fe349d3af22f8756ac09ac1e035756ce6",
       "snapshot_sha256": "88432003bfa905a7d5c0d3be92471cd286b6521cd4415c54bcbc287c4a950d44",
       "snapshot_redacted": true,
-      "snapshot": "runs/2026-12-03-approval-sync/listings/68-storey-avenue-forest-lake-hamilton.html",
-      "frozen_price": false,
-      "published_price": {
-        "low": "599,000",
-        "high": "699,000"
-      }
+      "snapshot": "runs/hobson-reference-review-2026-12-03/listings/68-storey-avenue-forest-lake-hamilton.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/867-colombo-street-christchurch-central-christchurch-b25a7",
@@ -12381,6 +12411,78 @@
         "low": "",
         "high": ""
       }
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/43-raymond-street-fairview-downs-hamilton",
+      "final_url": "https://www.thepropertyfactory.co.nz/property/43-raymond-street-fairview-downs-hamilton",
+      "checked_at": "2026-12-03T01:32:46.211176+00:00",
+      "title": "43 Raymond Street, Fairview Downs, Hamilton",
+      "status": "active",
+      "category": "investment-picks",
+      "headline_price": {
+        "low": 599000,
+        "high": null
+      },
+      "price_locator": "exact primary sidebar / published stock rows",
+      "stock_table": "43 Raymond Street - Grafraell",
+      "stock_rows": [
+        {
+          "Car Park": "1 Car",
+          "Beds": "2 BR",
+          "Unit/Lot": "5",
+          "Internal": 57,
+          "Status": "Available",
+          "Baths": "1 BA",
+          "Price": 599000,
+          "Land Size": 167
+        },
+        {
+          "Car Park": "1 Car",
+          "Beds": "2 BR",
+          "Unit/Lot": "3",
+          "Internal": 57,
+          "Status": "Available",
+          "Baths": "1 BA",
+          "Price": 599000,
+          "Land Size": 107
+        },
+        {
+          "Car Park": "1 Car",
+          "Beds": "2 BR",
+          "Unit/Lot": "4",
+          "Internal": 57,
+          "Status": "Available",
+          "Baths": "1 BA",
+          "Price": 599000,
+          "Land Size": 107
+        },
+        {
+          "Car Park": "1 Car",
+          "Beds": "2 BR",
+          "Unit/Lot": "1",
+          "Internal": 57,
+          "Status": "Available",
+          "Baths": "1 BA",
+          "Price": 599000,
+          "Land Size": 131
+        },
+        {
+          "Car Park": "1 Car",
+          "Beds": "2 BR",
+          "Unit/Lot": "2",
+          "Internal": 57,
+          "Status": "Available",
+          "Baths": "1 BA",
+          "Price": 599000,
+          "Land Size": 107
+        }
+      ],
+      "stock_error": null,
+      "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
+      "source_sha256": "015fccc082684e89b1c507ef2fc0eb39baa8e01b6d677b7c49b66b2205981ff5",
+      "snapshot_sha256": "5ac7163571786cef7c521feab7cb359f09c24f672f82cb373f5fb7a0aed3c373",
+      "snapshot_redacted": true,
+      "snapshot": "runs/hobson-reference-review-2026-12-03/listings/43-raymond-street-fairview-downs-hamilton.html"
     }
   ],
   "related_mapping": {
