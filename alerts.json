@@ -3,11 +3,114 @@
   "list_id": "F0CJN2VCK63",
   "record_id": "Rec0CPR5UT932",
   "fallback_karan_user_id": "U0BEDN1UV4L",
-  "open": {},
-  "last_successful_update_at": "2026-12-03T00:57:26.693687+00:00",
+  "open": {
+    "sold-primary:https://www.thepropertyfactory.co.nz/property/16-sladden-street-naenae-lower-hutt-7c1e4": {
+      "status": "no_registered_route_or_template_association_to_pause",
+      "templates": [
+        {
+          "id": "3992739000126441079",
+          "name": "16 Sladden Street - Marketing Email_Training"
+        }
+      ],
+      "evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+      "delivery": "canonical_task_description",
+      "first_reported_at": "2026-12-03T01:30:18.872577+00:00"
+    },
+    "sold-primary:https://www.thepropertyfactory.co.nz/property/266-kilmore-street-christchurch-central-christchurch-c6136": {
+      "status": "no_registered_route_or_template_association_to_pause",
+      "templates": [
+        {
+          "id": "3992739000122574097",
+          "name": "266 Kilmore Street"
+        }
+      ],
+      "evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+      "delivery": "canonical_task_description",
+      "first_reported_at": "2026-12-03T01:30:18.872577+00:00"
+    },
+    "sold-primary:https://www.thepropertyfactory.co.nz/property/867-colombo-street-christchurch-central-christchurch-b25a7": {
+      "status": "no_registered_route_or_template_association_to_pause",
+      "templates": [
+        {
+          "id": "3992739000135018169",
+          "name": "867 Colombo Street - Marketing Email DANs"
+        }
+      ],
+      "evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+      "delivery": "canonical_task_description",
+      "first_reported_at": "2026-12-03T01:30:18.872577+00:00"
+    },
+    "sold-primary:https://www.thepropertyfactory.co.nz/property/888-colombo-street-christchurch-central-christchurch": {
+      "status": "no_registered_route_or_template_association_to_pause",
+      "templates": [
+        {
+          "id": "3992739000118303001",
+          "name": "888 Colombo Street - Pre-release"
+        }
+      ],
+      "evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+      "delivery": "canonical_task_description",
+      "first_reported_at": "2026-12-03T01:30:18.872577+00:00"
+    },
+    "sold-primary:https://www.thepropertyfactory.co.nz/property/9-frankleigh-street-somerfield-christchurch": {
+      "status": "no_registered_route_or_template_association_to_pause",
+      "templates": [
+        {
+          "id": "3992739000179790609",
+          "name": "Owner Occupier - Frankleigh Street - Christchurch - Marketing Email"
+        }
+      ],
+      "evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+      "delivery": "canonical_task_description",
+      "first_reported_at": "2026-12-03T01:30:18.872577+00:00"
+    },
+    "sold-primary:https://www.thepropertyfactory.co.nz/property/9-grant-street-central-dunedin-dunedin-ee083": {
+      "status": "no_registered_route_or_template_association_to_pause",
+      "templates": [
+        {
+          "id": "3992739000123975153",
+          "name": "9 Grant Street, Dunedin - Marketing"
+        }
+      ],
+      "evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+      "delivery": "canonical_task_description",
+      "first_reported_at": "2026-12-03T01:30:18.872577+00:00"
+    },
+    "sold-primary:https://www.thepropertyfactory.co.nz/property/warrington-villas-13-warrington-street-st-albans-christchurch-f5750": {
+      "status": "no_registered_route_or_template_association_to_pause",
+      "templates": [
+        {
+          "id": "3992739000134739023",
+          "name": "13 Warrington Street- Marketing TEST Training"
+        }
+      ],
+      "evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+      "delivery": "canonical_task_description",
+      "first_reported_at": "2026-12-03T01:30:18.872577+00:00"
+    },
+    "broken-link:quill": {
+      "status": "decision_needed",
+      "url": "https://www.thepropertyfactory.co.nz/property/quil",
+      "replacement_url": "https://www.thepropertyfactory.co.nz/property/quill-lane-550-colombo-street-christchurch-central-christchurch",
+      "template_id": "3992739000211967377",
+      "delivery": "canonical_task_description"
+    },
+    "layout:cargill-excellent-value": {
+      "status": "preexisting_unchanged_mobile_overflow",
+      "template_id": "3992739000246688421",
+      "content_width": 568,
+      "tested_mobile_widths": [
+        320,
+        375,
+        414
+      ],
+      "delivery": "canonical_task_description"
+    }
+  },
+  "last_successful_update_at": "2026-12-03T01:30:18.872577+00:00",
   "delivery_verified": true,
   "method": "existing_task_description_update_and_readback",
-  "last_content_hash": "9d62f383d1383822f677c95e4844e55e243b9e64e144e4f813b1b320c2ef999f",
+  "last_content_hash": "1c4f09282cc530dbbddfb998c9e3edfbcd1d712a1b3f044f76a713db1633f006",
   "closed_by_karan_2026_12_03": [
     "three price holds: live page is source of truth",
     "legacy identity exceptions: excluded",

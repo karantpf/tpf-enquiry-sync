@@ -53,6 +53,7 @@ def fetch(u):
  except Exception as e:return {'url':u,'checked_at':checked,'status':'exception','error':str(e),'frozen_price':any(x in slug for x in FROZEN)}
 
 def build():
+ if (ROOT/'approvals.md').exists():raise RuntimeError('Baseline rebuild disabled after approvals; preserve approved scope and current snapshots')
  inv=json.loads((ROOT/'evidence/dans-inventory.json').read_text())
  sitemap=re.findall(r'<loc>(.*?)</loc>',(ROOT/'evidence/sitemap.xml').read_text())
  props=[x for x in sitemap if '/property/' in x and 'vardon' not in x]

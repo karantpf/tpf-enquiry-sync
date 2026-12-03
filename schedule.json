@@ -1,0 +1,21 @@
+{
+  "automation_id": "Automation_fa809b319f108191aae404bb4694b802",
+  "title": "TPF cloud enquiry sync",
+  "is_enabled": true,
+  "schedule_status": "active",
+  "schedule": "BEGIN:VEVENT\nDTSTART;TZID=Pacific/Auckland:20261204T023000\nRRULE:FREQ=HOURLY;INTERVAL=12\nEND:VEVENT",
+  "default_timezone": "Pacific/Auckland",
+  "next_run_time": "2026-12-04T02:30:00+13:00",
+  "environment_selection": "inherited",
+  "environments": [
+    {
+      "environmentConfigId": "da1ec96a-56ab-4b00-8a7d-4d457d60fc88~asenvcfg_1663d62154b0819192e2317d3f4a38e4",
+      "environmentId": "ccarenv_b64_Y2NhcmVudl83NTE1MDM1YTU2MDg4MTkxYjg2NjFmOTliZWVlMzgyMQ",
+      "cwd": "/workspace",
+      "displayName": "tpf-enquiry-sync"
+    }
+  ],
+  "old_chatgpt_job_untouched": true,
+  "old_job_title": "Sync Zoho Property Prices",
+  "confirmed_at": "2026-12-03T01:27:38Z"
+}

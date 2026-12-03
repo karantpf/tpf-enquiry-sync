@@ -3,6 +3,7 @@ import concurrent.futures,json,re
 from urllib.parse import urlsplit
 from lxml import html
 from build_register import ROOT,fetch,dump
+if (ROOT/'approvals.md').exists():raise RuntimeError('Historical legacy enrichment is disabled after scope approval')
 r=json.loads((ROOT/'register.json').read_text());sitemap=re.findall(r'<loc>(.*?)</loc>',(ROOT/'evidence/sitemap.xml').read_text());props=[u for u in sitemap if '/property/' in u and 'vardon' not in u]
 known={p['url'] for p in r['properties']};new=set()
 for t in r['templates']:
