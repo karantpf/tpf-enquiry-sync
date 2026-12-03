@@ -1,0 +1,27 @@
+{
+  "zoho": {
+    "contactsFolderList": true,
+    "fullHtmlReadById": true,
+    "unsentDraftCreateId": "3992739000251752091",
+    "draftEditReadbackVerified": true,
+    "workflowCreateFields": [
+      "conditions",
+      "description",
+      "execute_when",
+      "lock",
+      "module",
+      "name"
+    ],
+    "workflowCreateInactiveStatusSupported": false
+  },
+  "slack": {
+    "workspace": "TFNM2DMFE",
+    "briefRead": true,
+    "listRead": true,
+    "existingItemUpdate": true,
+    "updateReadback": true,
+    "testItemAdd": "not_attempted_without_cleanup_capability",
+    "testItemDelete": "unavailable_no_list_item_delete_tool",
+    "fallbackDmUsed": false
+  }
+}

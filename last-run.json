@@ -1,0 +1,597 @@
+{
+  "run_id": "setup-2026-12-03",
+  "started_at": null,
+  "start_time_note": "Not captured at entry; source fetch timestamps and pre-edit Git commits provide ordered evidence. Future runs must capture start time first.",
+  "finished_at": "2026-12-03T00:57:26.693687+00:00",
+  "finished_at_nz": "2026-12-03T13:57:26.693687+13:00",
+  "outcome": "setup_completed_with_explicit_blocks",
+  "folder_templates": 53,
+  "property_checks": [
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/103-warden-street-richmond-christchurch",
+      "status": "accessible",
+      "checked_at": "2026-12-03T00:43:17.879179+00:00",
+      "error": null
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/104-north-parade-richmond-christchurch",
+      "status": "accessible",
+      "checked_at": "2026-12-03T00:44:30.008323+00:00",
+      "error": null
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/11-cargill-place-richmond-christchurch",
+      "status": "accessible",
+      "checked_at": "2026-12-03T00:44:30.151162+00:00",
+      "error": null
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/11-hobson-street-maeroa-hamilton",
+      "status": "accessible",
+      "checked_at": "2026-12-03T00:44:30.272678+00:00",
+      "error": null
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/138-simeon-street-spreydon-christchurch",
+      "status": "accessible",
+      "checked_at": "2026-12-03T00:43:17.881367+00:00",
+      "error": null
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/14-whiteleigh-avenue-addington-christchurch",
+      "status": "accessible",
+      "checked_at": "2026-12-03T00:43:17.885403+00:00",
+      "error": null
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/15-picton-avenue-riccarton-christchurch",
+      "status": "accessible",
+      "checked_at": "2026-12-03T00:43:17.893414+00:00",
+      "error": null
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/16-sladden-street-naenae-lower-hutt-7c1e4",
+      "status": "accessible",
+      "checked_at": "2026-12-03T00:44:30.358582+00:00",
+      "error": null
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/163-deans-avenue-riccarton-christchurch",
+      "status": "accessible",
+      "checked_at": "2026-12-03T00:43:18.005032+00:00",
+      "error": null
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/2-138-fitzgerald-avenue-christchurch-central-christchurch",
+      "status": "accessible",
+      "checked_at": "2026-12-03T00:43:18.039724+00:00",
+      "error": null
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/245-grange-road-otumoetai-tauranga",
+      "status": "accessible",
+      "checked_at": "2026-12-03T00:43:18.120282+00:00",
+      "error": null
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/266-kilmore-street-christchurch-central-christchurch-c6136",
+      "status": "accessible",
+      "checked_at": "2026-12-03T00:43:18.157566+00:00",
+      "error": null
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/27-29-kilmarnock-street-riccarton-christchurch",
+      "status": "accessible",
+      "checked_at": "2026-12-03T00:43:18.178959+00:00",
+      "error": null
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
+      "status": "accessible",
+      "checked_at": "2026-12-03T00:43:18.180032+00:00",
+      "error": null
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/287-barbadoes-street-christchurch-central-christchurch",
+      "status": "accessible",
+      "checked_at": "2026-12-03T00:43:18.205461+00:00",
+      "error": null
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/29-berry-street-st-albans-christchurch",
+      "status": "accessible",
+      "checked_at": "2026-12-03T00:44:31.532846+00:00",
+      "error": null
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/300-310-manchester-street-christchurch-central-christchurch",
+      "status": "accessible",
+      "checked_at": "2026-12-03T00:43:18.316594+00:00",
+      "error": null
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/300-hereford-street-christchurch-central-christchurch",
+      "status": "accessible",
+      "checked_at": "2026-12-03T00:43:18.353272+00:00",
+      "error": null
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/328-330-armagh-street-christchurch-central-christchurch",
+      "status": "accessible",
+      "checked_at": "2026-12-03T00:43:18.416766+00:00",
+      "error": null
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
+      "status": "accessible",
+      "checked_at": "2026-12-03T00:43:18.449934+00:00",
+      "error": null
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
+      "status": "accessible",
+      "checked_at": "2026-12-03T00:43:18.474157+00:00",
+      "error": null
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/4-oakridge-street-halswell-christchurch",
+      "status": "accessible",
+      "checked_at": "2026-12-03T00:43:18.477522+00:00",
+      "error": null
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/44-golf-links-road-shirley-christchurch",
+      "status": "accessible",
+      "checked_at": "2026-12-03T00:43:18.487224+00:00",
+      "error": null
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch",
+      "status": "accessible",
+      "checked_at": "2026-12-03T00:43:18.504177+00:00",
+      "error": null
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/52-creekside-drive-halswell-christchurch",
+      "status": "accessible",
+      "checked_at": "2026-12-03T00:43:18.571629+00:00",
+      "error": null
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/54-rutherford-street-chedworth-hamilton",
+      "status": "accessible",
+      "checked_at": "2026-12-03T00:43:18.591776+00:00",
+      "error": null
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/60-division-street-riccarton-christchurch",
+      "status": "accessible",
+      "checked_at": "2026-12-03T00:43:18.620092+00:00",
+      "error": null
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/68-storey-avenue-forest-lake-hamilton",
+      "status": "accessible",
+      "checked_at": "2026-12-03T00:43:18.624485+00:00",
+      "error": null
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/867-colombo-street-christchurch-central-christchurch-b25a7",
+      "status": "accessible",
+      "checked_at": "2026-12-03T00:43:18.636631+00:00",
+      "error": null
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/88-office-road-merivale-christchurch",
+      "status": "accessible",
+      "checked_at": "2026-12-03T00:43:18.655803+00:00",
+      "error": null
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/888-colombo-street-christchurch-central-christchurch",
+      "status": "accessible",
+      "checked_at": "2026-12-03T00:43:18.697217+00:00",
+      "error": null
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch",
+      "status": "accessible",
+      "checked_at": "2026-12-03T00:43:18.702058+00:00",
+      "error": null
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/9-grant-street-central-dunedin-dunedin-ee083",
+      "status": "accessible",
+      "checked_at": "2026-12-03T00:43:18.741751+00:00",
+      "error": null
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/arbor-green-house-and-land-rolleston",
+      "status": "accessible",
+      "checked_at": "2026-12-03T00:43:18.758382+00:00",
+      "error": null
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/canopy-55-deans-avenue-addington-christchurch",
+      "status": "accessible",
+      "checked_at": "2026-12-03T00:43:18.783143+00:00",
+      "error": null
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/coe-street-halswell-christchurch",
+      "status": "accessible",
+      "checked_at": "2026-12-03T00:43:18.818479+00:00",
+      "error": null
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/quil",
+      "status": "exception",
+      "checked_at": "2026-12-03T00:43:18.881114+00:00",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/quill-lane-550-colombo-street-christchurch-central-christchurch",
+      "status": "accessible",
+      "checked_at": "2026-12-03T00:43:18.893271+00:00",
+      "error": null
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/warrington-villas-13-warrington-street-st-albans-christchurch-f5750",
+      "status": "accessible",
+      "checked_at": "2026-12-03T00:43:18.910755+00:00",
+      "error": null
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/100-peterborough-street-christchurch-central-christchurch",
+      "status": "accessible",
+      "checked_at": "2026-12-03T00:55:05.942806+00:00",
+      "error": null
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/2-everard-street-somerfield-christchurch-be38d",
+      "status": "accessible",
+      "checked_at": "2026-12-03T00:55:05.943559+00:00",
+      "error": null
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/30-32-dundonald-street-tainui-dunedin-00af9",
+      "status": "accessible",
+      "checked_at": "2026-12-03T00:55:05.944189+00:00",
+      "error": null
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/56-60-grafton-street-waltham-christchurch-047d9",
+      "status": "accessible",
+      "checked_at": "2026-12-03T00:55:05.944849+00:00",
+      "error": null
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/9-frankleigh-street-somerfield-christchurch",
+      "status": "accessible",
+      "checked_at": "2026-12-03T00:55:59.425803+00:00",
+      "error": null
+    }
+  ],
+  "template_changes": [
+    {
+      "id": "3992739000251766044",
+      "save": {
+        "email_templates": [
+          {
+            "code": "SUCCESS",
+            "details": {
+              "id": "3992739000251766044",
+              "rid": "74300d21-66ad-4c60-8475-e90b1140cf23"
+            },
+            "message": "template updated successfully",
+            "status": "success"
+          }
+        ]
+      },
+      "verified": true,
+      "snapshot_commit": "842448fd5d3f4c23663466cd83232c67d91c22d9"
+    },
+    {
+      "id": "3992739000251784049",
+      "save": {
+        "email_templates": [
+          {
+            "code": "SUCCESS",
+            "details": {
+              "id": "3992739000251784049",
+              "rid": "70f89f68-6fb1-404e-8d77-1f0a0c71e6c4"
+            },
+            "message": "template updated successfully",
+            "status": "success"
+          }
+        ]
+      },
+      "verified": true,
+      "snapshot_commit": "db786c985443769c816feaaa16383becee132cf7"
+    },
+    {
+      "id": "3992739000251793008",
+      "save": {
+        "email_templates": [
+          {
+            "code": "SUCCESS",
+            "details": {
+              "id": "3992739000251793008",
+              "rid": "8f8c39ac-2e28-48b9-b5e1-32dc3b8b397e"
+            },
+            "message": "template updated successfully",
+            "status": "success"
+          }
+        ]
+      },
+      "verified": true,
+      "snapshot_commit": "113737e9c17efeef7cc13fc97d9aaa6bec99eaf3"
+    },
+    {
+      "id": "3992739000251807011",
+      "save": {
+        "email_templates": [
+          {
+            "code": "SUCCESS",
+            "details": {
+              "id": "3992739000251807011",
+              "rid": "1d07a26b-3bd1-4c48-977d-f6db48b5cf73"
+            },
+            "message": "template updated successfully",
+            "status": "success"
+          }
+        ]
+      },
+      "verified": true,
+      "snapshot_commit": "e83c2846748053862e8f7a689477cf6dc559c30d"
+    },
+    {
+      "id": "3992739000251769061",
+      "verified": true,
+      "save": {
+        "email_templates": [
+          {
+            "code": "SUCCESS",
+            "details": {
+              "id": "3992739000251769061",
+              "rid": "646665be-71d9-4c0c-a02f-a4fe95fc7da4"
+            },
+            "message": "template updated successfully",
+            "status": "success"
+          }
+        ]
+      },
+      "snapshot_commit": "f5e8a4111bbac18d9c3e1455aa7b31dc6188393d"
+    },
+    {
+      "id": "3992739000251789038",
+      "verified": true,
+      "save": {
+        "email_templates": [
+          {
+            "code": "SUCCESS",
+            "details": {
+              "id": "3992739000251789038",
+              "rid": "4d390fec-62f1-4ff8-b44f-59669e7b790b"
+            },
+            "message": "template updated successfully",
+            "status": "success"
+          }
+        ]
+      },
+      "snapshot_commit": "ebd3bc50e296e2e4332ef2c5deceda3737726ea8"
+    },
+    {
+      "id": "3992739000251807006",
+      "verified": true,
+      "save": {
+        "email_templates": [
+          {
+            "code": "SUCCESS",
+            "details": {
+              "id": "3992739000251807006",
+              "rid": "95ea6d4c-a112-44cf-bff6-4f18ab80fae7"
+            },
+            "message": "template updated successfully",
+            "status": "success"
+          }
+        ]
+      },
+      "snapshot_commit": "a44dc53d4bc05cdc1a1f800574b381f1af90bd5a"
+    },
+    {
+      "id": "3992739000251782039",
+      "verified": true,
+      "save": {
+        "email_templates": [
+          {
+            "code": "SUCCESS",
+            "details": {
+              "id": "3992739000251782039",
+              "rid": "b1a25f37-22c6-4ca8-9eb3-5c078585c264"
+            },
+            "message": "template updated successfully",
+            "status": "success"
+          }
+        ]
+      },
+      "snapshot_commit": "63232304daa9ed360e28ab21d807d68c7241309b"
+    },
+    {
+      "id": "3992739000251789033",
+      "verified": true,
+      "save": {
+        "email_templates": [
+          {
+            "code": "SUCCESS",
+            "details": {
+              "id": "3992739000251789033",
+              "rid": "f2a8fc64-b091-4b0d-be91-a309384f5916"
+            },
+            "message": "template updated successfully",
+            "status": "success"
+          }
+        ]
+      },
+      "snapshot_commit": "b7b3e7c6677d83ea2f3499c25745e1fbdd0f1688"
+    },
+    {
+      "id": "3992739000251776004",
+      "verified": true,
+      "save": {
+        "email_templates": [
+          {
+            "code": "SUCCESS",
+            "details": {
+              "id": "3992739000251776004",
+              "rid": "5ed98e5b-66e2-4cb5-8df0-f00e747be598"
+            },
+            "message": "template updated successfully",
+            "status": "success"
+          }
+        ]
+      },
+      "snapshot_commit": "c7f619f4bdc264f88f93b806a41838b38ba77fca"
+    },
+    {
+      "id": "3992739000251809019",
+      "verified": true,
+      "save": {
+        "email_templates": [
+          {
+            "code": "SUCCESS",
+            "details": {
+              "id": "3992739000251809019",
+              "rid": "8b04666c-e5e4-4564-aff4-8b9a51d403a5"
+            },
+            "message": "template updated successfully",
+            "status": "success"
+          }
+        ]
+      },
+      "snapshot_commit": "2adc4b0edcba6175dc932c281839c84ca1a7734e"
+    },
+    {
+      "id": "3992739000251808032",
+      "verified": true,
+      "save": {
+        "email_templates": [
+          {
+            "code": "SUCCESS",
+            "details": {
+              "id": "3992739000251808032",
+              "rid": "9f1f1aac-23c0-40ce-855a-d7a903f870a6"
+            },
+            "message": "template updated successfully",
+            "status": "success"
+          }
+        ]
+      },
+      "snapshot_commit": "1339a74bdeeb424797117e09731d19499ed07262"
+    },
+    {
+      "id": "3992739000251790036",
+      "verified": true,
+      "save": {
+        "email_templates": [
+          {
+            "code": "SUCCESS",
+            "details": {
+              "id": "3992739000251790036",
+              "rid": "7c3ed5b9-41de-4bb3-8b59-eb3a42d4a092"
+            },
+            "message": "template updated successfully",
+            "status": "success"
+          }
+        ]
+      },
+      "snapshot_commit": "0139c88a1b06c7ae6965a15b6e600e415ab765d5"
+    },
+    {
+      "id": "3992739000251809014",
+      "verified": true,
+      "save": {
+        "email_templates": [
+          {
+            "code": "SUCCESS",
+            "details": {
+              "id": "3992739000251809014",
+              "rid": "fd289787-bb0b-4e4f-b1b8-d3d38108d9f8"
+            },
+            "message": "template updated successfully",
+            "status": "success"
+          }
+        ]
+      },
+      "snapshot_commit": "0af4304e008edeb240a50f3bad2c53c2a437703c"
+    },
+    {
+      "id": "3992739000251784044",
+      "verified": true,
+      "save": {
+        "email_templates": [
+          {
+            "code": "SUCCESS",
+            "details": {
+              "id": "3992739000251784044",
+              "rid": "57b99c5a-b788-47a6-a0ae-a0748d104209"
+            },
+            "message": "template updated successfully",
+            "status": "success"
+          }
+        ]
+      },
+      "snapshot_commit": "56e89b71aaceffeed2cdaeae68c4d4255099c1ca"
+    },
+    {
+      "id": "3992739000251769056",
+      "verified": true,
+      "save": {
+        "email_templates": [
+          {
+            "code": "SUCCESS",
+            "details": {
+              "id": "3992739000251769056",
+              "rid": "3c695063-5f82-4a64-a093-fcf145bc1161"
+            },
+            "message": "template updated successfully",
+            "status": "success"
+          }
+        ]
+      },
+      "snapshot_commit": "6de05e8192aeed18b72aa5f9c8d43f0199ea8a91"
+    }
+  ],
+  "layout_checks": {
+    "prepared": 64,
+    "saved_readback": 64,
+    "overflow": 0,
+    "broken_images": 0
+  },
+  "paused_routes": [],
+  "new_zoho_rules": [],
+  "inactive_local_routes": 9,
+  "sent_emails": 0,
+  "activations": 0,
+  "alert_delivery": {
+    "workspace": "TFNM2DMFE",
+    "list_id": "F0CJN2VCK63",
+    "record_id": "Rec0CPR5UT932",
+    "update_success": true,
+    "read_back": true,
+    "dm_fallback_used": false
+  },
+  "blocks": [
+    "Warden/Coe/Forsyth price holds",
+    "Legacy identity exceptions and broken Quill link",
+    "Slack list deletion capability absent",
+    "Zoho inactive workflow creation capability absent",
+    "Upstream event idempotency unimplemented pending design approval"
+  ],
+  "approval_gates": [
+    "Generic SP exclusions or retirement",
+    "Nine routes and campaign aliases",
+    "Merge overlapping task",
+    "Reconcile three price conflicts"
+  ]
+}

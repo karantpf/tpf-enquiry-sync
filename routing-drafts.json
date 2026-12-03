@@ -1,0 +1,483 @@
+{
+  "schema_version": 1,
+  "enabled": false,
+  "saved_in_zoho": false,
+  "reason": "Zoho create-workflow input schema exposes no active-status field. Do not create active then deactivate.",
+  "routes": [
+    {
+      "route_key": "44 Golf Links Road",
+      "name": "TPF Enquiry 44 Golf Links Road",
+      "enabled": false,
+      "deployment": "local_review_draft_only",
+      "module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "trigger": {
+        "type": "create_or_edit",
+        "repeat": false,
+        "pre_activation_review": "Require stable enquiry event ID and atomic event claim; field updates must not resend"
+      },
+      "match": {
+        "Campaign_exact_reviewed_values": [
+          "44 Golf Links Road | Christchurch"
+        ],
+        "candidate_aliases_require_approval": [
+          "Info Pack | 44 Golf Links Road, Shirley, Christchurch",
+          "Cashflow Analysis | 44 Golf Links Road, Shirley, Christchurch",
+          "Info Pack - 44 Golf Links Road, Shirley, Christchurch",
+          "Cashflow Analysis - 44 Golf Links Road, Shirley, Christchurch"
+        ],
+        "held_event_campaigns_do_not_route": [],
+        "Email_Opt_Out": false,
+        "Contact_Status_actual_value": "Campaign Follow Up",
+        "Contact_Status_display_value": "New Campaign Inquiry"
+      },
+      "selection": {
+        "investor": {
+          "Buyer_Type_in": [
+            "First Time Investor",
+            "Existing Investor"
+          ],
+          "template_id": "3992739000251784044"
+        },
+        "otherwise_neutral_template_id": "3992739000251769056",
+        "unknown_buyer_intent": "neutral; never two versions",
+        "generic_spreydon_guard": "only exact generic Campaign and no resolved specific listing; explicit Rosebery takes precedence"
+      },
+      "preconditions": [
+        "Primary is not confirmed sold; unknown fetch status holds deployment",
+        "Approved Generic SP exclusions or approved retirement read back before activation",
+        "All aliases and source IDs approved",
+        "Atomic one-event-one-email claim and opt-out checks verified without sending"
+      ],
+      "recipient": "existing contact only after separately approved activation; no sends in setup"
+    },
+    {
+      "route_key": "332 Oxford Terrace",
+      "name": "TPF Enquiry 332 Oxford Terrace",
+      "enabled": false,
+      "deployment": "local_review_draft_only",
+      "module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "trigger": {
+        "type": "create_or_edit",
+        "repeat": false,
+        "pre_activation_review": "Require stable enquiry event ID and atomic event claim; field updates must not resend"
+      },
+      "match": {
+        "Campaign_exact_reviewed_values": [
+          "332 Oxford Terrace | Christchurch"
+        ],
+        "candidate_aliases_require_approval": [
+          "Info Pack | 332 Oxford Terrace, Christchurch Central, Christchurch",
+          "Trade Me - 332 Oxford Terrace",
+          "Cashflow Analysis | 332 Oxford Terrace, Christchurch Central, Christchurch",
+          "TM - 332 Oxford Terrace",
+          "332 Oxford Terrace CHRISTCHURCH",
+          "One Roof - 332 Oxford Terrace",
+          "TradeMe - 332 Oxford Terrace",
+          "332 Oxford Terrace - Call from signage",
+          "Direct Call - 332 Oxford Terrace",
+          "Info Pack - 332 Oxford Terrace, Christchurch Central, Christchurch",
+          "Cashflow Analysis - 332 Oxford Terrace, Christchurch Central, Christchurch",
+          "332 Oxford Terrace_Trade me",
+          "Trade me 332 Oxford Terrace"
+        ],
+        "held_event_campaigns_do_not_route": [
+          "Open Home - 332 Oxford Terrace, Christchurch Central City, Christchurch 8011, New Zealand",
+          "332 Oxford Terrace Completion Open Day | Event",
+          "332 Oxford Terrace (Coming Soon) | Christchurch",
+          "Open Home - 332 Oxford Terrace, Christchurch Central, Christchurch 8013",
+          "EOI - 332 Oxford Terrace"
+        ],
+        "Email_Opt_Out": false,
+        "Contact_Status_actual_value": "Campaign Follow Up",
+        "Contact_Status_display_value": "New Campaign Inquiry"
+      },
+      "selection": {
+        "investor": {
+          "Buyer_Type_in": [
+            "First Time Investor",
+            "Existing Investor"
+          ],
+          "template_id": "3992739000251808032"
+        },
+        "otherwise_neutral_template_id": "3992739000251790036",
+        "unknown_buyer_intent": "neutral; never two versions",
+        "generic_spreydon_guard": "only exact generic Campaign and no resolved specific listing; explicit Rosebery takes precedence"
+      },
+      "preconditions": [
+        "Primary is not confirmed sold; unknown fetch status holds deployment",
+        "Approved Generic SP exclusions or approved retirement read back before activation",
+        "All aliases and source IDs approved",
+        "Atomic one-event-one-email claim and opt-out checks verified without sending"
+      ],
+      "recipient": "existing contact only after separately approved activation; no sends in setup"
+    },
+    {
+      "route_key": "4 Oakridge Street",
+      "name": "TPF Enquiry 4 Oakridge Street",
+      "enabled": false,
+      "deployment": "local_review_draft_only",
+      "module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "trigger": {
+        "type": "create_or_edit",
+        "repeat": false,
+        "pre_activation_review": "Require stable enquiry event ID and atomic event claim; field updates must not resend"
+      },
+      "match": {
+        "Campaign_exact_reviewed_values": [
+          "4 Oakridge Street | Christchurch"
+        ],
+        "candidate_aliases_require_approval": [
+          "Info Pack | 4 Oakridge Street, Halswell, Christchurch",
+          "Cashflow Analysis | 4 Oakridge Street, Halswell, Christchurch",
+          "Cashflow Analysis - 4 Oakridge Street, Halswell, Christchurch",
+          "Info Pack - 4 Oakridge Street, Halswell, Christchurch"
+        ],
+        "held_event_campaigns_do_not_route": [],
+        "Email_Opt_Out": false,
+        "Contact_Status_actual_value": "Campaign Follow Up",
+        "Contact_Status_display_value": "New Campaign Inquiry"
+      },
+      "selection": {
+        "investor": {
+          "Buyer_Type_in": [
+            "First Time Investor",
+            "Existing Investor"
+          ],
+          "template_id": "3992739000251809019"
+        },
+        "otherwise_neutral_template_id": "3992739000251809014",
+        "unknown_buyer_intent": "neutral; never two versions",
+        "generic_spreydon_guard": "only exact generic Campaign and no resolved specific listing; explicit Rosebery takes precedence"
+      },
+      "preconditions": [
+        "Primary is not confirmed sold; unknown fetch status holds deployment",
+        "Approved Generic SP exclusions or approved retirement read back before activation",
+        "All aliases and source IDs approved",
+        "Atomic one-event-one-email claim and opt-out checks verified without sending"
+      ],
+      "recipient": "existing contact only after separately approved activation; no sends in setup"
+    },
+    {
+      "route_key": "11 Hobson Street",
+      "name": "TPF Enquiry 11 Hobson Street",
+      "enabled": false,
+      "deployment": "local_review_draft_only",
+      "module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "trigger": {
+        "type": "create_or_edit",
+        "repeat": false,
+        "pre_activation_review": "Require stable enquiry event ID and atomic event claim; field updates must not resend"
+      },
+      "match": {
+        "Campaign_exact_reviewed_values": [
+          "11 Hobson Street | Hamilton"
+        ],
+        "candidate_aliases_require_approval": [
+          "Info Pack | 11 Hobson Street, Maeroa, Hamilton",
+          "Cashflow Analysis | 11 Hobson Street, Maeroa, Hamilton",
+          "Trade Me - 11 Hobson Street",
+          "Trade Me Lead - 11 Hobson Street",
+          "TradeMe - 11 Hobson Street",
+          "Info Pack - 11 Hobson Street, Maeroa, Hamilton"
+        ],
+        "held_event_campaigns_do_not_route": [],
+        "Email_Opt_Out": false,
+        "Contact_Status_actual_value": "Campaign Follow Up",
+        "Contact_Status_display_value": "New Campaign Inquiry"
+      },
+      "selection": {
+        "investor": {
+          "Buyer_Type_in": [
+            "First Time Investor",
+            "Existing Investor"
+          ],
+          "template_id": "3992739000251776004"
+        },
+        "otherwise_neutral_template_id": "3992739000251789033",
+        "unknown_buyer_intent": "neutral; never two versions",
+        "generic_spreydon_guard": "only exact generic Campaign and no resolved specific listing; explicit Rosebery takes precedence"
+      },
+      "preconditions": [
+        "Primary is not confirmed sold; unknown fetch status holds deployment",
+        "Approved Generic SP exclusions or approved retirement read back before activation",
+        "All aliases and source IDs approved",
+        "Atomic one-event-one-email claim and opt-out checks verified without sending"
+      ],
+      "recipient": "existing contact only after separately approved activation; no sends in setup"
+    },
+    {
+      "route_key": "60 Division Street",
+      "name": "TPF Enquiry 60 Division Street",
+      "enabled": false,
+      "deployment": "local_review_draft_only",
+      "module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "trigger": {
+        "type": "create_or_edit",
+        "repeat": false,
+        "pre_activation_review": "Require stable enquiry event ID and atomic event claim; field updates must not resend"
+      },
+      "match": {
+        "Campaign_exact_reviewed_values": [
+          "60 Division Street | Christchurch"
+        ],
+        "candidate_aliases_require_approval": [
+          "Cashflow Analysis | 60 Division Street, Riccarton, Christchurch",
+          "60 Division Street | Trade Me",
+          "Info Pack | 60 Division Street, Riccarton, Christchurch",
+          "Info Pack - 60 Division Street, Riccarton, Christchurch"
+        ],
+        "held_event_campaigns_do_not_route": [
+          "Open Home - 60 Division Street, Riccarton, Christchurch 8041, New Zealand"
+        ],
+        "Email_Opt_Out": false,
+        "Contact_Status_actual_value": "Campaign Follow Up",
+        "Contact_Status_display_value": "New Campaign Inquiry"
+      },
+      "selection": {
+        "investor": {
+          "Buyer_Type_in": [
+            "First Time Investor",
+            "Existing Investor"
+          ],
+          "template_id": "3992739000251789038"
+        },
+        "otherwise_neutral_template_id": "3992739000251782039",
+        "unknown_buyer_intent": "neutral; never two versions",
+        "generic_spreydon_guard": "only exact generic Campaign and no resolved specific listing; explicit Rosebery takes precedence"
+      },
+      "preconditions": [
+        "Primary is not confirmed sold; unknown fetch status holds deployment",
+        "Approved Generic SP exclusions or approved retirement read back before activation",
+        "All aliases and source IDs approved",
+        "Atomic one-event-one-email claim and opt-out checks verified without sending"
+      ],
+      "recipient": "existing contact only after separately approved activation; no sends in setup"
+    },
+    {
+      "route_key": "46–48 Rosebery Street",
+      "name": "TPF Enquiry 46–48 Rosebery Street",
+      "enabled": false,
+      "deployment": "local_review_draft_only",
+      "module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "trigger": {
+        "type": "create_or_edit",
+        "repeat": false,
+        "pre_activation_review": "Require stable enquiry event ID and atomic event claim; field updates must not resend"
+      },
+      "match": {
+        "Campaign_exact_reviewed_values": [
+          "46 Rosebery Street | Christchurch"
+        ],
+        "candidate_aliases_require_approval": [
+          "Info Pack | 46-48 Rosebery Street, Spreydon, Christchurch",
+          "Cashflow Analysis | 46-48 Rosebery Street, Spreydon, Christchurch",
+          "Info Pack - 46-48 Rosebery Street, Spreydon, Christchurch",
+          "| 46-48 Rosebery Street, Spreydon, Christchurch",
+          "Cashflow Analysis - 46-48 Rosebery Street, Spreydon, Christchurch"
+        ],
+        "held_event_campaigns_do_not_route": [],
+        "Email_Opt_Out": false,
+        "Contact_Status_actual_value": "Campaign Follow Up",
+        "Contact_Status_display_value": "New Campaign Inquiry"
+      },
+      "selection": {
+        "investor": {
+          "Buyer_Type_in": [
+            "First Time Investor",
+            "Existing Investor"
+          ],
+          "template_id": "3992739000251769061"
+        },
+        "otherwise_neutral_template_id": "3992739000251807006",
+        "unknown_buyer_intent": "neutral; never two versions",
+        "generic_spreydon_guard": "only exact generic Campaign and no resolved specific listing; explicit Rosebery takes precedence"
+      },
+      "preconditions": [
+        "Primary is not confirmed sold; unknown fetch status holds deployment",
+        "Approved Generic SP exclusions or approved retirement read back before activation",
+        "All aliases and source IDs approved",
+        "Atomic one-event-one-email claim and opt-out checks verified without sending"
+      ],
+      "recipient": "existing contact only after separately approved activation; no sends in setup"
+    },
+    {
+      "route_key": "300 Hereford Street",
+      "name": "TPF Enquiry 300 Hereford Street",
+      "enabled": false,
+      "deployment": "local_review_draft_only",
+      "module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "trigger": {
+        "type": "create_or_edit",
+        "repeat": false,
+        "pre_activation_review": "Require stable enquiry event ID and atomic event claim; field updates must not resend"
+      },
+      "match": {
+        "Campaign_exact_reviewed_values": [
+          "300 Hereford Street | Christchurch"
+        ],
+        "candidate_aliases_require_approval": [
+          "Info Pack | 300 Hereford Street, Christchurch Central, Christchurch",
+          "Cashflow Analysis | 300 Hereford Street, Christchurch Central, Christchurch",
+          "Info Pack - 300 Hereford Street, Christchurch Central, Christchurch",
+          "Cashflow Analysis - 300 Hereford Street, Christchurch Central, Christchurch"
+        ],
+        "held_event_campaigns_do_not_route": [],
+        "Email_Opt_Out": false,
+        "Contact_Status_actual_value": "Campaign Follow Up",
+        "Contact_Status_display_value": "New Campaign Inquiry"
+      },
+      "selection": {
+        "investor": {
+          "Buyer_Type_in": [
+            "First Time Investor",
+            "Existing Investor"
+          ],
+          "template_id": "3992739000251793008"
+        },
+        "otherwise_neutral_template_id": "3992739000251807011",
+        "unknown_buyer_intent": "neutral; never two versions",
+        "generic_spreydon_guard": "only exact generic Campaign and no resolved specific listing; explicit Rosebery takes precedence"
+      },
+      "preconditions": [
+        "Primary is not confirmed sold; unknown fetch status holds deployment",
+        "Approved Generic SP exclusions or approved retirement read back before activation",
+        "All aliases and source IDs approved",
+        "Atomic one-event-one-email claim and opt-out checks verified without sending"
+      ],
+      "recipient": "existing contact only after separately approved activation; no sends in setup"
+    },
+    {
+      "route_key": "300 and 310 Manchester Street",
+      "name": "TPF Enquiry 300 and 310 Manchester Street",
+      "enabled": false,
+      "deployment": "local_review_draft_only",
+      "module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "trigger": {
+        "type": "create_or_edit",
+        "repeat": false,
+        "pre_activation_review": "Require stable enquiry event ID and atomic event claim; field updates must not resend"
+      },
+      "match": {
+        "Campaign_exact_reviewed_values": [
+          "300 & 310 Manchester Street | Christchurch",
+          "300 Manchester Street | Christchurch"
+        ],
+        "candidate_aliases_require_approval": [
+          "Info Pack | 300 & 310 Manchester Street, Christchurch Central, Christchurch",
+          "Cashflow Analysis | 300 & 310 Manchester Street, Christchurch Central, Christchurch",
+          "Info Pack - 300 & 310 Manchester Street, Christchurch Central, Christchurch",
+          "300 Manchester street",
+          "Cashflow Analysis - 300 & 310 Manchester Street, Christchurch Central, Christchurch"
+        ],
+        "held_event_campaigns_do_not_route": [],
+        "Email_Opt_Out": false,
+        "Contact_Status_actual_value": "Campaign Follow Up",
+        "Contact_Status_display_value": "New Campaign Inquiry"
+      },
+      "selection": {
+        "investor": {
+          "Buyer_Type_in": [
+            "First Time Investor",
+            "Existing Investor"
+          ],
+          "template_id": "3992739000251766044"
+        },
+        "otherwise_neutral_template_id": "3992739000251784049",
+        "unknown_buyer_intent": "neutral; never two versions",
+        "generic_spreydon_guard": "only exact generic Campaign and no resolved specific listing; explicit Rosebery takes precedence"
+      },
+      "preconditions": [
+        "Primary is not confirmed sold; unknown fetch status holds deployment",
+        "Approved Generic SP exclusions or approved retirement read back before activation",
+        "All aliases and source IDs approved",
+        "Atomic one-event-one-email claim and opt-out checks verified without sending"
+      ],
+      "recipient": "existing contact only after separately approved activation; no sends in setup"
+    },
+    {
+      "route_key": "Spreydon New Builds",
+      "name": "TPF Enquiry Spreydon New Builds",
+      "enabled": false,
+      "deployment": "local_review_draft_only",
+      "module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "trigger": {
+        "type": "create_or_edit",
+        "repeat": false,
+        "pre_activation_review": "Require stable enquiry event ID and atomic event claim; field updates must not resend"
+      },
+      "match": {
+        "Campaign_exact_reviewed_values": [
+          "Spreydon New Builds | Christchurch"
+        ],
+        "candidate_aliases_require_approval": [],
+        "held_event_campaigns_do_not_route": [],
+        "Email_Opt_Out": false,
+        "Contact_Status_actual_value": "Campaign Follow Up",
+        "Contact_Status_display_value": "New Campaign Inquiry"
+      },
+      "selection": {
+        "investor": {
+          "Buyer_Type_in": [
+            "First Time Investor",
+            "Existing Investor"
+          ],
+          "template_id": null
+        },
+        "otherwise_neutral_template_id": "3992739000251792041",
+        "unknown_buyer_intent": "neutral; never two versions",
+        "generic_spreydon_guard": "only exact generic Campaign and no resolved specific listing; explicit Rosebery takes precedence"
+      },
+      "preconditions": [
+        "Primary is not confirmed sold; unknown fetch status holds deployment",
+        "Approved Generic SP exclusions or approved retirement read back before activation",
+        "All aliases and source IDs approved",
+        "Atomic one-event-one-email claim and opt-out checks verified without sending"
+      ],
+      "recipient": "existing contact only after separately approved activation; no sends in setup"
+    }
+  ],
+  "generic_rule_proposal": {
+    "rule_id": "3992739000062082200",
+    "recommended": "Retain fallback; AND existing criteria with Campaign not_equal exact union of approved route campaign values and aliases. Include routes that are paused so generic cannot send instead. For ambiguous or unknown route keys, hold for review.",
+    "alternative": "Retire only with Karan approval of loss of out-of-scope fallback.",
+    "applied": false
+  },
+  "idempotency": {
+    "key": "upstream stable enquiry event ID + contact ID",
+    "implementation_status": "design only; no verified atomic ledger currently",
+    "on_retry": "skip claimed/sent event; ambiguous transport outcome requires reconciliation before retry",
+    "not_sufficient": [
+      "workflow execution order",
+      "contact ID alone",
+      "repeat=false alone",
+      "Last_Inquiry_Date alone"
+    ]
+  }
+}

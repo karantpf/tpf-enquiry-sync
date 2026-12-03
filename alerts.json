@@ -4,10 +4,33 @@
   "record_id": "Rec0CPR5UT932",
   "fallback_karan_user_id": "U0BEDN1UV4L",
   "open": {
-    "price-conflict:103-warden": {"status": "held", "delivery": "existing_task_description"},
-    "price-conflict:coe-street": {"status": "held", "delivery": "existing_task_description"},
-    "price-conflict:9-forsyth": {"status": "held", "delivery": "existing_task_description"},
-    "approval:generic-rule-exclusions": {"status": "awaiting_karan", "delivery": "existing_task_description"},
-    "approval:merge-overlapping-task": {"status": "awaiting_karan", "other_record_id": "Rec0CNKAWLV46"}
-  }
+    "price-conflict:103-warden": {
+      "status": "held",
+      "delivery": "existing_task_description"
+    },
+    "price-conflict:coe-street": {
+      "status": "held",
+      "delivery": "existing_task_description"
+    },
+    "price-conflict:9-forsyth": {
+      "status": "held",
+      "delivery": "existing_task_description"
+    },
+    "approval:generic-rule-exclusions": {
+      "status": "awaiting_karan",
+      "delivery": "existing_task_description"
+    },
+    "approval:merge-overlapping-task": {
+      "status": "awaiting_karan",
+      "other_record_id": "Rec0CNKAWLV46"
+    },
+    "exception:legacy-identities": {
+      "status": "held",
+      "delivery": "existing_task_description"
+    }
+  },
+  "last_successful_update_at": "2026-12-03T00:57:26.693687+00:00",
+  "delivery_verified": true,
+  "method": "existing_task_description_update_and_readback",
+  "last_content_hash": "e2bf5638a51798089958f1e66abbf64b99a396808bae9e82adf2c7d70ee3514f"
 }
