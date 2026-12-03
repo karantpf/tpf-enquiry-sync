@@ -1,3 +1,11 @@
+# Latest design gate — Karan, 3 December 2026
+
+Jonathan’s attached 11-hobson-street-meta-enquiry.html is the new design authority. Read STANDARD.md and the verbatim reference. This supersedes all earlier design instructions, including 15 Picton. Rebuild ONLY Hobson neutral (3992739000251789033), snapshot first, save/read back, render 800px and 375px, deliver both screenshots and HTML, then STOP for Karan approval. Other 15 listing templates plus generic Spreydon follow only after that approval. Preserve names/subjects/folders/audience split and verified native Zoho tokens. No emails, activation or generic-rule changes. The existing cloud schedule is paused until the design rollout is approved and complete.
+
+After rollout, sync updates header/comparison prices and swaps a sold-out comparison as a COMPLETE row with a verified active replacement in the same city, preserving the reference design and reporting the swap. Missing photo/price/layout data must be reported, never guessed. No Vardon. All other approvals below remain in force.
+
+---
+
 # Current approvals — Karan, 3 December 2026
 
 These decisions supersede the original setup report and its approval gates.

@@ -1,8 +1,8 @@
 {
   "automation_id": "Automation_fa809b319f108191aae404bb4694b802",
   "title": "TPF cloud enquiry sync",
-  "is_enabled": true,
-  "schedule_status": "active",
+  "is_enabled": false,
+  "schedule_status": "paused",
   "schedule": "BEGIN:VEVENT\nDTSTART;TZID=Pacific/Auckland:20261204T023000\nRRULE:FREQ=HOURLY;INTERVAL=12\nEND:VEVENT",
   "default_timezone": "Pacific/Auckland",
   "next_run_time": "2026-12-04T02:30:00+13:00",
@@ -17,5 +17,6 @@
   ],
   "old_chatgpt_job_untouched": true,
   "old_job_title": "Sync Zoho Property Prices",
-  "confirmed_at": "2026-12-03T01:27:38Z"
+  "confirmed_at": "2026-12-03T01:27:38Z",
+  "pause_reason": "Karan design standard review: Hobson pilot approval then remaining 16-template rollout before scheduling/go-live"
 }

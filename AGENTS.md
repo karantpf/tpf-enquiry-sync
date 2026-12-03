@@ -1,3 +1,7 @@
+# Design review gate
+
+Latest user design instruction overrides prior design rules. Read STANDARD.md and approvals.md. Only Hobson neutral may be rebuilt now. Deliver saved HTML plus 800px/375px screenshots and stop for Karan approval. Cloud schedule stays paused until approved rollout is complete. No other template rebuild, no send, no route/generic changes. Future comparison swaps replace the whole same-city row, with photos/prices/specs/links, never plain links.
+
 # TPF enquiry sync
 
 Read approvals.md and sync.md before work. They supersede the historical setup-report.md. Karan owns the decisions; main is the only branch. Commit and push every run on main. Use the connected Zoho and Slack tools, discovering schemas before execution. Never send email from a sync run.
