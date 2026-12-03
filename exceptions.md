@@ -1,3 +1,11 @@
+# Current rollout exceptions — 4 December 2026
+
+No unresolved broken static link/image or missing required photo/price/layout remains in the ten edited templates. Nine neutrals are verified. The Hobson investor pilot awaits Karan approval before the remaining seven investor redesigns. This does not block the approved neutral price schedule. Zoho strips MSO declarations and the conditional Outlook wrapper on save; the requested retry is complete and the limitation is documented in STANDARD.md.
+
+Ownership is exactly the 17 enabled enquiry IDs. Historical alerts for every other template are closed out of this job’s scope and retained as history in alerts.json; the separate ChatGPT job owns those templates. No Vardon. No generic-rule changes or route creation until go live. Native unsubscribe merge destinations are retained but cannot be public-HTTP checked without a recipient.
+
+---
+
 # Current exceptions
 
 Current authority: approvals.md (Karan, 3 December 2026). Initial setup-report.md is historical.

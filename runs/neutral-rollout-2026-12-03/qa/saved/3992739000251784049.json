@@ -1,0 +1,82 @@
+[
+  {
+    "width": 800,
+    "scroll": 800,
+    "shell": 600,
+    "broken": [],
+    "layouts": 3,
+    "comparisonRows": 3,
+    "headerPrice": "$599,000",
+    "layoutRects": [
+      {
+        "x": 136,
+        "y": 841.71875,
+        "width": 256
+      },
+      {
+        "x": 408,
+        "y": 841.71875,
+        "width": 256
+      },
+      {
+        "x": 136,
+        "y": 1057.71875,
+        "width": 528
+      }
+    ],
+    "buttons": [
+      {
+        "text": "View Info Pack & Availability",
+        "width": 282.953125
+      },
+      {
+        "text": "Find out my budget",
+        "width": 211.703125
+      }
+    ],
+    "introBold": 1,
+    "id": "3992739000251784049",
+    "screenshot": "runs/neutral-rollout-2026-12-03/qa/saved/3992739000251784049-800.png",
+    "passed": true
+  },
+  {
+    "width": 375,
+    "scroll": 375,
+    "shell": 375,
+    "broken": [],
+    "layouts": 3,
+    "comparisonRows": 3,
+    "headerPrice": "$599,000",
+    "layoutRects": [
+      {
+        "x": 24,
+        "y": 887.59375,
+        "width": 327
+      },
+      {
+        "x": 24,
+        "y": 1115.59375,
+        "width": 327
+      },
+      {
+        "x": 24,
+        "y": 1307.59375,
+        "width": 327
+      }
+    ],
+    "buttons": [
+      {
+        "text": "View Info Pack & Availability",
+        "width": 327
+      },
+      {
+        "text": "Find out my budget",
+        "width": 283
+      }
+    ],
+    "introBold": 1,
+    "id": "3992739000251784049",
+    "screenshot": "runs/neutral-rollout-2026-12-03/qa/saved/3992739000251784049-375.png",
+    "passed": true
+  }
+]

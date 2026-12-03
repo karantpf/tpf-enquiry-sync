@@ -52,7 +52,7 @@
       ],
       "related_published_prices": [],
       "sync_enabled": false,
-      "exclusion_reason": "Karan 3 Dec: legacy/referral/general identity exception; no sync or alerts"
+      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
     },
     {
       "id": "3992739000251766105",
@@ -77,7 +77,7 @@
       "price_locations": [],
       "related_published_prices": [],
       "sync_enabled": false,
-      "exclusion_reason": "Karan 3 Dec: legacy/referral/general identity exception; no sync or alerts"
+      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
     },
     {
       "id": "3992739000251766044",
@@ -141,7 +141,8 @@
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:22:56.243509+00:00",
       "price_scope": "No quoted price: verify links and status only; do not invent new price text",
-      "design_status": "pending_reference_rebuild_after_pilot_approval"
+      "design_status": "awaiting_hobson_investor_pilot_approval",
+      "design_note": "Existing copy/format preserved; maintain unambiguous existing prices only. Do not insert new price fields or redesign before Karan approval."
     },
     {
       "id": "3992739000251792041",
@@ -162,7 +163,6 @@
       ],
       "related_urls": [
         "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
-        "https://www.thepropertyfactory.co.nz/property/138-simeon-street-spreydon-christchurch",
         "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch",
         "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch"
       ],
@@ -172,7 +172,36 @@
       "baseline_sha256": "cef3c6e546894adeb4b6e8cd5416be8f66b79f4ff65853f9bc90329c52c43693",
       "resolved_legacy_links": [],
       "unresolved_legacy_links": [],
-      "price_locations": [],
+      "price_locations": [
+        {
+          "kind": "header",
+          "url": null,
+          "price": 539000,
+          "xpath": "//h1/following-sibling::p[1]/span",
+          "scope": "minimum across the three featured active Spreydon developments"
+        },
+        {
+          "kind": "comparison",
+          "url": "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
+          "price": "$559,000–$659,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-hillier&\")]/following-sibling::p[2]",
+          "scope": "published development price/range"
+        },
+        {
+          "kind": "comparison",
+          "url": "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch",
+          "price": "$539,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-rosebery&\")]/following-sibling::p[2]",
+          "scope": "published development price/range"
+        },
+        {
+          "kind": "comparison",
+          "url": "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch",
+          "price": "$539,000–$689,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-forsyth&\")]/following-sibling::p[2]",
+          "scope": "published development price/range"
+        }
+      ],
       "related_published_prices": [
         {
           "url": "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
@@ -210,7 +239,10 @@
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:39.034038+00:00",
       "price_scope": "No quoted price: verify links and status only; do not invent new price text",
-      "design_status": "pending_reference_rebuild_after_pilot_approval"
+      "design_status": "reference_verified_neutral_approved",
+      "design_manifest": "design-manifests.json",
+      "design_manifest_id": "3992739000251792041",
+      "current_snapshot": "runs/neutral-rollout-2026-12-03/saved/3992739000251792041.html"
     },
     {
       "id": "3992739000251784049",
@@ -237,7 +269,36 @@
       "baseline_sha256": "1bd43fdedfb174764224ab62e17810dd114c4ff2ee8c38649ee8f1b2408569e8",
       "resolved_legacy_links": [],
       "unresolved_legacy_links": [],
-      "price_locations": [],
+      "price_locations": [
+        {
+          "kind": "header",
+          "url": "https://www.thepropertyfactory.co.nz/property/300-310-manchester-street-christchurch-central-christchurch",
+          "price": 599000,
+          "xpath": "//h1/following-sibling::p[1]/span",
+          "scope": "published development starting price"
+        },
+        {
+          "kind": "comparison",
+          "url": "https://www.thepropertyfactory.co.nz/property/328-330-armagh-street-christchurch-central-christchurch",
+          "price": "$899,000–$919,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-armagh&\")]/following-sibling::p[2]",
+          "scope": "published development price/range"
+        },
+        {
+          "kind": "comparison",
+          "url": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
+          "price": "$629,000–$829,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-oxford&\")]/following-sibling::p[2]",
+          "scope": "published development price/range"
+        },
+        {
+          "kind": "comparison",
+          "url": "https://www.thepropertyfactory.co.nz/property/287-barbadoes-street-christchurch-central-christchurch",
+          "price": "$679,000–$719,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-barbadoes&\")]/following-sibling::p[2]",
+          "scope": "published development price/range"
+        }
+      ],
       "primary_published_price": {
         "low": "599,000",
         "high": "1,199,000"
@@ -268,13 +329,15 @@
           "price_hold": false
         }
       ],
-      "current_snapshot": "snapshots/verified/3992739000251784049.html",
+      "current_snapshot": "runs/neutral-rollout-2026-12-03/saved/3992739000251784049.html",
       "current_sha256": "d0b97d923740b3a6e08dab5baf6022294d1957021ddeb8d0cd323272306bcd68",
       "related_links_verified": true,
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:22:56.243509+00:00",
       "price_scope": "No quoted price: verify links and status only; do not invent new price text",
-      "design_status": "pending_reference_rebuild_after_pilot_approval"
+      "design_status": "reference_verified_neutral_approved",
+      "design_manifest": "design-manifests.json",
+      "design_manifest_id": "3992739000251784049"
     },
     {
       "id": "3992739000251793008",
@@ -338,7 +401,8 @@
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:37.428594+00:00",
       "price_scope": "No quoted price: verify links and status only; do not invent new price text",
-      "design_status": "pending_reference_rebuild_after_pilot_approval"
+      "design_status": "awaiting_hobson_investor_pilot_approval",
+      "design_note": "Existing copy/format preserved; maintain unambiguous existing prices only. Do not insert new price fields or redesign before Karan approval."
     },
     {
       "id": "3992739000251807011",
@@ -365,7 +429,36 @@
       "baseline_sha256": "dd2756aa8256de1280d9fe50b3dff30e808dc4a5d28d02803cc3a78300486329",
       "resolved_legacy_links": [],
       "unresolved_legacy_links": [],
-      "price_locations": [],
+      "price_locations": [
+        {
+          "kind": "header",
+          "url": "https://www.thepropertyfactory.co.nz/property/300-hereford-street-christchurch-central-christchurch",
+          "price": 459000,
+          "xpath": "//h1/following-sibling::p[1]/span",
+          "scope": "published development starting price"
+        },
+        {
+          "kind": "comparison",
+          "url": "https://www.thepropertyfactory.co.nz/property/29-berry-street-st-albans-christchurch",
+          "price": "$435,000–$460,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-berry&\")]/following-sibling::p[2]",
+          "scope": "published development price/range"
+        },
+        {
+          "kind": "comparison",
+          "url": "https://www.thepropertyfactory.co.nz/property/2-138-fitzgerald-avenue-christchurch-central-christchurch",
+          "price": "$560,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-fitzgerald&\")]/following-sibling::p[2]",
+          "scope": "published development price/range"
+        },
+        {
+          "kind": "comparison",
+          "url": "https://www.thepropertyfactory.co.nz/property/14-whiteleigh-avenue-addington-christchurch",
+          "price": "$415,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-whiteleigh&\")]/following-sibling::p[2]",
+          "scope": "published development price/range"
+        }
+      ],
       "primary_published_price": {
         "low": "459,000",
         "high": "479,000"
@@ -396,13 +489,15 @@
           "price_hold": false
         }
       ],
-      "current_snapshot": "snapshots/verified/3992739000251807011.html",
+      "current_snapshot": "runs/neutral-rollout-2026-12-03/saved/3992739000251807011.html",
       "current_sha256": "d5d0297aefb0ff014629e2b157b1b03de6b50214f06f5546750289fbd18d5798",
       "related_links_verified": true,
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:37.428594+00:00",
       "price_scope": "No quoted price: verify links and status only; do not invent new price text",
-      "design_status": "pending_reference_rebuild_after_pilot_approval"
+      "design_status": "reference_verified_neutral_approved",
+      "design_manifest": "design-manifests.json",
+      "design_manifest_id": "3992739000251807011"
     },
     {
       "id": "3992739000251769061",
@@ -466,7 +561,8 @@
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:39.034038+00:00",
       "price_scope": "No quoted price: verify links and status only; do not invent new price text",
-      "design_status": "pending_reference_rebuild_after_pilot_approval"
+      "design_status": "awaiting_hobson_investor_pilot_approval",
+      "design_note": "Existing copy/format preserved; maintain unambiguous existing prices only. Do not insert new price fields or redesign before Karan approval."
     },
     {
       "id": "3992739000251789038",
@@ -530,7 +626,8 @@
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:39.490171+00:00",
       "price_scope": "No quoted price: verify links and status only; do not invent new price text",
-      "design_status": "pending_reference_rebuild_after_pilot_approval"
+      "design_status": "awaiting_hobson_investor_pilot_approval",
+      "design_note": "Existing copy/format preserved; maintain unambiguous existing prices only. Do not insert new price fields or redesign before Karan approval."
     },
     {
       "id": "3992739000251807006",
@@ -557,7 +654,36 @@
       "baseline_sha256": "665f33b4a99917f4dba923c4c9e61b44ae183f2631613b04c2d32b6ed8c00b05",
       "resolved_legacy_links": [],
       "unresolved_legacy_links": [],
-      "price_locations": [],
+      "price_locations": [
+        {
+          "kind": "header",
+          "url": "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch",
+          "price": 539000,
+          "xpath": "//h1/following-sibling::p[1]/span",
+          "scope": "published development starting price"
+        },
+        {
+          "kind": "comparison",
+          "url": "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
+          "price": "$559,000–$659,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-hillier&\")]/following-sibling::p[2]",
+          "scope": "published development price/range"
+        },
+        {
+          "kind": "comparison",
+          "url": "https://www.thepropertyfactory.co.nz/property/138-simeon-street-spreydon-christchurch",
+          "price": "$699,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-simeon&\")]/following-sibling::p[2]",
+          "scope": "published development price/range"
+        },
+        {
+          "kind": "comparison",
+          "url": "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch",
+          "price": "$539,000–$689,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-forsyth&\")]/following-sibling::p[2]",
+          "scope": "published development price/range"
+        }
+      ],
       "primary_published_price": {
         "low": "539,000",
         "high": ""
@@ -588,13 +714,15 @@
           "price_hold": false
         }
       ],
-      "current_snapshot": "snapshots/verified/3992739000251807006.html",
+      "current_snapshot": "runs/neutral-rollout-2026-12-03/saved/3992739000251807006.html",
       "current_sha256": "9a69f9f6595a75e406ba0c0f1cc2ea991deaff67b397316d55906f2ad18047d1",
       "related_links_verified": true,
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:39.034038+00:00",
       "price_scope": "No quoted price: verify links and status only; do not invent new price text",
-      "design_status": "pending_reference_rebuild_after_pilot_approval"
+      "design_status": "reference_verified_neutral_approved",
+      "design_manifest": "design-manifests.json",
+      "design_manifest_id": "3992739000251807006"
     },
     {
       "id": "3992739000251782039",
@@ -621,7 +749,36 @@
       "baseline_sha256": "ae686e39fd953f0c32d2d444532d1714dc2371b07831cdbfb73b8fc0ba2d6fd1",
       "resolved_legacy_links": [],
       "unresolved_legacy_links": [],
-      "price_locations": [],
+      "price_locations": [
+        {
+          "kind": "header",
+          "url": "https://www.thepropertyfactory.co.nz/property/60-division-street-riccarton-christchurch",
+          "price": 550000,
+          "xpath": "//h1/following-sibling::p[1]/span",
+          "scope": "published development starting price"
+        },
+        {
+          "kind": "comparison",
+          "url": "https://www.thepropertyfactory.co.nz/property/27-29-kilmarnock-street-riccarton-christchurch",
+          "price": "$599,000–$999,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-kilmarnock&\")]/following-sibling::p[2]",
+          "scope": "published development price/range"
+        },
+        {
+          "kind": "comparison",
+          "url": "https://www.thepropertyfactory.co.nz/property/15-picton-avenue-riccarton-christchurch",
+          "price": "$639,000–$859,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-picton&\")]/following-sibling::p[2]",
+          "scope": "published development price/range"
+        },
+        {
+          "kind": "comparison",
+          "url": "https://www.thepropertyfactory.co.nz/property/canopy-55-deans-avenue-addington-christchurch",
+          "price": "$709,000–$1,109,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-canopy&\")]/following-sibling::p[2]",
+          "scope": "published development price/range"
+        }
+      ],
       "primary_published_price": {
         "low": "550,000",
         "high": "575,000"
@@ -652,13 +809,15 @@
           "price_hold": false
         }
       ],
-      "current_snapshot": "snapshots/verified/3992739000251782039.html",
+      "current_snapshot": "runs/neutral-rollout-2026-12-03/saved/3992739000251782039.html",
       "current_sha256": "d1104eaef0675b2d5dda2685fb32ac82771e2ec652b8d61bbdb59f64b3e03b2d",
       "related_links_verified": true,
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:39.490171+00:00",
       "price_scope": "No quoted price: verify links and status only; do not invent new price text",
-      "design_status": "pending_reference_rebuild_after_pilot_approval"
+      "design_status": "reference_verified_neutral_approved",
+      "design_manifest": "design-manifests.json",
+      "design_manifest_id": "3992739000251782039"
     },
     {
       "id": "3992739000251789033",
@@ -690,26 +849,36 @@
       "baseline_sha256": "cea49fb0b055b1b81710ea9be709a41eda8a2c97d0190d6471e65907682298bf",
       "resolved_legacy_links": [],
       "unresolved_legacy_links": [],
-      "price_locations": {
-        "header": "//h1/following-sibling::p[1]/span",
-        "comparisons": [
-          {
-            "property": "54-rutherford-street-chedworth-hamilton",
-            "xpath": "//a[contains(@href,\"utm_content=compare-rutherford&\")]/following-sibling::p[2]",
-            "price": "$599,000–$619,000"
-          },
-          {
-            "property": "68-storey-avenue-forest-lake-hamilton",
-            "xpath": "//a[contains(@href,\"utm_content=compare-storey&\")]/following-sibling::p[2]",
-            "price": "$599,000–$699,000"
-          },
-          {
-            "property": "43-raymond-street-fairview-downs-hamilton",
-            "xpath": "//a[contains(@href,\"utm_content=compare-raymond&\")]/following-sibling::p[2]",
-            "price": "$599,000"
-          }
-        ]
-      },
+      "price_locations": [
+        {
+          "kind": "header",
+          "url": "https://www.thepropertyfactory.co.nz/property/11-hobson-street-maeroa-hamilton",
+          "price": 599000,
+          "xpath": "//h1/following-sibling::p[1]/span",
+          "scope": "published development starting price"
+        },
+        {
+          "kind": "comparison",
+          "url": "https://www.thepropertyfactory.co.nz/property/54-rutherford-street-chedworth-hamilton",
+          "price": "$599,000–$619,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-rutherford&\")]/following-sibling::p[2]",
+          "scope": "published development price/range"
+        },
+        {
+          "kind": "comparison",
+          "url": "https://www.thepropertyfactory.co.nz/property/68-storey-avenue-forest-lake-hamilton",
+          "price": "$599,000–$699,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-storey&\")]/following-sibling::p[2]",
+          "scope": "published development price/range"
+        },
+        {
+          "kind": "comparison",
+          "url": "https://www.thepropertyfactory.co.nz/property/43-raymond-street-fairview-downs-hamilton",
+          "price": "$599,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-raymond&\")]/following-sibling::p[2]",
+          "scope": "published development price/range"
+        }
+      ],
       "primary_published_price": {
         "low": "599,000",
         "high": "629,000"
@@ -732,16 +901,17 @@
           "price_hold": false
         }
       ],
-      "current_snapshot": "deliverables/hobson-neutral.html",
+      "current_snapshot": "runs/neutral-rollout-2026-12-03/saved/3992739000251789033.html",
       "current_sha256": "6dc22d8067a9e2c602868249e2588c46320c89339a97137f39de46a85d2dfc37",
       "related_links_verified": true,
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:38.740894+00:00",
       "price_scope": "No quoted price: verify links and status only; do not invent new price text",
-      "design_status": "pilot_saved_awaiting_karan_approval",
+      "design_status": "reference_verified_neutral_approved",
       "design_standard": "STANDARD.md",
-      "design_manifest": "runs/hobson-reference-review-2026-12-03/manifest.json",
-      "header_price": 599000
+      "design_manifest": "design-manifests.json",
+      "header_price": 599000,
+      "design_manifest_id": "3992739000251789033"
     },
     {
       "id": "3992739000251776004",
@@ -759,7 +929,8 @@
       ],
       "related_urls": [
         "https://www.thepropertyfactory.co.nz/property/54-rutherford-street-chedworth-hamilton",
-        "https://www.thepropertyfactory.co.nz/property/68-storey-avenue-forest-lake-hamilton"
+        "https://www.thepropertyfactory.co.nz/property/68-storey-avenue-forest-lake-hamilton",
+        "https://www.thepropertyfactory.co.nz/property/43-raymond-street-fairview-downs-hamilton"
       ],
       "route_key": "11 Hobson Street",
       "scope": "listing_enquiry",
@@ -767,7 +938,36 @@
       "baseline_sha256": "e4a31eb1d28afc531845498019422ae80ed08311e7a4e46a7856f840342013c7",
       "resolved_legacy_links": [],
       "unresolved_legacy_links": [],
-      "price_locations": [],
+      "price_locations": [
+        {
+          "kind": "header",
+          "url": "https://www.thepropertyfactory.co.nz/property/11-hobson-street-maeroa-hamilton",
+          "price": 599000,
+          "xpath": "//h1/following-sibling::p[1]/span",
+          "scope": "published development starting price"
+        },
+        {
+          "kind": "comparison",
+          "url": "https://www.thepropertyfactory.co.nz/property/54-rutherford-street-chedworth-hamilton",
+          "price": "$599,000–$619,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-rutherford&\")]/following-sibling::p[2]",
+          "scope": "published development price/range"
+        },
+        {
+          "kind": "comparison",
+          "url": "https://www.thepropertyfactory.co.nz/property/68-storey-avenue-forest-lake-hamilton",
+          "price": "$599,000–$699,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-storey&\")]/following-sibling::p[2]",
+          "scope": "published development price/range"
+        },
+        {
+          "kind": "comparison",
+          "url": "https://www.thepropertyfactory.co.nz/property/43-raymond-street-fairview-downs-hamilton",
+          "price": "$599,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-raymond&\")]/following-sibling::p[2]",
+          "scope": "published development price/range"
+        }
+      ],
       "primary_published_price": {
         "low": "599,000",
         "high": "629,000"
@@ -790,13 +990,15 @@
           "price_hold": false
         }
       ],
-      "current_snapshot": "snapshots/verified/3992739000251776004.html",
+      "current_snapshot": "runs/neutral-rollout-2026-12-03/saved/3992739000251776004.html",
       "current_sha256": "2aede0ae284d67783614358b914b1d6332c6948ec55dff32bce2d3f9062aa08a",
       "related_links_verified": true,
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:38.740894+00:00",
       "price_scope": "No quoted price: verify links and status only; do not invent new price text",
-      "design_status": "pending_reference_rebuild_after_pilot_approval"
+      "design_status": "reference_verified_investor_pilot_awaiting_approval",
+      "design_manifest": "design-manifests.json",
+      "design_manifest_id": "3992739000251776004"
     },
     {
       "id": "3992739000251809019",
@@ -851,7 +1053,8 @@
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:39.507490+00:00",
       "price_scope": "No quoted price: verify links and status only; do not invent new price text",
-      "design_status": "pending_reference_rebuild_after_pilot_approval"
+      "design_status": "awaiting_hobson_investor_pilot_approval",
+      "design_note": "Existing copy/format preserved; maintain unambiguous existing prices only. Do not insert new price fields or redesign before Karan approval."
     },
     {
       "id": "3992739000251808032",
@@ -915,7 +1118,8 @@
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:22:56.243509+00:00",
       "price_scope": "No quoted price: verify links and status only; do not invent new price text",
-      "design_status": "pending_reference_rebuild_after_pilot_approval"
+      "design_status": "awaiting_hobson_investor_pilot_approval",
+      "design_note": "Existing copy/format preserved; maintain unambiguous existing prices only. Do not insert new price fields or redesign before Karan approval."
     },
     {
       "id": "3992739000251790036",
@@ -942,7 +1146,36 @@
       "baseline_sha256": "a6da587ae522a0103d742dee91680d2844cbc71638005092802b5a715972a423",
       "resolved_legacy_links": [],
       "unresolved_legacy_links": [],
-      "price_locations": [],
+      "price_locations": [
+        {
+          "kind": "header",
+          "url": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
+          "price": 629000,
+          "xpath": "//h1/following-sibling::p[1]/span",
+          "scope": "published development starting price"
+        },
+        {
+          "kind": "comparison",
+          "url": "https://www.thepropertyfactory.co.nz/property/300-310-manchester-street-christchurch-central-christchurch",
+          "price": "$599,000–$1,199,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-manchester&\")]/following-sibling::p[2]",
+          "scope": "published development price/range"
+        },
+        {
+          "kind": "comparison",
+          "url": "https://www.thepropertyfactory.co.nz/property/328-330-armagh-street-christchurch-central-christchurch",
+          "price": "$899,000–$919,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-armagh&\")]/following-sibling::p[2]",
+          "scope": "published development price/range"
+        },
+        {
+          "kind": "comparison",
+          "url": "https://www.thepropertyfactory.co.nz/property/300-hereford-street-christchurch-central-christchurch",
+          "price": "$459,000–$479,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-hereford&\")]/following-sibling::p[2]",
+          "scope": "published development price/range"
+        }
+      ],
       "primary_published_price": {
         "low": "629,000",
         "high": "829,000"
@@ -973,13 +1206,15 @@
           "price_hold": false
         }
       ],
-      "current_snapshot": "snapshots/verified/3992739000251790036.html",
+      "current_snapshot": "runs/neutral-rollout-2026-12-03/saved/3992739000251790036.html",
       "current_sha256": "16fac1752a8c039dc6755f7ed579f720cd7327ffc916307fdf7f859e833b932d",
       "related_links_verified": true,
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:22:56.243509+00:00",
       "price_scope": "No quoted price: verify links and status only; do not invent new price text",
-      "design_status": "pending_reference_rebuild_after_pilot_approval"
+      "design_status": "reference_verified_neutral_approved",
+      "design_manifest": "design-manifests.json",
+      "design_manifest_id": "3992739000251790036"
     },
     {
       "id": "3992739000251809014",
@@ -997,7 +1232,8 @@
       ],
       "related_urls": [
         "https://www.thepropertyfactory.co.nz/property/coe-street-halswell-christchurch",
-        "https://www.thepropertyfactory.co.nz/property/52-creekside-drive-halswell-christchurch"
+        "https://www.thepropertyfactory.co.nz/property/52-creekside-drive-halswell-christchurch",
+        "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch"
       ],
       "route_key": "4 Oakridge Street",
       "scope": "listing_enquiry",
@@ -1005,7 +1241,36 @@
       "baseline_sha256": "60530aeec6329d2daa52210e2c2a47d22c804aa1d3e962fd7acc9381bda36367",
       "resolved_legacy_links": [],
       "unresolved_legacy_links": [],
-      "price_locations": [],
+      "price_locations": [
+        {
+          "kind": "header",
+          "url": "https://www.thepropertyfactory.co.nz/property/4-oakridge-street-halswell-christchurch",
+          "price": 579000,
+          "xpath": "//h1/following-sibling::p[1]/span",
+          "scope": "published development starting price"
+        },
+        {
+          "kind": "comparison",
+          "url": "https://www.thepropertyfactory.co.nz/property/coe-street-halswell-christchurch",
+          "price": "$679,000–$939,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-coe&\")]/following-sibling::p[2]",
+          "scope": "published development price/range"
+        },
+        {
+          "kind": "comparison",
+          "url": "https://www.thepropertyfactory.co.nz/property/52-creekside-drive-halswell-christchurch",
+          "price": "$735,000–$765,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-creekside&\")]/following-sibling::p[2]",
+          "scope": "published development price/range"
+        },
+        {
+          "kind": "comparison",
+          "url": "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
+          "price": "$559,000–$659,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-hillier&\")]/following-sibling::p[2]",
+          "scope": "published development price/range"
+        }
+      ],
       "primary_published_price": {
         "low": "579,000",
         "high": "629,000"
@@ -1028,13 +1293,15 @@
           "price_hold": false
         }
       ],
-      "current_snapshot": "snapshots/verified/3992739000251809014.html",
+      "current_snapshot": "runs/neutral-rollout-2026-12-03/saved/3992739000251809014.html",
       "current_sha256": "adb159527dfaadc6e4c96cbd59b7d80481f03391a19d1c35d11e79dd148b6db6",
       "related_links_verified": true,
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:39.507490+00:00",
       "price_scope": "No quoted price: verify links and status only; do not invent new price text",
-      "design_status": "pending_reference_rebuild_after_pilot_approval"
+      "design_status": "reference_verified_neutral_approved",
+      "design_manifest": "design-manifests.json",
+      "design_manifest_id": "3992739000251809014"
     },
     {
       "id": "3992739000251784044",
@@ -1098,7 +1365,8 @@
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:38.168742+00:00",
       "price_scope": "No quoted price: verify links and status only; do not invent new price text",
-      "design_status": "pending_reference_rebuild_after_pilot_approval"
+      "design_status": "awaiting_hobson_investor_pilot_approval",
+      "design_note": "Existing copy/format preserved; maintain unambiguous existing prices only. Do not insert new price fields or redesign before Karan approval."
     },
     {
       "id": "3992739000251769056",
@@ -1125,7 +1393,36 @@
       "baseline_sha256": "80e35f531b1f5cd254feb05c47eea06baaedc5e5639bd9afc9705f70e6752df3",
       "resolved_legacy_links": [],
       "unresolved_legacy_links": [],
-      "price_locations": [],
+      "price_locations": [
+        {
+          "kind": "header",
+          "url": "https://www.thepropertyfactory.co.nz/property/44-golf-links-road-shirley-christchurch",
+          "price": 539000,
+          "xpath": "//h1/following-sibling::p[1]/span",
+          "scope": "published development starting price"
+        },
+        {
+          "kind": "comparison",
+          "url": "https://www.thepropertyfactory.co.nz/property/103-warden-street-richmond-christchurch",
+          "price": "$499,000–$639,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-warden&\")]/following-sibling::p[2]",
+          "scope": "published development price/range"
+        },
+        {
+          "kind": "comparison",
+          "url": "https://www.thepropertyfactory.co.nz/property/104-north-parade-richmond-christchurch",
+          "price": "$599,000–$659,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-north&\")]/following-sibling::p[2]",
+          "scope": "published development price/range"
+        },
+        {
+          "kind": "comparison",
+          "url": "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
+          "price": "$569,000–$589,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-warrington&\")]/following-sibling::p[2]",
+          "scope": "published development price/range"
+        }
+      ],
       "primary_published_price": {
         "low": "539,000",
         "high": ""
@@ -1156,13 +1453,15 @@
           "price_hold": false
         }
       ],
-      "current_snapshot": "snapshots/verified/3992739000251769056.html",
+      "current_snapshot": "runs/neutral-rollout-2026-12-03/saved/3992739000251769056.html",
       "current_sha256": "97c6c672442088f71fb4e2ec29c035c67cd65c30ca637f2cf74cbc6053f12c78",
       "related_links_verified": true,
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:38.168742+00:00",
       "price_scope": "No quoted price: verify links and status only; do not invent new price text",
-      "design_status": "pending_reference_rebuild_after_pilot_approval"
+      "design_status": "reference_verified_neutral_approved",
+      "design_manifest": "design-manifests.json",
+      "design_manifest_id": "3992739000251769056"
     },
     {
       "id": "3992739000248534066",
@@ -1213,9 +1512,10 @@
         "high": "2,395,000"
       },
       "related_published_prices": [],
-      "sync_enabled": true,
+      "sync_enabled": false,
       "last_checked_at": "2026-12-03T01:18:36.079852+00:00",
-      "price_scope": "163 Deans Home 1 exact row"
+      "price_scope": "163 Deans Home 1 exact row",
+      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
     },
     {
       "id": "3992739000248517066",
@@ -1298,9 +1598,10 @@
         "high": "2,395,000"
       },
       "related_published_prices": [],
-      "sync_enabled": true,
+      "sync_enabled": false,
       "last_checked_at": "2026-12-03T01:18:36.079852+00:00",
-      "price_scope": "163 Deans Home 2 exact row"
+      "price_scope": "163 Deans Home 2 exact row",
+      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
     },
     {
       "id": "3992739000211967377",
@@ -1362,9 +1663,10 @@
           "price_hold": false
         }
       ],
-      "sync_enabled": true,
+      "sync_enabled": false,
       "last_checked_at": "2026-12-03T01:18:40.034148+00:00",
-      "price_scope": "Quill Lane development headline minimum/range"
+      "price_scope": "Quill Lane development headline minimum/range",
+      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
     },
     {
       "id": "3992739000249204003",
@@ -1447,9 +1749,10 @@
         "high": "2,195,000"
       },
       "related_published_prices": [],
-      "sync_enabled": true,
+      "sync_enabled": false,
       "last_checked_at": "2026-12-03T01:18:38.945623+00:00",
-      "price_scope": "88 Office Home 2 exact row"
+      "price_scope": "88 Office Home 2 exact row",
+      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
     },
     {
       "id": "3992739000249134010",
@@ -1510,9 +1813,10 @@
         "high": "2,195,000"
       },
       "related_published_prices": [],
-      "sync_enabled": true,
+      "sync_enabled": false,
       "last_checked_at": "2026-12-03T01:18:38.945623+00:00",
-      "price_scope": "88 Office Home 2 exact row"
+      "price_scope": "88 Office Home 2 exact row",
+      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
     },
     {
       "id": "3992739000248319002",
@@ -1585,9 +1889,10 @@
         "high": "809,000"
       },
       "related_published_prices": [],
-      "sync_enabled": true,
+      "sync_enabled": false,
       "last_checked_at": "2026-12-03T01:18:36.273389+00:00",
-      "price_scope": "245 Grange Homes 5 and 6 exact rows"
+      "price_scope": "245 Grange Homes 5 and 6 exact rows",
+      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
     },
     {
       "id": "3992739000247669128",
@@ -1638,9 +1943,10 @@
         "high": "699,000"
       },
       "related_published_prices": [],
-      "sync_enabled": true,
+      "sync_enabled": false,
       "last_checked_at": "2026-12-03T01:18:38.740894+00:00",
-      "price_scope": "68 Storey two-bedroom available configuration minimum"
+      "price_scope": "68 Storey two-bedroom available configuration minimum",
+      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
     },
     {
       "id": "3992739000247626152",
@@ -1701,9 +2007,10 @@
         "high": "859,000"
       },
       "related_published_prices": [],
-      "sync_enabled": true,
+      "sync_enabled": false,
       "last_checked_at": "2026-12-03T01:18:35.881910+00:00",
-      "price_scope": "15 Picton three-bedroom garage configuration minimum, not development minimum"
+      "price_scope": "15 Picton three-bedroom garage configuration minimum, not development minimum",
+      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
     },
     {
       "id": "3992739000247556060",
@@ -1764,9 +2071,10 @@
         "high": "859,000"
       },
       "related_published_prices": [],
-      "sync_enabled": true,
+      "sync_enabled": false,
       "last_checked_at": "2026-12-03T01:18:35.881910+00:00",
-      "price_scope": "15 Picton three-bedroom garage configuration minimum, not development minimum"
+      "price_scope": "15 Picton three-bedroom garage configuration minimum, not development minimum",
+      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
     },
     {
       "id": "3992739000246360062",
@@ -1817,9 +2125,10 @@
         "high": ""
       },
       "related_published_prices": [],
-      "sync_enabled": true,
+      "sync_enabled": false,
       "last_checked_at": "2026-12-03T01:18:34.667452+00:00",
-      "price_scope": "11 Cargill development minimum"
+      "price_scope": "11 Cargill development minimum",
+      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
     },
     {
       "id": "3992739000246982095",
@@ -1880,9 +2189,10 @@
         "high": ""
       },
       "related_published_prices": [],
-      "sync_enabled": true,
+      "sync_enabled": false,
       "last_checked_at": "2026-12-03T01:18:34.667452+00:00",
-      "price_scope": "11 Cargill Units 2 and 4 exact rows and development minimum"
+      "price_scope": "11 Cargill Units 2 and 4 exact rows and development minimum",
+      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
     },
     {
       "id": "3992739000062937011",
@@ -1997,7 +2307,7 @@
         }
       ],
       "sync_enabled": false,
-      "exclusion_reason": "Karan 3 Dec: legacy/referral/general identity exception; no sync or alerts"
+      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
     },
     {
       "id": "3992739000246688421",
@@ -2092,11 +2402,12 @@
         "high": ""
       },
       "related_published_prices": [],
-      "sync_enabled": true,
+      "sync_enabled": false,
       "last_checked_at": "2026-12-03T01:18:34.667452+00:00",
       "price_scope": "11 Cargill Units 2 and 4 exact rows and development minimum; preserve $550k comparison, $10k hypothetical cashback and $520 rental estimate",
       "current_snapshot": "snapshots/2026-12-03-approval-sync/3992739000246688421-after.html",
-      "current_sha256": "af2e43fcdd1919e4429d6018fb2441ca276000cef225e8447ac9be6d95c6bca5"
+      "current_sha256": "af2e43fcdd1919e4429d6018fb2441ca276000cef225e8447ac9be6d95c6bca5",
+      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
     },
     {
       "id": "3992739000246455089",
@@ -2137,9 +2448,10 @@
         "high": "919,000"
       },
       "related_published_prices": [],
-      "sync_enabled": true,
+      "sync_enabled": false,
       "last_checked_at": "2026-12-03T01:18:37.670406+00:00",
-      "price_scope": "Armagh Mews three-bedroom garage configuration minimum"
+      "price_scope": "Armagh Mews three-bedroom garage configuration minimum",
+      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
     },
     {
       "id": "3992739000246434070",
@@ -2190,9 +2502,10 @@
         "high": "799,000"
       },
       "related_published_prices": [],
-      "sync_enabled": true,
+      "sync_enabled": false,
       "last_checked_at": "2026-12-03T01:18:39.318174+00:00",
-      "price_scope": "Arbor Green featured 3-bedroom $749k configuration versus published development headline $725k; keep scopes distinct"
+      "price_scope": "Arbor Green featured 3-bedroom $749k configuration versus published development headline $725k; keep scopes distinct",
+      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
     },
     {
       "id": "3992739000191190650",
@@ -2217,7 +2530,7 @@
       "price_locations": [],
       "related_published_prices": [],
       "sync_enabled": false,
-      "exclusion_reason": "Karan 3 Dec: legacy/referral/general identity exception; no sync or alerts"
+      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
     },
     {
       "id": "3992739000179790609",
@@ -2278,9 +2591,10 @@
           "price_hold": false
         }
       ],
-      "sync_enabled": true,
+      "sync_enabled": false,
       "last_checked_at": "2026-12-03T01:18:39.158508+00:00",
-      "price_scope": "No quoted price: verify links and status only; do not invent new price text"
+      "price_scope": "No quoted price: verify links and status only; do not invent new price text",
+      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
     },
     {
       "id": "3992739000163998239",
@@ -2337,7 +2651,7 @@
       ],
       "related_published_prices": [],
       "sync_enabled": false,
-      "exclusion_reason": "Karan 3 Dec: legacy/referral/general identity exception; no sync or alerts"
+      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
     },
     {
       "id": "3992739000138757001",
@@ -2362,7 +2676,7 @@
       "price_locations": [],
       "related_published_prices": [],
       "sync_enabled": false,
-      "exclusion_reason": "Karan 3 Dec: legacy/referral/general identity exception; no sync or alerts"
+      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
     },
     {
       "id": "3992739000135018169",
@@ -2420,9 +2734,10 @@
           "price_hold": false
         }
       ],
-      "sync_enabled": true,
+      "sync_enabled": false,
       "last_checked_at": "2026-12-03T01:18:38.786681+00:00",
-      "price_scope": "No quoted price: verify links and status only; do not invent new price text"
+      "price_scope": "No quoted price: verify links and status only; do not invent new price text",
+      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
     },
     {
       "id": "3992739000134739023",
@@ -2467,9 +2782,10 @@
         "high": "525,000"
       },
       "related_published_prices": [],
-      "sync_enabled": true,
+      "sync_enabled": false,
       "last_checked_at": "2026-12-03T01:18:40.236655+00:00",
-      "price_scope": "No quoted price: verify links and status only; do not invent new price text"
+      "price_scope": "No quoted price: verify links and status only; do not invent new price text",
+      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
     },
     {
       "id": "3992739000131435228",
@@ -2542,7 +2858,7 @@
       ],
       "related_published_prices": [],
       "sync_enabled": false,
-      "exclusion_reason": "Karan 3 Dec: legacy/referral/general identity exception; no sync or alerts"
+      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
     },
     {
       "id": "3992739000117848191",
@@ -2663,7 +2979,7 @@
         }
       ],
       "sync_enabled": false,
-      "exclusion_reason": "Karan 3 Dec: legacy/referral/general identity exception; no sync or alerts"
+      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
     },
     {
       "id": "3992739000127182066",
@@ -2688,7 +3004,7 @@
       "price_locations": [],
       "related_published_prices": [],
       "sync_enabled": false,
-      "exclusion_reason": "Karan 3 Dec: legacy/referral/general identity exception; no sync or alerts"
+      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
     },
     {
       "id": "3992739000126441079",
@@ -2765,9 +3081,10 @@
         "high": "575,000"
       },
       "related_published_prices": [],
-      "sync_enabled": true,
+      "sync_enabled": false,
       "last_checked_at": "2026-12-03T01:18:35.964254+00:00",
-      "price_scope": "No quoted price: verify links and status only; do not invent new price text"
+      "price_scope": "No quoted price: verify links and status only; do not invent new price text",
+      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
     },
     {
       "id": "3992739000123975153",
@@ -2838,9 +3155,10 @@
         "high": "895,000"
       },
       "related_published_prices": [],
-      "sync_enabled": true,
+      "sync_enabled": false,
       "last_checked_at": "2026-12-03T01:18:39.278308+00:00",
-      "price_scope": "No quoted price: verify links and status only; do not invent new price text"
+      "price_scope": "No quoted price: verify links and status only; do not invent new price text",
+      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
     },
     {
       "id": "3992739000123117502",
@@ -2890,7 +3208,7 @@
       ],
       "related_published_prices": [],
       "sync_enabled": false,
-      "exclusion_reason": "Karan 3 Dec: legacy/referral/general identity exception; no sync or alerts"
+      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
     },
     {
       "id": "3992739000122574097",
@@ -2964,9 +3282,10 @@
         "high": "825,000"
       },
       "related_published_prices": [],
-      "sync_enabled": true,
+      "sync_enabled": false,
       "last_checked_at": "2026-12-03T01:18:36.413081+00:00",
-      "price_scope": "No quoted price: verify links and status only; do not invent new price text"
+      "price_scope": "No quoted price: verify links and status only; do not invent new price text",
+      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
     },
     {
       "id": "3992739000121503260",
@@ -3006,7 +3325,7 @@
       ],
       "related_published_prices": [],
       "sync_enabled": false,
-      "exclusion_reason": "Karan 3 Dec: legacy/referral/general identity exception; no sync or alerts"
+      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
     },
     {
       "id": "3992739000120793026",
@@ -3104,7 +3423,7 @@
         }
       ],
       "sync_enabled": false,
-      "exclusion_reason": "Karan 3 Dec: legacy/referral/general identity exception; no sync or alerts"
+      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
     },
     {
       "id": "3992739000120793001",
@@ -3180,7 +3499,7 @@
         }
       ],
       "sync_enabled": false,
-      "exclusion_reason": "Karan 3 Dec: legacy/referral/general identity exception; no sync or alerts"
+      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
     },
     {
       "id": "3992739000118303001",
@@ -3249,9 +3568,10 @@
         "high": "1,099,000"
       },
       "related_published_prices": [],
-      "sync_enabled": true,
+      "sync_enabled": false,
       "last_checked_at": "2026-12-03T01:18:39.001023+00:00",
-      "price_scope": "No quoted price: verify links and status only; do not invent new price text"
+      "price_scope": "No quoted price: verify links and status only; do not invent new price text",
+      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
     },
     {
       "id": "3992739000111181108",
@@ -3276,7 +3596,7 @@
       "price_locations": [],
       "related_published_prices": [],
       "sync_enabled": false,
-      "exclusion_reason": "Karan 3 Dec: legacy/referral/general identity exception; no sync or alerts"
+      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
     },
     {
       "id": "3992739000112745556",
@@ -3301,14 +3621,14 @@
       "price_locations": [],
       "related_published_prices": [],
       "sync_enabled": false,
-      "exclusion_reason": "Karan 3 Dec: legacy/referral/general identity exception; no sync or alerts"
+      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
     }
   ],
   "properties": [
     {
       "url": "https://www.thepropertyfactory.co.nz/property/103-warden-street-richmond-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/103-warden-street-richmond-christchurch",
-      "checked_at": "2026-12-03T01:18:34.666307+00:00",
+      "checked_at": "2026-12-03T19:43:57.875132+00:00",
       "title": "103 Warden Street, Richmond, Christchurch",
       "status": "active",
       "category": "current-properties",
@@ -3402,10 +3722,10 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "d0293554dd2b2a8368e7a96674ab9889a36ab799ae628e92f3b5d76118dfe652",
-      "snapshot_sha256": "9c9a044e2d00c78dc63d10a514cd19a01bed53f08a56bda72865710924f06c20",
+      "source_sha256": "6d784fd43c59eedc5d9cd41ff4b37ba3d91d898d9b1842cdda1791d0628aac4f",
+      "snapshot_sha256": "6fad132d6b45047d753f920aa3bc83716b7dd0fc36f4009ec5121b14738b64a9",
       "snapshot_redacted": true,
-      "snapshot": "runs/2026-12-03-approval-sync/listings/103-warden-street-richmond-christchurch.html",
+      "snapshot": "runs/neutral-rollout-2026-12-03/listings/103-warden-street-richmond-christchurch.html",
       "frozen_price": false,
       "published_price": {
         "low": "499,000",
@@ -3415,7 +3735,7 @@
     {
       "url": "https://www.thepropertyfactory.co.nz/property/104-north-parade-richmond-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/104-north-parade-richmond-christchurch",
-      "checked_at": "2026-12-03T01:18:34.667033+00:00",
+      "checked_at": "2026-12-03T19:43:57.875794+00:00",
       "title": "104 North Parade, Richmond, Christchurch",
       "status": "active",
       "category": "current-properties",
@@ -3509,10 +3829,10 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "54b535b4d0a75552cd7f17fffb6e6d142fb00fa485f09eded510c4287b008202",
-      "snapshot_sha256": "3d3150a4f5df2d6884f4ed1806900c3edd27cd497d58f2f80aae554251610162",
+      "source_sha256": "1652e0556bd0fb013d3a01b94c3c8521dc7e7c7434d8a85e82d3f772baad802b",
+      "snapshot_sha256": "5700ff40e22c18070231a9f1d6049b10c3b0bdf1880dc1f7dde2c19b0de1a6e0",
       "snapshot_redacted": true,
-      "snapshot": "runs/2026-12-03-approval-sync/listings/104-north-parade-richmond-christchurch.html",
+      "snapshot": "runs/neutral-rollout-2026-12-03/listings/104-north-parade-richmond-christchurch.html",
       "frozen_price": false,
       "published_price": {
         "low": "599,000",
@@ -3594,7 +3914,7 @@
     {
       "url": "https://www.thepropertyfactory.co.nz/property/11-hobson-street-maeroa-hamilton",
       "final_url": "https://www.thepropertyfactory.co.nz/property/11-hobson-street-maeroa-hamilton",
-      "checked_at": "2026-12-03T01:32:45.518636+00:00",
+      "checked_at": "2026-12-03T19:43:57.876215+00:00",
       "title": "11 Hobson Street, Maeroa, Hamilton",
       "status": "active",
       "category": "investment-picks",
@@ -3691,12 +4011,12 @@
       "source_sha256": "2f88c7e55d94b6beb2ef1382bcc703ccb5eb2903426b5ab390446242b76b4fb6",
       "snapshot_sha256": "b6b5f42eec7312a27b128d048ee2683199eb2f25ffca153b6753012609960a03",
       "snapshot_redacted": true,
-      "snapshot": "runs/hobson-reference-review-2026-12-03/listings/11-hobson-street-maeroa-hamilton.html"
+      "snapshot": "runs/neutral-rollout-2026-12-03/listings/11-hobson-street-maeroa-hamilton.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/138-simeon-street-spreydon-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/138-simeon-street-spreydon-christchurch",
-      "checked_at": "2026-12-03T01:18:35.471245+00:00",
+      "checked_at": "2026-12-03T19:43:58.554884+00:00",
       "title": "138 Simeon Street, Spreydon, Christchurch",
       "status": "active",
       "category": "investment-picks",
@@ -3780,10 +4100,10 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "63ddf6572afef8379e996946125ff22cbed0f27ba005737e4dfee286ef87d851",
-      "snapshot_sha256": "a84eca7659de3db8c5aa0ce6045ee1e7919e0cd4467170f6448d89221a68f9a2",
+      "source_sha256": "2e72b3903da012bb3c01575210557883569c275884ed241e067cf691ab6c5785",
+      "snapshot_sha256": "eab650d3c78f81dbc1d445dafcd25653ca1e5698137e24187f7c043f4edd4ac8",
       "snapshot_redacted": true,
-      "snapshot": "runs/2026-12-03-approval-sync/listings/138-simeon-street-spreydon-christchurch.html",
+      "snapshot": "runs/neutral-rollout-2026-12-03/listings/138-simeon-street-spreydon-christchurch.html",
       "frozen_price": false,
       "published_price": {
         "low": "699,000",
@@ -3793,7 +4113,7 @@
     {
       "url": "https://www.thepropertyfactory.co.nz/property/14-whiteleigh-avenue-addington-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/14-whiteleigh-avenue-addington-christchurch",
-      "checked_at": "2026-12-03T01:18:35.512377+00:00",
+      "checked_at": "2026-12-03T19:43:58.570751+00:00",
       "title": "14 Whiteleigh Avenue, Addington, Christchurch",
       "status": "active",
       "category": "investment-picks",
@@ -3996,10 +4316,10 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "dfb6d25c34bb850afc006fa9e07fb0ad3e9750ac9ed4ae953578a890b35ffb88",
-      "snapshot_sha256": "838268f1921b1e4ff4341381d673c0e9a1f72aed59fe4fd7888bbd07bed474b9",
+      "source_sha256": "2724ba177e8353c360f834e366e8bd2b611268ad987824a7fe78fd3b44eaf974",
+      "snapshot_sha256": "186a1a6b8406b96dc1f08f2007408c575724fbb850f60608344b08119d5bb5e6",
       "snapshot_redacted": true,
-      "snapshot": "runs/2026-12-03-approval-sync/listings/14-whiteleigh-avenue-addington-christchurch.html",
+      "snapshot": "runs/neutral-rollout-2026-12-03/listings/14-whiteleigh-avenue-addington-christchurch.html",
       "frozen_price": false,
       "published_price": {
         "low": "415,000",
@@ -4009,7 +4329,7 @@
     {
       "url": "https://www.thepropertyfactory.co.nz/property/15-picton-avenue-riccarton-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/15-picton-avenue-riccarton-christchurch",
-      "checked_at": "2026-12-03T01:18:35.881910+00:00",
+      "checked_at": "2026-12-03T19:43:58.609699+00:00",
       "title": "15 Picton Avenue, Riccarton, Christchurch",
       "status": "active",
       "category": "current-properties",
@@ -4123,10 +4443,10 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "7d8a5b2591503f8175ff64e0110faaa5f1ee1d4c71cb51206e334bf1275618ea",
-      "snapshot_sha256": "a00f81763785520ac55394da097079f35e44fca960309783bc43085cb98b01ef",
+      "source_sha256": "f5fca515f599e2ec64121eae03ed6c96ed1473403a9a740beccab1b63fcc99de",
+      "snapshot_sha256": "2a4190ded046ef383698c8b0491f159a414a4d1d0a84a9fadabc1e969257a602",
       "snapshot_redacted": true,
-      "snapshot": "runs/2026-12-03-approval-sync/listings/15-picton-avenue-riccarton-christchurch.html",
+      "snapshot": "runs/neutral-rollout-2026-12-03/listings/15-picton-avenue-riccarton-christchurch.html",
       "frozen_price": false,
       "published_price": {
         "low": "639,000",
@@ -4330,7 +4650,7 @@
     {
       "url": "https://www.thepropertyfactory.co.nz/property/2-138-fitzgerald-avenue-christchurch-central-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/2-138-fitzgerald-avenue-christchurch-central-christchurch",
-      "checked_at": "2026-12-03T01:18:36.216158+00:00",
+      "checked_at": "2026-12-03T19:43:58.979445+00:00",
       "title": "2/138 Fitzgerald Avenue, Christchurch Central, Christchurch",
       "status": "active",
       "category": "current-properties",
@@ -4354,10 +4674,10 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "9ad9cca50c01e6b3a7f67107d02dab6dea5a78ba36cdaa0987f6c818238d7dbf",
-      "snapshot_sha256": "c3693f5eec6ae52b1d1c2746c900c657bae79f6afe57dec589b19ab9bfe01a78",
+      "source_sha256": "07e4db7e63e73caa10cce18209a7abf646b057eaf99dc42402a066c2261929da",
+      "snapshot_sha256": "7b3be0689493e150d3f2437b5982425c79d5a4bf84cb15e87d30a43d7a2baf3d",
       "snapshot_redacted": true,
-      "snapshot": "runs/2026-12-03-approval-sync/listings/2-138-fitzgerald-avenue-christchurch-central-christchurch.html",
+      "snapshot": "runs/neutral-rollout-2026-12-03/listings/2-138-fitzgerald-avenue-christchurch-central-christchurch.html",
       "frozen_price": false,
       "published_price": {
         "low": "560,000",
@@ -4571,7 +4891,7 @@
     {
       "url": "https://www.thepropertyfactory.co.nz/property/27-29-kilmarnock-street-riccarton-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/27-29-kilmarnock-street-riccarton-christchurch",
-      "checked_at": "2026-12-03T01:18:36.574536+00:00",
+      "checked_at": "2026-12-03T19:43:59.000983+00:00",
       "title": "27-29 Kilmarnock Street, Riccarton, Christchurch",
       "status": "active",
       "category": "investment-picks",
@@ -5190,10 +5510,10 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "b5ddb34231adb75443c145979ae65e3ae4b2f8d39d8bb8bcc59a7fd9359e1cea",
-      "snapshot_sha256": "2d4f76caa62cbc4342d2218b70150ee89b1a001adb78db5e4fc7a8e27dae641f",
+      "source_sha256": "b61a3045c9dd1ff630c881c827025fb152af50a00da05eb52b6c0c1ed2e88be3",
+      "snapshot_sha256": "0da2aebaa7f4d1450098eb9cfb64ccc0288b4ceaffbd57c580d20b6cf82484b3",
       "snapshot_redacted": true,
-      "snapshot": "runs/2026-12-03-approval-sync/listings/27-29-kilmarnock-street-riccarton-christchurch.html",
+      "snapshot": "runs/neutral-rollout-2026-12-03/listings/27-29-kilmarnock-street-riccarton-christchurch.html",
       "frozen_price": false,
       "published_price": {
         "low": "599,000",
@@ -5203,7 +5523,7 @@
     {
       "url": "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
-      "checked_at": "2026-12-03T01:18:36.810746+00:00",
+      "checked_at": "2026-12-03T19:43:59.095085+00:00",
       "title": "28 Warrington Street, St Albans, Christchurch",
       "status": "active",
       "category": "investment-picks",
@@ -5215,7 +5535,7 @@
       "stock_table": "28 Warrington Street- Mayfair Properties",
       "stock_rows": [
         {
-          "Car Park": "1 Car",
+          "Car Park": "1 Carpark",
           "Baths": "2 BA",
           "Price": 599000,
           "Beds": "2 BR",
@@ -5225,7 +5545,7 @@
           "External": 86
         },
         {
-          "Car Park": "1 Car",
+          "Car Park": "1 Carpark",
           "Baths": "2 BA",
           "Price": 619000,
           "Beds": "2 BR",
@@ -5235,7 +5555,7 @@
           "External": 105
         },
         {
-          "Car Park": "1 Car",
+          "Car Park": "1 Carpark",
           "Baths": "2 BA",
           "Price": 589000,
           "Beds": "2 BR",
@@ -5245,7 +5565,7 @@
           "External": 71
         },
         {
-          "Car Park": "1 Car",
+          "Car Park": "1 Carpark",
           "Baths": "2 BA",
           "Price": 599000,
           "Beds": "2 BR",
@@ -5255,7 +5575,7 @@
           "External": 88
         },
         {
-          "Car Park": "0 Car",
+          "Car Park": "0 Carpark",
           "Baths": "2 BA",
           "Price": 569000,
           "Beds": "2 BR",
@@ -5267,10 +5587,10 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "74c07d3fe273a802a0d8cea04bf02f2845fa0825d831183af55b8f887f90d9a6",
-      "snapshot_sha256": "4aa6c3b8a244e8ae54a01f19d79d6be3bf1c6bd052b3eddfea227d76a984e18b",
+      "source_sha256": "8ae3fe549418032fc0cebe90e1c00eea0d3ce7cd7c006941a0aa687ae503e30d",
+      "snapshot_sha256": "b66c20c61531c40824a1594e5ae167c95df3622c0225b4cbd4cd6a54ffbdb171",
       "snapshot_redacted": true,
-      "snapshot": "runs/2026-12-03-approval-sync/listings/28-warrington-street-st-albans-christchurch.html",
+      "snapshot": "runs/neutral-rollout-2026-12-03/listings/28-warrington-street-st-albans-christchurch.html",
       "frozen_price": false,
       "published_price": {
         "low": "569,000",
@@ -5280,7 +5600,7 @@
     {
       "url": "https://www.thepropertyfactory.co.nz/property/287-barbadoes-street-christchurch-central-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/287-barbadoes-street-christchurch-central-christchurch",
-      "checked_at": "2026-12-03T01:18:36.955092+00:00",
+      "checked_at": "2026-12-03T19:43:59.442074+00:00",
       "title": "287 Barbadoes Street, Christchurch Central, Christchurch",
       "status": "active",
       "category": "current-properties",
@@ -5536,10 +5856,10 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "9a7214d358057477aa3cc3e774ba39377ba64b8e271cf570dcec994dc34faa7a",
-      "snapshot_sha256": "06db0734d9d317945c4962c443fac6a1e6163d8243803bc1167ab60f84c34ab6",
+      "source_sha256": "b7f1c48011e5d76a85d6eea33ee22275d3cd6309a411566e6791d8de5161ca16",
+      "snapshot_sha256": "0b8e64d4bd07002e4c829427766c12cf62c2f75d5bf9b1b7ecdaf9e03e027f96",
       "snapshot_redacted": true,
-      "snapshot": "runs/2026-12-03-approval-sync/listings/287-barbadoes-street-christchurch-central-christchurch.html",
+      "snapshot": "runs/neutral-rollout-2026-12-03/listings/287-barbadoes-street-christchurch-central-christchurch.html",
       "frozen_price": false,
       "published_price": {
         "low": "679,000",
@@ -5549,7 +5869,7 @@
     {
       "url": "https://www.thepropertyfactory.co.nz/property/29-berry-street-st-albans-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/29-berry-street-st-albans-christchurch",
-      "checked_at": "2026-12-03T01:18:37.210168+00:00",
+      "checked_at": "2026-12-03T19:43:59.464607+00:00",
       "title": "29 Berry Street, St Albans, Christchurch",
       "status": "active",
       "category": "investment-picks",
@@ -5663,10 +5983,10 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "be960a0238f793834dbff744915140d8aba3e21ee0b489e038e159957bd1ea2a",
-      "snapshot_sha256": "dd441fb472f2bbe81dda1df22da6d6feeaaac809da04828d3476a21e333a2ba2",
+      "source_sha256": "08b42e5326173099f93091f0e37af9488feb97fd547fa01f01328c8c538bf53a",
+      "snapshot_sha256": "c7ea0d1497d4ab25264be48518522b35aee79ee5815453e0119fadd66e9376dc",
       "snapshot_redacted": true,
-      "snapshot": "runs/2026-12-03-approval-sync/listings/29-berry-street-st-albans-christchurch.html",
+      "snapshot": "runs/neutral-rollout-2026-12-03/listings/29-berry-street-st-albans-christchurch.html",
       "frozen_price": false,
       "published_price": {
         "low": "435,000",
@@ -5676,7 +5996,7 @@
     {
       "url": "https://www.thepropertyfactory.co.nz/property/300-310-manchester-street-christchurch-central-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/300-310-manchester-street-christchurch-central-christchurch",
-      "checked_at": "2026-12-03T01:22:56.243509+00:00",
+      "checked_at": "2026-12-03T19:43:59.717633+00:00",
       "title": "300 & 310 Manchester Street, Christchurch Central, Christchurch",
       "status": "active",
       "category": "investment-picks",
@@ -6350,10 +6670,10 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "a618c547b3b7333e4578ff0e45744da4429a98fb9fe8c33151ec7706e0ab2927",
-      "snapshot_sha256": "16b78f4c3e85ea1ccb796ca57d7cdbca47b4e5f574a61e0845403e51b14e5862",
+      "source_sha256": "f7a5356ffebcfd986efd6bd5596745c49e579ba90b8fc877a318cdb1f860a3f7",
+      "snapshot_sha256": "cfdb98826cf0681b4a96f4469c3bc95a6a510b64302bed9ae9446bac447942ae",
       "snapshot_redacted": true,
-      "snapshot": "runs/2026-12-03-approval-sync/listings/300-310-manchester-street-christchurch-central-christchurch.html",
+      "snapshot": "runs/neutral-rollout-2026-12-03/listings/300-310-manchester-street-christchurch-central-christchurch.html",
       "frozen_price": false,
       "published_price": {
         "low": "599,000",
@@ -6363,7 +6683,7 @@
     {
       "url": "https://www.thepropertyfactory.co.nz/property/300-hereford-street-christchurch-central-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/300-hereford-street-christchurch-central-christchurch",
-      "checked_at": "2026-12-03T01:18:37.428594+00:00",
+      "checked_at": "2026-12-03T19:43:59.862681+00:00",
       "title": "300 Hereford Street, Christchurch Central, Christchurch",
       "status": "active",
       "category": "investment-picks",
@@ -6494,10 +6814,10 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "2ff5efac20ff06a3aefa711c33227f912515e835042854e34dffd5af1c120459",
-      "snapshot_sha256": "e83ed7151648ca976592aab5877ab389f83f8b234f43b6c87ed27cea44313ede",
+      "source_sha256": "4e15384301cb72cbdd7a9e2eb873afe6dae7312f86c1c591fb9b8e2ba6b41319",
+      "snapshot_sha256": "c3036ed0dceaaaf6ce6506354b4b1f74ae1ed39ce6c62361507037969b9f637d",
       "snapshot_redacted": true,
-      "snapshot": "runs/2026-12-03-approval-sync/listings/300-hereford-street-christchurch-central-christchurch.html",
+      "snapshot": "runs/neutral-rollout-2026-12-03/listings/300-hereford-street-christchurch-central-christchurch.html",
       "frozen_price": false,
       "published_price": {
         "low": "459,000",
@@ -6507,7 +6827,7 @@
     {
       "url": "https://www.thepropertyfactory.co.nz/property/328-330-armagh-street-christchurch-central-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/328-330-armagh-street-christchurch-central-christchurch",
-      "checked_at": "2026-12-03T01:18:37.670406+00:00",
+      "checked_at": "2026-12-03T19:43:59.880092+00:00",
       "title": "328–330 Armagh Street, Christchurch Central, Christchurch",
       "status": "active",
       "category": "current-properties",
@@ -6647,10 +6967,10 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "fb83852a29ba52edf036bd0fc88c3a6c13a46e90d9a214047c562e1dfbcb8745",
-      "snapshot_sha256": "3ac8b2d5661bb74cc825ebe25fab28dddd239cfd00f5ce9a835a7893bb40f8f6",
+      "source_sha256": "2e10dae3569f85a6daacab880d565de826f43a8bd5062daf0e4b18b2fb3d327d",
+      "snapshot_sha256": "31e36370e6adcec16cfc2d8571396171ceb80be1e079a323f80b29a0963f0d51",
       "snapshot_redacted": true,
-      "snapshot": "runs/2026-12-03-approval-sync/listings/328-330-armagh-street-christchurch-central-christchurch.html",
+      "snapshot": "runs/neutral-rollout-2026-12-03/listings/328-330-armagh-street-christchurch-central-christchurch.html",
       "frozen_price": false,
       "published_price": {
         "low": "899,000",
@@ -6660,7 +6980,7 @@
     {
       "url": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
-      "checked_at": "2026-12-03T01:18:37.806929+00:00",
+      "checked_at": "2026-12-03T19:44:00.087737+00:00",
       "title": "332 Oxford Terrace, Christchurch Central, Christchurch",
       "status": "active",
       "category": "investment-picks",
@@ -7090,10 +7410,10 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "7c666500afa9bd68ded98f85590923bc3f786fef819b2fb0d3cd92f4075c4805",
-      "snapshot_sha256": "a23395a1494fad85d8221d4e831044e79c0f082771b2f52567116e7967c73839",
+      "source_sha256": "3d2515f7d8c5c30fb7c53eb8c00ab56b8c6be44140bc1b81c92b65e5d0a70c6b",
+      "snapshot_sha256": "eca3077bf93bec3e29497a3d0cf2b0b88f543b5fcf04a1faeda7797710cf8803",
       "snapshot_redacted": true,
-      "snapshot": "runs/2026-12-03-approval-sync/listings/332-oxford-terrace-christchurch-central-christchurch.html",
+      "snapshot": "runs/neutral-rollout-2026-12-03/listings/332-oxford-terrace-christchurch-central-christchurch.html",
       "frozen_price": false,
       "published_price": {
         "low": "629,000",
@@ -7103,7 +7423,7 @@
     {
       "url": "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
-      "checked_at": "2026-12-03T01:18:37.907803+00:00",
+      "checked_at": "2026-12-03T19:44:00.194212+00:00",
       "title": "34 Hillier Place, Spreydon, Christchurch",
       "status": "active",
       "category": "investment-picks",
@@ -7187,10 +7507,10 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "fa385427d0ee38421a4cf9a0d67e735764afd135cd7fc0c310cbf7eee1b55eb2",
-      "snapshot_sha256": "3b6c23af53840c435ebd0865050eda3cae99b702fb746bea00759c908cfea104",
+      "source_sha256": "1b052c33897084b0383118489f4d7bc0857994116b7de906fe6fbe23ca3e64bc",
+      "snapshot_sha256": "4d298cc987942a8bb3ac9970682d24ad120869219bdd343defe3d0c12f61bd1b",
       "snapshot_redacted": true,
-      "snapshot": "runs/2026-12-03-approval-sync/listings/34-hillier-place-spreydon-christchurch.html",
+      "snapshot": "runs/neutral-rollout-2026-12-03/listings/34-hillier-place-spreydon-christchurch.html",
       "frozen_price": false,
       "published_price": {
         "low": "559,000",
@@ -7200,7 +7520,7 @@
     {
       "url": "https://www.thepropertyfactory.co.nz/property/4-oakridge-street-halswell-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/4-oakridge-street-halswell-christchurch",
-      "checked_at": "2026-12-03T01:18:38.147254+00:00",
+      "checked_at": "2026-12-03T19:44:00.251297+00:00",
       "title": "4 Oakridge Street, Halswell, Christchurch",
       "status": "active",
       "category": "investment-picks",
@@ -7304,10 +7624,10 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "70edc6a2b20087d51461dc1c5613e203067cc3d903edbdc17a2efa1de10beb96",
-      "snapshot_sha256": "f2e878949e78b61bf1f13e108c9ab418e1bfb158dcfc2694eac59fc1c15f042b",
+      "source_sha256": "c1a747fdf3d855437959ea5420b10b18d800f7818bec1e811759ea815a12f3b1",
+      "snapshot_sha256": "80764faf0d0a524599b778f2cf723380390c66e8a2b6a5ef2c3cbc4b930f5442",
       "snapshot_redacted": true,
-      "snapshot": "runs/2026-12-03-approval-sync/listings/4-oakridge-street-halswell-christchurch.html",
+      "snapshot": "runs/neutral-rollout-2026-12-03/listings/4-oakridge-street-halswell-christchurch.html",
       "frozen_price": false,
       "published_price": {
         "low": "579,000",
@@ -7317,7 +7637,7 @@
     {
       "url": "https://www.thepropertyfactory.co.nz/property/44-golf-links-road-shirley-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/44-golf-links-road-shirley-christchurch",
-      "checked_at": "2026-12-03T01:18:38.168742+00:00",
+      "checked_at": "2026-12-03T19:44:00.540487+00:00",
       "title": "44 Golf Links Road, Shirley, Christchurch",
       "status": "active",
       "category": "investment-picks",
@@ -7408,10 +7728,10 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "1e051706bda3c5f6247d58a7bbdca449abd43db77bf77c03f903852f61dd2723",
-      "snapshot_sha256": "f09a73243610fe1e6e84e3a91cb211ea8b11f204786c92622e9e510031b3581f",
+      "source_sha256": "39e4be585713a09c7aba7e4c9fcfaf4e50f4737a586c66d57b22a241258fa0c5",
+      "snapshot_sha256": "f2ff56e0df1b0344668140dd8121a404bd0fcb5f0ed2b409dd5fbc526ff813e7",
       "snapshot_redacted": true,
-      "snapshot": "runs/2026-12-03-approval-sync/listings/44-golf-links-road-shirley-christchurch.html",
+      "snapshot": "runs/neutral-rollout-2026-12-03/listings/44-golf-links-road-shirley-christchurch.html",
       "frozen_price": false,
       "published_price": {
         "low": "539,000",
@@ -7421,7 +7741,7 @@
     {
       "url": "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch",
-      "checked_at": "2026-12-03T01:18:38.402502+00:00",
+      "checked_at": "2026-12-03T19:44:00.572249+00:00",
       "title": "46-48 Rosebery Street, Spreydon, Christchurch",
       "status": "active",
       "category": "investment-picks",
@@ -7555,10 +7875,10 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "d0ce82e998db4a99bb4367dbc24b0f8319b670c0d8eead040a8a5c9253457d37",
-      "snapshot_sha256": "967171626ecfcce0447896f06c62e34e1f6e27a8934e7eb11443de69da8a918a",
+      "source_sha256": "950feb1dc7647a1b5da75d1b1256712b9b5a298171f7f31b39a44a287466d956",
+      "snapshot_sha256": "7b13bbb09951e864bc8de4a33532e253defc0cccfd7bdc8f26ab0c6aeec9da8a",
       "snapshot_redacted": true,
-      "snapshot": "runs/2026-12-03-approval-sync/listings/46-48-rosebery-street-spreydon-christchurch.html",
+      "snapshot": "runs/neutral-rollout-2026-12-03/listings/46-48-rosebery-street-spreydon-christchurch.html",
       "frozen_price": false,
       "published_price": {
         "low": "539,000",
@@ -7568,7 +7888,7 @@
     {
       "url": "https://www.thepropertyfactory.co.nz/property/52-creekside-drive-halswell-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/52-creekside-drive-halswell-christchurch",
-      "checked_at": "2026-12-03T01:18:38.468034+00:00",
+      "checked_at": "2026-12-03T19:44:00.683016+00:00",
       "title": "52 Creekside Drive, Halswell, Christchurch",
       "status": "active",
       "category": "current-properties",
@@ -7722,10 +8042,10 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "11f74ac11f1f9e743a6097bf1182a48077eb28b754b00d37e5a7af9b045c14f2",
-      "snapshot_sha256": "ddb2d795474bd74bbd0398250794f277550254e9114f6b9d43c5da3f7560477e",
+      "source_sha256": "9b62c3ef45e6301d0491f0230e06bf24bfcbc838330a1f10f70e98aef26b6db2",
+      "snapshot_sha256": "2270edb847ad31d7ed5c0831d6c25712a23fdc504e7fb9b4b72a44455b19418d",
       "snapshot_redacted": true,
-      "snapshot": "runs/2026-12-03-approval-sync/listings/52-creekside-drive-halswell-christchurch.html",
+      "snapshot": "runs/neutral-rollout-2026-12-03/listings/52-creekside-drive-halswell-christchurch.html",
       "frozen_price": false,
       "published_price": {
         "low": "735,000",
@@ -7735,7 +8055,7 @@
     {
       "url": "https://www.thepropertyfactory.co.nz/property/54-rutherford-street-chedworth-hamilton",
       "final_url": "https://www.thepropertyfactory.co.nz/property/54-rutherford-street-chedworth-hamilton",
-      "checked_at": "2026-12-03T01:32:45.519384+00:00",
+      "checked_at": "2026-12-03T19:44:00.840277+00:00",
       "title": "54 Rutherford Street, Chedworth, Hamilton",
       "status": "active",
       "category": "investment-picks",
@@ -7812,12 +8132,12 @@
       "source_sha256": "31d0aca419332d3421eb9513e02adb3990419ab37f385a754ad491156ca8e648",
       "snapshot_sha256": "f251a7a46d4399d6755bd77cd5e0a28dacac1043719cce34c4e2ffb07c571a2b",
       "snapshot_redacted": true,
-      "snapshot": "runs/hobson-reference-review-2026-12-03/listings/54-rutherford-street-chedworth-hamilton.html"
+      "snapshot": "runs/neutral-rollout-2026-12-03/listings/54-rutherford-street-chedworth-hamilton.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/60-division-street-riccarton-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/60-division-street-riccarton-christchurch",
-      "checked_at": "2026-12-03T01:18:38.718051+00:00",
+      "checked_at": "2026-12-03T19:44:00.888389+00:00",
       "title": "60 Division Street, Riccarton, Christchurch",
       "status": "active",
       "category": "investment-picks",
@@ -7941,10 +8261,10 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "63e62cfcbb65baee0667db4989832d4b3ff0a41175f0a0e37237d3ed3be5f926",
-      "snapshot_sha256": "a078519bc85fec4d64c07c503f07dd9c60f9c68c84e6432a667085d88eafc76d",
+      "source_sha256": "63a5933a9eec00eba547b90593bf666bdac41929ea9e3cefe96534af6498a566",
+      "snapshot_sha256": "6cc67a0f5a9774d62be97ce9966ba8087264282095ffdf3ea483e50b6936693b",
       "snapshot_redacted": true,
-      "snapshot": "runs/2026-12-03-approval-sync/listings/60-division-street-riccarton-christchurch.html",
+      "snapshot": "runs/neutral-rollout-2026-12-03/listings/60-division-street-riccarton-christchurch.html",
       "frozen_price": false,
       "published_price": {
         "low": "550,000",
@@ -7954,7 +8274,7 @@
     {
       "url": "https://www.thepropertyfactory.co.nz/property/68-storey-avenue-forest-lake-hamilton",
       "final_url": "https://www.thepropertyfactory.co.nz/property/68-storey-avenue-forest-lake-hamilton",
-      "checked_at": "2026-12-03T01:32:45.520861+00:00",
+      "checked_at": "2026-12-03T19:44:01.058493+00:00",
       "title": "68 Storey Avenue, Forest Lake, Hamilton",
       "status": "active",
       "category": "current-properties",
@@ -8048,10 +8368,10 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "e50bfdeda204dc3e10ccc640bedf566fe349d3af22f8756ac09ac1e035756ce6",
-      "snapshot_sha256": "88432003bfa905a7d5c0d3be92471cd286b6521cd4415c54bcbc287c4a950d44",
+      "source_sha256": "40596dd052ff66d9b033d2660685ec9c64cad977b20f707eef177385d9430607",
+      "snapshot_sha256": "de777a61eb07e55653118d81eef0ca6bc60f0207655c3a99f0f76a0b2d3deab9",
       "snapshot_redacted": true,
-      "snapshot": "runs/hobson-reference-review-2026-12-03/listings/68-storey-avenue-forest-lake-hamilton.html"
+      "snapshot": "runs/neutral-rollout-2026-12-03/listings/68-storey-avenue-forest-lake-hamilton.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/867-colombo-street-christchurch-central-christchurch-b25a7",
@@ -8974,7 +9294,7 @@
     {
       "url": "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch",
-      "checked_at": "2026-12-03T01:18:39.034038+00:00",
+      "checked_at": "2026-12-03T19:44:01.105027+00:00",
       "title": "9 Forsyth Street, Spreydon, Christchurch",
       "status": "active",
       "category": "investment-picks",
@@ -9088,10 +9408,10 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "84553fbaa52be27b931174ae0caf664916cac32b03755ecc285083d79971f847",
-      "snapshot_sha256": "151ab8a3a11dd0e9be2bf48d707a1b4e81eec885ab41f30ddfe7b716e99e00a0",
+      "source_sha256": "b02a6db97fa8f13a8fecf38b9e3970e979c13f997095a74ea9a3e2eb2cbd133e",
+      "snapshot_sha256": "3bcbf0b1c52d94b1e2c24b7a49b892ec7d7c0f5dbaccc4a88503bf18de123db5",
       "snapshot_redacted": true,
-      "snapshot": "runs/2026-12-03-approval-sync/listings/9-forsyth-street-spreydon-christchurch.html",
+      "snapshot": "runs/neutral-rollout-2026-12-03/listings/9-forsyth-street-spreydon-christchurch.html",
       "frozen_price": false,
       "published_price": {
         "low": "539,000",
@@ -9352,7 +9672,7 @@
     {
       "url": "https://www.thepropertyfactory.co.nz/property/canopy-55-deans-avenue-addington-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/canopy-55-deans-avenue-addington-christchurch",
-      "checked_at": "2026-12-03T01:18:39.490171+00:00",
+      "checked_at": "2026-12-03T19:44:01.133135+00:00",
       "title": "Canopy, 55 Deans Avenue, Addington, Christchurch",
       "status": "active",
       "category": "investment-picks",
@@ -11042,10 +11362,10 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "c9e2b32ee515135b449615c0cb1904359d1c1288804c16247f97cd1c8133cd30",
-      "snapshot_sha256": "4130d68a8bd184cb14cd2b56fe794dc1bdd861fc84d0d616389d437a7f8c4680",
+      "source_sha256": "f5dbeeed62ece182711bb774b1fc241cd501f4f09d8fd9e0a2a77b2214231960",
+      "snapshot_sha256": "2b47067947f34e30efd41021ff188ed7c4d81f828abfd1160b841d1f8711110b",
       "snapshot_redacted": true,
-      "snapshot": "runs/2026-12-03-approval-sync/listings/canopy-55-deans-avenue-addington-christchurch.html",
+      "snapshot": "runs/neutral-rollout-2026-12-03/listings/canopy-55-deans-avenue-addington-christchurch.html",
       "frozen_price": false,
       "published_price": {
         "low": "709,000",
@@ -11055,7 +11375,7 @@
     {
       "url": "https://www.thepropertyfactory.co.nz/property/coe-street-halswell-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/coe-street-halswell-christchurch",
-      "checked_at": "2026-12-03T01:18:39.507490+00:00",
+      "checked_at": "2026-12-03T19:44:01.341489+00:00",
       "title": "Coe Street, Halswell, Christchurch",
       "status": "active",
       "category": "current-properties",
@@ -11322,7 +11642,7 @@
       "source_sha256": "ab7a1cbf6c2a70bbd4351fbb25f0136e9b7043b545bfcb0f4d33c698f92b4393",
       "snapshot_sha256": "d6ae9598e3562c957d88b043674b502eb96335e0cff1e1acb8ced3b88185d438",
       "snapshot_redacted": true,
-      "snapshot": "runs/2026-12-03-approval-sync/listings/coe-street-halswell-christchurch.html",
+      "snapshot": "runs/neutral-rollout-2026-12-03/listings/coe-street-halswell-christchurch.html",
       "frozen_price": false,
       "published_price": {
         "low": "679,000",
@@ -12415,7 +12735,7 @@
     {
       "url": "https://www.thepropertyfactory.co.nz/property/43-raymond-street-fairview-downs-hamilton",
       "final_url": "https://www.thepropertyfactory.co.nz/property/43-raymond-street-fairview-downs-hamilton",
-      "checked_at": "2026-12-03T01:32:46.211176+00:00",
+      "checked_at": "2026-12-03T19:44:00.440820+00:00",
       "title": "43 Raymond Street, Fairview Downs, Hamilton",
       "status": "active",
       "category": "investment-picks",
@@ -12482,7 +12802,7 @@
       "source_sha256": "015fccc082684e89b1c507ef2fc0eb39baa8e01b6d677b7c49b66b2205981ff5",
       "snapshot_sha256": "5ac7163571786cef7c521feab7cb359f09c24f672f82cb373f5fb7a0aed3c373",
       "snapshot_redacted": true,
-      "snapshot": "runs/hobson-reference-review-2026-12-03/listings/43-raymond-street-fairview-downs-hamilton.html"
+      "snapshot": "runs/neutral-rollout-2026-12-03/listings/43-raymond-street-fairview-downs-hamilton.html"
     }
   ],
   "related_mapping": {
@@ -12498,11 +12818,13 @@
     ],
     "4 Oakridge Street": [
       "https://www.thepropertyfactory.co.nz/property/coe-street-halswell-christchurch",
-      "https://www.thepropertyfactory.co.nz/property/52-creekside-drive-halswell-christchurch"
+      "https://www.thepropertyfactory.co.nz/property/52-creekside-drive-halswell-christchurch",
+      "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch"
     ],
     "11 Hobson Street": [
       "https://www.thepropertyfactory.co.nz/property/54-rutherford-street-chedworth-hamilton",
-      "https://www.thepropertyfactory.co.nz/property/68-storey-avenue-forest-lake-hamilton"
+      "https://www.thepropertyfactory.co.nz/property/68-storey-avenue-forest-lake-hamilton",
+      "https://www.thepropertyfactory.co.nz/property/43-raymond-street-fairview-downs-hamilton"
     ],
     "60 Division Street": [
       "https://www.thepropertyfactory.co.nz/property/27-29-kilmarnock-street-riccarton-christchurch",
@@ -12526,7 +12848,6 @@
     ],
     "Spreydon New Builds": [
       "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
-      "https://www.thepropertyfactory.co.nz/property/138-simeon-street-spreydon-christchurch",
       "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch",
       "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch"
     ]
@@ -12543,6 +12864,6 @@
     ],
     "scope": "same featured unit/configuration or development price; never substitute unrelated units"
   },
-  "scope_note": "Karan confirmed 3 Dec: generic Spreydon stays in scope; only the other 15 identity-exception templates are excluded. No additional exclusion.",
-  "last_sync_run": "2026-12-03-approval-sync"
+  "scope_note": "Exclusive scope: exactly 17 enquiry IDs, eight neutral listings, eight investor listings, and Spreydon generic. Another ChatGPT job owns every other Zoho template. Only Hobson investor redesign is approved for pilot review; remaining seven investors require Karan approval.",
+  "last_sync_run": "neutral-rollout-2026-12-03"
 }

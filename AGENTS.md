@@ -1,6 +1,6 @@
-# Design review gate
+# Current design and ownership gates
 
-Latest user design instruction overrides prior design rules. Read STANDARD.md and approvals.md. Only Hobson neutral may be rebuilt now. Deliver saved HTML plus 800px/375px screenshots and stop for Karan approval. Cloud schedule stays paused until approved rollout is complete. No other template rebuild, no send, no route/generic changes. Future comparison swaps replace the whole same-city row, with photos/prices/specs/links, never plain links.
+Read approvals.md, STANDARD.md, design-review.json and sync.md. All nine neutral enquiry templates are approved and verified. Hobson investor is the ONLY rebuilt investor and awaits Karan approval; the other seven investor designs must remain untouched until approval. The cloud price schedule may run for exactly the 17 enabled IDs, maintaining existing unambiguous prices. Other templates belong to the separate ChatGPT job: exclude them from reads, edits and alerts. No emails, route creation/activation or generic fallback changes until explicit go live.
 
 # TPF enquiry sync
 

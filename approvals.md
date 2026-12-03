@@ -1,3 +1,11 @@
+# Latest rollout approval — Karan, 3 December 2026
+
+Hobson neutral design approved, with STANDARD.md amendments: tracked header logo, bold property name in intro, one MSO retry, every saved static link/image checked for HTTP 200 and correct landing, and 800px/375px renders. Apply neutral structure to all eight listing neutrals plus Spreydon now. Rebuild Hobson investor only with investor panel and approved copy, then stop for investor approval before other investor rebuilds. Resume the 12-hour cloud schedule after neutral rollout verification; keep investor redesign gated independently. No emails, activation or generic-rule changes. Only these 17 enquiry IDs are in scope; the other ChatGPT job excludes them and owns all other templates.
+
+Earlier pilot-only/schedule-pause gates below are historical and superseded by this paragraph. Routing still waits for explicit go live.
+
+---
+
 # Latest design gate — Karan, 3 December 2026
 
 Jonathan’s attached 11-hobson-street-meta-enquiry.html is the new design authority. Read STANDARD.md and the verbatim reference. This supersedes all earlier design instructions, including 15 Picton. Rebuild ONLY Hobson neutral (3992739000251789033), snapshot first, save/read back, render 800px and 375px, deliver both screenshots and HTML, then STOP for Karan approval. Other 15 listing templates plus generic Spreydon follow only after that approval. Preserve names/subjects/folders/audience split and verified native Zoho tokens. No emails, activation or generic-rule changes. The existing cloud schedule is paused until the design rollout is approved and complete.

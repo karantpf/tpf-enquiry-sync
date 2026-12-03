@@ -1,0 +1,42 @@
+# Enquiry design rollout — 4 December 2026
+
+Nine neutral templates and the Hobson investor pilot are saved and re-read in Zoho. Subjects, folders, names, audience split and all four native merge fields are retained. Fresh snapshots were committed before every edit. No emails, activation, routing creation or generic-rule changes.
+
+All 110 static href occurrences and 50 image occurrences in the final ten saved templates returned HTTP 200 and passed destination/image validation. Calculator links also passed the #quiz anchor check. The ten native unsubscribe merge destinations cannot be resolved without a real recipient; tokens are retained and are explicitly exempt from public HTTP checks. There are 20 saved-HTML renders (800px and 375px); no horizontal overflow or missing images.
+
+| Template | Header From | Layout cards | Saved HTML | 800px | 375px | Every link/image |
+|---|---:|---:|---|---|---|---|
+| Enquiry - Spreydon New Builds - Generic (`3992739000251792041`) | $539,000 | 1 | [HTML](../runs/neutral-rollout-2026-12-03/saved/3992739000251792041.html) | [800](../runs/neutral-rollout-2026-12-03/qa/saved/3992739000251792041-800.png) | [375](../runs/neutral-rollout-2026-12-03/qa/saved/3992739000251792041-375.png) | [PASS](../runs/neutral-rollout-2026-12-03/link-checks/saved/3992739000251792041.json) |
+| Enquiry - 300 and 310 Manchester Street - FHB and Owner-Occupier (`3992739000251784049`) | $599,000 | 3 | [HTML](../runs/neutral-rollout-2026-12-03/saved/3992739000251784049.html) | [800](../runs/neutral-rollout-2026-12-03/qa/saved/3992739000251784049-800.png) | [375](../runs/neutral-rollout-2026-12-03/qa/saved/3992739000251784049-375.png) | [PASS](../runs/neutral-rollout-2026-12-03/link-checks/saved/3992739000251784049.json) |
+| Enquiry - 300 Hereford Street - FHB and Owner-Occupier (`3992739000251807011`) | $459,000 | 1 | [HTML](../runs/neutral-rollout-2026-12-03/saved/3992739000251807011.html) | [800](../runs/neutral-rollout-2026-12-03/qa/saved/3992739000251807011-800.png) | [375](../runs/neutral-rollout-2026-12-03/qa/saved/3992739000251807011-375.png) | [PASS](../runs/neutral-rollout-2026-12-03/link-checks/saved/3992739000251807011.json) |
+| Enquiry - 46–48 Rosebery Street - FHB and Owner-Occupier (`3992739000251807006`) | $539,000 | 1 | [HTML](../runs/neutral-rollout-2026-12-03/saved/3992739000251807006.html) | [800](../runs/neutral-rollout-2026-12-03/qa/saved/3992739000251807006-800.png) | [375](../runs/neutral-rollout-2026-12-03/qa/saved/3992739000251807006-375.png) | [PASS](../runs/neutral-rollout-2026-12-03/link-checks/saved/3992739000251807006.json) |
+| Enquiry - 60 Division Street - FHB and Owner-Occupier (`3992739000251782039`) | $550,000 | 1 | [HTML](../runs/neutral-rollout-2026-12-03/saved/3992739000251782039.html) | [800](../runs/neutral-rollout-2026-12-03/qa/saved/3992739000251782039-800.png) | [375](../runs/neutral-rollout-2026-12-03/qa/saved/3992739000251782039-375.png) | [PASS](../runs/neutral-rollout-2026-12-03/link-checks/saved/3992739000251782039.json) |
+| Enquiry - 11 Hobson Street - FHB and Owner-Occupier (`3992739000251789033`) | $599,000 | 1 | [HTML](../runs/neutral-rollout-2026-12-03/saved/3992739000251789033.html) | [800](../runs/neutral-rollout-2026-12-03/qa/saved/3992739000251789033-800.png) | [375](../runs/neutral-rollout-2026-12-03/qa/saved/3992739000251789033-375.png) | [PASS](../runs/neutral-rollout-2026-12-03/link-checks/saved/3992739000251789033.json) |
+| Enquiry - 11 Hobson Street - Investor (`3992739000251776004`) | $599,000 | 1 | [HTML](../runs/neutral-rollout-2026-12-03/saved/3992739000251776004.html) | [800](../runs/neutral-rollout-2026-12-03/qa/saved/3992739000251776004-800.png) | [375](../runs/neutral-rollout-2026-12-03/qa/saved/3992739000251776004-375.png) | [PASS](../runs/neutral-rollout-2026-12-03/link-checks/saved/3992739000251776004.json) |
+| Enquiry - 332 Oxford Terrace - FHB and Owner-Occupier (`3992739000251790036`) | $629,000 | 1 | [HTML](../runs/neutral-rollout-2026-12-03/saved/3992739000251790036.html) | [800](../runs/neutral-rollout-2026-12-03/qa/saved/3992739000251790036-800.png) | [375](../runs/neutral-rollout-2026-12-03/qa/saved/3992739000251790036-375.png) | [PASS](../runs/neutral-rollout-2026-12-03/link-checks/saved/3992739000251790036.json) |
+| Enquiry - 4 Oakridge Street - FHB and Owner-Occupier (`3992739000251809014`) | $579,000 | 1 | [HTML](../runs/neutral-rollout-2026-12-03/saved/3992739000251809014.html) | [800](../runs/neutral-rollout-2026-12-03/qa/saved/3992739000251809014-800.png) | [375](../runs/neutral-rollout-2026-12-03/qa/saved/3992739000251809014-375.png) | [PASS](../runs/neutral-rollout-2026-12-03/link-checks/saved/3992739000251809014.json) |
+| Enquiry - 44 Golf Links Road - FHB and Owner-Occupier (`3992739000251769056`) | $539,000 | 1 | [HTML](../runs/neutral-rollout-2026-12-03/saved/3992739000251769056.html) | [800](../runs/neutral-rollout-2026-12-03/qa/saved/3992739000251769056-800.png) | [375](../runs/neutral-rollout-2026-12-03/qa/saved/3992739000251769056-375.png) | [PASS](../runs/neutral-rollout-2026-12-03/link-checks/saved/3992739000251769056.json) |
+
+## Source and scope
+
+27 live TPF listings and their published stock tables were refreshed for this rollout. Price ranges come from the exact live primary-sidebar published development range; layout cards/specifications use available stock, not sold rows. Hobson and Oakridge now show only available two-bedroom layouts; Manchester retains two-, three- and four-bedroom choices. Canopy uses its published Bed/Bath columns. Spreydon uses three active Spreydon developments, the minimum of their live prices, a Rosebery hero and the Christchurch browse page as its collection CTA. Oakridge has a third same-city comparison (Hillier). No Vardon appears in any generated template.
+
+Fifteen AVIF-only listing photos were converted without changing their content to JPEG and uploaded as new assets in the existing TPF Webflow library. Every resulting absolute Webflow CDN URL was GET/hash verified. No site/CMS publication was performed. [Public asset provenance](../runs/neutral-rollout-2026-12-03/photos.json). [Fresh listing evidence](../runs/neutral-rollout-2026-12-03/live.json).
+
+The exclusive register is exactly 17 enquiry IDs. All other templates belong to the existing ChatGPT job, including the 15 legacy/referral/general exclusions, and were not edited in this rollout. Their historical alerts are closed out of this job’s scope.
+
+## Known limitations and resolved save issues
+
+Zoho stripped the conditional MSO 600px wrapper and mso declarations again. The responsive 600px shell and media queries remain. These are Chromium renders, not an Outlook inbox test. Zoho also dropped some punctuated image alt attributes; concise ASCII punctuation retained the descriptions after re-save. Comparison arrows now remain with the final address word, matching the reference.
+
+Golf Links’ final header-logo request briefly returned 403 after two attempts. Its identical tracked URL later returned 200 and passed all checks; the failed and successful reports are both retained. All templates are now unblocked.
+
+## Investor approval
+
+Hobson investor uses the same structure, its existing investor copy adapted for currently available two-bedroom homes, an investor eyebrow, and the requested Investment details panel/listing CTA. Same-city Hamilton comparisons use verified available stock. No unit-specific rent/yield has been invented or inferred from a development-wide percentage.
+
+Karan must approve [Hobson investor HTML](hobson-investor.html), [800px](hobson-investor-800.png) and [375px](hobson-investor-375.png) before the remaining seven investor redesigns. Those seven are untouched; the scheduled job may check their sources and maintain existing unambiguous price fields but cannot add the new design/price fields before approval.
+
+## Cadence
+
+Keep the approved 12-hour Pacific/Auckland cloud schedule. Exact resumed status and next run are recorded in [schedule.json](../schedule.json) after API confirmation. A practical shorter proposal is every 2 hours: 12 runs/day, 6× the run count of 12 hours. Platform scheduling supports as little as 10 minutes (6/hour), but that is not a reliability recommendation for a multi-source agent sync. Actual unattended reliability is not yet established; source availability, connector limits, account usage and overlap protection apply. Exact dollar cost is not exposed by the scheduler. No interval change has been made.

@@ -1,3 +1,25 @@
+# Current canonical implementation — 4 December 2026
+
+The neutral rollout is verified. Follow the exact post-Zoho HTML blocks in `standard/neutral/01-header.html` through `10-footer.html` and `responsive-css.html`, with property/city/copy/tracking values from `design-manifests.json`. These include the tracked logo, bold intro property, bold layout labels and the reference’s final-word/nonbreaking-arrow span. The Hobson investor pilot blocks are under `standard/investor-pilot/`; its new panel is the only authorized investor variant pending Karan approval. The immutable Jonathan reference and literal original blocks below remain design provenance, not permission to reintroduce Vardon or old merge-token syntax. Current blocks and the approved amendments supersede differing original examples.
+
+Exact current pilot HTML: `deliverables/hobson-neutral.html` and `deliverables/hobson-investor.html`. `deliverables/rollout-report.md` links every template’s saved HTML, both renders and every link/image result. Do not regenerate a template for a routine price change: edit the current saved HTML at the persisted semantic/UTM locators.
+
+Zoho alt-text sanitizer: Unicode dashes/curly punctuation and a slash in a unit address in alt attributes were dropped from saved HTML. Use plain ASCII punctuation in descriptive alt text and verify every image alt after save. Visible property names keep their approved punctuation.
+
+Known Zoho limitation (verified again 4 December 2026): the saved Hobson HTML strips both the reference MSO declarations and the conditional 600px Outlook wrapper. The requested retry is complete. Continue with the retained 600px responsive table shell; desktop Chromium previews are not Outlook inbox validation. Keep descriptive image alt text concise; verify it after every save.
+
+# Approved amendments — 3 December 2026
+
+Hobson neutral is approved. Apply its structure to all nine neutral enquiry templates (eight listings plus Spreydon). Save/re-read, request every static saved href and image URL, verify HTTP 200 and correct final page/content, and render at 800px/375px. A broken static link/image blocks that template. Native unsubscribe is an unresolved Zoho merge destination, not an HTTP URL; do not resolve it with a real recipient. For link checks only, replace the contact-ID merge placeholder with an inert link-check value; preserve the saved token unchanged. Check calculator #quiz exists on the destination page.
+
+- Header logo is a tracked link to https://www.thepropertyfactory.co.nz/ with utm_content=header-logo and existing UTM/pf_ pattern.
+- The property name is bold in the intro, as in the reference.
+- Retry the reference's MSO declarations and conditional 600px Outlook wrapper once in the next save. If stripped again, record it as a known Zoho limitation and continue; do not loop or claim Outlook inbox validation.
+- Investor pilot: only Hobson investor 3992739000251776004 is authorized now. Use the same reference structure, investor eyebrow/intro with its existing investor copy, and an Investment details panel: Get the investment figures; Ask for the current rental appraisal and investment numbers; Request the investment figures button to the listing, placement investor-cta. Keep an investor reply line. Rent/yield only when the exact live listing publishes it; never invent figures. Prefer verified investor-suitable same-city comparisons. Stop for Karan approval before rebuilding other investor versions.
+- Resume the existing 12-hour cloud schedule on main once neutral rollout is verified; investor design approval is a separate gate and must not block approved neutral price maintenance. This job exclusively owns the 17 enquiry IDs. The other job owns every other template.
+
+---
+
 # TPF enquiry email design standard
 
 Authoritative source: reference/11-hobson-street-meta-enquiry.html, Jonathan's supplied reference. This replaces every earlier design, including the 15 Picton style. File SHA-256: 842f587465921e2775812c29ca6a959f95cfbdc0ed412e75336653061795f6ce. The source is archived verbatim; its Vardon example is NOT authorization to use Vardon in a generated email.
