@@ -1,0 +1,46 @@
+{
+  "mail_content": "<div class=\"zppage-container\">\n<table class=\"contentOuter\" id=\"contentOuter\" cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"width:100%;border:0px;font-family:Arial, Helvetica, sans-serif;color:rgb(17, 17, 17);font-size:13px;border-collapse:collapse;letter-spacing:normal;text-rendering: optimizeLegibility;background-color:rgb(240, 240, 240);\">\n<tbody>\n<tr>\n<td align=\"center\" class=\"contentmaintd\" style=\"border:0px;padding-top:10px;padding-bottom:20px;\">\n<table class=\"contentInner\" id=\"contentInner\" cellpadding=\"0\" cellspacing=\"0\" width=\"600px\" style=\"width:600px;border:0px;border-collapse:collapse;table-layout:fixed;background-color:rgb(255, 255, 255);\">\n<tbody>\n<tr>\n<td valign=\"top\" style=\"border:0px;word-wrap:break-word;word-break:break-word;\">\n<div class=\"zpcontent-wrapper\" id=\"page-container\">\n<table cellspacing=\"0\" cellpadding=\"0\" style=\"min-width:100%;max-width:100%;table-layout:fixed;border:0px;border-collapse:collapse;\" width=\"100%\">\n<tbody>\n<tr>\n<td class=\"txtsize\" valign=\"top\" style=\"border:0px;\">\n<div class=\"zpelement-wrapper text\">\n<table title=\"\" cellspacing=\"0\" cellpadding=\"0\" style=\"text-rendering: optimizeLegibility;font-size:13px;letter-spacing:normal;font-family:Arial, Helvetica, sans-serif;min-width:100%;max-width:100%;table-layout:fixed;border:0px;border-collapse:collapse;background-color:rgba(0, 0, 0, 0);\" width=\"100%\">\n<tbody>\n<tr>\n<td style=\"word-wrap:break-word;word-break:break-word;border:0px;padding:6px 16px;border-top:0px none rgb(17, 17, 17);border-bottom:0px none rgb(17, 17, 17) ;font-family:Arial, Helvetica, sans-serif\">\n<p style=\"padding:0px; margin:0px\"><font size=\"2\"><span style=\"padding:0px; margin:0px\"><br /></span></font></p><p style=\"padding:0px; margin:0px\"><font size=\"2\"><span style=\"padding:0px; margin:0px\">Hi ${!Contacts.First_Name} and Chrissy,</span><br /></font></p><p style=\"padding:0px; margin:0px\"><font size=\"2\"><br /></font></p><div style=\"padding:0px; margin:0px\"><span style=\"padding:0px; margin:0px\"><font face=\"Arial, Helvetica, sans-serif\" style=\"padding:0px; margin:0px\" size=\"2\">It is my pleasure introduce the two of you.&nbsp;</font></span></div><div style=\"padding:0px; margin:0px\"><span style=\"background-color:rgba(0, 0, 0, 0); padding:0px; margin:0px\"><font face=\"Arial, Helvetica, sans-serif\" style=\"padding:0px; margin:0px\" size=\"2\"><span style=\"padding:0px; margin:0px\"><br /></span><font></font></font></span></div><div style=\"padding:0px; margin:0px\"><font size=\"2\"><span style=\"background-color:rgba(0, 0, 0, 0); padding:0px; margin:0px\"><font face=\"Arial, Helvetica, sans-serif\" style=\"padding:0px; margin:0px\"><span style=\"padding:0px; margin:0px\">${!Contacts.First_Name}</span>, as mentioned&nbsp;<span style=\"padding:0px; margin:0px\">Chrissy is an excellent mortgage broker that has helped many past buyers here at the Property Factory. She is responsive, creative and professional.</span>&nbsp;</font></span><span style=\"background-color:rgba(0, 0, 0, 0); padding:0px; margin:0px\">Chrissy can be reached at 021 622 476.&nbsp;</span><font></font></font></div><p style=\"padding:0px; margin:0px\"><font size=\"2\"><span style=\"background-color:rgba(0, 0, 0, 0)\"><br /></span><font></font></font></p><p style=\"padding:0px; margin:0px\"><font size=\"2\">Chrissy,&nbsp;</font><span style=\"background-color:rgba(0, 0, 0, 0); padding:0px; margin:0px\">${!Contacts.First_Name} is looking to buy a property,</span><span style=\"font-size:small; background-color:rgba(0, 0, 0, 0)\">&nbsp;you can reach&nbsp;</span><span style=\"font-size:small; background-color:rgba(0, 0, 0, 0); padding:0px; margin:0px\">${!Contacts.First_Name} at ${!Contacts.Phone}.</span></p><p style=\"padding:0px; margin:0px\"><font size=\"2\"><br /></font></p><p style=\"padding:0px; margin:0px\"><font size=\"2\">Kind regards,</font></p><p style=\"padding:0px; margin:0px\"><font size=\"2\"><br /></font></p><p style=\"padding:0px; margin:0px\"><font size=\"2\"><span style=\"padding:0px; margin:0px\">${!userSignature}</span><br /></font></p><p style=\"padding:0px; margin:0px\"><br /></p><p style=\"padding:0px; margin:0px\"><br /></p><p style=\"padding:0px; margin:0px\"><br /></p>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n</td>\n</tr>\n</tbody>\n</table>\n</td>\n</tr>\n</tbody>\n</table>\n</div>",
+  "created_time": "2024-10-21T20:54:51.236Z",
+  "masking": false,
+  "attachments": [],
+  "subject": "Mortgage Broker Introduction - Chrissy Richardson",
+  "inline_images": [],
+  "current_version": 2,
+  "rid": null,
+  "created_by": {
+    "name": "Daniel Grima",
+    "id": "3992739000098690020",
+    "rid": "3c0ce66d-c048-43b1-a078-1a178ce058e4"
+  },
+  "content": "{\"contentInnerfontfamily\":\"Arial, Helvetica, sans-serif\",\"isresponsive\":\"true\",\"elemArrays\":[\"wrapper1\"],\"elements\":{\"wrapper1\":{\"bordertopColor\":\"rgb(17, 17, 17)\",\"backgroundColor\":\"rgba(0, 0, 0, 0)\",\"classname\":\"text\",\"bordertopStyle\":\"none\",\"borderbottomWidth\":\"0px\",\"html\":\"<p style=\\\"padding:0px; margin:0px\\\"><font size=\\\"2\\\"><span style=\\\"padding:0px; margin:0px\\\"><br /><\\/span><\\/font><\\/p><p style=\\\"padding:0px; margin:0px\\\"><font size=\\\"2\\\"><span style=\\\"padding:0px; margin:0px\\\">Hi ${!Contacts.First_Name} and Chrissy,<\\/span><br /><\\/font><\\/p><p style=\\\"padding:0px; margin:0px\\\"><font size=\\\"2\\\"><br /><\\/font><\\/p><div style=\\\"padding:0px; margin:0px\\\"><span style=\\\"padding:0px; margin:0px\\\"><font face=\\\"Arial, Helvetica, sans-serif\\\" style=\\\"padding:0px; margin:0px\\\" size=\\\"2\\\">It is my pleasure introduce the two of you.&nbsp;<\\/font><\\/span><\\/div><div style=\\\"padding:0px; margin:0px\\\"><span style=\\\"background-color:rgba(0, 0, 0, 0); padding:0px; margin:0px\\\"><font face=\\\"Arial, Helvetica, sans-serif\\\" style=\\\"padding:0px; margin:0px\\\" size=\\\"2\\\"><span style=\\\"padding:0px; margin:0px\\\"><br /><\\/span><font><\\/font><\\/font><\\/span><\\/div><div style=\\\"padding:0px; margin:0px\\\"><font size=\\\"2\\\"><span style=\\\"background-color:rgba(0, 0, 0, 0); padding:0px; margin:0px\\\"><font face=\\\"Arial, Helvetica, sans-serif\\\" style=\\\"padding:0px; margin:0px\\\"><span style=\\\"padding:0px; margin:0px\\\">${!Contacts.First_Name}<\\/span>, as mentioned&nbsp;<span style=\\\"padding:0px; margin:0px\\\">Chrissy is an excellent mortgage broker that has helped many past buyers here at the Property Factory. She is responsive, creative and professional.<\\/span>&nbsp;<\\/font><\\/span><span style=\\\"background-color:rgba(0, 0, 0, 0); padding:0px; margin:0px\\\">Chrissy can be reached at 021 622 476.&nbsp;<\\/span><font><\\/font><\\/font><\\/div><p style=\\\"padding:0px; margin:0px\\\"><font size=\\\"2\\\"><span style=\\\"background-color:rgba(0, 0, 0, 0)\\\"><br /><\\/span><font><\\/font><\\/font><\\/p><p style=\\\"padding:0px; margin:0px\\\"><font size=\\\"2\\\">Chrissy,&nbsp;<\\/font><span style=\\\"background-color:rgba(0, 0, 0, 0); padding:0px; margin:0px\\\">${!Contacts.First_Name} is looking to buy a property,<\\/span><span style=\\\"font-size:small; background-color:rgba(0, 0, 0, 0)\\\">&nbsp;you can reach&nbsp;<\\/span><span style=\\\"font-size:small; background-color:rgba(0, 0, 0, 0); padding:0px; margin:0px\\\">${!Contacts.First_Name} at ${!Contacts.Phone}.<\\/span><\\/p><p style=\\\"padding:0px; margin:0px\\\"><font size=\\\"2\\\"><br /><\\/font><\\/p><p style=\\\"padding:0px; margin:0px\\\"><font size=\\\"2\\\">Kind regards,<\\/font><\\/p><p style=\\\"padding:0px; margin:0px\\\"><font size=\\\"2\\\"><br /><\\/font><\\/p><p style=\\\"padding:0px; margin:0px\\\"><font size=\\\"2\\\"><span style=\\\"padding:0px; margin:0px\\\">${!userSignature}<\\/span><br /><\\/font><\\/p><p style=\\\"padding:0px; margin:0px\\\"><br /><\\/p><p style=\\\"padding:0px; margin:0px\\\"><br /><\\/p><p style=\\\"padding:0px; margin:0px\\\"><br /><\\/p>\",\"style\":\"padding: 6px 30px; overflow-wrap: break-word; word-break: break-word; background-color: rgba(0, 0, 0, 0); border-top: 0px none rgb(17, 17, 17); border-bottom: 0px none rgb(17, 17, 17);\",\"type\":\"text\",\"bordertopWidth\":\"0px\",\"borderbottomStyle\":\"none\",\"borderbottomColor\":\"rgb(17, 17, 17)\"}},\"contentInnerbg\":\"rgb(255, 255, 255)\",\"contentOuterbg\":\"rgb(240, 240, 240)\"}",
+  "modified_time": "2024-10-21T20:55:21.401Z",
+  "folder": {
+    "name": "Dans Folder",
+    "id": "3992739000110561098"
+  },
+  "content_type": "drag_and_drop_json",
+  "name": "Mortgage Broker - Chrissy referral",
+  "last_used_time": "2024-10-25T21:29:20.062Z",
+  "modified_by": {
+    "name": "Daniel Grima",
+    "id": "3992739000098690020",
+    "rid": "3c0ce66d-c048-43b1-a078-1a178ce058e4"
+  },
+  "secondary_module": null,
+  "links_present": {
+    "consent_form": false,
+    "unsubscribe": false,
+    "zoho_survey": false,
+    "double_opt_in": false,
+    "data_request": false,
+    "zoho_forms": false,
+    "webinar": false
+  },
+  "id": "3992739000138757001",
+  "category": "static",
+  "primary_module": {
+    "api_name": "Contacts",
+    "id": "3992739000000002179"
+  },
+  "favorite": false
+}
