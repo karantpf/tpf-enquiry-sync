@@ -1,0 +1,57 @@
+{
+  "data": {
+    "email_templates": [
+      {
+        "mail_content": "<html><head/><body><p>Internal capability check. Do not send. Edit persistence verified by read-back.</p></body></html>",
+        "created_time": "2026-12-03T00:43:37.279Z",
+        "masking": false,
+        "attachments": [],
+        "subject": "Internal sync capability check DO NOT SEND",
+        "inline_images": [],
+        "current_version": 1,
+        "rid": "353da718-4951-4ea8-be9c-49cad7397b34",
+        "created_by": {
+          "name": "Karan Kumar",
+          "id": "3992739000228322019",
+          "rid": "2245efce-ecc8-4cae-a2b4-92e8b8e927c2"
+        },
+        "content": "<html><head/><body><p>Internal capability check. Do not send. Edit persistence verified by read-back.</p></body></html>",
+        "modified_time": "2026-12-03T00:44:21.993Z",
+        "folder": {
+          "name": "Draft Templates",
+          "id": "3992739000047639462"
+        },
+        "content_type": "html",
+        "name": "TPF sync capability check DO NOT SEND",
+        "last_used_time": null,
+        "modified_by": {
+          "name": "Karan Kumar",
+          "id": "3992739000228322019",
+          "rid": "2245efce-ecc8-4cae-a2b4-92e8b8e927c2"
+        },
+        "secondary_module": null,
+        "links_present": {
+          "consent_form": false,
+          "unsubscribe": false,
+          "zoho_survey": false,
+          "double_opt_in": false,
+          "data_request": false,
+          "zoho_forms": false,
+          "webinar": false
+        },
+        "id": "3992739000251752091",
+        "category": "draft",
+        "primary_module": {
+          "api_name": "Contacts",
+          "id": "3992739000000002179"
+        },
+        "favorite": false
+      }
+    ]
+  },
+  "headers": {
+    "content-length": "1238",
+    "content-type": "application/json;charset=UTF-8"
+  },
+  "status": "success"
+}

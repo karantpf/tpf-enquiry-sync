@@ -1,0 +1,13 @@
+{
+  "workspace": "TFNM2DMFE",
+  "list_id": "F0CJN2VCK63",
+  "record_id": "Rec0CPR5UT932",
+  "fallback_karan_user_id": "U0BEDN1UV4L",
+  "open": {
+    "price-conflict:103-warden": {"status": "held", "delivery": "existing_task_description"},
+    "price-conflict:coe-street": {"status": "held", "delivery": "existing_task_description"},
+    "price-conflict:9-forsyth": {"status": "held", "delivery": "existing_task_description"},
+    "approval:generic-rule-exclusions": {"status": "awaiting_karan", "delivery": "existing_task_description"},
+    "approval:merge-overlapping-task": {"status": "awaiting_karan", "other_record_id": "Rec0CNKAWLV46"}
+  }
+}

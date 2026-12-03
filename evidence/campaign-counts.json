@@ -1,0 +1,17 @@
+{
+  "data": {
+    "code": "INVALID_QUERY",
+    "details": {
+      "clause": "group by",
+      "column_name": "count(id)"
+    },
+    "message": "select column should be given in group by clause",
+    "status": "error"
+  },
+  "headers": {
+    "content-length": "161",
+    "content-type": "application/json;charset=UTF-8"
+  },
+  "status": "failure",
+  "error_code": "INVALID_ARGUMENT"
+}
