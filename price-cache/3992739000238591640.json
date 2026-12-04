@@ -1,0 +1,18 @@
+{
+  "id": "3992739000238591640",
+  "name": "6. Re-Engage - All Types - Call 6 - Follow Up Sequence",
+  "subject": "Haven't connected",
+  "modified_time": "2026-09-17T05:45:16.030Z",
+  "folder": {
+    "name": "Re-Engage - Follow Up Sequence",
+    "id": "3992739000238587078",
+    "rid": "df2c71be-2da7-4780-9c31-05703fef36e6"
+  },
+  "category": "static",
+  "content_type": "html",
+  "primary_module": {
+    "api_name": "Contacts",
+    "id": "3992739000000002179"
+  },
+  "content": "<html><head/><body><div style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4\"><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">Hi ${!Contacts.First_Name},</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">I've tried you a few times over the last three weeks and haven't been able to connect, so I'll take it the timing isn't right and close this off for now.</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">If I've just been unlucky with timing, let me know and let's organise a chat.</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">Kind regards,</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 0 0\">${!userSignature}</p></div></body></html>"
+}

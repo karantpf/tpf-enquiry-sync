@@ -1,0 +1,17 @@
+{
+  "id": "3992739000177126374",
+  "name": "Auckland Property Investment Workshop - 28 Aug 2025",
+  "subject": "Invite for our Auckland Investment Workshop",
+  "modified_time": "2025-08-06T04:36:23.620Z",
+  "folder": {
+    "name": "Sales Team Templates",
+    "id": "3992739000099673465"
+  },
+  "category": "static",
+  "content_type": "html",
+  "primary_module": {
+    "api_name": "Contacts",
+    "id": "3992739000000002179"
+  },
+  "content": "<html><head>\n<meta http-equiv=\"Content-Type\" content=\"text/html;charset=UTF-8\">\n<meta content=\"width=device-width\" name=\"viewport\">\n<style>@media only screen and (max-width: 480px) {}</style>\n</head><body><div style=\"word-wrap:break-word; word-break:break-word\"><div style=\"\"><font face=\"Arial, Helvetica, sans-serif\" size=\"3\">Hi ${!Contacts.First_Name},<br /><br />Want to learn how to run the numbers and cash flow on an investment property?<br /><br />It's probably one of the most important things to do as a property investor. But learning how to run the numbers on an investment property can be tricky, especially if you're trying to work it out all on your own.&nbsp;<br /><br /></font><div style=\"\"><font face=\"Arial, Helvetica, sans-serif\" size=\"3\">That's why we are hosting a free <b>Auckland Property Investment Workshop.</b></font></div><div style=\"\"><font face=\"Arial, Helvetica, sans-serif\" size=\"3\"><br /></font></div><div style=\"\"><font face=\"Arial, Helvetica, sans-serif\" size=\"3\">What you’ll learn from this free event:</font></div><div style=\"\"><ul><li><font face=\"Arial, Helvetica, sans-serif\" size=\"3\">How to use our property cashflow spreadsheet</font></li><li><font face=\"Arial, Helvetica, sans-serif\" size=\"3\">How to calculate cashflow, yield, and top-ups</font></li><li><font face=\"Arial, Helvetica, sans-serif\" size=\"3\">Real case studies from investors</font></li><li><font face=\"Arial, Helvetica, sans-serif\" size=\"3\">Current market updates and insights</font></li></ul></div><div style=\"\"><font face=\"Arial, Helvetica, sans-serif\" size=\"3\"><br /></font></div><div style=\"\"><font face=\"Arial, Helvetica, sans-serif\" size=\"3\">📊 You’ll also get a free copy of our property cashflow spreadsheet to use.<br /><br /><br /></font><div style=\"\"><b><font face=\"Arial, Helvetica, sans-serif\" size=\"3\">Here are the details:</font></b></div><div style=\"\"><font face=\"Arial, Helvetica, sans-serif\" size=\"3\">📅&nbsp; Thursday, August 28th @ 6:00pm - 8:00pm</font></div><div style=\"\"><font face=\"Arial, Helvetica, sans-serif\" size=\"3\">📍 Hobson Room | Rydges Auckland (59 Federal Street, Auckland CBD)</font></div><div style=\"\"><font face=\"Arial, Helvetica, sans-serif\" size=\"3\">🥂 We'll be putting on drinks and canapés<br /><br /><br />👉👉 <a href=\"https://www.eventbrite.com/e/auckland-property-investment-workshop-tickets-1514203345969?aff=ZohoEmailTemplate\" target=\"_blank\" data_issistrackenabled=\"false\" data_siqtrackparam=\"siq_name=${!Contacts.Full_Name}&amp;siq_email=${!Contacts.Email}\" style=\"\">I want to come to this event</a> 👈👈<br /><br />RSVP quickly as we only have limited space for this workshop.<br /><br /><br />See you there.&nbsp;<br /><br /><br />Kind regards,<br />${!userSignature}<br /></font><br /></div></div></div></div></body></html>"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "3992739000177126577",
+  "name": "August 2025 Webinar Registered 3 - Finance 101",
+  "subject": "Your Webinar Zoom Link",
+  "modified_time": "2025-08-06T05:34:24.846Z",
+  "folder": {
+    "name": "Jonathan's templates",
+    "id": "3992739000027331561"
+  },
+  "category": "static",
+  "content_type": "html",
+  "primary_module": {
+    "api_name": "Contacts",
+    "id": "3992739000000002179"
+  },
+  "content": "<html><head>\n<meta http-equiv=\"Content-Type\" content=\"text/html;charset=UTF-8\">\n<meta content=\"width=device-width\" name=\"viewport\">\n<style>@media only screen and (max-width: 480px) {}</style>\n</head><body><div style=\"word-wrap:break-word; word-break:break-word\"><div style=\"word-wrap:break-word; word-break:break-word\"><div style=\"word-wrap:break-word; word-break:break-word\"><div style=\"word-wrap:break-word; word-break:break-word\"><div style=\"word-wrap:break-word; word-break:break-word\"><div style=\"\"><div style=\"\"><font face=\"Arial, Helvetica, sans-serif\">Hey ${!Contacts.First_Name},<br /><br />30 minutes until we go live.<br /><br /></font></div><div style=\"\"><font face=\"Arial, Helvetica, sans-serif\"><div><div>Here’s your link for tonight’s webinar 👇</div><div>${!Contacts.Webinar_Join_Link}</div><div><br /></div><div>🕖 We kick off at 7PM</div><div>⏱️ Aim to jump in a few mins early - we’ll get straight into it</div><div><br /></div><div>See you soon.&nbsp;</div></div><div><br /></div><div><br /></div><div>${!userSignature}</div><div><br /></div></font></div></div></div></div></div></div></div></body></html>"
+}

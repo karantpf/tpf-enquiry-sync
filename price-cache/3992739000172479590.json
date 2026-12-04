@@ -1,0 +1,17 @@
+{
+  "id": "3992739000172479590",
+  "name": "888 Colombo Street On-Sell",
+  "subject": "Last unit back on the market",
+  "modified_time": "2025-07-08T04:31:37.395Z",
+  "folder": {
+    "name": "Jonathan's templates",
+    "id": "3992739000027331561"
+  },
+  "category": "static",
+  "content_type": "html",
+  "primary_module": {
+    "api_name": "Contacts",
+    "id": "3992739000000002179"
+  },
+  "content": "<html><head>\n<meta http-equiv=\"Content-Type\" content=\"text/html;charset=UTF-8\">\n<meta content=\"width=device-width\" name=\"viewport\">\n<style>@media only screen and (max-width: 480px) {}</style>\n</head><body><div style=\"word-wrap:break-word; word-break:break-word\"><div style=\"word-wrap:break-word; word-break:break-word\"><div style=\"word-wrap:break-word; word-break:break-word\"><div style=\"word-wrap:break-word; word-break:break-word\"><div style=\"word-wrap:break-word; word-break:break-word\"><div style=\"\"><div style=\"\"><font face=\"Arial, Helvetica, sans-serif\" size=\"2\">Hi ${!Contacts.First_Name},<br /><br /></font></div><div style=\"\"><font face=\"Arial, Helvetica, sans-serif\" size=\"2\">You may recall enquiring about properties in or around Christchurch's Central City with The Property Factory.</font></div><div style=\"\"><font face=\"Arial, Helvetica, sans-serif\" size=\"2\"><br /></font></div><div style=\"\"><font size=\"2\"><font face=\"Arial, Helvetica, sans-serif\">888 Colombo Street was a project we released this time last year and&nbsp;</font><span style=\"font-family:Arial, Helvetica, sans-serif\">went on to become one of the fastest-selling medium-density developments in the country<br /><br />All 56x two-bedroom townhouses were snapped up off the plans in a matter of months.</span></font></div><div style=\"\"><font face=\"Arial, Helvetica, sans-serif\" size=\"2\"><br /></font></div><div style=\"\"><font face=\"Arial, Helvetica, sans-serif\" size=\"2\">Now, with construction nearly complete, one of those sought-after homes has just come back to market. This is your last opportunity to secure a two-bedroom townhouse in a development that is set to reshape the Central City for years to come.<br /><br /></font></div><div style=\"\"><font size=\"2\"><font face=\"Arial, Helvetica, sans-serif\">The available home is pr</font><font face=\"Arial, Helvetica, sans-serif\">i</font><font face=\"Arial, Helvetica, sans-serif\">ced at $755,000 - and given the demand we saw the first time around, it won’t sit around for long.<br /><br />I have attached the latest build update and progress on site for your reference.<br /><br /></font></font></div><div style=\"\"><font face=\"Arial, Helvetica, sans-serif\" size=\"2\">If you’re serious about owning in one of Christchurch’s most transformative projects, reply to this email and we’ll be in touch straight away.<br /><br /></font></div><div style=\"\"><font face=\"Arial, Helvetica, sans-serif\" size=\"2\"><br /></font></div><div style=\"\"><font face=\"Arial, Helvetica, sans-serif\" size=\"2\">Kind regards,</font></div><div style=\"\"><font face=\"Arial, Helvetica, sans-serif\"><font size=\"2\">${!userSignature}</font><br /><br /><font size=\"1\">Don't want to hear from me again? <a href=\"${!Unsubscribe.Default}\" target=\"_blank\">Unsubscribe here</a></font></font></div></div></div></div></div></div></div></body></html>"
+}

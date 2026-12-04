@@ -1,0 +1,17 @@
+{
+  "id": "3992739000157998270",
+  "name": "April 2025 Webinar Registered 2 - What It Really Costs to Own a Investment",
+  "subject": "Reminder: Property Investment Webinar @ Wed Apr 30, 2025 7pm - 8pm (NZST)",
+  "modified_time": "2025-04-14T03:28:58.747Z",
+  "folder": {
+    "name": "April 2025 Webinar -  Cost to own Investment",
+    "id": "3992739000157998257"
+  },
+  "category": "static",
+  "content_type": "html",
+  "primary_module": {
+    "api_name": "Contacts",
+    "id": "3992739000000002179"
+  },
+  "content": "<html><head>\n<meta http-equiv=\"Content-Type\" content=\"text/html;charset=UTF-8\">\n<meta content=\"width=device-width\" name=\"viewport\">\n<style>@media only screen and (max-width: 480px) {}</style>\n</head><body><div style=\"word-wrap:break-word; word-break:break-word\"><div style=\"word-wrap:break-word; word-break:break-word\"><div style=\"word-wrap:break-word; word-break:break-word\"><div style=\"\"><div style=\"\"><font face=\"Arial, Helvetica, sans-serif\">Hey ${!Contacts.First_Name},</font></div><div style=\"\"><br /></div><div style=\"\"><font face=\"Arial, Helvetica, sans-serif\"><div>Quick reminder — you’re booked in for the free webinar: <b>What It Really Costs to Own an Investment Property in 2025</b></div><div><br /></div><div>We’ll walk through:</div><div><ul><li>Every cost you need to know</li><li>What topping up should look like (if any)</li><li>How to run your numbers with confidence</li></ul></div><div>📍 It’s on Zoom</div><div>📅 Wednesday 30 April, 7PM&nbsp;<br /><br />Here's your personal Zoom link to join - ${!Contacts.Webinar_Join_Link}</div><div><br /></div><div>If you haven't already - <a href=\"https://calendar.google.com/calendar/event?action=TEMPLATE&amp;tmeid=MzhwYnM2ZWw2cG4wNGJkcHA3aTJvcjBycm8gaW5mb0B0aGVwcm9wZXJ0eWZhY3RvcnkuY28ubno&amp;tmsrc=info@thepropertyfactory.co.nz\" target=\"_blank\" data_issistrackenabled=\"false\" data_siqtrackparam=\"siq_name=${!Contacts.Full_Name}&amp;siq_email=${!Contacts.Email}\">click here to add it to your calendar</a></div><div><br /></div><div>Feel free to log in a bit early to make sure everything’s working smoothly. If you have any questions or need help, just reply to this email.</div><div><br /><br /></div><div>Cheers,&nbsp;<br />${!userSignature}</div><div><br /></div></font></div></div></div></div></div></body></html>"
+}

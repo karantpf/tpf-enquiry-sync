@@ -1,0 +1,17 @@
+{
+  "id": "3992739000125418710",
+  "name": "9 Grant Street, Dunedin",
+  "subject": "Only New Build Development in Dunedin CBD (w/ Double Garage)",
+  "modified_time": "2024-05-30T04:46:39.885Z",
+  "folder": {
+    "name": "Frankie",
+    "id": "3992739000123190488"
+  },
+  "category": "static",
+  "content_type": "html",
+  "primary_module": {
+    "api_name": "Contacts",
+    "id": "3992739000000002179"
+  },
+  "content": "<html><head>\n<meta http-equiv=\"Content-Type\" content=\"text/html;charset=UTF-8\" />\n<meta content=\"width=device-width\" name=\"viewport\" />\n<style>@media only screen and (max-width: 480px) {}</style>\n</head><body><div style=\"word-wrap: break-word; word-break: break-word; font-size: 14px; color: rgb(49, 57, 73)\"><div style=\"\"><div style=\"\"><font face=\"Arial, Helvetica, sans-serif\" size=\"2\">Hi ${!Contacts.First_Name},&nbsp;<br /><br />Introducing 9 Grant Street, Dunedin - the FIRST new build development to be built in Dunedin&#39;s CBD!</font></div><div style=\"\"><font face=\"Arial, Helvetica, sans-serif\" size=\"2\"><br /></font></div><div style=\"\"><font face=\"Arial, Helvetica, sans-serif\" size=\"2\"><b>Property Options</b></font></div><div style=\"\"><ul><li><font face=\"Arial, Helvetica, sans-serif\" size=\"2\">2 bedrooms, 2 bathrooms, 2 car tandem garage and an office space, 135m2 floor area<br /></font></li><li><font face=\"Arial, Helvetica, sans-serif\" size=\"2\">2 bedrooms, 2 bathrooms, car park and an office, 81m2&nbsp;</font><span style=\"font-family: Arial, Helvetica, sans-serif; font-size: small\">floor area</span></li></ul></div><div style=\"\"><font face=\"Arial, Helvetica, sans-serif\" size=\"2\"><b>Did you know:</b></font></div><div style=\"\"><ul><li><font face=\"Arial, Helvetica, sans-serif\" size=\"2\">Only 800m from Dunedin CBD</font></li></ul><ul><li><font face=\"Arial, Helvetica, sans-serif\" size=\"2\">This development is the first non-archaeological building in Dunedin CBD</font></li></ul><ul><li><font face=\"Arial, Helvetica, sans-serif\" size=\"2\">Consented for Airbnb: Median nightly rate of $380-580, which is an 11-13% rental yield (higher nightly rates when there are events on)</font></li></ul><ul><li><font face=\"Arial, Helvetica, sans-serif\" size=\"2\">This is the second development ever to be consented for Airbnb in Dunedin</font></li></ul><ul><li><font face=\"Arial, Helvetica, sans-serif\" size=\"2\">Starting construction in September with an anticipated completion of July 2025</font></li></ul><div><font face=\"Arial, Helvetica, sans-serif\" size=\"2\"><br /></font></div><div><font face=\"Arial, Helvetica, sans-serif\" size=\"2\">Want to learn more about why Dunedin is one of New Zealand&#39;s best places to invest at the moment? Hit reply, and I can share some research the team and I have been doing and provide you more information on 9 Grant Street.</font></div><div><font face=\"Arial, Helvetica, sans-serif\" size=\"2\"><br /><br />Kind regards,&nbsp;<br />${!userSignature}</font></div><div><br /></div><div><font size=\"1\">Don&#39;t want to hear from me again? <a href=\"${!Unsubscribe.Default}\" target=\"_blank\" rel=\"noopener noreferrer\">Unsubscribe here</a></font></div></div></div></div></body></html>"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "3992739000235825158",
+  "name": "Bankwood Road Showers",
+  "subject": "Showers - 208 Bankwood Road",
+  "modified_time": "2026-08-21T00:35:19.961Z",
+  "folder": {
+    "name": "Sadie Hance's Templates",
+    "id": "3992739000229370017",
+    "rid": "820b1b49-23c8-41ac-baf8-9160ad5ca613"
+  },
+  "category": "static",
+  "content_type": "html",
+  "primary_module": {
+    "api_name": "Deals",
+    "id": "3992739000000002181"
+  },
+  "content": "<html><head>\n<meta http-equiv=\"Content-Type\" content=\"text/html;charset=UTF-8\"/>\n<meta content=\"width=device-width\" name=\"viewport\"/>\n<style>@media only screen and (max-width: 480px) {}</style>\n</head><body><div style=\"\"><font face=\"Arial, Helvetica, sans-serif\" size=\"2\">Hi ${!Deals.Contact_Name.First_Name},<br/></font><p>The developer at 208 Bankwood Road has notified us that acrylic shower walls and floors were installed instead of the specified grey ceramic tiles.</p><p>To resolve this, please let us know how you would prefer to proceed:</p><ol start=\"1\"><li><p><b>Keep the acrylic showers:</b> You will receive a refund for the price difference (exact amount TBC).</p></li><li><p><b>Proceed with tiled showers:</b> The acrylic showers will be removed and replaced with grey ceramic tiles as per the original specifications.</p></li></ol><div>Please let us know your preference by so we can update the team. Feel free to reach out if you have any questions.</div><div><br/></div></div><div style=\"\"><font face=\"Arial, Helvetica, sans-serif\" size=\"2\">Kind re</font><span style=\"font-family: Arial, Helvetica, sans-serif; font-size: small\">gards,<br/>${!userSignature}</span></div></body></html>"
+}

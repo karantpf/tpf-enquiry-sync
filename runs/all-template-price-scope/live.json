@@ -1,41 +1,5 @@
 [
   {
-    "url": "https://www.thepropertyfactory.co.nz/property/1-mangahoe-road-mount-wellington-auckland",
-    "checked_at": "2026-12-04T01:46:24.523946+00:00",
-    "status": "exception",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  {
-    "url": "https://www.thepropertyfactory.co.nz/property/103-warden-street-richmond-christchurch",
-    "checked_at": "2026-12-04T01:46:24.524631+00:00",
-    "status": "exception",
-    "error": "<urlopen error Tunnel connection failed: 502 Bad Gateway>"
-  },
-  {
-    "url": "https://www.thepropertyfactory.co.nz/property/104-north-parade-richmond-christchurch",
-    "checked_at": "2026-12-04T01:46:24.525053+00:00",
-    "status": "exception",
-    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
-  },
-  {
-    "url": "https://www.thepropertyfactory.co.nz/property/11-cargill-place-richmond-christchurch",
-    "checked_at": "2026-12-04T01:46:42.381554+00:00",
-    "status": "exception",
-    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
-  },
-  {
-    "url": "https://www.thepropertyfactory.co.nz/property/11-hobson-street-maeroa-hamilton",
-    "checked_at": "2026-12-04T01:46:43.712749+00:00",
-    "status": "exception",
-    "error": "<urlopen error Tunnel connection failed: 502 Bad Gateway>"
-  },
-  {
-    "url": "https://www.thepropertyfactory.co.nz/property/11-kain-avenue-fenton-park-rotorua",
-    "checked_at": "2026-12-04T01:46:44.810480+00:00",
-    "status": "exception",
-    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
-  },
-  {
     "url": "https://www.thepropertyfactory.co.nz/property/111-haverstock-road-sandringham-auckland",
     "final_url": "https://www.thepropertyfactory.co.nz/property/111-haverstock-road-sandringham-auckland",
     "checked_at": "2026-12-04T01:46:59.103994+00:00",
@@ -288,24 +252,6 @@
     "snapshot_sha256": "705eb3f1fccc05a58bc9a10a6e0ce31e79f5128d36fac619f0bfbb92c9d94497",
     "snapshot_redacted": true,
     "snapshot": "runs/all-template-price-scope/listings/114-coronation-road-mangere-bridge-auckland.html"
-  },
-  {
-    "url": "https://www.thepropertyfactory.co.nz/property/136-ranolf-street-glenholme-rotorua",
-    "checked_at": "2026-12-04T01:47:02.895163+00:00",
-    "status": "exception",
-    "error": "HTTP Error 403: Forbidden"
-  },
-  {
-    "url": "https://www.thepropertyfactory.co.nz/property/138-simeon-street-spreydon-christchurch",
-    "checked_at": "2026-12-04T01:47:08.207005+00:00",
-    "status": "exception",
-    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
-  },
-  {
-    "url": "https://www.thepropertyfactory.co.nz/property/14-brighton-street-kaikoura-christchurch",
-    "checked_at": "2026-12-04T01:47:15.447749+00:00",
-    "status": "exception",
-    "error": "HTTP Error 403: Forbidden"
   },
   {
     "url": "https://www.thepropertyfactory.co.nz/property/14-whiteleigh-avenue-addington-christchurch",
@@ -641,12 +587,6 @@
     "snapshot": "runs/all-template-price-scope/listings/15-picton-avenue-riccarton-christchurch.html"
   },
   {
-    "url": "https://www.thepropertyfactory.co.nz/property/160-clarence-street-riccarton-christchurch",
-    "checked_at": "2026-12-04T01:47:24.126626+00:00",
-    "status": "exception",
-    "error": "HTTP Error 404: Not Found"
-  },
-  {
     "url": "https://www.thepropertyfactory.co.nz/property/163-deans-avenue-riccarton-christchurch",
     "final_url": "https://www.thepropertyfactory.co.nz/property/163-deans-avenue-riccarton-christchurch",
     "checked_at": "2026-12-04T01:47:25.294776+00:00",
@@ -729,12 +669,6 @@
     "snapshot_sha256": "f68204bedf75dd4543927a0fab0ce1fc58003c31ff5984d6a6c0bbc8703f51d3",
     "snapshot_redacted": true,
     "snapshot": "runs/all-template-price-scope/listings/2-138-fitzgerald-avenue-christchurch-central-christchurch.html"
-  },
-  {
-    "url": "https://www.thepropertyfactory.co.nz/property/2-allright-place-mount-wellington-auckland",
-    "checked_at": "2026-12-04T01:47:27.601676+00:00",
-    "status": "exception",
-    "error": "HTTP Error 404: Not Found"
   },
   {
     "url": "https://www.thepropertyfactory.co.nz/property/2-eversley-street-waimataitai-timaru",
@@ -1460,18 +1394,6 @@
     "snapshot_sha256": "2f37c0ff1d6bcb609fada9a151f4078bbae96dfd9dc264fc9a624310a3e194a8",
     "snapshot_redacted": true,
     "snapshot": "runs/all-template-price-scope/listings/22-colchester-avenue-glendowie-auckland.html"
-  },
-  {
-    "url": "https://www.thepropertyfactory.co.nz/property/22-mardon-road-enderley-hamilton",
-    "checked_at": "2026-12-04T01:47:30.805502+00:00",
-    "status": "exception",
-    "error": "HTTP Error 404: Not Found"
-  },
-  {
-    "url": "https://www.thepropertyfactory.co.nz/property/243-lichfield-street-christchurch-central-christchurch",
-    "checked_at": "2026-12-04T01:47:30.861190+00:00",
-    "status": "exception",
-    "error": "HTTP Error 404: Not Found"
   },
   {
     "url": "https://www.thepropertyfactory.co.nz/property/245-grange-road-otumoetai-tauranga",
@@ -8843,24 +8765,6 @@
     "snapshot": "runs/all-template-price-scope/listings/quill-lane-550-colombo-street-christchurch-central-christchurch.html"
   },
   {
-    "url": "https://www.thepropertyfactory.co.nz/property/187-fitzgerald-avenue-christchurch-central-christchurch",
-    "checked_at": "2026-12-04T01:52:56.537300+00:00",
-    "status": "exception",
-    "error": "<urlopen error Tunnel connection failed: 502 Bad Gateway>"
-  },
-  {
-    "url": "https://www.thepropertyfactory.co.nz/property/29-berry-street-merivale-christchurch",
-    "checked_at": "2026-12-04T01:52:56.538083+00:00",
-    "status": "exception",
-    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
-  },
-  {
-    "url": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
-    "checked_at": "2026-12-04T01:52:56.538504+00:00",
-    "status": "exception",
-    "error": "<urlopen error Tunnel connection failed: 502 Bad Gateway>"
-  },
-  {
     "url": "https://www.thepropertyfactory.co.nz/property/36-marlow-street-st-kilda-dunedin",
     "final_url": "https://www.thepropertyfactory.co.nz/property/36-marlow-street-st-kilda-dunedin",
     "checked_at": "2026-12-04T02:07:23.194202+00:00",
@@ -9105,12 +9009,6 @@
     "snapshot": "runs/all-template-price-scope/listings/362-st-asaph-street-christchurch-central-christchurch.html"
   },
   {
-    "url": "https://www.thepropertyfactory.co.nz/property/41-43-portal-crescent-beerescourt-hamilton",
-    "checked_at": "2026-12-04T02:07:23.195793+00:00",
-    "status": "exception",
-    "error": "<urlopen error Tunnel connection failed: 502 Bad Gateway>"
-  },
-  {
     "url": "https://www.thepropertyfactory.co.nz/property/47-49-wychbury-street-spreydon-christchurch",
     "final_url": "https://www.thepropertyfactory.co.nz/property/47-49-wychbury-street-spreydon-christchurch",
     "checked_at": "2026-12-04T02:07:40.170321+00:00",
@@ -9253,12 +9151,6 @@
     "snapshot": "runs/all-template-price-scope/listings/47-49-wychbury-street-spreydon-christchurch.html"
   },
   {
-    "url": "https://www.thepropertyfactory.co.nz/property/48-king-street-sydenham-christchurch",
-    "checked_at": "2026-12-04T02:07:42.692277+00:00",
-    "status": "exception",
-    "error": "HTTP Error 404: Not Found"
-  },
-  {
     "url": "https://www.thepropertyfactory.co.nz/property/584-worcester-street-linwood-christchurch",
     "final_url": "https://www.thepropertyfactory.co.nz/property/584-worcester-street-linwood-christchurch",
     "checked_at": "2026-12-04T02:07:43.007191+00:00",
@@ -9339,5 +9231,5221 @@
     "snapshot_sha256": "04b8de1b1cd27fe37868d81b66657c9fcb9dd1f5ce6aee421d33a454976a0167",
     "snapshot_redacted": true,
     "snapshot": "runs/all-template-price-scope/listings/584-worcester-street-linwood-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/118-mcfaddens-road-st-albans-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/118-mcfaddens-road-st-albans-christchurch",
+    "checked_at": "2026-12-04T02:15:25.901082+00:00",
+    "title": "278-280 Cranford Street, St Albans, Christchurch",
+    "status": "active",
+    "category": "investment-picks",
+    "headline_price": {
+      "low": 559000,
+      "high": 749000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "Cranford Street & McFaddens Road - JT Residential",
+    "stock_rows": [
+      {
+        "Baths": "1.5 BA",
+        "Price": 569000,
+        "Lot": 114,
+        "Lot Number": "1",
+        "Internal": 70,
+        "Status": "Available",
+        "Car Park": "1 Carpark",
+        "Beds": "2 BR"
+      },
+      {
+        "Baths": "1 BA",
+        "Price": 559000,
+        "Lot": 77,
+        "Lot Number": "2",
+        "Internal": 64,
+        "Status": "Available",
+        "Car Park": "1 Carpark",
+        "Beds": "2 BR"
+      },
+      {
+        "Baths": "1.5 BA",
+        "Price": 579000,
+        "Lot": 358,
+        "Lot Number": "3",
+        "Internal": 85,
+        "Status": "Available",
+        "Car Park": "1 Carpark",
+        "Beds": "2 BR"
+      },
+      {
+        "Baths": "2 BA",
+        "Price": 749000,
+        "Lot": 192,
+        "Lot Number": "4",
+        "Internal": 117,
+        "Status": "Available",
+        "Car Park": "1 Garage",
+        "Beds": "3 BR"
+      },
+      {
+        "Baths": "2 BA",
+        "Price": 749000,
+        "Lot": 187,
+        "Lot Number": "5",
+        "Internal": 118,
+        "Status": "Available",
+        "Car Park": "1 Garage",
+        "Beds": "3 BR"
+      },
+      {
+        "Baths": "2 BA",
+        "Price": 749000,
+        "Lot": 210,
+        "Lot Number": "6",
+        "Internal": 119,
+        "Status": "Available",
+        "Car Park": "1 Garage",
+        "Beds": "3 BR"
+      },
+      {
+        "Baths": "2.5 BA",
+        "Price": 749000,
+        "Lot": 240,
+        "Lot Number": "7",
+        "Internal": 126,
+        "Status": "Available",
+        "Car Park": "1 Garage",
+        "Beds": "3 BR"
+      }
+    ],
+    "stock_error": null,
+    "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
+    "source_sha256": "e8d2c127bb704cedb917cf81ace0547c5954a3282e9b748f377840ef4a2a4ef4",
+    "snapshot_sha256": "7407b630a1368d747d64678d8ff8534b6ae5ab794898bec521ce9e1bfa9fe887",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/118-mcfaddens-road-st-albans-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/120-hastings-street-east-sydenham-christchurch-7b135",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/120-hastings-street-east-sydenham-christchurch-7b135",
+    "checked_at": "2026-12-04T02:15:27.760573+00:00",
+    "title": "120 Hastings Street East, Sydenham, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 539000,
+      "high": 559000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "120 Hastings Street East - DC Living",
+    "stock_rows": [
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Lot": 129,
+        "Unit/Lot": "1",
+        "Internal": 79.61,
+        "Status": "Sold",
+        "Price": 559000,
+        "Beds": "2 BR"
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Lot": 70,
+        "Unit/Lot": "4",
+        "Internal": 75.07,
+        "Status": "Sold",
+        "Price": 539000,
+        "Beds": "2 BR"
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Lot": 70,
+        "Unit/Lot": "2",
+        "Internal": 75.07,
+        "Status": "Sold",
+        "Price": 539000,
+        "Beds": "2 BR"
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Lot": 70,
+        "Unit/Lot": "6",
+        "Internal": 75.07,
+        "Status": "Sold",
+        "Price": 539000,
+        "Beds": "2 BR"
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Lot": 70,
+        "Unit/Lot": "3",
+        "Internal": 75.07,
+        "Status": "Sold",
+        "Price": 539000,
+        "Beds": "2 BR"
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Lot": 70,
+        "Unit/Lot": "5",
+        "Internal": 75.07,
+        "Status": "Sold",
+        "Price": 539000,
+        "Beds": "2 BR"
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Lot": 87,
+        "Unit/Lot": "8",
+        "Internal": 73.94,
+        "Status": "Sold",
+        "Price": 549000,
+        "Beds": "2 BR"
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Lot": 70,
+        "Unit/Lot": "7",
+        "Internal": 75.07,
+        "Status": "Sold",
+        "Price": 539000,
+        "Beds": "2 BR"
+      }
+    ],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "3d270d50ac1ff4521d8d406ca890768a8b281d2346f55cf083cd801a84574a74",
+    "snapshot_sha256": "79a3757b6e7536f536829bf218819be98b3616230e92414bfe478222c44143b8",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/120-hastings-street-east-sydenham-christchurch-7b135.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/149-purchas-street-edgeware-christchurch-7b08e",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/149-purchas-street-edgeware-christchurch-7b08e",
+    "checked_at": "2026-12-04T02:15:34.883298+00:00",
+    "title": "149 Purchas Street, Edgeware, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 519000,
+      "high": 619000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "149 Purchas Street- Citrus Living",
+    "stock_rows": [
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Beds": "1 BR",
+        "Lot": 65,
+        "Unit/Lot": "9",
+        "Internal": 51.23,
+        "Status": "Sold",
+        "Price": 519000
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Beds": "2 BR",
+        "Lot": 83,
+        "Unit/Lot": "6",
+        "Internal": 76.23,
+        "Status": "Sold",
+        "Price": 599000
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Beds": "2 BR",
+        "Lot": 117,
+        "Unit/Lot": "1",
+        "Internal": 78.51,
+        "Status": "Sold",
+        "Price": 619000
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Beds": "2 BR",
+        "Lot": 82,
+        "Unit/Lot": "3",
+        "Internal": 76.23,
+        "Status": "Sold",
+        "Price": 599000
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Beds": "2 BR",
+        "Lot": 88,
+        "Unit/Lot": "5",
+        "Internal": 76.23,
+        "Status": "Sold",
+        "Price": 609000
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Beds": "2 BR",
+        "Lot": 84,
+        "Unit/Lot": "2",
+        "Internal": 76.23,
+        "Status": "Sold",
+        "Price": 599000
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Beds": "2 BR",
+        "Lot": 84,
+        "Unit/Lot": "8",
+        "Internal": 76.23,
+        "Status": "Sold",
+        "Price": 599000
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Beds": "2 BR",
+        "Lot": 84,
+        "Unit/Lot": "7",
+        "Internal": 76.23,
+        "Status": "Sold",
+        "Price": 599000
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Beds": "2 BR",
+        "Lot": 109,
+        "Unit/Lot": "4",
+        "Internal": 76.23,
+        "Status": "Sold",
+        "Price": 609000
+      }
+    ],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "0a39f2a837b94f87ed6cdad4d502130f53234b1e76f8619c16cc9233a7f8e27e",
+    "snapshot_sha256": "a4b611d6383bb5ca119572e79dee55b817f653dac4bf1e3241396811f9582d75",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/149-purchas-street-edgeware-christchurch-7b08e.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/15-cargill-place-richmond-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/15-cargill-place-richmond-christchurch",
+    "checked_at": "2026-12-04T02:15:43.740096+00:00",
+    "title": "15 Cargill Place, Richmond, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": null,
+      "high": null
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "15 Cargill Place- Boutique Living",
+    "stock_rows": [
+      {
+        "Internal": 83.5,
+        "Status": "Sold",
+        "Beds": "2 BR",
+        "Lot": 86,
+        "Unit/Lot": "1",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 549000
+      },
+      {
+        "Internal": 84.5,
+        "Status": "Sold",
+        "Beds": "2 BR",
+        "Lot": 75,
+        "Unit/Lot": "2",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 569000
+      },
+      {
+        "Internal": 84,
+        "Status": "Sold",
+        "Beds": "2 BR",
+        "Lot": 121,
+        "Unit/Lot": "5",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 579000
+      },
+      {
+        "Internal": 110,
+        "Status": "Sold",
+        "Beds": "2 BR",
+        "Lot": 119,
+        "Unit/Lot": "4",
+        "Car Park": "1 Garage",
+        "Baths": "2 BA",
+        "Price": 639000
+      },
+      {
+        "Internal": 84,
+        "Status": "Sold",
+        "Beds": "2 BR",
+        "Lot": 90,
+        "Unit/Lot": "3",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 579000
+      }
+    ],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "338883aede0fcb39f39b572af7fff36aa6e6fb7a38adde2c9eccc02dc334f940",
+    "snapshot_sha256": "65cbd396eb4ed357bafd64ccd906f51097a48b9a3da9a2c1057f0e7df346c5c0",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/15-cargill-place-richmond-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/16-sladden-street-naenae-lower-hutt-7c1e4",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/16-sladden-street-naenae-lower-hutt-7c1e4",
+    "checked_at": "2026-12-04T02:15:49.254336+00:00",
+    "title": "16 Sladden Street, Naenae, Lower Hutt",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 529500,
+      "high": 575000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "16 Sladden Street - Vale",
+    "stock_rows": [
+      {
+        "Unit/Lot": "5",
+        "Price": 499000,
+        "Study": "Yes",
+        "Land": 66,
+        "Beds": "2 BR",
+        "Internal": 72,
+        "Status": "Sold",
+        "Car Park": "No Carpark",
+        "Baths": "1 BA"
+      },
+      {
+        "Unit/Lot": "3",
+        "Price": 539500,
+        "Study": "Yes",
+        "Land": 80,
+        "Beds": "2 BR",
+        "Internal": 73,
+        "Status": "Sold",
+        "Car Park": "No Carpark",
+        "Baths": "1 BA"
+      },
+      {
+        "Unit/Lot": "1",
+        "Price": 565000,
+        "Study": "Yes",
+        "Land": 70,
+        "Beds": "2 BR",
+        "Internal": 75,
+        "Status": "Sold",
+        "Car Park": "No Carpark",
+        "Baths": "1 BA"
+      },
+      {
+        "Unit/Lot": "6",
+        "Price": 539500,
+        "Study": "Yes",
+        "Land": 67,
+        "Beds": "2 BR",
+        "Internal": 73,
+        "Status": "Sold",
+        "Car Park": "No Carpark",
+        "Baths": "1 BA"
+      },
+      {
+        "Unit/Lot": "10",
+        "Price": 575000,
+        "Study": "Yes",
+        "Land": 88,
+        "Beds": "2 BR",
+        "Internal": 67,
+        "Status": "Sold",
+        "Car Park": "No Carpark",
+        "Baths": "1 BA"
+      },
+      {
+        "Unit/Lot": "2",
+        "Price": 565000,
+        "Study": "Yes",
+        "Land": 98,
+        "Beds": "2 BR",
+        "Internal": 74,
+        "Status": "Sold",
+        "Car Park": "No Carpark",
+        "Baths": "1 BA"
+      },
+      {
+        "Unit/Lot": "9",
+        "Price": 575000,
+        "Study": "Yes",
+        "Land": 82,
+        "Beds": "2 BR",
+        "Internal": 67,
+        "Status": "Sold",
+        "Car Park": "No Carpark",
+        "Baths": "1 BA"
+      },
+      {
+        "Unit/Lot": "7",
+        "Price": 499000,
+        "Study": "Yes",
+        "Land": 68,
+        "Beds": "2 BR",
+        "Internal": 72,
+        "Status": "Sold",
+        "Car Park": "No Carpark",
+        "Baths": "1 BA"
+      },
+      {
+        "Unit/Lot": "4",
+        "Price": 489000,
+        "Study": "Yes",
+        "Land": 65,
+        "Beds": "2 BR",
+        "Internal": 73,
+        "Status": "Sold",
+        "Car Park": "No Carpark",
+        "Baths": "1 BA"
+      },
+      {
+        "Unit/Lot": "8",
+        "Price": 539500,
+        "Study": "Yes",
+        "Land": 87,
+        "Beds": "2 BR",
+        "Internal": 74,
+        "Status": "Sold",
+        "Car Park": "No Carpark",
+        "Baths": "1 BA"
+      }
+    ],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "ff15de5d38386b300a16c172f06dd2029aa27c790298828da74f2f9c6f0116eb",
+    "snapshot_sha256": "ed869927bffae627ac6950ed0031a7a5ce38f9711f6d70486c6389c5eced7d49",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/16-sladden-street-naenae-lower-hutt-7c1e4.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/208-bankwood-road-chartwell-hamilton-7c9d8",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/208-bankwood-road-chartwell-hamilton-7c9d8",
+    "checked_at": "2026-12-04T02:15:53.573771+00:00",
+    "title": "208 Bankwood Road, Chartwell, Hamilton",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 599000,
+      "high": 605000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "208 Bankwood Road - Gribbons Group",
+    "stock_rows": [
+      {
+        "Lot": "63",
+        "Unit/Lot": "1",
+        "Street Address": "3/208",
+        "Internal": 76.2,
+        "Beds": "2 BR",
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 605000
+      },
+      {
+        "Lot": "60",
+        "Unit/Lot": "5",
+        "Street Address": "5/208",
+        "Internal": 69.5,
+        "Beds": "2 BR",
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 599000
+      },
+      {
+        "Lot": "64",
+        "Unit/Lot": "8",
+        "Street Address": "8/208",
+        "Internal": 69.3,
+        "Beds": "2 BR",
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 599000
+      },
+      {
+        "Lot": "72",
+        "Unit/Lot": "3",
+        "Street Address": "1/208",
+        "Internal": 76.2,
+        "Beds": "2 BR",
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 605000
+      },
+      {
+        "Lot": "51",
+        "Unit/Lot": "2",
+        "Street Address": "2/208",
+        "Internal": 74.9,
+        "Beds": "2 BR",
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 605000
+      },
+      {
+        "Lot": "51",
+        "Unit/Lot": "7",
+        "Street Address": "7/208",
+        "Internal": 69.3,
+        "Beds": "2 BR",
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 599000
+      },
+      {
+        "Lot": "64",
+        "Unit/Lot": "4",
+        "Street Address": "4/208",
+        "Internal": 71,
+        "Beds": "2 BR",
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 599000
+      },
+      {
+        "Lot": "65",
+        "Unit/Lot": "6",
+        "Street Address": "6/208",
+        "Internal": 69.9,
+        "Beds": "2 BR",
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 599000
+      }
+    ],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "845e452700471bc15dd7bcf83bd8233407504dac83e420fc2887485f0bfdd85f",
+    "snapshot_sha256": "2f6f2fc50b4b4cc9026d8d396ec522509b7357b47fae6660699e2cb84f9851cb",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/208-bankwood-road-chartwell-hamilton-7c9d8.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/242-blenheim-road-riccarton-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/242-blenheim-road-riccarton-christchurch",
+    "checked_at": "2026-12-04T02:15:56.779376+00:00",
+    "title": "242 Blenheim Road, Riccarton, Christchurch",
+    "status": "active",
+    "category": "current-properties",
+    "headline_price": {
+      "low": 849000,
+      "high": null
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "242 Blenheim Road - Wolfbrook",
+    "stock_rows": [
+      {
+        "Baths": "4 BA",
+        "Lot": 109,
+        "Unit/Lot": "1",
+        "Internal": 118.43,
+        "Status": "Available",
+        "Car Park": "1 Carpark",
+        "Price": 849000,
+        "Beds": "4 BR"
+      },
+      {
+        "Baths": "4 BA",
+        "Lot": 135,
+        "Unit/Lot": "3",
+        "Internal": 118.84,
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Price": 839000,
+        "Beds": "4 BR"
+      },
+      {
+        "Baths": "4 BA",
+        "Lot": 162,
+        "Unit/Lot": "4",
+        "Internal": 120.93,
+        "Status": "Available",
+        "Car Park": "1 Carpark",
+        "Price": 849000,
+        "Beds": "4 BR"
+      },
+      {
+        "Baths": "4 BA",
+        "Lot": 124,
+        "Unit/Lot": "5",
+        "Internal": 120.93,
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Price": 849000,
+        "Beds": "4 BR"
+      },
+      {
+        "Baths": "4 BA",
+        "Lot": 80,
+        "Unit/Lot": "2",
+        "Internal": 116.47,
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Price": 829000,
+        "Beds": "4 BR"
+      }
+    ],
+    "stock_error": null,
+    "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
+    "source_sha256": "b56f2da3b5b1c3b4a1ab41ccfd3aa8c623e190b2d3d3b9a1d28762df54a8e2b0",
+    "snapshot_sha256": "821c27172b3c60540f34c2b740da910f1027a5cccdf8db99004c4cc8a159162e",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/242-blenheim-road-riccarton-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/250-great-north-road-henderson-auckland",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/250-great-north-road-henderson-auckland",
+    "checked_at": "2026-12-04T02:15:57.438188+00:00",
+    "title": "250 Great North Road, Henderson, Auckland",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": null,
+      "high": null
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "",
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "c74cd6761426b01ad8fe14b66dc9b5f33b734d66176cc7455314a84ca8a9b424",
+    "snapshot_sha256": "a2fd19d0aa5c681d983912180fca76de8fddd0e8405e0aefbd79656c6616118b",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/250-great-north-road-henderson-auckland.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/266-kilmore-street-christchurch-central-christchurch-c6136",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/266-kilmore-street-christchurch-central-christchurch-c6136",
+    "checked_at": "2026-12-04T02:15:58.768009+00:00",
+    "title": "266 Kilmore Street, Christchurch Central, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 799000,
+      "high": 825000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "266 Kilmore Street- Brooksfield",
+    "stock_rows": [
+      {
+        "Unit/Lot": "7",
+        "Internal": 91,
+        "Land Size": 81,
+        "Beds": "3 BR",
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Baths": "2.5 BA",
+        "Price": 799000
+      },
+      {
+        "Unit/Lot": "8",
+        "Internal": 91,
+        "Land Size": 80.8,
+        "Beds": "3 BR",
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Baths": "2.5 BA",
+        "Price": 809000
+      },
+      {
+        "Unit/Lot": "6",
+        "Internal": 91,
+        "Land Size": 81.2,
+        "Beds": "3 BR",
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Baths": "2.5 BA",
+        "Price": 799000
+      },
+      {
+        "Unit/Lot": "1",
+        "Internal": 91,
+        "Land Size": 118.4,
+        "Beds": "3 BR",
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Baths": "2.5 BA",
+        "Price": 825000
+      },
+      {
+        "Unit/Lot": "2",
+        "Internal": 91,
+        "Land Size": 81.9,
+        "Beds": "3 BR",
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Baths": "2.5 BA",
+        "Price": 799000
+      },
+      {
+        "Unit/Lot": "5",
+        "Internal": 91,
+        "Land Size": 81.4,
+        "Beds": "3 BR",
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Baths": "2.5 BA",
+        "Price": 799000
+      },
+      {
+        "Unit/Lot": "3",
+        "Internal": 91,
+        "Land Size": 81.7,
+        "Beds": "3 BR",
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Baths": "2.5 BA",
+        "Price": 799000
+      },
+      {
+        "Unit/Lot": "4",
+        "Internal": 91,
+        "Land Size": 81.5,
+        "Beds": "3 BR",
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Baths": "2.5 BA",
+        "Price": 799000
+      }
+    ],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "c6d4c7187963941fd067e35779f8fcb98076559a4b4b9d3c6023501311f8e0ef",
+    "snapshot_sha256": "685e35e9866842bf7cc543c07abd3f8a0f7f06546da53793aedec0160f2c60a3",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/266-kilmore-street-christchurch-central-christchurch-c6136.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/30-32-dundonald-street-tainui-dunedin-00af9",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/30-32-dundonald-street-tainui-dunedin-00af9",
+    "checked_at": "2026-12-04T02:15:59.124623+00:00",
+    "title": "30-32 Dundonald Street, Tainui, Dunedin",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 599000,
+      "high": 739000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "30-32 Dundonald Street - TGC Homes",
+    "stock_rows": [
+      {
+        "Internal": 80,
+        "Status": "Sold",
+        "Land": 62,
+        "Beds": "2 BR",
+        "Unit/Lot": "9",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 645000
+      },
+      {
+        "Internal": 113,
+        "Status": "Sold",
+        "Land": 105,
+        "Beds": "3 BR",
+        "Unit/Lot": "18",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 739000
+      },
+      {
+        "Internal": 80,
+        "Status": "Sold",
+        "Land": 62,
+        "Beds": "2 BR",
+        "Unit/Lot": "12",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 645000
+      },
+      {
+        "Internal": 75,
+        "Status": "Sold",
+        "Land": 61,
+        "Beds": "2 BR",
+        "Unit/Lot": "1",
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 625000
+      },
+      {
+        "Internal": 75,
+        "Status": "Sold",
+        "Land": 62,
+        "Beds": "2 BR",
+        "Unit/Lot": "5",
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 625000
+      },
+      {
+        "Internal": 75,
+        "Status": "Sold",
+        "Land": 61,
+        "Beds": "2 BR",
+        "Unit/Lot": "7",
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 625000
+      },
+      {
+        "Internal": 75,
+        "Status": "Sold",
+        "Land": 62,
+        "Beds": "2 BR",
+        "Unit/Lot": "4",
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 625000
+      },
+      {
+        "Internal": 80,
+        "Status": "Sold",
+        "Land": 61,
+        "Beds": "2 BR",
+        "Unit/Lot": "8",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 645000
+      },
+      {
+        "Internal": 80,
+        "Status": "Sold",
+        "Land": 62,
+        "Beds": "2 BR",
+        "Unit/Lot": "11",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 645000
+      },
+      {
+        "Internal": 112,
+        "Status": "Sold",
+        "Land": 76,
+        "Beds": "3 BR",
+        "Unit/Lot": "16",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 739000
+      },
+      {
+        "Internal": 80,
+        "Status": "Sold",
+        "Land": 62,
+        "Beds": "2 BR",
+        "Unit/Lot": "13",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 645000
+      },
+      {
+        "Internal": 80,
+        "Status": "Sold",
+        "Land": 62,
+        "Beds": "2 BR",
+        "Unit/Lot": "10",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 645000
+      },
+      {
+        "Internal": 113,
+        "Status": "Sold",
+        "Land": 76,
+        "Beds": "3 BR",
+        "Unit/Lot": "15",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 739000
+      },
+      {
+        "Internal": 75,
+        "Status": "Sold",
+        "Land": 62,
+        "Beds": "2 BR",
+        "Unit/Lot": "6",
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 625000
+      },
+      {
+        "Internal": 75,
+        "Status": "Sold",
+        "Land": 62,
+        "Beds": "2 BR",
+        "Unit/Lot": "3",
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 625000
+      },
+      {
+        "Internal": 75,
+        "Status": "Sold",
+        "Land": 62,
+        "Beds": "2 BR",
+        "Unit/Lot": "2",
+        "Car Park": "No Carpark",
+        "Baths": "1 BA",
+        "Price": 599000
+      },
+      {
+        "Internal": 112,
+        "Status": "Sold",
+        "Land": 76,
+        "Beds": "3 BR",
+        "Unit/Lot": "17",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 739000
+      },
+      {
+        "Internal": 80,
+        "Status": "Sold",
+        "Land": 94,
+        "Beds": "2 BR",
+        "Unit/Lot": "14",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 645000
+      }
+    ],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "d268ce0f80c56ed56bac45a03ce3e0c67b6d6fce053f0e8e55f70e9b7ed52347",
+    "snapshot_sha256": "e2573d7693f0f3be28c1574e298b67ef0463948e4c95d34e9a02c69684c2b00b",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/30-32-dundonald-street-tainui-dunedin-00af9.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/30-de-vere-crescent-chartwell-hamilton",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/30-de-vere-crescent-chartwell-hamilton",
+    "checked_at": "2026-12-04T02:16:00.425975+00:00",
+    "title": "30 De Vere Crescent, Chartwell, Hamilton",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 599000,
+      "high": 655000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "30 De Vere Crescent - Gribbons Group",
+    "stock_rows": [
+      {
+        "Status": "Sold",
+        "Beds": "2 BR",
+        "Lot": 89.8,
+        "Unit/Lot": "6",
+        "Additional Lot": "19",
+        "Internal": 99.5,
+        "Car Park": "1 Garage",
+        "Baths": "2 BA",
+        "Price": 655000
+      },
+      {
+        "Status": "Sold",
+        "Beds": "2 BR",
+        "Lot": 89,
+        "Unit/Lot": "10",
+        "Additional Lot": "15",
+        "Internal": 69,
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 599000
+      },
+      {
+        "Status": "Sold",
+        "Beds": "2 BR",
+        "Lot": 51.8,
+        "Unit/Lot": "3",
+        "Additional Lot": "13",
+        "Internal": 69.7,
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 619000
+      },
+      {
+        "Status": "Sold",
+        "Beds": "2 BR",
+        "Lot": 51,
+        "Unit/Lot": "2",
+        "Additional Lot": "12",
+        "Internal": 68.5,
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 619000
+      },
+      {
+        "Status": "Sold",
+        "Beds": "2 BR",
+        "Lot": 64.3,
+        "Unit/Lot": "1",
+        "Additional Lot": "11",
+        "Internal": 69.8,
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 619000
+      },
+      {
+        "Status": "Sold",
+        "Beds": "2 BR",
+        "Lot": 55.4,
+        "Unit/Lot": "8",
+        "Additional Lot": "17",
+        "Internal": 69,
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 599000
+      },
+      {
+        "Status": "Sold",
+        "Beds": "2 BR",
+        "Lot": 62.7,
+        "Unit/Lot": "5",
+        "Additional Lot": "18",
+        "Internal": 98.1,
+        "Car Park": "1 Garage",
+        "Baths": "2 BA",
+        "Price": 655000
+      },
+      {
+        "Status": "Sold",
+        "Beds": "2 BR",
+        "Lot": 55.4,
+        "Unit/Lot": "9",
+        "Additional Lot": "14",
+        "Internal": 69.5,
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 599000
+      },
+      {
+        "Status": "Sold",
+        "Beds": "2 BR",
+        "Lot": 60.5,
+        "Unit/Lot": "7",
+        "Additional Lot": "16",
+        "Internal": 69.5,
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 599000
+      },
+      {
+        "Status": "Sold",
+        "Beds": "2 BR",
+        "Lot": 85.8,
+        "Unit/Lot": "4",
+        "Internal": 100.7,
+        "Car Park": "1 Garage",
+        "Baths": "2 BA",
+        "Price": 655000
+      }
+    ],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "45a5963ce1d5bdf44f548511aecfef5367690a44e74c8e38c7fc9d32cf590360",
+    "snapshot_sha256": "e1d5eb60fbbb2f96fca20c9d50b14b5df61f85521ed9347a07b37ac3833e9e5d",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/30-de-vere-crescent-chartwell-hamilton.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/30-seon-place-birkdale-auckland",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/30-seon-place-birkdale-auckland",
+    "checked_at": "2026-12-04T02:16:00.688760+00:00",
+    "title": "30 Seon Place, Birkdale, Auckland",
+    "status": "active",
+    "category": "investment-picks",
+    "headline_price": {
+      "low": 669000,
+      "high": 749000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "30 Seon Place - Citrus Living",
+    "stock_rows": [
+      {
+        "Baths": "1 BA",
+        "Price": 749000,
+        "Lot": 133,
+        "Unit/Lot": "12",
+        "Internal": 67,
+        "Status": "Available",
+        "Car Park": "1 Carpark",
+        "Beds": "2 BR"
+      },
+      {
+        "Baths": "2 BA",
+        "Price": 739000,
+        "Lot": 81,
+        "Unit/Lot": "10",
+        "Internal": 74,
+        "Status": "Available",
+        "Car Park": "1 Carpark",
+        "Beds": "2 BR"
+      },
+      {
+        "Baths": "2 BA",
+        "Price": 749000,
+        "Lot": 110,
+        "Unit/Lot": "1",
+        "Internal": 71,
+        "Status": "Available",
+        "Car Park": "1 Carpark",
+        "Beds": "2 BR"
+      },
+      {
+        "Baths": "2 BA",
+        "Price": 759000,
+        "Lot": 116,
+        "Unit/Lot": "8",
+        "Internal": 74,
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Beds": "2 BR"
+      },
+      {
+        "Baths": "2 BA",
+        "Price": 699000,
+        "Lot": 62,
+        "Unit/Lot": "5",
+        "Internal": 72,
+        "Status": "Available",
+        "Car Park": "1 Carpark",
+        "Beds": "2 BR"
+      },
+      {
+        "Baths": "3 BA",
+        "Price": 829000,
+        "Lot": 126,
+        "Unit/Lot": "7",
+        "Internal": 90,
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Beds": "3 BR"
+      },
+      {
+        "Baths": "2 BA",
+        "Price": 669000,
+        "Lot": 66,
+        "Unit/Lot": "2",
+        "Internal": 71,
+        "Status": "Available",
+        "Car Park": "1 Carpark",
+        "Beds": "2 BR"
+      },
+      {
+        "Baths": "2 BA",
+        "Price": 739000,
+        "Lot": 81,
+        "Unit/Lot": "11",
+        "Internal": 74,
+        "Status": "Available",
+        "Car Park": "1 Carpark",
+        "Beds": "2 BR"
+      },
+      {
+        "Baths": "2 BA",
+        "Price": 669000,
+        "Lot": 63,
+        "Unit/Lot": "6",
+        "Internal": 72,
+        "Status": "Available",
+        "Car Park": "1 Carpark",
+        "Beds": "2 BR"
+      },
+      {
+        "Baths": "2 BA",
+        "Price": 739000,
+        "Lot": 81,
+        "Unit/Lot": "9",
+        "Internal": 74,
+        "Status": "Available",
+        "Car Park": "1 Carpark",
+        "Beds": "2 BR"
+      },
+      {
+        "Baths": "2 BA",
+        "Price": 739000,
+        "Lot": 94,
+        "Unit/Lot": "3",
+        "Internal": 71,
+        "Status": "Available",
+        "Car Park": "1 Carpark",
+        "Beds": "2 BR"
+      },
+      {
+        "Baths": "2 BA",
+        "Price": 739000,
+        "Lot": 114,
+        "Unit/Lot": "4",
+        "Internal": 76,
+        "Status": "Available",
+        "Car Park": "1 Carpark",
+        "Beds": "2 BR"
+      }
+    ],
+    "stock_error": null,
+    "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
+    "source_sha256": "4511021eec3ab0e4e4dc0ed012cc470c9234d86ce77fccc762b898ef132c83e6",
+    "snapshot_sha256": "4ce0bdd18e971d487510f086c7ecf4fd277485f06ad1d4ba1b44633842f31aac",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/30-seon-place-birkdale-auckland.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/31-bayfield-road-andersons-bay-dunedin",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/31-bayfield-road-andersons-bay-dunedin",
+    "checked_at": "2026-12-04T02:16:00.713772+00:00",
+    "title": "31 Bayfield Road, Andersons Bay, Dunedin",
+    "status": "active",
+    "category": "investment-picks",
+    "headline_price": {
+      "low": 615000,
+      "high": 765000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "31 Bayfield Road - TGC Homes",
+    "stock_rows": [
+      {
+        "Land": 63,
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 599000,
+        "Beds": "2 BR",
+        "Unit/Lot": "11",
+        "Internal": 81,
+        "Status": "Sold"
+      },
+      {
+        "Land": 88,
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 625000,
+        "Beds": "2 BR",
+        "Unit/Lot": "6",
+        "Internal": 81,
+        "Status": "Sold"
+      },
+      {
+        "Land": 81,
+        "Car Park": "1 Garage",
+        "Baths": "2 BA",
+        "Price": 765000,
+        "Beds": "3 BR",
+        "Unit/Lot": "14",
+        "Internal": 129,
+        "Status": "Sold"
+      },
+      {
+        "Land": 94,
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 715000,
+        "Beds": "3 BR",
+        "Unit/Lot": "4",
+        "Internal": 100,
+        "Status": "Sold"
+      },
+      {
+        "Land": 71,
+        "Car Park": "1 Garage",
+        "Baths": "2 BA",
+        "Price": 765000,
+        "Beds": "3 BR",
+        "Unit/Lot": "16",
+        "Internal": 129,
+        "Status": "Sold"
+      },
+      {
+        "Land": 66,
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 599000,
+        "Beds": "2 BR",
+        "Unit/Lot": "12",
+        "Internal": 81,
+        "Status": "Sold"
+      },
+      {
+        "Land": 94,
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 715000,
+        "Beds": "3 BR",
+        "Unit/Lot": "3",
+        "Internal": 100,
+        "Status": "Available"
+      },
+      {
+        "Land": 110,
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 625000,
+        "Beds": "2 BR",
+        "Unit/Lot": "13",
+        "Internal": 81,
+        "Status": "Sold"
+      },
+      {
+        "Land": 66,
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 615000,
+        "Beds": "2 BR",
+        "Unit/Lot": "9",
+        "Internal": 81,
+        "Status": "Available"
+      },
+      {
+        "Land": 91,
+        "Car Park": "1 Garage",
+        "Baths": "2 BA",
+        "Price": 765000,
+        "Beds": "3 BR",
+        "Unit/Lot": "18",
+        "Internal": 129,
+        "Status": "Sold"
+      },
+      {
+        "Land": 71,
+        "Car Park": "1 Garage",
+        "Baths": "2 BA",
+        "Price": 765000,
+        "Beds": "3 BR",
+        "Unit/Lot": "15",
+        "Internal": 129,
+        "Status": "Sold"
+      },
+      {
+        "Land": 66,
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 599000,
+        "Beds": "2 BR",
+        "Unit/Lot": "7",
+        "Internal": 81,
+        "Status": "Sold"
+      },
+      {
+        "Land": 94,
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 715000,
+        "Beds": "3 BR",
+        "Unit/Lot": "5",
+        "Internal": 100,
+        "Status": "Sold"
+      },
+      {
+        "Land": 94,
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 715000,
+        "Beds": "3 BR",
+        "Unit/Lot": "2",
+        "Internal": 100,
+        "Status": "Available"
+      },
+      {
+        "Land": 63,
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 615000,
+        "Beds": "2 BR",
+        "Unit/Lot": "10",
+        "Internal": 81,
+        "Status": "Sold"
+      },
+      {
+        "Land": 91,
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 715000,
+        "Beds": "3 BR",
+        "Unit/Lot": "1",
+        "Internal": 100,
+        "Status": "Available"
+      },
+      {
+        "Land": 66,
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 599000,
+        "Beds": "2 BR",
+        "Unit/Lot": "8",
+        "Internal": 81,
+        "Status": "Sold"
+      },
+      {
+        "Land": 71,
+        "Car Park": "1 Garage",
+        "Baths": "2 BA",
+        "Price": 765000,
+        "Beds": "3 BR",
+        "Unit/Lot": "17",
+        "Internal": 129,
+        "Status": "Under Contract"
+      }
+    ],
+    "stock_error": null,
+    "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
+    "source_sha256": "10af973a0b32ded261acfe3a72ffd300bc6d2e069bf7afa66ce0b075d9fab23e",
+    "snapshot_sha256": "a0a8d2a670fd2d4ee91d6581c65cef1b1c6333a71245a914d4d7fb9d159bef76",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/31-bayfield-road-andersons-bay-dunedin.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/342-waiwhetu-road-fairfield-lower-hutt-3fd22",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/342-waiwhetu-road-fairfield-lower-hutt-3fd22",
+    "checked_at": "2026-12-04T02:16:01.098743+00:00",
+    "title": "342 Waiwhetu Road, Fairfield, Lower Hutt",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 619000,
+      "high": 869000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "342 Waiwhetu Road - Faisander",
+    "stock_rows": [
+      {
+        "Status": "Sold",
+        "Beds": "2 BR",
+        "Lot": 67,
+        "Unit/Lot": "18",
+        "Internal": 81,
+        "Car Park": "No Carpark",
+        "Baths": "1.5 BA",
+        "Price": 619000
+      },
+      {
+        "Status": "Sold",
+        "Beds": "4 BR",
+        "Lot": 96,
+        "Unit/Lot": "22",
+        "Internal": 112,
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 845000
+      },
+      {
+        "Status": "Sold",
+        "Beds": "2 BR",
+        "Lot": 71,
+        "Unit/Lot": "2",
+        "Internal": 87,
+        "Car Park": "No Carpark",
+        "Baths": "1.5 BA",
+        "Price": 625000
+      },
+      {
+        "Status": "Sold",
+        "Beds": "2 BR",
+        "Lot": 67,
+        "Unit/Lot": "16",
+        "Internal": 81,
+        "Car Park": "No Carpark",
+        "Baths": "1.5 BA",
+        "Price": 649000
+      },
+      {
+        "Status": "Sold",
+        "Beds": "2 BR",
+        "Lot": 74,
+        "Unit/Lot": "4",
+        "Internal": 87,
+        "Car Park": "1 Carpark",
+        "Baths": "1.5 BA",
+        "Price": 679000
+      },
+      {
+        "Status": "Sold",
+        "Beds": "2 BR",
+        "Lot": 77,
+        "Unit/Lot": "8",
+        "Internal": 83,
+        "Car Park": "1 Carpark",
+        "Baths": "1.5 BA",
+        "Price": 679000
+      },
+      {
+        "Status": "Sold",
+        "Beds": "2 BR",
+        "Lot": 72,
+        "Unit/Lot": "3",
+        "Internal": 87,
+        "Car Park": "No Carpark",
+        "Baths": "1.5 BA",
+        "Price": 629000
+      },
+      {
+        "Status": "Sold",
+        "Beds": "2 BR",
+        "Lot": 109,
+        "Unit/Lot": "1",
+        "Internal": 89,
+        "Car Park": "1 Carpark",
+        "Baths": "1.5 BA",
+        "Price": 700000
+      },
+      {
+        "Status": "Sold",
+        "Beds": "2 BR",
+        "Lot": 70,
+        "Unit/Lot": "6",
+        "Internal": 87,
+        "Car Park": "1 Carpark",
+        "Baths": "1.5 BA",
+        "Price": 669000
+      },
+      {
+        "Status": "Sold",
+        "Beds": "2 BR",
+        "Lot": 67,
+        "Unit/Lot": "19",
+        "Internal": 82,
+        "Car Park": "1 Carpark",
+        "Baths": "1.5 BA",
+        "Price": 649000
+      },
+      {
+        "Status": "Sold",
+        "Beds": "2 BR",
+        "Lot": 69,
+        "Unit/Lot": "5",
+        "Internal": 87,
+        "Car Park": "1 Carpark",
+        "Baths": "1.5 BA",
+        "Price": 679000
+      },
+      {
+        "Status": "Sold",
+        "Beds": "2 BR",
+        "Lot": 135,
+        "Unit/Lot": "7",
+        "Internal": 89,
+        "Car Park": "1 Carpark",
+        "Baths": "1.5 BA",
+        "Price": 729000
+      },
+      {
+        "Status": "Sold",
+        "Beds": "2 BR",
+        "Lot": 67,
+        "Unit/Lot": "17",
+        "Internal": 82,
+        "Car Park": "No Carpark",
+        "Baths": "1.5 BA",
+        "Price": 639000
+      },
+      {
+        "Status": "Sold",
+        "Beds": "4 BR",
+        "Lot": 198,
+        "Unit/Lot": "24",
+        "Internal": 119,
+        "Car Park": "2 Carparks",
+        "Baths": "2.5 BA",
+        "Price": 869000
+      },
+      {
+        "Status": "Sold",
+        "Beds": "4 BR",
+        "Lot": 96,
+        "Unit/Lot": "23",
+        "Internal": 112,
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 779000
+      },
+      {
+        "Status": "Sold",
+        "Beds": "3 BR",
+        "Lot": 97,
+        "Unit/Lot": "20",
+        "Internal": 112,
+        "Car Park": "1 Carpark",
+        "Baths": "2.5 BA",
+        "Price": 859000
+      },
+      {
+        "Status": "Sold",
+        "Beds": "2 BR",
+        "Lot": 76,
+        "Unit/Lot": "10",
+        "Internal": 82,
+        "Car Park": "1 Carpark",
+        "Baths": "1.5 BA",
+        "Price": 679000
+      },
+      {
+        "Status": "Sold",
+        "Beds": "3 BR",
+        "Lot": 96,
+        "Unit/Lot": "21",
+        "Internal": 112,
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 839000
+      },
+      {
+        "Status": "Sold",
+        "Beds": "2 BR",
+        "Lot": 76,
+        "Unit/Lot": "12",
+        "Internal": 83,
+        "Car Park": "1 Carpark",
+        "Baths": "1.5 BA",
+        "Price": 679000
+      },
+      {
+        "Status": "Sold",
+        "Beds": "2 BR",
+        "Lot": 72,
+        "Unit/Lot": "15",
+        "Internal": 82,
+        "Car Park": "1 Carpark",
+        "Baths": "1.5 BA",
+        "Price": 679000
+      },
+      {
+        "Status": "Sold",
+        "Beds": "2 BR",
+        "Lot": 110,
+        "Unit/Lot": "14",
+        "Internal": 84,
+        "Car Park": "1 Carpark",
+        "Baths": "1.5 BA",
+        "Price": 689000
+      },
+      {
+        "Status": "Sold",
+        "Beds": "2 BR",
+        "Lot": 76,
+        "Unit/Lot": "9",
+        "Internal": 83,
+        "Car Park": "1 Carpark",
+        "Baths": "1.5 BA",
+        "Price": 679000
+      },
+      {
+        "Status": "Sold",
+        "Beds": "2 BR",
+        "Lot": 76,
+        "Unit/Lot": "11",
+        "Internal": 82,
+        "Car Park": "1 Carpark",
+        "Baths": "1.5 BA",
+        "Price": 679000
+      },
+      {
+        "Status": "Sold",
+        "Beds": "2 BR",
+        "Lot": 76,
+        "Unit/Lot": "13",
+        "Internal": 83,
+        "Car Park": "1 Carpark",
+        "Baths": "1.5 BA",
+        "Price": 685000
+      }
+    ],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "77a68dce2d4054967882b21f87b70240ca04b97a4f03ef694dee30dcdfced650",
+    "snapshot_sha256": "dd626fc01c372a4d4bcc47743ef31dd0e95ae5c68f734d3107eac668fe617516",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/342-waiwhetu-road-fairfield-lower-hutt-3fd22.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/344-gloucester-street-linwood-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/344-gloucester-street-linwood-christchurch",
+    "checked_at": "2026-12-04T02:16:01.833108+00:00",
+    "title": "344 Gloucester Street, Linwood, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 629000,
+      "high": 739000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "344 Gloucester Street - Growcott Freer",
+    "stock_rows": [
+      {
+        "Beds": "2 BR",
+        "Baths": "2 BA",
+        "Price": 629000,
+        "Lot": 86,
+        "Lot Number": "6",
+        "Internal": 76,
+        "Status": "Sold",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Beds": "2 BR",
+        "Baths": "2 BA",
+        "Price": 629000,
+        "Lot": 72,
+        "Lot Number": "4",
+        "Internal": 76.47,
+        "Status": "Sold",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Beds": "2 BR",
+        "Baths": "2 BA",
+        "Price": 629000,
+        "Lot": 72,
+        "Lot Number": "15",
+        "Internal": 76.47,
+        "Status": "Sold",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Beds": "2 BR",
+        "Baths": "2 BA",
+        "Price": 629000,
+        "Lot": 111,
+        "Lot Number": "1",
+        "Internal": 77.15,
+        "Status": "Sold",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Beds": "2 BR",
+        "Baths": "2 BA",
+        "Price": 629000,
+        "Lot": 86,
+        "Lot Number": "5",
+        "Internal": 75.91,
+        "Status": "Sold",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Beds": "2 BR",
+        "Baths": "2 BA",
+        "Price": 629000,
+        "Lot": 72,
+        "Lot Number": "12",
+        "Internal": 76.47,
+        "Status": "Sold",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Beds": "2 BR",
+        "Baths": "2 BA",
+        "Price": 629000,
+        "Lot": 72,
+        "Lot Number": "7",
+        "Internal": 76.47,
+        "Status": "Sold",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Beds": "2 BR",
+        "Baths": "2 BA",
+        "Price": 629000,
+        "Lot": 72,
+        "Lot Number": "11",
+        "Internal": 76.47,
+        "Status": "Sold",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Beds": "2 BR",
+        "Baths": "2 BA",
+        "Price": 629000,
+        "Lot": 72,
+        "Lot Number": "14",
+        "Internal": 76.47,
+        "Status": "Sold",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Beds": "2 BR",
+        "Baths": "2 BA",
+        "Price": 629000,
+        "Lot": 72,
+        "Lot Number": "3",
+        "Internal": 76.47,
+        "Status": "Sold",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Beds": "2 BR",
+        "Baths": "2 BA",
+        "Price": 599000,
+        "Lot": 72,
+        "Lot Number": "2",
+        "Internal": 76.47,
+        "Status": "Sold",
+        "Car Park": "No Carpark"
+      },
+      {
+        "Beds": "3 BR",
+        "Baths": "2 BA",
+        "Price": 739000,
+        "Lot": 150,
+        "Lot Number": "9",
+        "Internal": 114.46,
+        "Status": "Sold",
+        "Car Park": "1 Garage"
+      },
+      {
+        "Beds": "2 BR",
+        "Baths": "2 BA",
+        "Price": 629000,
+        "Lot": 106,
+        "Lot Number": "10",
+        "Internal": 75.6,
+        "Status": "Sold",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Beds": "2 BR",
+        "Baths": "2 BA",
+        "Price": 629000,
+        "Lot": 72,
+        "Lot Number": "8",
+        "Internal": 76.47,
+        "Status": "Sold",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Beds": "2 BR",
+        "Baths": "2 BA",
+        "Price": 629000,
+        "Lot": 72,
+        "Lot Number": "13",
+        "Internal": 76.47,
+        "Status": "Sold",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Beds": "3 BR",
+        "Baths": "2 BA",
+        "Price": 739000,
+        "Lot": 131,
+        "Lot Number": "16",
+        "Internal": 114.46,
+        "Status": "Sold",
+        "Car Park": "1 Garage"
+      }
+    ],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "f81a88bed732cffb868946c461f54f9d459dc30c20588663dd09933851cbe839",
+    "snapshot_sha256": "1acf3219822f20c66008e4f38db7290ea966785158057955b2ab2ea05e393355",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/344-gloucester-street-linwood-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/373-st-asaph-street-christchurch-central-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/373-st-asaph-street-christchurch-central-christchurch",
+    "checked_at": "2026-12-04T02:16:02.670700+00:00",
+    "title": "373 St Asaph Street, Christchurch Central, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": null,
+      "high": null
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "",
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "79a8b1984d1092d45a1893f5392847095034b612d89616ea58ecea8d8c48dedf",
+    "snapshot_sha256": "7d14c8cc9fff706b272f5a735197e9c5e72eacdda4ebe0e0334d9879573ce235",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/373-st-asaph-street-christchurch-central-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/38-buffon-street-waltham-christchurch-fd7e5",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/38-buffon-street-waltham-christchurch-fd7e5",
+    "checked_at": "2026-12-04T02:16:03.661125+00:00",
+    "title": "38 Buffon Street, Waltham, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 699000,
+      "high": 727000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "38 Buffon Street - Brooksfield",
+    "stock_rows": [
+      {
+        "Unit/Lot": "7",
+        "Internal": 98,
+        "Land Size": 90,
+        "Beds": "3 BR",
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Baths": "1.5 BA",
+        "Price": 723000
+      },
+      {
+        "Unit/Lot": "3",
+        "Internal": 96.9,
+        "Land Size": 72,
+        "Beds": "3 BR",
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Baths": "1.5 BA",
+        "Price": 699000
+      },
+      {
+        "Unit/Lot": "2",
+        "Internal": 96.9,
+        "Land Size": 72,
+        "Beds": "3 BR",
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Baths": "1.5 BA",
+        "Price": 699000
+      },
+      {
+        "Unit/Lot": "1",
+        "Internal": 98,
+        "Land Size": 104,
+        "Beds": "3 BR",
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Baths": "1.5 BA",
+        "Price": 727000
+      },
+      {
+        "Unit/Lot": "6",
+        "Internal": 96.9,
+        "Land Size": 72,
+        "Beds": "3 BR",
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Baths": "1.5 BA",
+        "Price": 717000
+      },
+      {
+        "Unit/Lot": "5",
+        "Internal": 96.9,
+        "Land Size": 72,
+        "Beds": "3 BR",
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Baths": "1.5 BA",
+        "Price": 699000
+      },
+      {
+        "Unit/Lot": "4",
+        "Internal": 96.9,
+        "Land Size": 72,
+        "Beds": "3 BR",
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Baths": "1.5 BA",
+        "Price": 699000
+      }
+    ],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "b558b7b94518567279305a38b8a387d8b7fb3fcee4eb225ba9949474869313c2",
+    "snapshot_sha256": "c094e1ed79b4b1f42fb9aa5551e8184ede7c9f592787b0f27c80e91301593c9f",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/38-buffon-street-waltham-christchurch-fd7e5.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/38-chelsea-street-linwood-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/38-chelsea-street-linwood-christchurch",
+    "checked_at": "2026-12-04T02:16:03.964330+00:00",
+    "title": "38 Chelsea Street, Linwood, Christchurch",
+    "status": "active",
+    "category": "current-properties",
+    "headline_price": {
+      "low": 489000,
+      "high": null
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "38 Chelsea Street - Wolfbrook",
+    "stock_rows": [
+      {
+        "Beds": "2 BR",
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 534000,
+        "Lot": 85,
+        "Unit/Lot": "5",
+        "Internal": 70.99,
+        "Status": "Sold"
+      },
+      {
+        "Beds": "2 BR",
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 517000,
+        "Lot": 85,
+        "Unit/Lot": "6",
+        "Internal": 70.99,
+        "Status": "Sold"
+      },
+      {
+        "Beds": "2 BR",
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 489000,
+        "Lot": 85,
+        "Unit/Lot": "7",
+        "Internal": 70.99,
+        "Status": "Available"
+      },
+      {
+        "Beds": "2 BR",
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 539000,
+        "Lot": 114,
+        "Unit/Lot": "9",
+        "Internal": 71.04,
+        "Status": "Sold"
+      },
+      {
+        "Beds": "2 BR",
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 519000,
+        "Lot": 85,
+        "Unit/Lot": "8",
+        "Internal": 70.99,
+        "Status": "Sold"
+      },
+      {
+        "Beds": "2 BR",
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 529000,
+        "Lot": 80,
+        "Unit/Lot": "3",
+        "Internal": 71.26,
+        "Status": "Sold"
+      },
+      {
+        "Beds": "2 BR",
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 489000,
+        "Lot": 64,
+        "Unit/Lot": "2",
+        "Internal": 70.99,
+        "Status": "Available"
+      },
+      {
+        "Beds": "2 BR",
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 529000,
+        "Lot": 87,
+        "Unit/Lot": "1",
+        "Internal": 71.81,
+        "Status": "Sold"
+      },
+      {
+        "Beds": "2 BR",
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 529000,
+        "Lot": 117,
+        "Unit/Lot": "4",
+        "Internal": 71.04,
+        "Status": "Sold"
+      }
+    ],
+    "stock_error": null,
+    "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
+    "source_sha256": "b57bb3d2df907314af9b80cfb50b915f371674d3c89ab3976c1ba73174cda72a",
+    "snapshot_sha256": "cb9240ff10538224cb67b22eca8c165d19b67b7be42b5f519c8f472282ec41d3",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/38-chelsea-street-linwood-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/382-colombo-street-sydenham-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/382-colombo-street-sydenham-christchurch",
+    "checked_at": "2026-12-04T02:16:04.257310+00:00",
+    "title": "382 Colombo Street, Sydenham, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 409000,
+      "high": 849000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "382 Colombo Street - M Group",
+    "stock_rows": [
+      {
+        "Car Park": "1 Carpark",
+        "Beds": "1 BR",
+        "Lot": 108,
+        "Unit": "2",
+        "Internal": 56.27,
+        "Status": "Sold",
+        "Baths": "1 BA",
+        "Price": 459000,
+        "Lot Number": "10"
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Beds": "1 BR",
+        "Lot": 72,
+        "Unit": "15",
+        "Internal": 51.17,
+        "Status": "Sold",
+        "Baths": "1 BA",
+        "Price": 459000,
+        "Lot Number": "8"
+      },
+      {
+        "Car Park": "No Carpark",
+        "Lot": 128,
+        "Unit": "20",
+        "Internal": 84.36,
+        "Status": "Available",
+        "Price": 499000,
+        "Lot Number": "9"
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Beds": "1 + 2 BR",
+        "Lot": 80,
+        "Unit": "9 + 10",
+        "Internal": 122.48,
+        "Status": "Sold",
+        "Baths": "1 + 2 BR",
+        "Price": 849000,
+        "Lot Number": "5"
+      },
+      {
+        "Car Park": "No Carpark",
+        "Beds": "1 BR",
+        "Lot": 98,
+        "Unit": "12",
+        "Internal": 54.73,
+        "Status": "Sold",
+        "Baths": "1 BA",
+        "Price": 409000,
+        "Lot Number": "11"
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Beds": "1 + 2 BR",
+        "Lot": 69,
+        "Unit": "3 + 4",
+        "Internal": 126.8,
+        "Status": "Sold",
+        "Baths": "1 + 2 BR",
+        "Price": 849000,
+        "Lot Number": "2"
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Beds": "2 BR",
+        "Lot": 65,
+        "Unit": "17",
+        "Internal": 81.28,
+        "Status": "Sold",
+        "Baths": "1 BA",
+        "Price": 569000,
+        "Lot Number": "14"
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Beds": "1 BR",
+        "Lot": 82,
+        "Unit": "16",
+        "Internal": 55.5,
+        "Status": "Sold",
+        "Baths": "1 BA",
+        "Price": 459000,
+        "Lot Number": "13"
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Beds": "2 BR",
+        "Lot": 55,
+        "Unit": "18",
+        "Internal": 81.83,
+        "Status": "Sold",
+        "Baths": "1 BA",
+        "Price": 569000,
+        "Lot Number": "15"
+      },
+      {
+        "Car Park": "No Carpark",
+        "Beds": "1 BR",
+        "Lot": 80,
+        "Unit": "14",
+        "Internal": 54.05,
+        "Status": "Sold",
+        "Baths": "1 BA",
+        "Price": 409000,
+        "Lot Number": "12"
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Beds": "1 + 2 BR",
+        "Lot": 65,
+        "Unit": "5 + 6",
+        "Internal": 122.79,
+        "Status": "Sold",
+        "Baths": "1 + 2 BR",
+        "Price": 849000,
+        "Lot Number": "3"
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Beds": "1 BR",
+        "Lot": 78,
+        "Unit": "11",
+        "Internal": 50.6,
+        "Status": "Sold",
+        "Baths": "1 BA",
+        "Price": 459000,
+        "Lot Number": "6"
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Beds": "1 + 2 BR",
+        "Lot": 65,
+        "Unit": "7 + 8",
+        "Internal": 122.79,
+        "Status": "Sold",
+        "Baths": "1 + 2 BR",
+        "Price": 849000,
+        "Lot Number": "4"
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Beds": "1 BR",
+        "Lot": 70,
+        "Unit": "13",
+        "Internal": 51.17,
+        "Status": "Sold",
+        "Baths": "1 BA",
+        "Price": 459000,
+        "Lot Number": "7"
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Beds": "2 BR",
+        "Lot": 56,
+        "Unit": "19",
+        "Internal": 82.66,
+        "Status": "Sold",
+        "Baths": "1 BA",
+        "Price": 569000,
+        "Lot Number": "16"
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Beds": "1 BR",
+        "Lot": 89,
+        "Unit": "1",
+        "Internal": 52.06,
+        "Status": "Sold",
+        "Baths": "1 BA",
+        "Price": 459000,
+        "Lot Number": "1"
+      }
+    ],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "ebf3f0d557b328b8f1837a9284eb4e4a11d5b9ef2a6ce991eeb116bfbdf4e5d2",
+    "snapshot_sha256": "4bd16926247ffc622df9908ddb52dc90f81fe23b71976b988b1c7d10b909880a",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/382-colombo-street-sydenham-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/41-middleton-road-upper-riccarton-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/41-middleton-road-upper-riccarton-christchurch",
+    "checked_at": "2026-12-04T02:16:07.159778+00:00",
+    "title": "41 Middleton Road, Upper Riccarton, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 829000,
+      "high": 839000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "41 Middleton Road - Wolfbrook",
+    "stock_rows": [
+      {
+        "Car Park": "1 Carpark",
+        "Beds": "4 BR",
+        "Lot": 124,
+        "Unit/Lot": "1",
+        "Internal": 122.53,
+        "Status": "Sold",
+        "Baths": "4 BA",
+        "Price": 829000
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Beds": "4 BR",
+        "Lot": 140,
+        "Unit/Lot": "2",
+        "Internal": 122.53,
+        "Status": "Sold",
+        "Baths": "4 BA",
+        "Price": 829000
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Beds": "4 BR",
+        "Lot": 133,
+        "Unit/Lot": "4",
+        "Internal": 122.53,
+        "Status": "Sold",
+        "Baths": "4 BA",
+        "Price": 829000
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Beds": "4 BR",
+        "Lot": 140,
+        "Unit/Lot": "3",
+        "Internal": 122.53,
+        "Status": "Sold",
+        "Baths": "4 BA",
+        "Price": 829000
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Beds": "4 BR",
+        "Lot": 141,
+        "Unit/Lot": "6",
+        "Internal": 122.53,
+        "Status": "Sold",
+        "Baths": "4 BA",
+        "Price": 839000
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Beds": "4 BR",
+        "Lot": 133,
+        "Unit/Lot": "5",
+        "Internal": 122.53,
+        "Status": "Sold",
+        "Baths": "4 BA",
+        "Price": 829000
+      }
+    ],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "1227ee6ae38fff6de13e10bade2b8fcc559f2b68d157f4ce038f62002479cfb2",
+    "snapshot_sha256": "59752592ebabbd9ee59437b041a41ab75341437e0e00d2f7da2b9e705c6923f5",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/41-middleton-road-upper-riccarton-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/43-barbour-street-waltham-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/43-barbour-street-waltham-christchurch",
+    "checked_at": "2026-12-04T02:16:07.452764+00:00",
+    "title": "43 Barbour Street, Waltham, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": null,
+      "high": null
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "",
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "aabb443dedf944cc6d593fc91fbb7661a04d9220586bc9f99e5498e538362809",
+    "snapshot_sha256": "0d7c5103c63552e22ee643ff8c2095622334148576e122201d65c3f6536e34b6",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/43-barbour-street-waltham-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/45-champion-street-edgeware-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/45-champion-street-edgeware-christchurch",
+    "checked_at": "2026-12-04T02:16:08.671448+00:00",
+    "title": "45 Champion Street, Edgeware, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 599000,
+      "high": 609000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "45 Champion Street - DC Living",
+    "stock_rows": [
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Lot": 76,
+        "Unit/Lot": "7",
+        "Internal": 74.21,
+        "Status": "Sold",
+        "Price": 579000,
+        "Beds": "2 BR"
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Lot": 81,
+        "Unit/Lot": "4",
+        "Internal": 74.29,
+        "Status": "Sold",
+        "Price": 579000,
+        "Beds": "2 BR"
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Lot": 86,
+        "Unit/Lot": "1",
+        "Internal": 83.23,
+        "Status": "Sold",
+        "Price": 0,
+        "Beds": "2 BR"
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Lot": 103,
+        "Unit/Lot": "8",
+        "Internal": 87.15,
+        "Status": "Sold",
+        "Price": 0,
+        "Beds": "2 BR"
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Lot": 81,
+        "Unit/Lot": "5",
+        "Internal": 74.29,
+        "Status": "Sold",
+        "Price": 579000,
+        "Beds": "2 BR"
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Lot": 97,
+        "Unit/Lot": "2",
+        "Internal": 83.23,
+        "Status": "Sold",
+        "Price": 589000,
+        "Beds": "2 BR"
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Lot": 101,
+        "Unit/Lot": "3",
+        "Internal": 75.75,
+        "Status": "Sold",
+        "Price": 0,
+        "Beds": "2 BR"
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Lot": 81,
+        "Unit/Lot": "6",
+        "Internal": 74.29,
+        "Status": "Sold",
+        "Price": 579000,
+        "Beds": "2 BR"
+      }
+    ],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "eadbb76405f95ac7b618f05cbd9827c795872694d1a273576ecfb169830d4f2f",
+    "snapshot_sha256": "63aa2a35e61f0322c1843f71859fe7b2fef1ebc238b35a62480205bf516c3f43",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/45-champion-street-edgeware-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/48-moire-road-massey-auckland",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/48-moire-road-massey-auckland",
+    "checked_at": "2026-12-04T02:16:09.390162+00:00",
+    "title": "48 Moire Road, Massey, Auckland",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": null,
+      "high": null
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "48 Moire Road, Auckland- Mike Greer",
+    "stock_rows": [
+      {
+        "Land": 64,
+        "Beds": "2 BR",
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 675000,
+        "Unit/Lot": "7",
+        "Internal": 69,
+        "Status": "Sold"
+      },
+      {
+        "Land": 65,
+        "Beds": "1 BR + study",
+        "Car Park": "No Carpark",
+        "Baths": "1 BA",
+        "Price": 585000,
+        "Unit/Lot": "3",
+        "Internal": 60,
+        "Status": "Sold"
+      },
+      {
+        "Land": 61,
+        "Beds": "2 BR",
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 670000,
+        "Unit/Lot": "16",
+        "Internal": 69,
+        "Status": "Sold"
+      },
+      {
+        "Land": 64,
+        "Beds": "2 BR",
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 675000,
+        "Unit/Lot": "6",
+        "Internal": 69,
+        "Status": "Sold"
+      },
+      {
+        "Land": 78,
+        "Beds": "1 BR + study",
+        "Car Park": "No Carpark",
+        "Baths": "1 BA",
+        "Price": 629000,
+        "Unit/Lot": "4",
+        "Internal": 60,
+        "Status": "Sold"
+      },
+      {
+        "Land": 104,
+        "Beds": "2 BR",
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 735000,
+        "Unit/Lot": "5",
+        "Internal": 71,
+        "Status": "Sold"
+      },
+      {
+        "Land": 61,
+        "Beds": "2 BR",
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 599000,
+        "Unit/Lot": "17",
+        "Internal": 69,
+        "Status": "Sold"
+      },
+      {
+        "Land": 61,
+        "Beds": "2 BR",
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 725000,
+        "Unit/Lot": "18",
+        "Internal": 69,
+        "Status": "Sold"
+      },
+      {
+        "Land": 64,
+        "Beds": "2 BR",
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 725000,
+        "Unit/Lot": "9",
+        "Internal": 69,
+        "Status": "Sold"
+      },
+      {
+        "Land": 125,
+        "Beds": "2 BR",
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 735000,
+        "Unit/Lot": "20",
+        "Internal": 70,
+        "Status": "Sold"
+      },
+      {
+        "Land": 61,
+        "Beds": "2 BR",
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 670000,
+        "Unit/Lot": "14",
+        "Internal": 69,
+        "Status": "Sold"
+      },
+      {
+        "Land": 65,
+        "Beds": "1 BR + study",
+        "Car Park": "No Carpark",
+        "Baths": "1 BA",
+        "Price": 585000,
+        "Unit/Lot": "2",
+        "Internal": 60,
+        "Status": "Sold"
+      },
+      {
+        "Land": 64,
+        "Beds": "2 BR",
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 649000,
+        "Unit/Lot": "10",
+        "Internal": 69,
+        "Status": "Sold"
+      },
+      {
+        "Land": 61,
+        "Beds": "2 BR",
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 725000,
+        "Unit/Lot": "19",
+        "Internal": 69,
+        "Status": "Sold"
+      },
+      {
+        "Land": 69,
+        "Beds": "2 BR",
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 699000,
+        "Unit/Lot": "12",
+        "Internal": 69,
+        "Status": "Sold"
+      },
+      {
+        "Land": 64,
+        "Beds": "2 BR",
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 725000,
+        "Unit/Lot": "11",
+        "Internal": 69,
+        "Status": "Sold"
+      },
+      {
+        "Land": 64,
+        "Beds": "2 BR",
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 660000,
+        "Unit/Lot": "8",
+        "Internal": 69,
+        "Status": "Sold"
+      },
+      {
+        "Land": 61,
+        "Beds": "2 BR",
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 599000,
+        "Unit/Lot": "15",
+        "Internal": 69,
+        "Status": "Sold"
+      },
+      {
+        "Land": 98,
+        "Beds": "1 BR + study",
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 649000,
+        "Unit/Lot": "1",
+        "Internal": 61,
+        "Status": "Sold"
+      },
+      {
+        "Land": 123,
+        "Beds": "2 BR",
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 789000,
+        "Unit/Lot": "13",
+        "Internal": 69,
+        "Status": "Sold"
+      }
+    ],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "1008a677173ea314eaab3d515960579882038b12ded5b3bb2ef309c438156615",
+    "snapshot_sha256": "a16dbab7aa37a1cbdf3d9ea8f7f8b3643fee80c922d286c848a424d6eee26404",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/48-moire-road-massey-auckland.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/49-onslow-street-st-albans-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/49-onslow-street-st-albans-christchurch",
+    "checked_at": "2026-12-04T02:16:11.319967+00:00",
+    "title": "49 Onslow Street, St Albans, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 649000,
+      "high": 1249000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "49 Onslow Street - Growcott Freer",
+    "stock_rows": [
+      {
+        "Price": 1249000,
+        "Internal": 169,
+        "Status": "Sold",
+        "Car Park": "1 Garage",
+        "Baths": "3 BA",
+        "Beds": "3 BR",
+        "Lot": 106,
+        "Lot Number": "1"
+      },
+      {
+        "Price": 719000,
+        "Internal": 80,
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Beds": "2 BR",
+        "Lot": 71,
+        "Lot Number": "15"
+      },
+      {
+        "Price": 719000,
+        "Internal": 80,
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Beds": "2 BR",
+        "Lot": 71,
+        "Lot Number": "18"
+      },
+      {
+        "Price": 719000,
+        "Internal": 76,
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Beds": "2 BR",
+        "Lot": 103,
+        "Lot Number": "6"
+      },
+      {
+        "Price": 719000,
+        "Internal": 77,
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Beds": "2 BR",
+        "Lot": 68,
+        "Lot Number": "12"
+      },
+      {
+        "Price": 719000,
+        "Internal": 80,
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Beds": "2 BR",
+        "Lot": 71,
+        "Lot Number": "19"
+      },
+      {
+        "Price": 719000,
+        "Internal": 77,
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Beds": "2 BR",
+        "Lot": 68,
+        "Lot Number": "8"
+      },
+      {
+        "Price": 689000,
+        "Internal": 77,
+        "Status": "Sold",
+        "Car Park": "No Carpark",
+        "Baths": "2 BA",
+        "Beds": "2 BR",
+        "Lot": 68,
+        "Lot Number": "10"
+      },
+      {
+        "Price": 719000,
+        "Internal": 77,
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Beds": "2 BR",
+        "Lot": 68,
+        "Lot Number": "11"
+      },
+      {
+        "Price": 719000,
+        "Internal": 77,
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Beds": "2 BR",
+        "Lot": 68,
+        "Lot Number": "9"
+      },
+      {
+        "Price": 1249000,
+        "Internal": 170,
+        "Status": "Sold",
+        "Car Park": "1 Garage",
+        "Baths": "3 BA",
+        "Beds": "3 BR",
+        "Lot": 85,
+        "Lot Number": "2"
+      },
+      {
+        "Price": 719000,
+        "Internal": 80,
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Beds": "2 BR",
+        "Lot": 71,
+        "Lot Number": "17"
+      },
+      {
+        "Price": 719000,
+        "Internal": 79,
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Beds": "2 BR",
+        "Lot": 82,
+        "Lot Number": "14"
+      },
+      {
+        "Price": 1249000,
+        "Internal": 170,
+        "Status": "Sold",
+        "Car Park": "1 Garage",
+        "Baths": "3 BA",
+        "Beds": "3 BR",
+        "Lot": 85,
+        "Lot Number": "4"
+      },
+      {
+        "Price": 649000,
+        "Internal": 50,
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Beds": "1 BR",
+        "Lot": 86,
+        "Lot Number": "13"
+      },
+      {
+        "Price": 1249000,
+        "Internal": 169,
+        "Status": "Sold",
+        "Car Park": "1 Garage",
+        "Baths": "3 BA",
+        "Beds": "3 BR",
+        "Lot": 121,
+        "Lot Number": "5"
+      },
+      {
+        "Price": 719000,
+        "Internal": 80,
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Beds": "2 BR",
+        "Lot": 71,
+        "Lot Number": "16"
+      },
+      {
+        "Price": 679000,
+        "Internal": 53,
+        "Status": "Sold",
+        "Car Park": "No Carpark",
+        "Baths": "2 BA",
+        "Beds": "2 BR",
+        "Lot": 94,
+        "Lot Number": "20"
+      },
+      {
+        "Price": 1249000,
+        "Internal": 170,
+        "Status": "Sold",
+        "Car Park": "1 Garage",
+        "Baths": "3 BA",
+        "Beds": "3 BR",
+        "Lot": 85,
+        "Lot Number": "3"
+      },
+      {
+        "Price": 719000,
+        "Internal": 77,
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Beds": "2 BR",
+        "Lot": 68,
+        "Lot Number": "7"
+      }
+    ],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "7cccd321c8f78d5ec6a08cb30bf529394c8befbbc2d100fa2ef5ce4b2b4de98f",
+    "snapshot_sha256": "747760969c016d313327796e63d89d8c6c9c97081f7cca2981edc33c57179da1",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/49-onslow-street-st-albans-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/5-brunel-street-morington-dunedin",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/5-brunel-street-morington-dunedin",
+    "checked_at": "2026-12-04T02:16:11.339980+00:00",
+    "title": "5 Brunel Street, Morington, Dunedin",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": null,
+      "high": null
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "",
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "be94ee6cab718d84164c263c265d61196e581c08ca787cbc61154f37fac4107a",
+    "snapshot_sha256": "b909264fc05cb3b0ce8ae4ecc9aee55980fde1c5b08992a96f1a45cb98e45a24",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/5-brunel-street-morington-dunedin.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/5-cornwall-road-mangere",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/5-cornwall-road-mangere",
+    "checked_at": "2026-12-04T02:16:11.618869+00:00",
+    "title": "5 Cornwall Road, Mangere",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": null,
+      "high": null
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "",
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "e3a4f30c2c4fc2d566b1c7b64aec7709cb082f6156a88abfdba1961b51852f65",
+    "snapshot_sha256": "8d346d942abcb92fb20a297324c0492deeb5a68e91d9a4d22b8476c2c7404cd1",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/5-cornwall-road-mangere.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/527-hereford-street-linwood-christchurch-5b274",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/527-hereford-street-linwood-christchurch-5b274",
+    "checked_at": "2026-12-04T02:16:12.446108+00:00",
+    "title": "527 Hereford Street, Linwood, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 499000,
+      "high": 519000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "527 Hereford Street - DC Living LTD",
+    "stock_rows": [
+      {
+        "Price": 509000,
+        "Unit/Lot": "10",
+        "Internal": 70.22,
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Beds": "2 BR",
+        "Lot": 85
+      },
+      {
+        "Price": 499000,
+        "Unit/Lot": "9",
+        "Internal": 72.23,
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Beds": "2 BR",
+        "Lot": 71
+      },
+      {
+        "Price": 509000,
+        "Unit/Lot": "7",
+        "Internal": 72.23,
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Beds": "2 BR",
+        "Lot": 71
+      },
+      {
+        "Price": 499000,
+        "Unit/Lot": "6",
+        "Internal": 70.22,
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Beds": "2 BR",
+        "Lot": 84
+      },
+      {
+        "Price": 510000,
+        "Unit/Lot": "3",
+        "Internal": 73.54,
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Beds": "2 BR",
+        "Lot": 97
+      },
+      {
+        "Price": 519000,
+        "Unit/Lot": "1",
+        "Internal": 73.54,
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Beds": "2 BR",
+        "Lot": 94
+      },
+      {
+        "Price": 509000,
+        "Unit/Lot": "5",
+        "Internal": 73.66,
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Beds": "2 BR",
+        "Lot": 92
+      },
+      {
+        "Price": 519000,
+        "Unit/Lot": "2",
+        "Internal": 73.54,
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Beds": "2 BR",
+        "Lot": 102
+      },
+      {
+        "Price": 509000,
+        "Unit/Lot": "8",
+        "Internal": 73.66,
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Beds": "2 BR",
+        "Lot": 98
+      },
+      {
+        "Price": 519000,
+        "Unit/Lot": "4",
+        "Internal": 73.54,
+        "Status": "Sold",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Beds": "2 BR",
+        "Lot": 100
+      }
+    ],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "1994e7f33aae9e3e32ca3043703bf673b5cb08e13265a8a0a6080d9c86b329fe",
+    "snapshot_sha256": "fc6f5eafb94c2731f0f7bddaab52808ad717700f86b7a1f27e808d1d75b80ee3",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/527-hereford-street-linwood-christchurch-5b274.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/53-ryan-street-phillipstown-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/53-ryan-street-phillipstown-christchurch",
+    "checked_at": "2026-12-04T02:16:12.571168+00:00",
+    "title": "53 Ryan Street, Phillipstown, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 639000,
+      "high": 659000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "53 Ryan Street - Brewer Developments",
+    "stock_rows": [
+      {
+        "Status": "Sold",
+        "Car Park": "1 Garage",
+        "Baths": "2.5 BA",
+        "Price": 659000,
+        "Beds": "3 BR",
+        "Lot": 170,
+        "Unit/Lot": "4",
+        "Internal": 116.51
+      },
+      {
+        "Status": "Sold",
+        "Car Park": "1 Garage",
+        "Baths": "2.5 BA",
+        "Price": 639000,
+        "Beds": "3 BR",
+        "Lot": 152,
+        "Unit/Lot": "2",
+        "Internal": 121.89
+      },
+      {
+        "Status": "Sold",
+        "Car Park": "1 Garage",
+        "Baths": "2.5 BA",
+        "Price": 639000,
+        "Beds": "3 BR",
+        "Lot": 152,
+        "Unit/Lot": "3",
+        "Internal": 121.89
+      },
+      {
+        "Status": "Sold",
+        "Car Park": "1 Garage",
+        "Baths": "2.5 BA",
+        "Price": 649000,
+        "Beds": "3 BR",
+        "Lot": 192,
+        "Unit/Lot": "1",
+        "Internal": 121.09
+      }
+    ],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "86a80c029a8a100242a736cc80b4da5347fc493af62480f08d854314c78c4b55",
+    "snapshot_sha256": "0ca5a9837e5c401b06439b3135aff44cfc519aadf956dda5f8de26831843303f",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/53-ryan-street-phillipstown-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/54-wildberry-street-woolston-christchurch-c86db",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/54-wildberry-street-woolston-christchurch-c86db",
+    "checked_at": "2026-12-04T02:16:13.750754+00:00",
+    "title": "54 Wildberry Street, Woolston, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 450000,
+      "high": 529000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "54 Wildberry Street",
+    "stock_rows": [
+      {
+        "Beds": "1 BR",
+        "Baths": "1 BA",
+        "Price": 450000,
+        "Lot": 100,
+        "Unit/Lot": "9",
+        "Internal": 45.49,
+        "Status": "Sold",
+        "Car Park": "No Carpark"
+      },
+      {
+        "Beds": "2 BR",
+        "Baths": "2 BA",
+        "Price": 529000,
+        "Lot": 75,
+        "Unit/Lot": "2",
+        "Internal": 73.32,
+        "Status": "Sold",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Beds": "2 BR",
+        "Baths": "2 BA",
+        "Price": 529000,
+        "Lot": 91,
+        "Unit/Lot": "4",
+        "Internal": 73.16,
+        "Status": "Sold",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Beds": "2 BR",
+        "Baths": "2 BA",
+        "Price": 550000,
+        "Lot": 133,
+        "Unit/Lot": "6",
+        "Internal": 74.26,
+        "Status": "Sold",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Beds": "2 BR",
+        "Baths": "2 BA",
+        "Price": 529000,
+        "Lot": 99,
+        "Unit/Lot": "5",
+        "Internal": 74.5,
+        "Status": "Sold",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Beds": "2 BR",
+        "Baths": "2 BA",
+        "Price": 529000,
+        "Lot": 87,
+        "Unit/Lot": "7",
+        "Internal": 73.64,
+        "Status": "Sold",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Beds": "2 BR",
+        "Baths": "2 BA",
+        "Price": 570000,
+        "Lot": 136,
+        "Unit/Lot": "3",
+        "Internal": 73.92,
+        "Status": "Sold",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Beds": "2 BR",
+        "Baths": "2 BA",
+        "Price": 550000,
+        "Lot": 92,
+        "Unit/Lot": "1",
+        "Internal": 73.89,
+        "Status": "Sold",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Beds": "2 BR",
+        "Baths": "2 BA",
+        "Price": 529000,
+        "Lot": 87,
+        "Unit/Lot": "8",
+        "Internal": 73.64,
+        "Status": "Sold",
+        "Car Park": "1 Carpark"
+      }
+    ],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "a4c818a50e304811a00ee774f4f7b47aa3785d007cff69fa4b340a250676be02",
+    "snapshot_sha256": "4b3f89364f2d30f1e3477616b742cbbf943f19c14c99f474b7d4916ffc57a7f4",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/54-wildberry-street-woolston-christchurch-c86db.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/55-opawa-road-waltham-christchurch-7956f",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/55-opawa-road-waltham-christchurch-7956f",
+    "checked_at": "2026-12-04T02:16:15.442655+00:00",
+    "title": "St Martins Villas, 55 Opawa Road, Waltham, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 439000,
+      "high": 639000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "55 Opawa Road",
+    "stock_rows": [
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 529000,
+        "Beds": "2 BR",
+        "Unit/Lot": "7",
+        "Internal": 72,
+        "Status": "Sold",
+        "External": 75
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 559000,
+        "Beds": "2 BR",
+        "Unit/Lot": "6",
+        "Internal": 72,
+        "Status": "Sold",
+        "External": 75
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 529000,
+        "Beds": "2 BR",
+        "Unit/Lot": "14",
+        "Internal": 72,
+        "Status": "Sold",
+        "External": 73
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 559000,
+        "Beds": "2 BR",
+        "Unit/Lot": "3",
+        "Internal": 72,
+        "Status": "Sold",
+        "External": 84
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 529000,
+        "Beds": "2 BR",
+        "Unit/Lot": "10",
+        "Internal": 72,
+        "Status": "Sold",
+        "External": 77
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 439000,
+        "Beds": "1 BR",
+        "Unit/Lot": "12",
+        "Internal": 50,
+        "Status": "Sold",
+        "External": 99
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 529000,
+        "Beds": "2 BR",
+        "Unit/Lot": "4",
+        "Internal": 72,
+        "Status": "Sold",
+        "External": 75
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 639000,
+        "Beds": "3 BR",
+        "Unit/Lot": "15",
+        "Internal": 88,
+        "Status": "Sold",
+        "External": 136
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 639000,
+        "Beds": "3 BR",
+        "Unit/Lot": "2",
+        "Internal": 85,
+        "Status": "Sold",
+        "External": 117
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 529000,
+        "Beds": "2 BR",
+        "Unit/Lot": "13",
+        "Internal": 72,
+        "Status": "Sold",
+        "External": 76
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 529000,
+        "Beds": "2 BR",
+        "Unit/Lot": "8",
+        "Internal": 72,
+        "Status": "Sold",
+        "External": 75
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 439000,
+        "Beds": "1 BR",
+        "Unit/Lot": "11",
+        "Internal": 53,
+        "Status": "Sold",
+        "External": 76
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 564000,
+        "Beds": "2 BR",
+        "Unit/Lot": "1",
+        "Internal": 72,
+        "Status": "Sold",
+        "External": 84
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 529000,
+        "Beds": "2 BR",
+        "Unit/Lot": "9",
+        "Internal": 72,
+        "Status": "Sold",
+        "External": 76
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 529000,
+        "Beds": "2 BR",
+        "Unit/Lot": "5",
+        "Internal": 72,
+        "Status": "Sold",
+        "External": 75
+      }
+    ],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "e31490ab88f22f10c97a0c6ec698c61529cfff970af8df1df214d3634fa941f7",
+    "snapshot_sha256": "501f4c8b56f9edb0c63514870bea290d78ac7bd1e649ef3a10bf55c43ee01823",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/55-opawa-road-waltham-christchurch-7956f.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/58-60a-bamford-street-woolston-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/58-60a-bamford-street-woolston-christchurch",
+    "checked_at": "2026-12-04T02:16:17.395944+00:00",
+    "title": "58-60A Bamford Street, Woolston, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 499000,
+      "high": 519000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "58-60A Bamford Street - Citrus Living",
+    "stock_rows": [
+      {
+        "Car Park": "1 Carpark",
+        "Beds": "2 BR",
+        "Lot": 126,
+        "Unit/Lot": "13",
+        "Internal": 66,
+        "Status": "Sold",
+        "Baths": "1 BA",
+        "Price": 499000
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Beds": "2 BR",
+        "Lot": 130,
+        "Unit/Lot": "6",
+        "Internal": 67,
+        "Status": "Sold",
+        "Baths": "1 BA",
+        "Price": 509000
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Beds": "2 BR",
+        "Lot": 167,
+        "Unit/Lot": "9",
+        "Internal": 67,
+        "Status": "Sold",
+        "Baths": "1 BA",
+        "Price": 519000
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Beds": "2 BR",
+        "Lot": 126,
+        "Unit/Lot": "15",
+        "Internal": 66,
+        "Status": "Sold",
+        "Baths": "1 BA",
+        "Price": 499000
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Beds": "2 BR",
+        "Lot": 130,
+        "Unit/Lot": "7",
+        "Internal": 67,
+        "Status": "Sold",
+        "Baths": "1 BA",
+        "Price": 509000
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Beds": "2 BR",
+        "Lot": 148,
+        "Unit/Lot": "1",
+        "Internal": 65,
+        "Status": "Sold",
+        "Baths": "1 BA",
+        "Price": 519000
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Beds": "2 BR",
+        "Lot": 148,
+        "Unit/Lot": "3",
+        "Internal": 66,
+        "Status": "Sold",
+        "Baths": "1 BA",
+        "Price": 515000
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Beds": "2 BR",
+        "Lot": 126,
+        "Unit/Lot": "14",
+        "Internal": 66,
+        "Status": "Sold",
+        "Baths": "1 BA",
+        "Price": 499000
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Beds": "2 BR",
+        "Lot": 130,
+        "Unit/Lot": "5",
+        "Internal": 67,
+        "Status": "Sold",
+        "Baths": "1 BA",
+        "Price": 509000
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Beds": "2 BR",
+        "Lot": 131,
+        "Unit/Lot": "4",
+        "Internal": 67,
+        "Status": "Sold",
+        "Baths": "1 BA",
+        "Price": 509000
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Beds": "2 BR",
+        "Lot": 159,
+        "Unit/Lot": "2",
+        "Internal": 67,
+        "Status": "Sold",
+        "Baths": "1 BA",
+        "Price": 515000
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Beds": "2 BR",
+        "Lot": 164,
+        "Unit/Lot": "16",
+        "Internal": 67,
+        "Status": "Sold",
+        "Baths": "1 BA",
+        "Price": 519000
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Beds": "2 BR",
+        "Lot": 126,
+        "Unit/Lot": "12",
+        "Internal": 66,
+        "Status": "Sold",
+        "Baths": "1 BA",
+        "Price": 499000
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Beds": "2 BR",
+        "Lot": 126,
+        "Unit/Lot": "11",
+        "Internal": 66,
+        "Status": "Sold",
+        "Baths": "1 BA",
+        "Price": 499000
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Beds": "2 BR",
+        "Lot": 130,
+        "Unit/Lot": "8",
+        "Internal": 67,
+        "Status": "Sold",
+        "Baths": "1 BA",
+        "Price": 509000
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Beds": "2 BR",
+        "Lot": 162,
+        "Unit/Lot": "10",
+        "Internal": 68,
+        "Status": "Sold",
+        "Baths": "1 BA",
+        "Price": 515000
+      }
+    ],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "fd1be497fc4663b828ab4c47464d2ce8fde2767dc761be5d802c67d8cc093c24",
+    "snapshot_sha256": "228e0c8e8079b7b0864e26b7a370c5d0c9aae012d7ab73fcb19211480cf7a91f",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/58-60a-bamford-street-woolston-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/867-colombo-street-christchurch-central-christchurch-b25a7",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/867-colombo-street-christchurch-central-christchurch-b25a7",
+    "checked_at": "2026-12-04T02:16:18.108575+00:00",
+    "title": "867 Colombo Street, Christchurch Central, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 599000,
+      "high": 799000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "867 Colombo Street- Brooksfield",
+    "stock_rows": [
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "1.5 BA",
+        "Price": 749000,
+        "Beds": "2 BR",
+        "Unit/Lot": "5",
+        "Internal": 70,
+        "Status": "Sold"
+      }
+    ],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "5b13191840821c661271ad1703c381b4e1829d3937042ce74594d4d102df8aa6",
+    "snapshot_sha256": "317867497bd1cb2341a8831fc2afc9c55cff3812840d405955cef9e9a6ceab79",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/867-colombo-street-christchurch-central-christchurch-b25a7.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/888-colombo-street-christchurch-central-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/888-colombo-street-christchurch-central-christchurch",
+    "checked_at": "2026-12-04T02:16:19.753080+00:00",
+    "title": "888 Colombo Street, Christchurch Central, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 579000,
+      "high": 1099000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "888 Colombo Street - Growcott Freer",
+    "stock_rows": [
+      {
+        "Status": "Sold",
+        "Int Sqm": 52.26,
+        "Bed": "2 bed",
+        "Block": "Block A",
+        "Bath": "2 BA",
+        "Price": 709000,
+        "Lot Number": "14",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 51.64,
+        "Bed": "2 bed",
+        "Block": "Block A",
+        "Bath": "2 BA",
+        "Price": 709000,
+        "Lot Number": "9",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 82.35,
+        "Bed": "2 bed",
+        "Block": "Block H",
+        "Ext Sqm": 69,
+        "Bath": "2 BA",
+        "Price": 699000,
+        "Lot Number": "65",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 148.56,
+        "Bed": "3 bed",
+        "Block": "Block D",
+        "Ext Sqm": 70,
+        "Bath": "3 BA",
+        "Price": 1099000,
+        "Lot Number": "27",
+        "Car Park": "1 Garage"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 82.35,
+        "Bed": "2 bed",
+        "Block": "Block H",
+        "Ext Sqm": 69,
+        "Bath": "2 BA",
+        "Price": 699000,
+        "Lot Number": "58",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 114.81,
+        "Bed": "2 bed",
+        "Block": "Block B",
+        "Ext Sqm": 110,
+        "Bath": "2 BA",
+        "Price": 799000,
+        "Lot Number": "15",
+        "Car Park": "1 Garage"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 112.19,
+        "Bed": "2 bed",
+        "Block": "Block I",
+        "Ext Sqm": 91,
+        "Bath": "2 BA",
+        "Price": 799000,
+        "Lot Number": "70",
+        "Car Park": "1 Garage"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 83.52,
+        "Bed": "2 bed",
+        "Block": "Block G",
+        "Ext Sqm": 70,
+        "Bath": "2 BA",
+        "Price": 699000,
+        "Lot Number": "51",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 148.56,
+        "Bed": "3 bed",
+        "Block": "Block D",
+        "Ext Sqm": 72,
+        "Bath": "3 BA",
+        "Price": 1099000,
+        "Lot Number": "25",
+        "Car Park": "1 Garage"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 82.35,
+        "Bed": "2 bed",
+        "Block": "Block H",
+        "Ext Sqm": 69,
+        "Bath": "2 BA",
+        "Price": 699000,
+        "Lot Number": "67",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 83.9,
+        "Bed": "2 bed",
+        "Block": "Block E",
+        "Ext Sqm": 139,
+        "Bath": "2 BA",
+        "Price": 699000,
+        "Lot Number": "38",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 82.35,
+        "Bed": "2 bed",
+        "Block": "Block H",
+        "Ext Sqm": 70,
+        "Bath": "2 BA",
+        "Price": 699000,
+        "Lot Number": "62",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 51.37,
+        "Bed": "1 bed",
+        "Block": "Block A",
+        "Bath": "1 BA",
+        "Price": 579000,
+        "Lot Number": "2",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 82.79,
+        "Bed": "2 bed",
+        "Block": "Block H",
+        "Ext Sqm": 92,
+        "Bath": "2 BA",
+        "Price": 699000,
+        "Lot Number": "57",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 51.64,
+        "Bed": "2 bed",
+        "Block": "Block A",
+        "Bath": "2 BA",
+        "Price": 709000,
+        "Lot Number": "12",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 84.99,
+        "Bed": "2 bed",
+        "Block": "Block F",
+        "Ext Sqm": 84,
+        "Bath": "2 BA",
+        "Price": 699000,
+        "Lot Number": "47",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 82.35,
+        "Bed": "2 bed",
+        "Block": "Block H",
+        "Ext Sqm": 70,
+        "Bath": "2 BA",
+        "Price": 699000,
+        "Lot Number": "64",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 113.85,
+        "Bed": "2 bed",
+        "Block": "Block B",
+        "Ext Sqm": 87,
+        "Bath": "2 BA",
+        "Price": 799000,
+        "Lot Number": "17",
+        "Car Park": "1 Garage"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 114.71,
+        "Bed": "2 bed",
+        "Block": "Block I",
+        "Ext Sqm": 122,
+        "Bath": "2 BA",
+        "Price": 799000,
+        "Lot Number": "69",
+        "Car Park": "1 Garage"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 82.35,
+        "Bed": "2 bed",
+        "Block": "Block H",
+        "Ext Sqm": 70,
+        "Bath": "2 BA",
+        "Price": 699000,
+        "Lot Number": "60",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 84.05,
+        "Bed": "2 bed",
+        "Block": "Block F",
+        "Ext Sqm": 93,
+        "Bath": "2 BA",
+        "Price": 699000,
+        "Lot Number": "44",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 85.12,
+        "Bed": "2 bed",
+        "Block": "Block G",
+        "Ext Sqm": 93,
+        "Bath": "2 BA",
+        "Price": 699000,
+        "Lot Number": "48",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 83.47,
+        "Bed": "2 bed",
+        "Block": "Block F",
+        "Ext Sqm": 65,
+        "Bath": "2 BA",
+        "Price": 699000,
+        "Lot Number": "46",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 82.68,
+        "Bed": "2 bed",
+        "Block": "Block H",
+        "Ext Sqm": 93,
+        "Bath": "2 BA",
+        "Price": 699000,
+        "Lot Number": "68",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 151.82,
+        "Bed": "3 bed",
+        "Block": "Block D",
+        "Ext Sqm": 136,
+        "Bath": "3 BA",
+        "Price": 1099000,
+        "Lot Number": "31",
+        "Car Park": "1 Garage"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 114.22,
+        "Bed": "2 bed",
+        "Block": "Block I",
+        "Ext Sqm": 138,
+        "Bath": "2 BA",
+        "Price": 799000,
+        "Lot Number": "72",
+        "Car Park": "1 Garage"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 82.35,
+        "Bed": "2 bed",
+        "Block": "Block H",
+        "Ext Sqm": 70,
+        "Bath": "2 BA",
+        "Price": 699000,
+        "Lot Number": "63",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 51.37,
+        "Bed": "1 bed",
+        "Block": "Block A",
+        "Bath": "1 BA",
+        "Price": 579000,
+        "Lot Number": "4",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 83.47,
+        "Bed": "2 bed",
+        "Block": "Block F",
+        "Ext Sqm": 65,
+        "Bath": "2 BA",
+        "Price": 699000,
+        "Lot Number": "45",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 84.19,
+        "Bed": "2 bed",
+        "Block": "Block E",
+        "Ext Sqm": 84,
+        "Bath": "2 BA",
+        "Price": 699000,
+        "Lot Number": "42",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 82.16,
+        "Bed": "2 bed",
+        "Block": "Block C",
+        "Ext Sqm": 81,
+        "Bath": "2 BA",
+        "Price": 699000,
+        "Lot Number": "37",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 114.8,
+        "Bed": "2 bed",
+        "Block": "Block B",
+        "Ext Sqm": 87,
+        "Bath": "2 BA",
+        "Price": 799000,
+        "Lot Number": "16",
+        "Car Park": "1 Garage"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 83.9,
+        "Bed": "2 bed",
+        "Block": "Block C",
+        "Ext Sqm": 124,
+        "Bath": "2 BA",
+        "Price": 699000,
+        "Lot Number": "32",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 83.9,
+        "Bed": "2 bed",
+        "Block": "Block E",
+        "Ext Sqm": 90,
+        "Bath": "2 BA",
+        "Price": 699000,
+        "Lot Number": "39",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 83.64,
+        "Bed": "2 bed",
+        "Block": "Block G",
+        "Ext Sqm": 70,
+        "Bath": "2 BA",
+        "Price": 699000,
+        "Lot Number": "53",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 83.9,
+        "Bed": "2 bed",
+        "Block": "Block C",
+        "Ext Sqm": 65,
+        "Bath": "2 BA",
+        "Price": 699000,
+        "Lot Number": "36",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 82.16,
+        "Bed": "2 bed",
+        "Block": "Block C",
+        "Ext Sqm": 71,
+        "Bath": "2 BA",
+        "Price": 699000,
+        "Lot Number": "33",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 51.36,
+        "Bed": "1 bed",
+        "Block": "Block A",
+        "Bath": "1 BA",
+        "Price": 579000,
+        "Lot Number": "1",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 76.83,
+        "Bed": "2 bed",
+        "Block": "Block C",
+        "Ext Sqm": 68,
+        "Bath": "2 BA",
+        "Price": 699000,
+        "Lot Number": "34",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 51.34,
+        "Bed": "1 bed",
+        "Block": "Block A",
+        "Bath": "1 BA",
+        "Price": 579000,
+        "Lot Number": "7",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 51.64,
+        "Bed": "2 bed",
+        "Block": "Block A",
+        "Bath": "2 BA",
+        "Price": 709000,
+        "Lot Number": "11",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 83.9,
+        "Bed": "2 bed",
+        "Block": "Block E",
+        "Ext Sqm": 90,
+        "Bath": "2 BA",
+        "Price": 699000,
+        "Lot Number": "41",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 113.85,
+        "Bed": "2 bed",
+        "Block": "Block B",
+        "Ext Sqm": 87,
+        "Bath": "2 BA",
+        "Price": 799000,
+        "Lot Number": "19",
+        "Car Park": "1 Garage"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 85.8,
+        "Bed": "2 bed",
+        "Block": "Block C",
+        "Ext Sqm": 65,
+        "Bath": "2 BA",
+        "Price": 699000,
+        "Lot Number": "35",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 51.64,
+        "Bed": "2 bed",
+        "Block": "Block A",
+        "Bath": "2 BA",
+        "Price": 709000,
+        "Lot Number": "13",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 82.35,
+        "Bed": "2 bed",
+        "Block": "Block H",
+        "Ext Sqm": 70,
+        "Bath": "2 BA",
+        "Price": 699000,
+        "Lot Number": "61",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 52.59,
+        "Bed": "2 bed",
+        "Block": "Block A",
+        "Bath": "2 BA",
+        "Price": 709000,
+        "Lot Number": "8",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 148.56,
+        "Bed": "3 bed",
+        "Block": "Block D",
+        "Ext Sqm": 70,
+        "Bath": "3 BA",
+        "Price": 1099000,
+        "Lot Number": "28",
+        "Car Park": "1 Garage"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 51.37,
+        "Bed": "1 bed",
+        "Block": "Block A",
+        "Bath": "1 BA",
+        "Price": 579000,
+        "Lot Number": "6",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 148.56,
+        "Bed": "3 bed",
+        "Block": "Block D",
+        "Ext Sqm": 74,
+        "Bath": "3 BA",
+        "Price": 1099000,
+        "Lot Number": "24",
+        "Car Park": "1 Garage"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 82.35,
+        "Bed": "2 bed",
+        "Block": "Block H",
+        "Ext Sqm": 70,
+        "Bath": "2 BA",
+        "Price": 699000,
+        "Lot Number": "59",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 83.74,
+        "Bed": "2 bed",
+        "Block": "Block G",
+        "Ext Sqm": 70,
+        "Bath": "2 BA",
+        "Price": 699000,
+        "Lot Number": "55",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 114.4,
+        "Bed": "2 bed",
+        "Block": "Block B",
+        "Ext Sqm": 87,
+        "Bath": "2 BA",
+        "Price": 799000,
+        "Lot Number": "18",
+        "Car Park": "1 Garage"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 83.52,
+        "Bed": "2 bed",
+        "Block": "Block G",
+        "Ext Sqm": 70,
+        "Bath": "2 BA",
+        "Price": 699000,
+        "Lot Number": "50",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 148.56,
+        "Bed": "3 bed",
+        "Block": "Block D",
+        "Ext Sqm": 70,
+        "Bath": "3 BA",
+        "Price": 1099000,
+        "Lot Number": "26",
+        "Car Park": "1 Garage"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 51.35,
+        "Bed": "1 bed",
+        "Block": "Block A",
+        "Bath": "1 BA",
+        "Price": 579000,
+        "Lot Number": "3",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 148.56,
+        "Bed": "3 bed",
+        "Block": "Block D",
+        "Ext Sqm": 70,
+        "Bath": "3 BA",
+        "Price": 1099000,
+        "Lot Number": "29",
+        "Car Park": "1 Garage"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 83.9,
+        "Bed": "2 bed",
+        "Block": "Block E",
+        "Ext Sqm": 90,
+        "Bath": "2 BA",
+        "Price": 699000,
+        "Lot Number": "40",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 82.35,
+        "Bed": "2 bed",
+        "Block": "Block H",
+        "Ext Sqm": 69,
+        "Bath": "2 BA",
+        "Price": 699000,
+        "Lot Number": "66",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 114.4,
+        "Bed": "2 bed",
+        "Block": "Block B",
+        "Ext Sqm": 87,
+        "Bath": "2 BA",
+        "Price": 799000,
+        "Lot Number": "20",
+        "Car Park": "1 Garage"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 151.43,
+        "Bed": "3 bed",
+        "Block": "Block D",
+        "Ext Sqm": 93,
+        "Bath": "3 BA",
+        "Price": 1099000,
+        "Lot Number": "23",
+        "Car Park": "1 Garage"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 148.55,
+        "Bed": "3 bed",
+        "Block": "Block D",
+        "Ext Sqm": 70,
+        "Bath": "3 BA",
+        "Price": 1099000,
+        "Lot Number": "30",
+        "Car Park": "1 Garage"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 83.74,
+        "Bed": "2 bed",
+        "Block": "Block G",
+        "Ext Sqm": 70,
+        "Bath": "2 BA",
+        "Price": 699000,
+        "Lot Number": "54",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 113.52,
+        "Bed": "2 bed",
+        "Block": "Block I",
+        "Ext Sqm": 91,
+        "Bath": "2 BA",
+        "Price": 799000,
+        "Lot Number": "71",
+        "Car Park": "1 Garage"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 51.64,
+        "Bed": "2 bed",
+        "Block": "Block A",
+        "Bath": "2 BA",
+        "Price": 709000,
+        "Lot Number": "10",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 51.35,
+        "Bed": "1 bed",
+        "Block": "Block A",
+        "Bath": "1 BA",
+        "Price": 579000,
+        "Lot Number": "5",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 83.52,
+        "Bed": "2 bed",
+        "Block": "Block G",
+        "Ext Sqm": 70,
+        "Bath": "2 BA",
+        "Price": 699000,
+        "Lot Number": "52",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 83.76,
+        "Bed": "2 bed",
+        "Block": "Block G",
+        "Ext Sqm": 92,
+        "Bath": "2 BA",
+        "Price": 699000,
+        "Lot Number": "56",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 83.52,
+        "Bed": "2 bed",
+        "Block": "Block G",
+        "Ext Sqm": 70,
+        "Bath": "2 BA",
+        "Price": 699000,
+        "Lot Number": "49",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 85.8,
+        "Bed": "2 bed",
+        "Block": "Block E",
+        "Ext Sqm": 101,
+        "Bath": "2 BA",
+        "Price": 699000,
+        "Lot Number": "43",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 114.77,
+        "Bed": "2 bed",
+        "Block": "Block B",
+        "Ext Sqm": 130,
+        "Bath": "2 BA",
+        "Price": 799000,
+        "Lot Number": "22",
+        "Car Park": "1 Garage"
+      },
+      {
+        "Status": "Sold",
+        "Int Sqm": 115.35,
+        "Bed": "2 bed",
+        "Block": "Block B",
+        "Ext Sqm": 87,
+        "Bath": "2 BA",
+        "Price": 799000,
+        "Lot Number": "21",
+        "Car Park": "1 Garage"
+      }
+    ],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "6a2987e5208bd73a10de75af09d003cf82830c30dff9ed3871047f2257376e3d",
+    "snapshot_sha256": "3d03877217b5d523db85a692a305882d4b4c4923f937c3a4234077bdfc9d86d3",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/888-colombo-street-christchurch-central-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/9-frankleigh-street-somerfield-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/9-frankleigh-street-somerfield-christchurch",
+    "checked_at": "2026-12-04T02:16:20.557666+00:00",
+    "title": "9 Frankleigh Street, Somerfield, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": null,
+      "high": null
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "9 Frankleigh Street- Citrus Living",
+    "stock_rows": [
+      {
+        "Beds": "2 BR",
+        "Baths": "1.5 BA",
+        "Price": 589000,
+        "Lot": 116,
+        "Unit/Lot": "1",
+        "Internal": 80,
+        "Status": "Sold",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Beds": "2 BR",
+        "Baths": "1 BA",
+        "Price": 539000,
+        "Lot": 93,
+        "Unit/Lot": "2",
+        "Internal": 67,
+        "Status": "Sold",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Beds": "2 BR",
+        "Baths": "2 BA",
+        "Price": 579000,
+        "Lot": 104,
+        "Unit/Lot": "3",
+        "Internal": 77,
+        "Status": "Sold",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Beds": "2 BR",
+        "Baths": "2 BA",
+        "Price": 569000,
+        "Lot": 76,
+        "Unit/Lot": "6",
+        "Internal": 71,
+        "Status": "Sold",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Beds": "2 BR",
+        "Baths": "2 BA",
+        "Price": 569000,
+        "Lot": 76,
+        "Unit/Lot": "7",
+        "Internal": 71,
+        "Status": "Sold",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Beds": "2 BR",
+        "Baths": "2 BA",
+        "Price": 569000,
+        "Lot": 76,
+        "Unit/Lot": "4",
+        "Internal": 72,
+        "Status": "Sold",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Beds": "2 BR",
+        "Baths": "2 BA",
+        "Price": 569000,
+        "Lot": 76,
+        "Unit/Lot": "5",
+        "Internal": 71,
+        "Status": "Sold",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Beds": "2 BR",
+        "Baths": "2 BA",
+        "Price": 579000,
+        "Lot": 112,
+        "Unit/Lot": "8",
+        "Internal": 73,
+        "Status": "Sold",
+        "Car Park": "1 Carpark"
+      }
+    ],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "f540084e1c21c67ddf995e5ae857aebfab39fb6c918da02b4dada5ba5549f6ac",
+    "snapshot_sha256": "2361c54e9d8364d88a23d4cd5a1e927b6c8a7eef3f5ab358d0e17a234bfc689a",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/9-frankleigh-street-somerfield-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/1-mangahoe-road-mount-wellington-auckland",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/1-mangahoe-road-mount-wellington-auckland",
+    "checked_at": "2026-12-04T02:24:04.156858+00:00",
+    "title": "1 Mangahoe Road, Mount Wellington, Auckland",
+    "status": "accessible",
+    "category": "current-properties",
+    "headline_price": {
+      "low": 680000,
+      "high": 925000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": null,
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
+    "source_sha256": "7a890bb255c2682be3c7a07587ee957fac44e66e96cb0fe17a03d9cc3aad608f",
+    "snapshot_sha256": "8e99b9c7a8eaf1bbaa6e4c0961165b5a5186c71f38a891da7f5a5ff203e6fae5",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/1-mangahoe-road-mount-wellington-auckland.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/100-peterborough-street-christchurch-central-christchurch",
+    "checked_at": "2026-12-04T02:24:04.157147+00:00",
+    "status": "exception",
+    "error": "HTTP 403 from source"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/103-warden-street-richmond-christchurch",
+    "checked_at": "2026-12-04T02:24:04.157779+00:00",
+    "status": "exception",
+    "error": "Source transport failed: curl: (56) CONNECT tunnel failed, response 502\n"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/104-north-parade-richmond-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/104-north-parade-richmond-christchurch",
+    "checked_at": "2026-12-04T02:24:25.187501+00:00",
+    "title": "104 North Parade, Richmond, Christchurch",
+    "status": "accessible",
+    "category": "current-properties",
+    "headline_price": {
+      "low": 599000,
+      "high": 659000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": null,
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
+    "source_sha256": "a9095d54e1417e95c432ba7d7ff0c1c75e8d5153738048fe06a0ff33473c4783",
+    "snapshot_sha256": "40385f658a81d5e68ed5c941998cf08fff7d2a74125b66dbd440f9b7fecc2438",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/104-north-parade-richmond-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/11-bernard-street-addington-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/11-bernard-street-addington-christchurch",
+    "checked_at": "2026-12-04T02:24:30.295157+00:00",
+    "title": "11 Bernard Street, Addington, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 579000,
+      "high": 589000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": null,
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "571b21586f81a05324d36a73e9c3b761e69eca9963c0fc9f29b097ee5ababab1",
+    "snapshot_sha256": "0cf750cc32b1202331d11ddc27559587ecc4b5323b031835b62460932c80745a",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/11-bernard-street-addington-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/11-cargill-place-richmond-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/11-cargill-place-richmond-christchurch",
+    "checked_at": "2026-12-04T02:24:31.669864+00:00",
+    "title": "11 Cargill Place, Richmond, Christchurch",
+    "status": "accessible",
+    "category": "current-properties",
+    "headline_price": {
+      "low": 539000,
+      "high": null
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": null,
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
+    "source_sha256": "794cacb1daab794583a6a8a84cb6a4723e88bef23d1fc06af44bcd6daf478e5d",
+    "snapshot_sha256": "b903cc7b3c8bae260c3511e2cfb74bfc7024998fb7e4ab2b3e8c75c822c50c15",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/11-cargill-place-richmond-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/11-hobson-street-maeroa-hamilton",
+    "checked_at": "2026-12-04T02:24:32.209220+00:00",
+    "status": "exception",
+    "error": "Source transport failed: curl: (56) CONNECT tunnel failed, response 502\n"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/11-humboldt-street-sydenham-christchurch-d6d1b",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/11-humboldt-street-sydenham-christchurch-d6d1b",
+    "checked_at": "2026-12-04T02:24:38.268464+00:00",
+    "title": "11 Humboldt Street, Sydenham, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 539000,
+      "high": 565000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": null,
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "b3efb600b6abd45ec34e4070a414257c9657377d4041649b300adf30c79efad9",
+    "snapshot_sha256": "df7a8cca6fb9e7c5fcb5dcdcfe19e1fc5869100c1ba69a740f8ec0dc6c596683",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/11-humboldt-street-sydenham-christchurch-d6d1b.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/11-kain-avenue-fenton-park-rotorua",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/11-kain-avenue-fenton-park-rotorua",
+    "checked_at": "2026-12-04T02:24:47.291722+00:00",
+    "title": "11 Kain Avenue, Fenton Park, Rotorua",
+    "status": "accessible",
+    "category": "investment-picks",
+    "headline_price": {
+      "low": 565000,
+      "high": null
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": null,
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
+    "source_sha256": "75ad64b34d99434a766245f330cbe77f99dbdaf11a22169202aa5e1dbe9c1fe1",
+    "snapshot_sha256": "2c0be00b80d0cb1f5b171e8694d29a82e4ad304d8719e70ed71b84076f767595",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/11-kain-avenue-fenton-park-rotorua.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/136-ranolf-street-glenholme-rotorua",
+    "checked_at": "2026-12-04T02:24:55.446731+00:00",
+    "status": "exception",
+    "error": "HTTP 404 from source"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/138-simeon-street-spreydon-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/138-simeon-street-spreydon-christchurch",
+    "checked_at": "2026-12-04T02:24:58.335494+00:00",
+    "title": "138 Simeon Street, Spreydon, Christchurch",
+    "status": "accessible",
+    "category": "investment-picks",
+    "headline_price": {
+      "low": 699000,
+      "high": null
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": null,
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
+    "source_sha256": "a43f6493b41f986ef4aa764b5e7e0ab2668eefdf62fe322b823639b1575d6de3",
+    "snapshot_sha256": "a409400356c22c9780840f96223c471701f2ba5fdcf8cd64955092bbf5b1bf54",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/138-simeon-street-spreydon-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/14-brighton-street-kaikoura-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/14-brighton-street-kaikoura-christchurch",
+    "checked_at": "2026-12-04T02:24:58.466535+00:00",
+    "title": "14 Brighton Street, Kaikoura, Christchurch",
+    "status": "accessible",
+    "category": "current-properties",
+    "headline_price": {
+      "low": 639000,
+      "high": 749000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": null,
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
+    "source_sha256": "da83dd9bfc547150f9b3e5e4d15cbfab21fec94e4aa00ac4cf6b4d8d41d34656",
+    "snapshot_sha256": "5370c8bf0a9f84450278cff5e42764df3d3b628966ed3ae60b20fc2d67ec618e",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/14-brighton-street-kaikoura-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/15-jollie-street-linwood-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/15-jollie-street-linwood-christchurch",
+    "checked_at": "2026-12-04T02:24:59.316702+00:00",
+    "title": "15 Jollie Street, Linwood, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 608000,
+      "high": 628000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": null,
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "ea8cfa5e961999c840db6291f773ee1a46ccd02d1e3b5db3d24c9f2556ef1611",
+    "snapshot_sha256": "a77e10ce8ebbae8a9c29af4db384f834121523249ab71dc95173507e0c611ec9",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/15-jollie-street-linwood-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/16-moule-street-addington-christchurch-325ea",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/16-moule-street-addington-christchurch-325ea",
+    "checked_at": "2026-12-04T02:25:01.134567+00:00",
+    "title": "16 Moule Street, Addington, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 649000,
+      "high": 739000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": null,
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "aef7aa16c0c3aab03f6536a6041c47fa5f7a448e1ea47e051afa0b3638a69b1a",
+    "snapshot_sha256": "b613083d283c352fc75ddeedd12e80f25c7f4845084819171f0efef5f36ac75c",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/16-moule-street-addington-christchurch-325ea.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/160-clarence-street-riccarton-christchurch",
+    "checked_at": "2026-12-04T02:25:02.265136+00:00",
+    "status": "exception",
+    "error": "HTTP 404 from source"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/17-highsted-road-bishopdale-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/17-highsted-road-bishopdale-christchurch",
+    "checked_at": "2026-12-04T02:25:03.874319+00:00",
+    "title": "17 Highsted Road, Bishopdale, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 599000,
+      "high": null
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": null,
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "8443ba6eb887c0f054288f1b5df0d4dff7c076756af97022f5fe089fc8ab9bd4",
+    "snapshot_sha256": "0d65f703963b15a1b70644e67d96bb4fdf89fd84c15ef13ae246abe9b1d05262",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/17-highsted-road-bishopdale-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/187-fitzgerald-avenue-christchurch-central-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/187-fitzgerald-avenue-christchurch-central-christchurch",
+    "checked_at": "2026-12-04T02:25:04.059240+00:00",
+    "title": "187 Fitzgerald Avenue, Christchurch Central, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 599000,
+      "high": 949000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": null,
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "9e5e0e88f5e207073032ee964ef8570eec137b1a10655ac3e18f144b818e48a6",
+    "snapshot_sha256": "a4935ef4af40070965afdcd3d525b58f099ba00465ab2c3a1d204ba95a2da15d",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/187-fitzgerald-avenue-christchurch-central-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/2-500-te-atatu-road-te-atatu-peninsula-auckland",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/2-500-te-atatu-road-te-atatu-peninsula-auckland",
+    "checked_at": "2026-12-04T02:25:05.886157+00:00",
+    "title": "2/500 Te Atatu Road, Te Atatu Peninsula, Auckland",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 620000,
+      "high": null
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": null,
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "534a93cf23e25273bb73907bbec16bff01c108c6d366aa01419673c26e6bea77",
+    "snapshot_sha256": "bb1ba66bbe7d01e463989177cf4ea68127dd50b2d3e78d4f9b4ec4118431fd84",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/2-500-te-atatu-road-te-atatu-peninsula-auckland.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/2-allright-place-mount-wellington-auckland",
+    "checked_at": "2026-12-04T02:25:06.318792+00:00",
+    "status": "exception",
+    "error": "HTTP 404 from source"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/22-fitzherbert-road-wainuiomata-lower-hutt-653c1",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/22-fitzherbert-road-wainuiomata-lower-hutt-653c1",
+    "checked_at": "2026-12-04T02:25:07.022082+00:00",
+    "title": "22 Fitzherbert Road, Wainuiomata, Lower Hutt",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 569000,
+      "high": 679000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": null,
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "9e0d14f7800f131aab5a05a7ea7f2cb196fd55c88b5bfa31963eb1ba9cd5e862",
+    "snapshot_sha256": "f51c6f127e97e3f61a28bb0f3473a281e80a35da9eb9006c41cb5820ecfdb122",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/22-fitzherbert-road-wainuiomata-lower-hutt-653c1.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/22-mardon-road-enderley-hamilton",
+    "checked_at": "2026-12-04T02:25:07.269119+00:00",
+    "status": "exception",
+    "error": "Source transport failed: curl: (56) CONNECT tunnel failed, response 502\n"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/236-south-road-caversham-dunedin-3c9cd",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/236-south-road-caversham-dunedin-3c9cd",
+    "checked_at": "2026-12-04T02:25:08.051882+00:00",
+    "title": "236 South Road, Caversham, Dunedin",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 629000,
+      "high": 699000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": null,
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "c1cc4ac6c5631a0374051ef55bce9e349179033cdebfcdbd12afc60e708e9b80",
+    "snapshot_sha256": "5ba5a36706fb600799e239b72026d75a4e31c19eef500d94e691f31d8ed7a6ce",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/236-south-road-caversham-dunedin-3c9cd.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/24-devonport-lane-merivale-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/24-devonport-lane-merivale-christchurch",
+    "checked_at": "2026-12-04T02:25:08.272097+00:00",
+    "title": "24 Devonport Lane, Merivale, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 629000,
+      "high": 829000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": null,
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "e8fe704deee507f317caf966b4b4799441980b08514d9a7f227b9bbeb7de25eb",
+    "snapshot_sha256": "4f03dff9d29aecac0f9c651abecba0597bf9d922efd8684bcc94e93c7a3f70d2",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/24-devonport-lane-merivale-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/243-lichfield-street-christchurch-central-christchurch",
+    "checked_at": "2026-12-04T02:25:09.428514+00:00",
+    "status": "exception",
+    "error": "HTTP 403 from source"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/25-tranent-road-mangere-auckland",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/25-tranent-road-mangere-auckland",
+    "checked_at": "2026-12-04T02:25:16.913075+00:00",
+    "title": "25 Tranent Road, Mangere, Auckland",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 619000,
+      "high": 749000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": null,
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "41fc503fd47c4fc182dc40a1785f734a703e644ab615cba8a3b1e24b68650d10",
+    "snapshot_sha256": "051c17e735613157cd821434ccd90ffc57dd0e9dea96e9e2fa945db90b12f8ac",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/25-tranent-road-mangere-auckland.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/29-berry-street-merivale-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/29-berry-street-st-albans-christchurch",
+    "checked_at": "2026-12-04T02:25:19.806845+00:00",
+    "title": "29 Berry Street, St Albans, Christchurch",
+    "status": "accessible",
+    "category": "investment-picks",
+    "headline_price": {
+      "low": 435000,
+      "high": 460000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": null,
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
+    "source_sha256": "b8fe9b51062eb4c0d5b98b9b0eb4a112e89c8824f564d4e4ba437be3a91db6c5",
+    "snapshot_sha256": "e858607aa0e7df220aefb7451393a94bfba105166f7c1849cd129b40dee17402",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/29-berry-street-merivale-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+    "checked_at": "2026-12-04T02:25:20.077633+00:00",
+    "title": "3 Mountain View Drive, Wanaka",
+    "status": "accessible",
+    "category": "investment-picks",
+    "headline_price": {
+      "low": 759000,
+      "high": 1099000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": null,
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
+    "source_sha256": "586769b6ddac5cba3fb28ef3f29f111ebb5a3ac15a3c49e7bec169134105bb9c",
+    "snapshot_sha256": "593a5d93ec45af1df900f0b54cdc1aa29cca598341fc2723b89b40c91e420ed1",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/3-mountain-view-drive-wanaka.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/331-cashel-street-christchurch-central-christchurch-2",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/331-cashel-street-christchurch-central-christchurch-2",
+    "checked_at": "2026-12-04T02:25:20.310801+00:00",
+    "title": "331 Cashel Street, Christchurch Central, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 599000,
+      "high": 819000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": null,
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "81c94adf51360be76081f4f00743d59c1e49e19d7924e3081f1902015103a3d6",
+    "snapshot_sha256": "b8721728607e3e8d35ab7369fddb3fc488a07ef29caa3d69b4d8d53b2d2b0c92",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/331-cashel-street-christchurch-central-christchurch-2.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/39-waltham-road-sydenham-christchurch-201f8",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/39-waltham-road-sydenham-christchurch-201f8",
+    "checked_at": "2026-12-04T02:25:23.298110+00:00",
+    "title": "39 Waltham Road, Sydenham, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 529000,
+      "high": 565000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": null,
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "1a62100e5d06ce770028ef46fa43dda25d45d7dcad5ae63a29ade75a88f01785",
+    "snapshot_sha256": "999129032d72bc029cd5afe8e2abfdddb6a9c9acfe3114a435eb903b0d590a47",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/39-waltham-road-sydenham-christchurch-201f8.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/41-43-portal-crescent-beerescourt-hamilton",
+    "checked_at": "2026-12-04T02:25:26.064893+00:00",
+    "status": "exception",
+    "error": "HTTP 404 from source"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/41-horseshoe-lake-road-shirley-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/41-horseshoe-lake-road-shirley-christchurch",
+    "checked_at": "2026-12-04T02:25:27.476496+00:00",
+    "title": "41 Horseshoe Lake Road, Shirley, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 519000,
+      "high": 549000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": null,
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "288674f4a571ca4da1ed66071404ba4c03ea15b521d2fb86fec3b483591b9c18",
+    "snapshot_sha256": "02e6dede2ac68c21e1f78c6071a2dc5850b3249280e596f0199e454711943de5",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/41-horseshoe-lake-road-shirley-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/48-king-street-sydenham-christchurch",
+    "checked_at": "2026-12-04T02:25:30.994076+00:00",
+    "status": "exception",
+    "error": "HTTP 404 from source"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/5-preston-avenue-henderson-auckland-94b06",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/5-preston-avenue-henderson-auckland-94b06",
+    "checked_at": "2026-12-04T02:25:35.091382+00:00",
+    "title": "5 Preston Avenue, Henderson, Auckland",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 615000,
+      "high": 694000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": null,
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "26d836ab1a212d76e82616ed7318ed49819f7a151ecb699765be22e348b78ffd",
+    "snapshot_sha256": "cda488fa362ff16d9eebff34ba89f2f9a7deb58d2aa7ed8d2763eed3bd9e269a",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/5-preston-avenue-henderson-auckland-94b06.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/56-60-grafton-street-waltham-christchurch-047d9",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/56-60-grafton-street-waltham-christchurch-047d9",
+    "checked_at": "2026-12-04T02:25:36.946646+00:00",
+    "title": "56-60 Grafton Street, Waltham, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 549000,
+      "high": 599000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": null,
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "bdcbc27f2e028ae828994fb65ce0d59a81b0fcb4495f5781a07049c6759f6b06",
+    "snapshot_sha256": "d0b5f581efef6b036a7dab2a0e768815897727cc5371ccb318b04bc1b0ea4a8c",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/56-60-grafton-street-waltham-christchurch-047d9.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/9-grant-street-central-dunedin-dunedin-ee083",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/9-grant-street-central-dunedin-dunedin-ee083",
+    "checked_at": "2026-12-04T02:25:37.986236+00:00",
+    "title": "9 Grant Street, Central Dunedin, Dunedin",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 669000,
+      "high": 895000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": null,
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "11c2a92754bbf68131b575318e36d9d0fa0d9e4af2a90aaf7bb9c9bad62f9f2e",
+    "snapshot_sha256": "a76a2ce750729cacdaa6a9397389a43b7a7819b4c345a0c617464c2e09464753",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/9-grant-street-central-dunedin-dunedin-ee083.html"
   }
 ]
