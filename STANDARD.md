@@ -1,3 +1,7 @@
+## Latest scope clarification — 4 December 2026
+
+Karan clarified two separate tasks: Jess’s tags in Upcoming Listings column K drive new-template creation after duplicate/live-listing checks; the cloud price job maintains existing templates for live active properties that are still in use. Deleted, retired, unused and historical templates are excluded. This supersedes the earlier blanket all-template baseline. Existing design/deployment approvals and no-send/no-activation gates still apply.
+
 # Generic design approved; all-template price checks
 
 Karan approved the equal-property Auckland generic design. It is now saved/verified in Spreydon and Rolleston too: three matching cards for each; Auckland keeps four. See deliverables/generic-approved-rollout/report.md. Other investor redesign approval remains pending, independently of price maintenance.

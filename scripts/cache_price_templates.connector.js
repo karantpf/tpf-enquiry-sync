@@ -1,5 +1,5 @@
 // Authorized functions.exec tool-runtime helper. Fetch Zoho get-by-ID schema first.
-// Read eight templates concurrently; checkpoint ten bodies per filesystem write.
+// Read four templates concurrently; checkpoint ten bodies per filesystem write.
 // Never edits Zoho. Any failed body remains a visible coverage gap.
 async function cachePriceTemplateBodies(items) {
  const repo="/workspace/tpf-enquiry-sync",results=[],queue=items.filter(m=>/^\d+$/.test(m.id));
@@ -21,7 +21,7 @@ async function cachePriceTemplateBodies(items) {
   const d=r.data.email_templates[0],body={id:d.id,name:d.name,subject:d.subject,modified_time:d.modified_time,folder:d.folder,category:d.category,content_type:d.content_type,primary_module:d.primary_module,content:d.mail_content||d.content};
   if(typeof body.content!=="string")throw Error("No complete body returned");enqueue(body);
  }catch(e){results.push({id:m.id,status:"exception",error:String(e)});}}}
- const settled=await Promise.allSettled(Array.from({length:Math.min(8,queue.length)},()=>worker()));
+ const settled=await Promise.allSettled(Array.from({length:Math.min(4,queue.length)},()=>worker()));
  for(const r of settled)if(r.status==="rejected")throw r.reason;
  if(pending.length){const batch=pending.splice(0);writeChain=writeChain.then(()=>writeBatch(batch));}await writeChain;
  return results;

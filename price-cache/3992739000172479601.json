@@ -1,0 +1,17 @@
+{
+  "id": "3992739000172479601",
+  "name": "Client Appreciation Night - Mailout",
+  "subject": "You are Invited! Client Appreciation Night - July 24",
+  "modified_time": "2025-07-15T01:11:07.952Z",
+  "folder": {
+    "name": "Jonathan's templates",
+    "id": "3992739000027331561"
+  },
+  "category": "static",
+  "content_type": "html",
+  "primary_module": {
+    "api_name": "Contacts",
+    "id": "3992739000000002179"
+  },
+  "content": "<html><head>\n<meta http-equiv=\"Content-Type\" content=\"text/html;charset=UTF-8\">\n<meta content=\"width=device-width\" name=\"viewport\">\n<style>@media only screen and (max-width: 480px) {}</style>\n</head><body><div style=\"word-wrap:break-word; word-break:break-word\"><div style=\"word-wrap:break-word; word-break:break-word\"><div style=\"word-wrap:break-word; word-break:break-word\"><div style=\"word-wrap:break-word; word-break:break-word\"><div style=\"word-wrap:break-word; word-break:break-word\"><div style=\"word-wrap:break-word; word-break:break-word\"><div style=\"word-wrap:break-word; word-break:break-word\"><div style=\"word-wrap:break-word; word-break:break-word\"><div>Hi ${!Contacts.First_Name},<br /><br /></div><div>How have you been?</div><div><br /></div><div>As a valued client of The Property Factory, we’re hosting a Client Appreciation Night later this month and would love to have you come along.<br /><br />Are you still based in Christchurch?</div><div><br /></div><div>The event is just a relaxed evening with drinks, nibbles, and good company alongside other Property Factory clients (no presentations on spreadsheets this time).</div><div><br /></div><div>Here are the event details:&nbsp;</div><div><ul><li>🗓️ <b>Date</b>: Thursday 24 July 2025</li><li>🕕 <b>Time</b>: 6:00 PM - 8:00 PM</li><li>📌 <b>Location</b>: Kong Cocktail Bar (76 Hereford Street, Christchurch 8011)</li><li>🎟️ <b>Cost</b>: Free (Invite only)</li></ul></div><div><br /></div><div>If you'd like to join us, reply to this email and let me know who's coming, or you can <a href=\"https://www.eventbrite.com/e/client-appreciation-night-tickets-1439988948709?aff=ZohoEmailTemplate\" target=\"_blank\" data_issistrackenabled=\"false\" data_siqtrackparam=\"siq_name=${!Contacts.Full_Name}&amp;siq_email=${!Contacts.Email}\">RSVP directly by clicking here.</a></div><div><br /></div><div>Feel free to bring your partner or friends - just let us know so we can save them a spot too.</div><div><br /></div><div>It would be great to see there.</div><div><br /></div><div><br /></div><div>Regards,&nbsp;</div><div>${!userSignature}</div><div></div></div></div></div></div></div></div></div></div></body></html>"
+}

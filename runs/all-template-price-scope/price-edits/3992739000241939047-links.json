@@ -1,0 +1,92 @@
+{
+  "file": "runs/all-template-price-scope/price-edits/3992739000241939047-saved.html",
+  "checked_at": "2026-12-04T02:50:11.110738+00:00",
+  "passed": true,
+  "href_occurrences": 5,
+  "image_occurrences": 2,
+  "results": [
+    {
+      "kind": "href",
+      "url": "https://www.thepropertyfactory.co.nz/?utm_source=zoho&utm_medium=email&utm_campaign=release-coronation-auckland-home&utm_content=header-logo&pf_prop=114-coronation-road-mangere-bridge-auckland&pf_cid=${!Contacts.id}",
+      "title": "New Zealand's Largest Range of New Build Homes | The Property Factory",
+      "h1": "Find The Right New-Build Property For\u00a0You",
+      "fragment_verified": null,
+      "status": 200,
+      "final_url": "https://www.thepropertyfactory.co.nz/?utm_source=zoho&utm_medium=email&utm_campaign=release-coronation-auckland-home&utm_content=header-logo&pf_prop=114-coronation-road-mangere-bridge-auckland&pf_cid=TPF_LINK_CHECK",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "href",
+      "url": "https://www.thepropertyfactory.co.nz/property/114-coronation-road-mangere-bridge-auckland?utm_source=zoho&utm_medium=email&utm_campaign=release-coronation-auckland-home&utm_content=hero-image&pf_prop=114-coronation-road-mangere-bridge-auckland&pf_cid=${!Contacts.id}",
+      "title": "114 Coronation Road, Mangere Bridge, Auckland | The Property Factory",
+      "h1": "114 Coronation Road, Mangere Bridge, Auckland",
+      "fragment_verified": null,
+      "status": 200,
+      "final_url": "https://www.thepropertyfactory.co.nz/property/114-coronation-road-mangere-bridge-auckland?utm_source=zoho&utm_medium=email&utm_campaign=release-coronation-auckland-home&utm_content=hero-image&pf_prop=114-coronation-road-mangere-bridge-auckland&pf_cid=TPF_LINK_CHECK",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "href",
+      "url": "https://drive.google.com/drive/folders/1TKqsp0QL9v-Dh-qF6OLpVrcb213X8jNw?usp=drive_link",
+      "title": "2. Brochure - Google Drive PDF PDF",
+      "h1": "",
+      "fragment_verified": null,
+      "status": 200,
+      "final_url": "https://drive.google.com/drive/folders/1TKqsp0QL9v-Dh-qF6OLpVrcb213X8jNw?usp=drive_link",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "href",
+      "url": "https://www.thepropertyfactory.co.nz/calculator?utm_source=zoho&utm_medium=email&utm_campaign=release-coronation-auckland-home&utm_content=icr-button&pf_prop=114-coronation-road-mangere-bridge-auckland&pf_cid=${!Contacts.id}#quiz",
+      "title": "Property Investment Calculator NZ | The Property Factory",
+      "h1": "Learn, Grow, and Invest Smarter",
+      "fragment_verified": "quiz",
+      "status": 200,
+      "final_url": "https://www.thepropertyfactory.co.nz/calculator?utm_source=zoho&utm_medium=email&utm_campaign=release-coronation-auckland-home&utm_content=icr-button&pf_prop=114-coronation-road-mangere-bridge-auckland&pf_cid=TPF_LINK_CHECK",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "href",
+      "url": "https://www.thepropertyfactory.co.nz/?utm_source=zoho&utm_medium=email&utm_campaign=release-coronation-auckland-home&utm_content=footer-website&pf_prop=114-coronation-road-mangere-bridge-auckland&pf_cid=${!Contacts.id}",
+      "title": "New Zealand's Largest Range of New Build Homes | The Property Factory",
+      "h1": "Find The Right New-Build Property For\u00a0You",
+      "fragment_verified": null,
+      "status": 200,
+      "final_url": "https://www.thepropertyfactory.co.nz/?utm_source=zoho&utm_medium=email&utm_campaign=release-coronation-auckland-home&utm_content=footer-website&pf_prop=114-coronation-road-mangere-bridge-auckland&pf_cid=TPF_LINK_CHECK",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "exempt",
+      "url": "${!Unsubscribe.Default}",
+      "status": "native_merge_destination",
+      "verified": "Recipient/action destination preserved; never requested"
+    },
+    {
+      "kind": "image",
+      "url": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6a5ed57cf2cc29a7f741b52c_tpf-logo-white.png",
+      "width": 1366,
+      "height": 495,
+      "mime": "image/png",
+      "status": 200,
+      "final_url": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6a5ed57cf2cc29a7f741b52c_tpf-logo-white.png",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "image",
+      "url": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6a9e053f735e372254464c6b_Exterior%201.jpg",
+      "width": 2560,
+      "height": 2560,
+      "mime": "image/jpeg",
+      "status": 200,
+      "final_url": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6a9e053f735e372254464c6b_Exterior%201.jpg",
+      "passed": true,
+      "attempts": 1
+    }
+  ]
+}

@@ -1,3 +1,7 @@
+## Latest scope clarification — 4 December 2026
+
+Karan clarified two separate tasks: Jess’s tags in Upcoming Listings column K drive new-template creation after duplicate/live-listing checks; the cloud price job maintains existing templates for live active properties that are still in use. Deleted, retired, unused and historical templates are excluded. This supersedes the earlier blanket all-template baseline. Existing design/deployment approvals and no-send/no-activation gates still apply.
+
 # Latest approvals — all-template prices and generic rollout
 
 Karan approved the Auckland equal-property generic design; replicate to Spreydon and Rolleston. He instructed that asking prices be checked/updated in ALL Zoho email templates regardless of template/design/folder/module/age/audience/identity bucket. He explicitly chose this cloud job as sole owner and requested pausing the other ChatGPT Sync Zoho Property Prices job. Prior Auckland/Rolleston ownership holds and every earlier price-scope exclusion are superseded. Design beyond mapped prices, other investor redesigns, sends, routing and generic activation remain separately gated. Exact live listing/unit scope is required; missing/ambiguous values are reported, never guessed. Include future templates and drafts. price-policy.json and sync.md are authoritative.

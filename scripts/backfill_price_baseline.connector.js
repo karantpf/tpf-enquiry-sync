@@ -1,6 +1,8 @@
 // Load/evaluate inside functions.exec; schemas must already be fetched.
 async function backfillPriceBaseline(maxBatches=1,chunkSize=160){
  const repo="/workspace/tpf-enquiry-sync";
+ const policy=await tools.exec_command({cmd:"cat price-policy.json",workdir:repo,max_output_tokens:5000});
+ if(JSON.parse(policy.output).scope_mode==='live_active_in_use')throw Error('Historical all-template sweep retired by Karan; use the reconciled active scope only');
  const run=async cmd=>{let r=await tools.exec_command({cmd,workdir:repo,max_output_tokens:12000,yield_time_ms:1000}),out=r.output;while(r.session_id){r=await tools.write_stdin({session_id:r.session_id,chars:"",yield_time_ms:1000,max_output_tokens:12000});out+=r.output;}if(r.exit_code!==0)throw Error(out);return out;};
  const helper=await run("cat scripts/cache_price_templates.connector.js");
  for(let batch=0;batch<maxBatches;batch++){

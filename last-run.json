@@ -1,29 +1,40 @@
 {
-  "run_id": "generic-approved-rollout-and-global-prices",
-  "completed_at": "2026-12-04T01:26:44.151657+00:00",
-  "generic_design_approved": true,
-  "generic_templates_updated": [
-    "3992739000251792041",
-    "3992739000252019012"
+  "run_id": "active-scope-clarification-2026-12-04",
+  "completed_at": "2026-12-04T08:05:13.801291+00:00",
+  "latest_authority": "Karan: create from Jess tags separately; maintain only live active properties/templates still in use",
+  "historical_sweep_stopped_by_user": true,
+  "historical_discovered": 1763,
+  "historical_bodies_cached": 884,
+  "historical_unread": 879,
+  "historical_unread_is_current_coverage_blocker": false,
+  "metadata_active_flag_alone_insufficient": true,
+  "known_current_portfolio": 19,
+  "current_portfolio_body_covered": 19,
+  "current_portfolio_no_static_prices": 7,
+  "current_portfolio_price_mapped": 12,
+  "current_portfolio_mapping_exceptions": 0,
+  "current_portfolio_remaining_price_edits": 0,
+  "all_in_use_library_reconciliation_complete": false,
+  "additional_use_candidates_not_auto_edit_permission": 390,
+  "creation_requests_unchecked_reconciled": 4,
+  "existing_requested_templates_price_identity_verified": 8,
+  "new_templates_created": 0,
+  "sheet_modified": false,
+  "pre_clarification_price_updates": [
+    "3992739000251807006",
+    "3992739000251809014",
+    "3992739000241939047"
   ],
-  "approved_Auckland_unchanged": true,
-  "saved_metadata_links_images_copy_verified": true,
-  "static_hrefs_passed": 24,
-  "images_passed": 8,
-  "render_widths": [
-    800,
-    375,
-    320,
-    414
-  ],
-  "global_price_metadata_discovery": 1763,
-  "global_price_full_bodies_cached": 53,
-  "global_price_baseline_pending": 1710,
-  "price_audit_complete": false,
-  "price_check_scope": "all templates regardless of module/folder/design, including drafts/new templates",
+  "price_readbacks_links_and_800_375_renders_passed": true,
   "old_price_job_paused_confirmed": true,
-  "new_cloud_scope_confirmation": "pending scheduler readback",
+  "cloud_prompt_scope_updated": true,
+  "next_run": "2026-12-05T02:30:00+13:00",
   "emails_sent": 0,
   "routing_changes": 0,
-  "generic_fallback_changes": 0
+  "generic_fallback_changes": 0,
+  "scoped_price_updates": [
+    "3992739000251769056"
+  ],
+  "scoped_saved_qa_passed": true,
+  "current_portfolio_prices_checked": 19
 }

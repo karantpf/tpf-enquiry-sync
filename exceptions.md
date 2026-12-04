@@ -1,25 +1,15 @@
-# Additional template review blocker — 4 December 2026
+# Current scope and exceptions — 4 December 2026
 
-Both new generic templates are saved/read back and pass static-link/image and saved-HTML visual checks. Their sync is deliberately pending other-job exclusion, per Karan’s explicit answer. Browser control fails before connecting with `the gaas-browser node_repl sandbox cannot be disabled`, including a fresh reset/retry; the desktop is enabled and runtime files exist. The Zoho Templates list is visible in the app, but individual-template review tabs and closing other tabs remain incomplete. Use deliverables/generic-additions/report.md for names, IDs and saved-HTML previews. This is a browser-control failure, not a Zoho write failure.
+Karan clarified two separate tasks: Jess’s column-K tags request creation; price maintenance covers live active properties and templates still in use. The historical-library body sweep is stopped. Prior17/19/all1763 scope statements are historical, preserved in history/global-price-scope-2026-12-04. Deleted/retired/unused/historical templates are not maintenance targets; absence of usage data alone does not prove retirement.
 
----
+The four unchecked tagged properties (Mangahoe Road, Great South Road, Deans Avenue and Office Road) already have buyer and investor versions in Zoho. Exact live unit/group asking prices match all eight existing templates. No duplicates were created and no sheet cells/comments were changed. Review statuses remain; this is identity/price verification, not full editorial/design approval.
 
-# Current rollout exceptions — 4 December 2026
+The known current enquiry portfolio is19templates; other positive-use candidates still need exact live-property/use reconciliation before edits. Do not label the full library audited. Use active-price-scope.json and last-run.json for scoped versus historical coverage. The earlier20Brake sold-template discovery is historical under the new scope; both association reads returned no associations and no route was changed. Do not raise retirement alerts for excluded historical campaigns.
 
-No unresolved broken static link/image or missing required photo/price/layout remains in the ten edited templates. Nine neutrals are verified. The Hobson investor pilot awaits Karan approval before the remaining seven investor redesigns. This does not block the approved neutral price schedule. Zoho strips MSO declarations and the conditional Outlook wrapper on save; the requested retry is complete and the limitation is documented in STANDARD.md.
+Before the scope clarification, three exact price edits were saved: Forsyth comparison range in Rosebery, Coe comparison range in Oakridge, and the two-bedroom asking price in Coronation neutral. All three were snapshotted/committed before editing, read back and passed static-link/image checks and800/375renders. Further legacy edits were stopped. Coronation has no confirmed current usage, so no further maintenance is authorized without current-use reconciliation; existing availability copy was preserved and is not claimed newly verified.
 
-Ownership is exactly the 17 enabled enquiry IDs. Historical alerts for every other template are closed out of this job’s scope and retained as history in alerts.json; the separate ChatGPT job owns those templates. No Vardon. No generic-rule changes or route creation until go live. Native unsubscribe merge destinations are retained but cannot be public-HTTP checked without a recipient.
+Hobson investor redesign approval remains pending before other investor redesigns; it does not block eligible price-only maintenance. Zoho strips MSO styles/conditional wrappers; the required retry was already performed. Native unsubscribe/signature/recipient-generated destinations remain QA exemptions; never resolve a real recipient or invoke opt-out actions. Public stock read credentials are intentional and redacted; never rotate/revoke or alert about them.
 
----
+No emails/test sends, routing activation/creation or generic fallback changes. The separate approved nine-route/ten-value go-live gate remains unchanged. Cloud price maintenance remains the sole price job; the other ChatGPT price job is paused.
 
-# Current exceptions
-
-Current authority: approvals.md (Karan, 3 December 2026). Initial setup-report.md is historical.
-
-- Warden, Coe and Forsyth special price holds are released. The exact current live TPF page is authoritative for the same advertised unit/configuration/development scope. No existing price text means no edit.
-- The 15 legacy/referral/general identity exceptions are excluded from sync and alerts. Generic Spreydon remains in scope. Excluded Zoho content and metadata remain untouched.
-- The deliberately public Airtable read token must not be rotated/revoked or alerted about. Karan handles it separately. Continue redacting all captured evidence. The earlier Slack comment is closed.
-- Upstream event-ID/atomic ledger gates are removed. Standard Zoho rules are approved, but generic exclusions and rule creation still wait for explicit “go live”.
-- Slack has no row-delete/merge primitive. The duplicate is completed and points to the canonical item; original scope is retained there and in Git. No third task is created.
-
-Concrete current in-scope problems appear in runs/<run-id>/dry-run.json, results.json and last-run.json. Only new/worsened problems, sold-out swaps or decisions are alerted.
+Warden’s Available-stock comparison minimum in the maintained Golf Links template was updated from$499,000to$509,000 after scope reconciliation, with a committed before snapshot, saved read-back and800/375link/image/render verification. The current19-template enquiry portfolio has no remaining mapped price changes; other current-use candidates are not yet claimed fully reconciled.

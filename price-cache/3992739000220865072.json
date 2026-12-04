@@ -1,0 +1,17 @@
+{
+  "id": "3992739000220865072",
+  "name": "Cheryl Final email",
+  "subject": "Permission to close your file, \r\n\r\n${!Contacts.First_Name}",
+  "modified_time": "2026-05-01T02:16:21.172Z",
+  "folder": {
+    "name": "Cheryl's templates",
+    "id": "3992739000192856617"
+  },
+  "category": "static",
+  "content_type": "html",
+  "primary_module": {
+    "api_name": "Contacts",
+    "id": "3992739000000002179"
+  },
+  "content": "<div style=\"word-wrap: break-word; word-break: break-word\">\n<meta http-equiv=\"Content-Type\" content=\"text/html;charset=UTF-8\">\n<meta content=\"width=device-width\" name=\"viewport\">\n<style>@media only screen and (max-width: 480px) {}</style>\n<div style=\"font-family: Verdana, arial, Helvetica, sans-serif\"><div style=\"word-wrap: break-word; word-break: break-word\">\n<meta http-equiv=\"Content-Type\" content=\"text/html;charset=UTF-8\">\n<meta content=\"width=device-width\" name=\"viewport\">\n<style>@media only screen and (max-width: 480px) {}</style>\n<div style=\"word-wrap: break-word; word-break: break-word\"><div style=\"\"><div style=\"\"><font face=\"Verdana, arial, Helvetica, sans-serif\">Hi ${!Contacts.First_Name},</font></div><div style=\"\"><font face=\"Verdana, arial, Helvetica, sans-serif\"><br /></font></div><div style=\"\"><p class=\"MsoNormal\"><span style=\"font-size: 10pt; line-height: 107%; font-family: &quot;Tahoma&quot;, sans-serif\">I’ve tried reaching out a few times regarding your enquiry\nabout buying a property, but we haven’t been able to connect.&nbsp;</span><span style=\"font-family: Tahoma, sans-serif; font-size: 10pt\">I completely understand that timing matters, and now may\nsimply not be the right moment.</span></p>\n\n<p class=\"MsoNormal\"><span style=\"font-size: 10pt; line-height: 107%; font-family: &quot;Tahoma&quot;, sans-serif\">Rather than continue to follow up, I’ll close your file\nfor now so I’m not filling your inbox or interrupting your day.</span></p>\n\n<p class=\"MsoNormal\"><span style=\"font-size: 10pt; line-height: 107%; font-family: &quot;Tahoma&quot;, sans-serif\">That said, if you are still interested in buying a\nproperty and would like help with strategy, finance options, or finding the\nright opportunity, simply reply to this email and let me know. </span></p>\n\n<p class=\"MsoNormal\"><span style=\"font-size: 10pt; line-height: 107%; font-family: &quot;Tahoma&quot;, sans-serif\">Whenever the timing is right, I’m here to help. Otherwise,\nI wish you all the absolute best with your future financial goals!</span></p>\n\n<p class=\"MsoNormal\"><span style=\"font-size: 10pt; line-height: 107%; font-family: &quot;Tahoma&quot;, sans-serif\">Regards,</span></p></div><div style=\"\"><font face=\"Verdana, arial, Helvetica, sans-serif\">${!userSignature}</font></div><div style=\"font-family: Verdana, arial, Helvetica, sans-serif\"><br /></div></div></div></div></div></div>"
+}

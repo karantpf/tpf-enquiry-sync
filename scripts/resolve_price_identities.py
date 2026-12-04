@@ -12,7 +12,7 @@ def addrkey(s):
  ts=tokens(s)
  for i,t in enumerate(ts):
   if t in suffixes and i>0:return tuple(ts[:i]+[suffixes[t]])
- return ()
+ return tuple(ts[:4]) if len(ts)>3 and ts[0]=='lot' and ts[1].isdigit() else ()
 bykey={}
 for u in urls:
  k=addrkey(u.rsplit('/',1)[-1])
@@ -21,12 +21,12 @@ idx=json.loads((ROOT/'price-inventory.json').read_text());resolved=0
 for t in idx['templates']:
  scan=t.get('price_scan',{})
  if not scan.get('requires_price_mapping'):continue
- name=tokens(t['name']+' '+(t.get('subject') or ''));candidates=[]
+ name=tokens(t['name']+' '+(t.get('subject') or '')+' '+' '.join(c['context'] for c in scan.get('body_amount_contexts',[])));candidates=[]
  # Exact contiguous address tokens. Street abbreviations normalize; numbers never fuzz.
  normalized=[suffixes.get(x,x) for x in name]
  for key,us in bykey.items():
   if len(us)!=1:continue
   if any(normalized[i:i+len(key)]==list(key) for i in range(len(normalized)-len(key)+1)):candidates.append(us[0])
- t['exact_address_candidates']=sorted(set(candidates));t['identity_candidate_method']='unique exact public-sitemap address tokens in name/subject; final page/unit scope still requires validation'
+ t['exact_address_candidates']=sorted(set(candidates));t['identity_candidate_method']='unique exact public-sitemap address tokens in name/subject/body currency context; final page/unit scope still requires validation'
  if candidates:resolved+=1
-(ROOT/'price-inventory.json').write_text(json.dumps(idx,indent=2,ensure_ascii=False)+'\n');print(json.dumps({'public_property_urls':len(urls),'templates_with_exact_address_candidates':resolved}))
+(RUN/'identity-candidates.json').write_text(json.dumps({t['id']:t.get('exact_address_candidates',[]) for t in idx['templates'] if t.get('exact_address_candidates')},indent=2)+'\n');print(json.dumps({'public_property_urls':len(urls),'templates_with_exact_address_candidates':resolved}))

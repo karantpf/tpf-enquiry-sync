@@ -1,12 +1,16 @@
 {
-  "authority": "Karan: approved generic design and all-template price checks; use this cloud job for all templates and pause the other price job",
-  "scope": "ALL accessible Zoho CRM email templates, all folders, all modules, static and draft, old/new layouts, investor/neutral/generic/referral/general/legacy",
+  "authority": "Karan clarification, 4 Dec 2026: two separate tasks; create from Jess tags; maintain prices only for live active listings and templates in use",
+  "scope": "Existing in-use Zoho email templates for live active TPF listings, across relevant folders/modules/audiences/designs",
   "scope_is_dynamic": true,
   "folder_allowlist": null,
   "module_allowlist": null,
   "template_id_allowlist": null,
   "identity_or_design_exclusions_for_price_checks": [],
-  "old_price_job": {"id":"Automation_7967523a87888191a744b1f31a257cbc","title":"Sync Zoho Property Prices","must_be_enabled":false},
+  "old_price_job": {
+    "id": "Automation_7967523a87888191a744b1f31a257cbc",
+    "title": "Sync Zoho Property Prices",
+    "must_be_enabled": false
+  },
   "cloud_job": "Automation_fa809b319f108191aae404bb4694b802",
   "asking_price_source": "exact live TPF listing and published stock rows, with the same advertised unit/group/development scope",
   "no_guessing": true,
@@ -16,5 +20,21 @@
   "generic_equal_card_design": "approved; apply to Auckland, Spreydon, Rolleston only in the current generic rollout",
   "other_investor_redesign": "still awaiting Hobson investor design approval; DOES NOT block price-only updates",
   "Vardon": "continue excluding from suggestions; existing template asking prices are within the all-template checking scope",
-  "emails_or_activation": "not authorized; routing/generic fallback still require explicit go live"
+  "emails_or_activation": "not authorized; routing/generic fallback still require explicit go live",
+  "scope_mode": "live_active_in_use",
+  "excluded": [
+    "deleted templates",
+    "retired templates",
+    "templates no longer in use",
+    "historical campaigns for inactive/sold properties"
+  ],
+  "creation_source": {
+    "spreadsheet_id": "1wDpSazl_W_rFImfKkO4Lp-yyCsxDpjasukpNbZR-B4w",
+    "tab": "Sheet1",
+    "email_template_column": "K",
+    "trigger": "Jess tags Karan for a specific property; verify exact row and search existing versions before creating only missing drafts"
+  },
+  "price_job_creates_templates": false,
+  "eligibility": "Verify exact live primary/advertised offer plus current template use from explicit current register approval, active association/usage, or sheet request reconciled with Zoho; unknown use is held for review. A FALSE checkbox alone is not a creation instruction or proof that no template exists.",
+  "historical_baseline": "Stopped by latest user instruction. Existing caches retained as history; unread historical bodies are not current coverage blockers."
 }

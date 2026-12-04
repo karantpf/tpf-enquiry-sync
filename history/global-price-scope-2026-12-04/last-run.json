@@ -1,0 +1,29 @@
+{
+  "run_id": "generic-approved-rollout-and-global-prices",
+  "completed_at": "2026-12-04T01:26:44.151657+00:00",
+  "generic_design_approved": true,
+  "generic_templates_updated": [
+    "3992739000251792041",
+    "3992739000252019012"
+  ],
+  "approved_Auckland_unchanged": true,
+  "saved_metadata_links_images_copy_verified": true,
+  "static_hrefs_passed": 24,
+  "images_passed": 8,
+  "render_widths": [
+    800,
+    375,
+    320,
+    414
+  ],
+  "global_price_metadata_discovery": 1763,
+  "global_price_full_bodies_cached": 53,
+  "global_price_baseline_pending": 1710,
+  "price_audit_complete": false,
+  "price_check_scope": "all templates regardless of module/folder/design, including drafts/new templates",
+  "old_price_job_paused_confirmed": true,
+  "new_cloud_scope_confirmation": "pending scheduler readback",
+  "emails_sent": 0,
+  "routing_changes": 0,
+  "generic_fallback_changes": 0
+}

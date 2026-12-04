@@ -1,0 +1,17 @@
+{
+  "id": "3992739000222819028",
+  "name": "Career Evening Follow Up",
+  "subject": "Thanks for last night",
+  "modified_time": "2026-05-15T04:47:51.240Z",
+  "folder": {
+    "name": "Jonathan's templates",
+    "id": "3992739000027331561"
+  },
+  "category": "static",
+  "content_type": "html",
+  "primary_module": {
+    "api_name": "Contacts",
+    "id": "3992739000000002179"
+  },
+  "content": "<div style=\"word-wrap: break-word; word-break: break-word\">\n<meta http-equiv=\"Content-Type\" content=\"text/html;charset=UTF-8\">\n<meta content=\"width=device-width\" name=\"viewport\">\n<style>@media only screen and (max-width: 480px) {}</style>\n<div style=\"\"><div style=\"overflow-wrap: break-word; word-break: break-word\">\n<meta http-equiv=\"Content-Type\" content=\"text/html;charset=UTF-8\">\n<meta content=\"width=device-width\" name=\"viewport\">\n<style>@media only screen and (max-width: 480px) {}</style>\n<div style=\"\"><font size=\"2\" face=\"Arial, Helvetica, sans-serif\" style=\"\">Hi ${!Contacts.First_Name},&nbsp;<br /><br />Thanks to those who came along to our career evening last night.&nbsp;</font></div><div style=\"\"><font size=\"2\" face=\"Arial, Helvetica, sans-serif\"><br /><div>\n    <a href=\"https://www.loom.com/share/241df8d81d7a4e3cbfcc25881ee12f04\">\n      <img style=\"max-width: 300px\" src=\"https://cdn.loom.com/sessions/thumbnails/241df8d81d7a4e3cbfcc25881ee12f04-984ca0c80b2eb42e-full-play.gif#t=0.1\"></a></div><br /><b>Job Pathways</b></font></div><div style=\"\"><font size=\"2\" face=\"Arial, Helvetica, sans-serif\">Most graduates &amp; university students who join The Property Factory start as a Client Service Coordinator while finishing their degree or shortly after. From there, you complete the NZ Certificate in Real Estate (Level 4) and step into the Investment Sales Specialist role.<br /><b><br /></b><b style=\"\">Want to apply or learn more about the roles below?</b><br />Roles available:<br /><ul style=\"\"><li>Client Service Coordinator (part time)<br /><br /></li><li>Investment Sales Specialist (real estate license required)</li></ul><b style=\"\"><div style=\"\"><span style=\"font-weight: 400\">Please send your questions, application &amp; cover letter to </span><a href=\"mailto:daniel@thepropertyfactory.co.nz?subject=Job%20Application%20-%20The%20Property%20Factory\" target=\"_blank\" style=\"font-weight: 400\">daniel@thepropertyfactory.co.nz</a><br /><br /></div><br />Refer your friends &amp; family to buy a property</b><br style=\"\" />Just by sending through the name, phone number, and/or email address of someone who you know that might be interested in buying property and they end up buying the property through The Property Factory. You will receive a $500 Prezzy card.&nbsp;<br style=\"\" /><br style=\"\" /><a href=\"https://forms.zohopublic.com/thepropertyfactory/form/ClientReferral/formperma/KcXcw1wYw6gzPkyth3owAWDNLhQ3FKWZ6X067vwUmUw\" title=\"https://forms.zohopublic.com/thepropertyfactory/form/ClientReferral/formperma/KcXcw1wYw6gzPkyth3owAWDNLhQ3FKWZ6X067vwUmUw\" target=\"_blank\" data_issistrackenabled=\"false\" data_siqtrackparam=\"siq_name=${!Contacts.Full_Name}&amp;siq_email=${!Contacts.Email}\" style=\"\">Refer friends &amp; family here</a><br /><br /><div style=\"\"><br />Look forward to connecting in the near future.&nbsp;<br /><br /><br />Kind regards,&nbsp;<br />${!userSignature}</div></font></div></div></div></div>"
+}

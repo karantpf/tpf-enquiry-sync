@@ -1,0 +1,18 @@
+{
+  "id": "3992739000250222036",
+  "name": "Code Compliance Certificate - 332 Oxford Terrace",
+  "subject": "Code Compliance Certificate - 332 Oxford Terrace",
+  "modified_time": "2026-11-24T00:53:46.409Z",
+  "folder": {
+    "name": "Sadie Hance's Templates",
+    "id": "3992739000229370017",
+    "rid": "820b1b49-23c8-41ac-baf8-9160ad5ca613"
+  },
+  "category": "static",
+  "content_type": "drag_and_drop_json",
+  "primary_module": {
+    "api_name": "Deals",
+    "id": "3992739000000002181"
+  },
+  "content": "<div class=\"zppage-container\">\n<table class=\"contentOuter\" id=\"contentOuter\" cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"width:100%;border:0px;font-family:Arial, Helvetica, sans-serif;color:rgb(17, 17, 17);font-size:13px;border-collapse:collapse;letter-spacing:normal;text-rendering: optimizeLegibility;background-color:rgb(240, 240, 240);\">\n<tbody>\n<tr>\n<td align=\"center\" class=\"contentmaintd\" style=\"border:0px;padding-top:10px;padding-bottom:20px;\">\n<table class=\"contentInner\" id=\"contentInner\" cellpadding=\"0\" cellspacing=\"0\" width=\"600px\" style=\"width:600px;border:0px;border-collapse:collapse;table-layout:fixed;background-color:rgb(255, 255, 255);\">\n<tbody>\n<tr>\n<td valign=\"top\" style=\"border:0px;word-wrap:break-word;word-break:break-word;\">\n<div class=\"zpcontent-wrapper\" id=\"page-container\">\n<table cellspacing=\"0\" cellpadding=\"0\" style=\"min-width:100%;max-width:100%;table-layout:fixed;border:0px;border-collapse:collapse;\" width=\"100%\">\n<tbody>\n<tr>\n<td class=\"txtsize\" valign=\"top\" style=\"border:0px;\">\n<div class=\"zpelement-wrapper text\">\n<table title=\"\" cellspacing=\"0\" cellpadding=\"0\" style=\"text-rendering: optimizeLegibility;font-size:13px;letter-spacing:normal;font-family:Arial, Helvetica, sans-serif;min-width:100%;max-width:100%;table-layout:fixed;border:0px;border-collapse:collapse;background-color:rgba(0, 0, 0, 0);\" width=\"100%\">\n<tbody>\n<tr>\n<td style=\"word-wrap:break-word;word-break:break-word;border:0px;padding:6px 16px;border-top:0px none rgb(17, 17, 17);border-bottom:0px none rgb(17, 17, 17) ;font-family:Arial, Helvetica, sans-serif\">\n<p style=\"padding: 0px; margin: 0px\"><font size=\"2\" face=\"Arial,Helvetica,sans-serif\">Hi ${!Deals.Contact_Name.First_Name},</font></p><p style=\"padding: 0px; margin: 0px\"><font size=\"2\" face=\"Arial,Helvetica,sans-serif\"><br/></font></p><p style=\"padding: 0px; margin: 0px\"><font size=\"2\" face=\"Arial,Helvetica,sans-serif\">The Code Compliance Certificate has now issued for 332 Oxford Terrace, and you will soon hear from your solicitor with regard to settlement.</font></p><p style=\"padding: 0px; margin: 0px\"><font size=\"2\" face=\"Arial,Helvetica,sans-serif\"><br/></font></p><p style=\"padding: 0px; margin: 0px\"><font size=\"2\" face=\"Arial,Helvetica,sans-serif\">Please pass the attached on to your property manager if applicable.</font></p><p style=\"padding: 0px; margin: 0px\"><font size=\"2\" face=\"Arial,Helvetica,sans-serif\"><br/></font></p><p style=\"padding: 0px; margin: 0px\"><font size=\"2\" face=\"Arial,Helvetica,sans-serif\">Kind regards,</font></p><p style=\"padding: 0px; margin: 0px\"><font size=\"2\" face=\"Arial,Helvetica,sans-serif\"><br/></font></p><p style=\"padding: 0px; margin: 0px\"><font size=\"2\" face=\"Arial,Helvetica,sans-serif\">${!userSignature}</font></p>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n</td>\n</tr>\n</tbody>\n</table>\n</td>\n</tr>\n</tbody>\n</table>\n</div>"
+}

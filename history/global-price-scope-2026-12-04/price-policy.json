@@ -1,0 +1,20 @@
+{
+  "authority": "Karan: approved generic design and all-template price checks; use this cloud job for all templates and pause the other price job",
+  "scope": "ALL accessible Zoho CRM email templates, all folders, all modules, static and draft, old/new layouts, investor/neutral/generic/referral/general/legacy",
+  "scope_is_dynamic": true,
+  "folder_allowlist": null,
+  "module_allowlist": null,
+  "template_id_allowlist": null,
+  "identity_or_design_exclusions_for_price_checks": [],
+  "old_price_job": {"id":"Automation_7967523a87888191a744b1f31a257cbc","title":"Sync Zoho Property Prices","must_be_enabled":false},
+  "cloud_job": "Automation_fa809b319f108191aae404bb4694b802",
+  "asking_price_source": "exact live TPF listing and published stock rows, with the same advertised unit/group/development scope",
+  "no_guessing": true,
+  "no_static_prices": "record checked/no static asking-price fields; do not insert new prices or reformat the design",
+  "unresolved_identity_or_price_scope": "record coverage exception and deduplicated alert; never silently exclude or report fully checked",
+  "design_permission_is_separate": true,
+  "generic_equal_card_design": "approved; apply to Auckland, Spreydon, Rolleston only in the current generic rollout",
+  "other_investor_redesign": "still awaiting Hobson investor design approval; DOES NOT block price-only updates",
+  "Vardon": "continue excluding from suggestions; existing template asking prices are within the all-template checking scope",
+  "emails_or_activation": "not authorized; routing/generic fallback still require explicit go live"
+}

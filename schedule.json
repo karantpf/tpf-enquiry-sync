@@ -19,5 +19,10 @@
   "old_job_title": "Sync Zoho Property Prices",
   "confirmed_at": "2026-12-03 20:06:25 UTC",
   "scope": "ALL accessible Zoho email templates across all folders/modules/designs; dynamic discovery and baseline",
-  "old_chatgpt_job_ownership": "Paused by explicit Karan instruction; cloud job is sole owner"
+  "old_chatgpt_job_ownership": "Paused by explicit Karan instruction; cloud job is sole owner",
+  "current_scope": "live active properties and existing templates still in use; separate creation queue from Jess column K",
+  "creation_is_separate": true,
+  "historical_library_sweep_enabled": false,
+  "old_price_job_paused": true,
+  "next_run_confirmed": "2026-12-05T02:30:00+13:00"
 }
