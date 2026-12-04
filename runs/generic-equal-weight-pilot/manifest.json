@@ -1,0 +1,399 @@
+{
+  "id": "3992739000252046032",
+  "name": "Enquiry - Auckland New Builds - Generic",
+  "subject": "Your Auckland new-build enquiry | Homes to compare",
+  "status": "design pilot awaiting Karan review",
+  "design": "four equal property cards, two columns desktop, stacked mobile; no single-property hero or combined layout section; properties before quiz",
+  "cards": [
+    {
+      "slug": "1-mangahoe-road-mount-wellington-auckland",
+      "url": "https://www.thepropertyfactory.co.nz/property/1-mangahoe-road-mount-wellington-auckland",
+      "city": "Auckland",
+      "area": "Mount Wellington",
+      "price": "$795,000–$925,000",
+      "price_scope": "minimum and maximum of explicit Available stock rows",
+      "stock_rows": [
+        {
+          "Car Park": "1 Car",
+          "Beds": "3 BR",
+          "Unit/Lot": "86",
+          "Internal": 119,
+          "Status": "Available",
+          "Baths": "3 BA",
+          "Price": 833000,
+          "Land Size": 66
+        },
+        {
+          "Car Park": "1 Gar",
+          "Beds": "3 BR",
+          "Unit/Lot": "114",
+          "Internal": 131,
+          "Status": "Available",
+          "Baths": "3 BA",
+          "Price": 850000,
+          "Land Size": 60
+        },
+        {
+          "Car Park": "1 Car",
+          "Beds": "3 BR",
+          "Unit/Lot": "74",
+          "Internal": 120,
+          "Status": "Available",
+          "Baths": "3 BA",
+          "Price": 840000,
+          "Land Size": 103
+        },
+        {
+          "Car Park": "1 Car",
+          "Beds": "4 BR",
+          "Unit/Lot": "88",
+          "Internal": 133,
+          "Status": "Available",
+          "Baths": "3 BA",
+          "Price": 925000,
+          "Land Size": 124
+        },
+        {
+          "Car Park": "1 Car",
+          "Beds": "3 BR",
+          "Unit/Lot": "83",
+          "Internal": 117,
+          "Status": "Available",
+          "Baths": "3 BA",
+          "Price": 819000,
+          "Land Size": 66
+        },
+        {
+          "Car Park": "1 Car",
+          "Beds": "3 BR",
+          "Unit/Lot": "84",
+          "Internal": 119,
+          "Status": "Available",
+          "Baths": "3 BA",
+          "Price": 833000,
+          "Land Size": 66
+        },
+        {
+          "Car Park": "1 Car",
+          "Beds": "3 BR",
+          "Unit/Lot": "87",
+          "Internal": 117,
+          "Status": "Available",
+          "Baths": "3 BA",
+          "Price": 795000,
+          "Land Size": 66
+        },
+        {
+          "Car Park": "1 Car",
+          "Beds": "3 BR",
+          "Unit/Lot": "76",
+          "Internal": 124,
+          "Status": "Available",
+          "Baths": "3 BA",
+          "Price": 870000,
+          "Land Size": 129
+        },
+        {
+          "Car Park": "1 Car",
+          "Beds": "3 BR",
+          "Unit/Lot": "61",
+          "Internal": 117,
+          "Status": "Available",
+          "Baths": "3 BA",
+          "Price": 835000,
+          "Land Size": 83
+        },
+        {
+          "Car Park": "1 Car",
+          "Beds": "3 BR",
+          "Unit/Lot": "78",
+          "Internal": 120,
+          "Status": "Available",
+          "Baths": "3 BA",
+          "Price": 840000,
+          "Land Size": 103
+        },
+        {
+          "Car Park": "1 Car",
+          "Beds": "3 BR",
+          "Unit/Lot": "63",
+          "Internal": 117,
+          "Status": "Available",
+          "Baths": "3 BA",
+          "Price": 835000,
+          "Land Size": 83
+        },
+        {
+          "Car Park": "1 Car",
+          "Beds": "3 BR",
+          "Unit/Lot": "62",
+          "Internal": 120,
+          "Status": "Available",
+          "Baths": "3 BA",
+          "Price": 855000,
+          "Land Size": 83
+        },
+        {
+          "Car Park": "1 Car",
+          "Beds": "3 BR",
+          "Unit/Lot": "72",
+          "Internal": 120,
+          "Status": "Available",
+          "Baths": "3 BA",
+          "Price": 840000,
+          "Land Size": 103
+        },
+        {
+          "Car Park": "1 Car",
+          "Beds": "3 BR",
+          "Unit/Lot": "81",
+          "Internal": 120,
+          "Status": "Available",
+          "Baths": "3 BA",
+          "Price": 850000,
+          "Land Size": 68
+        },
+        {
+          "Car Park": "1 Car",
+          "Beds": "3 BR",
+          "Unit/Lot": "75",
+          "Internal": 116,
+          "Status": "Available",
+          "Baths": "3 BA",
+          "Price": 835000,
+          "Land Size": 109
+        }
+      ],
+      "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b07ba2815c6c62b04a166d2_renders%202.jpg",
+      "specs": "3–4 beds · 3 baths · 1 off-street car park / 1 garage",
+      "text_placement": "compare-mangahoe",
+      "image_placement": "compare-mangahoe-image",
+      "price_xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-mangahoe&\")]]//p[@class=\"home-price\"]",
+      "button_placement": "compare-mangahoe-cta"
+    },
+    {
+      "slug": "114-coronation-road-mangere-bridge-auckland",
+      "url": "https://www.thepropertyfactory.co.nz/property/114-coronation-road-mangere-bridge-auckland",
+      "city": "Auckland",
+      "area": "Mangere Bridge",
+      "price": "$589,000",
+      "price_scope": "minimum and maximum of explicit Available stock rows",
+      "stock_rows": [
+        {
+          "Beds": "2 BR",
+          "Baths": "1.5 BA",
+          "Price": 589000,
+          "Lot": 70,
+          "Unit/Lot": "6",
+          "Internal": 70.76,
+          "Status": "Available",
+          "Car Park": "0 Car"
+        },
+        {
+          "Beds": "2 BR",
+          "Baths": "1.5 BA",
+          "Price": 589000,
+          "Lot": 70,
+          "Unit/Lot": "4",
+          "Internal": 70.76,
+          "Status": "Available",
+          "Car Park": "0 Car"
+        },
+        {
+          "Beds": "2 BR",
+          "Baths": "1.5 BA",
+          "Price": 589000,
+          "Lot": 70,
+          "Unit/Lot": "5",
+          "Internal": 70.76,
+          "Status": "Available",
+          "Car Park": "0 Car"
+        },
+        {
+          "Beds": "2 BR",
+          "Baths": "1.5 BA",
+          "Price": 589000,
+          "Lot": 74,
+          "Unit/Lot": "3",
+          "Internal": 71.1,
+          "Status": "Available",
+          "Car Park": "0 Car"
+        }
+      ],
+      "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08b6cd70d0cb11b10d16d0_6b08b44aaa4360eb8810e877_114-coronation-road-mangere-bridge-auckland-thumb.jpeg",
+      "specs": "2 beds · 1.5 baths · no dedicated park",
+      "text_placement": "compare-coronation",
+      "image_placement": "compare-coronation-image",
+      "price_xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-coronation&\")]]//p[@class=\"home-price\"]",
+      "button_placement": "compare-coronation-cta"
+    },
+    {
+      "slug": "2-william-avenue-cole-place-manurewa-auckland",
+      "url": "https://www.thepropertyfactory.co.nz/property/2-william-avenue-cole-place-manurewa-auckland",
+      "city": "Auckland",
+      "area": "Manurewa",
+      "price": "$539,000–$579,000",
+      "price_scope": "minimum and maximum of explicit Available stock rows",
+      "stock_rows": [
+        {
+          "Car Park": "1 Carpark",
+          "Beds": "2 BR",
+          "Unit/Lot": "6",
+          "Internal": 70,
+          "Status": "Available",
+          "Baths": "1.5 BA",
+          "Price": 579000,
+          "Land": 218
+        },
+        {
+          "Car Park": "1 Carpark",
+          "Beds": "2 BR",
+          "Unit/Lot": "2",
+          "Internal": 80,
+          "Status": "Available",
+          "Baths": "1.5 BA",
+          "Price": 539000,
+          "Land": 71
+        }
+      ],
+      "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11d4e4626083d026e2664f_email-2-william-avenue-cole-place-manurewa-auckland-c50e6457.jpg",
+      "specs": "2 beds · 1.5 baths · 1 off-street car park",
+      "text_placement": "compare-william",
+      "image_placement": "compare-william-image",
+      "price_xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-william&\")]]//p[@class=\"home-price\"]",
+      "button_placement": "compare-william-cta"
+    },
+    {
+      "slug": "82-beach-haven-road-beach-haven-auckland",
+      "url": "https://www.thepropertyfactory.co.nz/property/82-beach-haven-road-beach-haven-auckland",
+      "city": "Auckland",
+      "area": "Beach Haven",
+      "price": "$699,000–$849,000",
+      "price_scope": "minimum and maximum of explicit Available stock rows",
+      "stock_rows": [
+        {
+          "Car Park": "1 Carpark",
+          "Baths": "3 BA",
+          "Lot": 101,
+          "Unit/Lot": "2",
+          "Internal": 120,
+          "Status": "Available",
+          "Price": 849000,
+          "Beds": "3 BR"
+        },
+        {
+          "Car Park": "1 Carpark",
+          "Baths": "3 BA",
+          "Lot": 55,
+          "Unit/Lot": "3",
+          "Internal": 115,
+          "Status": "Available",
+          "Price": 829000,
+          "Beds": "3 BR"
+        },
+        {
+          "Car Park": "1 Carpark",
+          "Baths": "2 BA",
+          "Lot": 57,
+          "Unit/Lot": "11",
+          "Internal": 70,
+          "Status": "Available",
+          "Price": 699000,
+          "Beds": "2 BR"
+        },
+        {
+          "Car Park": "1 Carpark",
+          "Baths": "3 BA",
+          "Lot": 56,
+          "Unit/Lot": "5",
+          "Internal": 115,
+          "Status": "Available",
+          "Price": 829000,
+          "Beds": "3 BR"
+        },
+        {
+          "Car Park": "1 Carpark",
+          "Baths": "3 BA",
+          "Lot": 56,
+          "Unit/Lot": "6",
+          "Internal": 115,
+          "Status": "Available",
+          "Price": 829000,
+          "Beds": "3 BR"
+        },
+        {
+          "Car Park": "1 Carpark",
+          "Baths": "3 BA",
+          "Lot": 62,
+          "Unit/Lot": "7",
+          "Internal": 117,
+          "Status": "Available",
+          "Price": 839000,
+          "Beds": "3 BR"
+        },
+        {
+          "Car Park": "1 Carpark",
+          "Baths": "2 BA",
+          "Lot": 91,
+          "Unit/Lot": "14",
+          "Internal": 72,
+          "Status": "Available",
+          "Price": 739000,
+          "Beds": "2 BR"
+        },
+        {
+          "Car Park": "1 Carpark",
+          "Baths": "2 BA",
+          "Lot": 57,
+          "Unit/Lot": "10",
+          "Internal": 70,
+          "Status": "Available",
+          "Price": 699000,
+          "Beds": "2 BR"
+        },
+        {
+          "Car Park": "1 Carpark",
+          "Baths": "2 BA",
+          "Lot": 57,
+          "Unit/Lot": "9",
+          "Internal": 78,
+          "Status": "Available",
+          "Price": 699000,
+          "Beds": "2 BR"
+        },
+        {
+          "Car Park": "1 Carpark",
+          "Baths": "3 BA",
+          "Lot": 55,
+          "Unit/Lot": "4",
+          "Internal": 115,
+          "Status": "Available",
+          "Price": 829000,
+          "Beds": "3 BR"
+        },
+        {
+          "Car Park": "1 Carpark",
+          "Baths": "2 BA",
+          "Lot": 57,
+          "Unit/Lot": "13",
+          "Internal": 70,
+          "Status": "Available",
+          "Price": 699000,
+          "Beds": "2 BR"
+        }
+      ],
+      "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11d4e45fdc478024aefcd2_email-82-beach-haven-road-beach-haven-auckland-cf61cb5f.jpg",
+      "specs": "2–3 beds · 2–3 baths · 1 off-street car park",
+      "text_placement": "compare-beachhaven",
+      "image_placement": "compare-beachhaven-image",
+      "price_xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-beachhaven&\")]]//p[@class=\"home-price\"]",
+      "button_placement": "compare-beachhaven-cta"
+    }
+  ],
+  "header_price": 539000,
+  "header_price_xpath": "//h1/following-sibling::p[1]/span",
+  "sync_enabled": false,
+  "other_templates_changed": 0,
+  "source": "current exact live listings / Available stock rows",
+  "native_tokens": "unchanged"
+}
