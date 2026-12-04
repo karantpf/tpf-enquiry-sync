@@ -1,0 +1,1551 @@
+{
+  "created_at": "2026-12-04T02:31:53.552301+00:00",
+  "scope": "all templates; only exact reviewed locations are executable; remaining contexts remain pending",
+  "planned_template_updates": [
+    {
+      "id": "3992739000251807006",
+      "name": "Enquiry - 46–48 Rosebery Street - FHB and Owner-Occupier",
+      "content_type": "html",
+      "expected_modified_time": "2026-12-04T08:59:43+13:00",
+      "expected_body_sha256": "2721e5c60c99acf511de7e93a6306d0d0b1a216c3d86d5aa3ecef7c5890c1189",
+      "expected_subject": "Your Rosebery Street enquiry | Spreydon homes",
+      "replacements": [
+        {
+          "field": "content",
+          "before": "$539,000–$689,000",
+          "after": "$539,000–$555,000",
+          "count": 1
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$559,000–$659,000",
+          "current": "$559,000–$659,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-hillier&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T01:47:34.114356+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$539,000–$689,000",
+          "current": "$539,000–$555,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-forsyth&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T01:47:35.182533+00:00"
+        },
+        {
+          "urls": [
+            "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch"
+          ],
+          "scope": "Available-stock minimum; Rolleston lots only for Rolleston header",
+          "old": "$539,000",
+          "current": "$539,000",
+          "xpath": "//h1/following-sibling::p[1]/span"
+        }
+      ]
+    },
+    {
+      "id": "3992739000251809014",
+      "name": "Enquiry - 4 Oakridge Street - FHB and Owner-Occupier",
+      "content_type": "html",
+      "expected_modified_time": "2026-12-04T09:01:07+13:00",
+      "expected_body_sha256": "658a0a34d25ac341f5f2cb4a330efba008fc2bac61a14e2715d8b784066d0b81",
+      "expected_subject": "Your enquiry about 4 Oakridge Street, Halswell",
+      "replacements": [
+        {
+          "field": "content",
+          "before": "$679,000–$939,000",
+          "after": "$679,000–$929,000",
+          "count": 1
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/coe-street-halswell-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$679,000–$939,000",
+          "current": "$679,000–$929,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-coe&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T01:47:35.455240+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/52-creekside-drive-halswell-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$735,000–$765,000",
+          "current": "$735,000–$765,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-creekside&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T01:47:34.470064+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$559,000–$659,000",
+          "current": "$559,000–$659,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-hillier&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T01:47:34.114356+00:00"
+        },
+        {
+          "urls": [
+            "https://www.thepropertyfactory.co.nz/property/4-oakridge-street-halswell-christchurch"
+          ],
+          "scope": "Available-stock minimum; Rolleston lots only for Rolleston header",
+          "old": "$579,000",
+          "current": "$579,000",
+          "xpath": "//h1/following-sibling::p[1]/span"
+        }
+      ]
+    },
+    {
+      "id": "3992739000241939047",
+      "name": "114 Coronation Road, Mangere Bridge, Auckland - FHB/Owner Occupier",
+      "content_type": "html",
+      "expected_modified_time": "2026-10-08T11:12:28+13:00",
+      "expected_body_sha256": "78ebdd063bbf1e0e389cffe12ce656b85ddf0d18cb8cad593865278d35a80419",
+      "expected_subject": "Mangere Bridge, Auckland from $599,000",
+      "replacements": [
+        {
+          "field": "content",
+          "before": "$599,000",
+          "after": "$589,000",
+          "count": 3
+        },
+        {
+          "field": "subject",
+          "before": "$599,000",
+          "after": "$589,000",
+          "count": 1
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/114-coronation-road-mangere-bridge-auckland",
+          "scope": "2-bedroom / 1.5-bathroom group",
+          "stock_rows": [
+            {
+              "Beds": "2 BR",
+              "Baths": "1.5 BA",
+              "Price": 589000,
+              "Lot": 70,
+              "Unit/Lot": "6",
+              "Internal": 70.76,
+              "Status": "Available",
+              "Car Park": "0 Car"
+            },
+            {
+              "Beds": "2 BR",
+              "Baths": "1.5 BA",
+              "Price": 589000,
+              "Lot": 70,
+              "Unit/Lot": "4",
+              "Internal": 70.76,
+              "Status": "Available",
+              "Car Park": "0 Car"
+            },
+            {
+              "Beds": "2 BR",
+              "Baths": "1.5 BA",
+              "Price": 589000,
+              "Lot": 70,
+              "Unit/Lot": "5",
+              "Internal": 70.76,
+              "Status": "Available",
+              "Car Park": "0 Car"
+            },
+            {
+              "Beds": "2 BR",
+              "Baths": "1.5 BA",
+              "Price": 589000,
+              "Lot": 74,
+              "Unit/Lot": "3",
+              "Internal": 71.1,
+              "Status": "Available",
+              "Car Park": "0 Car"
+            }
+          ],
+          "source_checked_at": "2026-12-04T01:47:02.477163+00:00",
+          "preserved": "All rents, yields, historical comparisons and unrelated amounts"
+        }
+      ]
+    },
+    {
+      "id": "3992739000241939033",
+      "name": "114 Coronation Road, Mangere Bridge, Auckland - Investor",
+      "content_type": "html",
+      "expected_modified_time": "2026-10-08T09:59:13+13:00",
+      "expected_body_sha256": "dbffd59edf56a22a6db6e381a1adf79d53c30e192c4f2eabcd1daebd990764a7",
+      "expected_subject": "Mangere Bridge, Auckland from $599,000",
+      "replacements": [
+        {
+          "field": "content",
+          "before": "$599,000",
+          "after": "$589,000",
+          "count": 3
+        },
+        {
+          "field": "subject",
+          "before": "$599,000",
+          "after": "$589,000",
+          "count": 1
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/114-coronation-road-mangere-bridge-auckland",
+          "scope": "2-bedroom / 1.5-bathroom group; retain rents/yields",
+          "stock_rows": [
+            {
+              "Beds": "2 BR",
+              "Baths": "1.5 BA",
+              "Price": 589000,
+              "Lot": 70,
+              "Unit/Lot": "6",
+              "Internal": 70.76,
+              "Status": "Available",
+              "Car Park": "0 Car"
+            },
+            {
+              "Beds": "2 BR",
+              "Baths": "1.5 BA",
+              "Price": 589000,
+              "Lot": 70,
+              "Unit/Lot": "4",
+              "Internal": 70.76,
+              "Status": "Available",
+              "Car Park": "0 Car"
+            },
+            {
+              "Beds": "2 BR",
+              "Baths": "1.5 BA",
+              "Price": 589000,
+              "Lot": 70,
+              "Unit/Lot": "5",
+              "Internal": 70.76,
+              "Status": "Available",
+              "Car Park": "0 Car"
+            },
+            {
+              "Beds": "2 BR",
+              "Baths": "1.5 BA",
+              "Price": 589000,
+              "Lot": 74,
+              "Unit/Lot": "3",
+              "Internal": 71.1,
+              "Status": "Available",
+              "Car Park": "0 Car"
+            }
+          ],
+          "source_checked_at": "2026-12-04T01:47:02.477163+00:00",
+          "preserved": "All rents, yields, historical comparisons and unrelated amounts"
+        }
+      ]
+    },
+    {
+      "id": "3992739000191026200",
+      "name": "187 Fitz transfer to 332 Oxford Terrace - Marketing Email_Cloned",
+      "content_type": "drag_and_drop_json",
+      "expected_modified_time": "2025-11-06T16:40:18+13:00",
+      "expected_body_sha256": "ef1808bbbffc46fe90dd64405f6bf3c7a242bccc769d4bfb6ee7efec2326a515",
+      "expected_subject": "Riverside Living, Prime Location – 332 Oxford Terrace, Christchurch Central",
+      "replacements": [
+        {
+          "field": "content",
+          "before": "$639,000",
+          "after": "$629,000",
+          "count": 1
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
+          "scope": "development-wide From price",
+          "stock_rows": [
+            {
+              "External": 62,
+              "Car Park": "1 Garage",
+              "Baths": "1 BA",
+              "Price": 829000,
+              "Beds": "2 BR",
+              "Unit/Lot": "29",
+              "Short-Term Consent": "Yes",
+              "Status": "Available"
+            },
+            {
+              "External": 61,
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 699000,
+              "Beds": "2 BR",
+              "Unit/Lot": "4",
+              "Internal": 79.24,
+              "Short-Term Consent": "No",
+              "Status": "Available"
+            },
+            {
+              "External": 63,
+              "Car Park": "No Carpark",
+              "Baths": "1 BA",
+              "Price": 629000,
+              "Beds": "2 BR",
+              "Unit/Lot": "37",
+              "Internal": 62.55,
+              "Short-Term Consent": "No",
+              "Status": "Available"
+            },
+            {
+              "External": 50,
+              "Car Park": "1 Garage",
+              "Baths": "1 BA",
+              "Price": 799000,
+              "Beds": "2 BR",
+              "Unit/Lot": "24",
+              "Internal": 95.3,
+              "Short-Term Consent": "Yes",
+              "Status": "Available"
+            },
+            {
+              "External": 50,
+              "Car Park": "1 Garage",
+              "Baths": "1 BA",
+              "Price": 799000,
+              "Beds": "2 BR",
+              "Unit/Lot": "26",
+              "Internal": 95.3,
+              "Short-Term Consent": "Yes",
+              "Status": "Available"
+            },
+            {
+              "External": 62,
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 779000,
+              "Beds": "2 BR",
+              "Unit/Lot": "18",
+              "Internal": 79.11,
+              "Short-Term Consent": "Yes",
+              "Status": "Available"
+            },
+            {
+              "External": 50,
+              "Car Park": "1 Garage",
+              "Baths": "1 BA",
+              "Price": 799000,
+              "Beds": "2 BR",
+              "Unit/Lot": "25",
+              "Internal": 95.3,
+              "Short-Term Consent": "Yes",
+              "Status": "Available"
+            },
+            {
+              "External": 52,
+              "Car Park": "No Carpark",
+              "Baths": "1 BA",
+              "Price": 629000,
+              "Beds": "2 BR",
+              "Unit/Lot": "27",
+              "Internal": 65.21,
+              "Short-Term Consent": "Yes",
+              "Status": "Available"
+            }
+          ],
+          "source_checked_at": "2026-12-04T01:47:34.049069+00:00",
+          "preserved": "All rents, yields, historical comparisons and unrelated amounts"
+        }
+      ]
+    },
+    {
+      "id": "3992739000202950699",
+      "name": "332 Oxford Terrace - Kim",
+      "content_type": "drag_and_drop_json",
+      "expected_modified_time": "2026-01-14T12:52:00+13:00",
+      "expected_body_sha256": "88a53ddd5306837fa1ecc22ea4a25e582fe7bb1b65696c73401c6591fcc65831",
+      "expected_subject": "Riverside Living, Prime Location – 332 Oxford Terrace, Christchurch Central",
+      "replacements": [
+        {
+          "field": "content",
+          "before": "$639,000",
+          "after": "$629,000",
+          "count": 1
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
+          "scope": "development-wide From price",
+          "stock_rows": [
+            {
+              "External": 62,
+              "Car Park": "1 Garage",
+              "Baths": "1 BA",
+              "Price": 829000,
+              "Beds": "2 BR",
+              "Unit/Lot": "29",
+              "Short-Term Consent": "Yes",
+              "Status": "Available"
+            },
+            {
+              "External": 61,
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 699000,
+              "Beds": "2 BR",
+              "Unit/Lot": "4",
+              "Internal": 79.24,
+              "Short-Term Consent": "No",
+              "Status": "Available"
+            },
+            {
+              "External": 63,
+              "Car Park": "No Carpark",
+              "Baths": "1 BA",
+              "Price": 629000,
+              "Beds": "2 BR",
+              "Unit/Lot": "37",
+              "Internal": 62.55,
+              "Short-Term Consent": "No",
+              "Status": "Available"
+            },
+            {
+              "External": 50,
+              "Car Park": "1 Garage",
+              "Baths": "1 BA",
+              "Price": 799000,
+              "Beds": "2 BR",
+              "Unit/Lot": "24",
+              "Internal": 95.3,
+              "Short-Term Consent": "Yes",
+              "Status": "Available"
+            },
+            {
+              "External": 50,
+              "Car Park": "1 Garage",
+              "Baths": "1 BA",
+              "Price": 799000,
+              "Beds": "2 BR",
+              "Unit/Lot": "26",
+              "Internal": 95.3,
+              "Short-Term Consent": "Yes",
+              "Status": "Available"
+            },
+            {
+              "External": 62,
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 779000,
+              "Beds": "2 BR",
+              "Unit/Lot": "18",
+              "Internal": 79.11,
+              "Short-Term Consent": "Yes",
+              "Status": "Available"
+            },
+            {
+              "External": 50,
+              "Car Park": "1 Garage",
+              "Baths": "1 BA",
+              "Price": 799000,
+              "Beds": "2 BR",
+              "Unit/Lot": "25",
+              "Internal": 95.3,
+              "Short-Term Consent": "Yes",
+              "Status": "Available"
+            },
+            {
+              "External": 52,
+              "Car Park": "No Carpark",
+              "Baths": "1 BA",
+              "Price": 629000,
+              "Beds": "2 BR",
+              "Unit/Lot": "27",
+              "Internal": 65.21,
+              "Short-Term Consent": "Yes",
+              "Status": "Available"
+            }
+          ],
+          "source_checked_at": "2026-12-04T01:47:34.049069+00:00",
+          "preserved": "All rents, yields, historical comparisons and unrelated amounts"
+        }
+      ]
+    },
+    {
+      "id": "3992739000200104013",
+      "name": "332 Oxford Terrace - Marketing Email_Luisa",
+      "content_type": "drag_and_drop_json",
+      "expected_modified_time": "2026-03-30T15:48:06+13:00",
+      "expected_body_sha256": "c9bc0836bf220719833046d7677903158b872b63b61d3cbd5fca303852cd5a06",
+      "expected_subject": "Riverside Living, Prime Location – 332 Oxford Terrace, Christchurch Central",
+      "replacements": [
+        {
+          "field": "content",
+          "before": "$639,000",
+          "after": "$629,000",
+          "count": 1
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
+          "scope": "development-wide From price",
+          "stock_rows": [
+            {
+              "External": 62,
+              "Car Park": "1 Garage",
+              "Baths": "1 BA",
+              "Price": 829000,
+              "Beds": "2 BR",
+              "Unit/Lot": "29",
+              "Short-Term Consent": "Yes",
+              "Status": "Available"
+            },
+            {
+              "External": 61,
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 699000,
+              "Beds": "2 BR",
+              "Unit/Lot": "4",
+              "Internal": 79.24,
+              "Short-Term Consent": "No",
+              "Status": "Available"
+            },
+            {
+              "External": 63,
+              "Car Park": "No Carpark",
+              "Baths": "1 BA",
+              "Price": 629000,
+              "Beds": "2 BR",
+              "Unit/Lot": "37",
+              "Internal": 62.55,
+              "Short-Term Consent": "No",
+              "Status": "Available"
+            },
+            {
+              "External": 50,
+              "Car Park": "1 Garage",
+              "Baths": "1 BA",
+              "Price": 799000,
+              "Beds": "2 BR",
+              "Unit/Lot": "24",
+              "Internal": 95.3,
+              "Short-Term Consent": "Yes",
+              "Status": "Available"
+            },
+            {
+              "External": 50,
+              "Car Park": "1 Garage",
+              "Baths": "1 BA",
+              "Price": 799000,
+              "Beds": "2 BR",
+              "Unit/Lot": "26",
+              "Internal": 95.3,
+              "Short-Term Consent": "Yes",
+              "Status": "Available"
+            },
+            {
+              "External": 62,
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 779000,
+              "Beds": "2 BR",
+              "Unit/Lot": "18",
+              "Internal": 79.11,
+              "Short-Term Consent": "Yes",
+              "Status": "Available"
+            },
+            {
+              "External": 50,
+              "Car Park": "1 Garage",
+              "Baths": "1 BA",
+              "Price": 799000,
+              "Beds": "2 BR",
+              "Unit/Lot": "25",
+              "Internal": 95.3,
+              "Short-Term Consent": "Yes",
+              "Status": "Available"
+            },
+            {
+              "External": 52,
+              "Car Park": "No Carpark",
+              "Baths": "1 BA",
+              "Price": 629000,
+              "Beds": "2 BR",
+              "Unit/Lot": "27",
+              "Internal": 65.21,
+              "Short-Term Consent": "Yes",
+              "Status": "Available"
+            }
+          ],
+          "source_checked_at": "2026-12-04T01:47:34.049069+00:00",
+          "preserved": "All rents, yields, historical comparisons and unrelated amounts"
+        }
+      ]
+    },
+    {
+      "id": "3992739000211105171",
+      "name": "44 Golf Links Road",
+      "content_type": "drag_and_drop_json",
+      "expected_modified_time": "2026-03-06T10:19:08+13:00",
+      "expected_body_sha256": "f83fc98076328fc323409b90b4bca9186a3f72a7b725fc9ab45b0118ff169fbf",
+      "expected_subject": "Hi ${!Contacts.First_Name}, 44 Golf Links Road, Shirley from $529,000",
+      "replacements": [
+        {
+          "field": "subject",
+          "before": "$529,000",
+          "after": "$539,000",
+          "count": 1
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/44-golf-links-road-shirley-christchurch",
+          "scope": "development-wide From price in subject",
+          "stock_rows": [
+            {
+              "Baths": "2 BA",
+              "Short-Term Consent": "No",
+              "Unit/Lot": "2",
+              "Internal": 69.39,
+              "Status": "Available",
+              "External": 81,
+              "Car Park": "1 Carpark",
+              "Price": 539000,
+              "Beds": "2 BR"
+            }
+          ],
+          "source_checked_at": "2026-12-04T01:47:34.365156+00:00",
+          "preserved": "All rents, yields, historical comparisons and unrelated amounts"
+        }
+      ]
+    }
+  ],
+  "mapped_templates": [
+    {
+      "id": "3992739000251792041",
+      "name": "Enquiry - Spreydon New Builds - Generic",
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$559,000–$659,000",
+          "current": "$559,000–$659,000",
+          "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-hillier&\")]]//p[@class=\"home-price\"]",
+          "source_checked_at": "2026-12-04T01:47:34.114356+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$539,000",
+          "current": "$539,000",
+          "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-rosebery&\")]]//p[@class=\"home-price\"]",
+          "source_checked_at": "2026-12-04T01:47:34.382475+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$539,000–$555,000",
+          "current": "$539,000–$555,000",
+          "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-forsyth&\")]]//p[@class=\"home-price\"]",
+          "source_checked_at": "2026-12-04T01:47:35.182533+00:00"
+        },
+        {
+          "urls": [
+            "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
+            "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch",
+            "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch"
+          ],
+          "scope": "Available-stock minimum; Rolleston lots only for Rolleston header",
+          "old": "$539,000",
+          "current": "$539,000",
+          "xpath": "//h1/following-sibling::p[1]/span"
+        }
+      ],
+      "static_asking_price_locations": 0,
+      "state": "verified_no_change"
+    },
+    {
+      "id": "3992739000251784049",
+      "name": "Enquiry - 300 and 310 Manchester Street - FHB and Owner-Occupier",
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/328-330-armagh-street-christchurch-central-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$899,000–$919,000",
+          "current": "$899,000–$919,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-armagh&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T01:47:33.848356+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$629,000–$829,000",
+          "current": "$629,000–$829,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-oxford&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T01:47:34.049069+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/287-barbadoes-street-christchurch-central-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$679,000–$719,000",
+          "current": "$679,000–$719,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-barbadoes&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T01:47:33.142604+00:00"
+        },
+        {
+          "urls": [
+            "https://www.thepropertyfactory.co.nz/property/300-310-manchester-street-christchurch-central-christchurch"
+          ],
+          "scope": "Available-stock minimum; Rolleston lots only for Rolleston header",
+          "old": "$599,000",
+          "current": "$599,000",
+          "xpath": "//h1/following-sibling::p[1]/span"
+        }
+      ],
+      "static_asking_price_locations": 0,
+      "state": "verified_no_change"
+    },
+    {
+      "id": "3992739000251807011",
+      "name": "Enquiry - 300 Hereford Street - FHB and Owner-Occupier",
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/29-berry-street-st-albans-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$435,000–$460,000",
+          "current": "$435,000–$460,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-berry&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T01:47:33.256631+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/2-138-fitzgerald-avenue-christchurch-central-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$560,000",
+          "current": "$560,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-fitzgerald&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T01:47:26.249918+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/14-whiteleigh-avenue-addington-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$415,000",
+          "current": "$415,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-whiteleigh&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T01:47:21.274515+00:00"
+        },
+        {
+          "urls": [
+            "https://www.thepropertyfactory.co.nz/property/300-hereford-street-christchurch-central-christchurch"
+          ],
+          "scope": "Available-stock minimum; Rolleston lots only for Rolleston header",
+          "old": "$459,000",
+          "current": "$459,000",
+          "xpath": "//h1/following-sibling::p[1]/span"
+        }
+      ],
+      "static_asking_price_locations": 0,
+      "state": "verified_no_change"
+    },
+    {
+      "id": "3992739000251807006",
+      "name": "Enquiry - 46–48 Rosebery Street - FHB and Owner-Occupier",
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$559,000–$659,000",
+          "current": "$559,000–$659,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-hillier&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T01:47:34.114356+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$539,000–$689,000",
+          "current": "$539,000–$555,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-forsyth&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T01:47:35.182533+00:00"
+        },
+        {
+          "urls": [
+            "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch"
+          ],
+          "scope": "Available-stock minimum; Rolleston lots only for Rolleston header",
+          "old": "$539,000",
+          "current": "$539,000",
+          "xpath": "//h1/following-sibling::p[1]/span"
+        }
+      ],
+      "static_asking_price_locations": 1,
+      "state": "change_planned"
+    },
+    {
+      "id": "3992739000251782039",
+      "name": "Enquiry - 60 Division Street - FHB and Owner-Occupier",
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/27-29-kilmarnock-street-riccarton-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$599,000–$999,000",
+          "current": "$599,000–$999,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-kilmarnock&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T01:47:32.911258+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/15-picton-avenue-riccarton-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$639,000–$859,000",
+          "current": "$639,000–$859,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-picton&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T01:47:23.513717+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/canopy-55-deans-avenue-addington-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$709,000–$1,109,000",
+          "current": "$709,000–$1,109,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-canopy&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T01:47:35.271758+00:00"
+        },
+        {
+          "urls": [
+            "https://www.thepropertyfactory.co.nz/property/60-division-street-riccarton-christchurch"
+          ],
+          "scope": "Available-stock minimum; Rolleston lots only for Rolleston header",
+          "old": "$550,000",
+          "current": "$550,000",
+          "xpath": "//h1/following-sibling::p[1]/span"
+        }
+      ],
+      "static_asking_price_locations": 0,
+      "state": "verified_no_change"
+    },
+    {
+      "id": "3992739000251789033",
+      "name": "Enquiry - 11 Hobson Street - FHB and Owner-Occupier",
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/54-rutherford-street-chedworth-hamilton",
+          "scope": "all currently Available published stock rows",
+          "old": "$599,000–$619,000",
+          "current": "$599,000–$619,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-rutherford&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T01:47:34.620121+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/68-storey-avenue-forest-lake-hamilton",
+          "scope": "all currently Available published stock rows",
+          "old": "$599,000–$699,000",
+          "current": "$599,000–$699,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-storey&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T01:47:34.736538+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/43-raymond-street-fairview-downs-hamilton",
+          "scope": "all currently Available published stock rows",
+          "old": "$599,000",
+          "current": "$599,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-raymond&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T01:47:34.254289+00:00"
+        }
+      ],
+      "static_asking_price_locations": 0,
+      "state": "verified_no_change"
+    },
+    {
+      "id": "3992739000251776004",
+      "name": "Enquiry - 11 Hobson Street - Investor",
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/54-rutherford-street-chedworth-hamilton",
+          "scope": "all currently Available published stock rows",
+          "old": "$599,000–$619,000",
+          "current": "$599,000–$619,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-rutherford&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T01:47:34.620121+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/68-storey-avenue-forest-lake-hamilton",
+          "scope": "all currently Available published stock rows",
+          "old": "$599,000–$699,000",
+          "current": "$599,000–$699,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-storey&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T01:47:34.736538+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/43-raymond-street-fairview-downs-hamilton",
+          "scope": "all currently Available published stock rows",
+          "old": "$599,000",
+          "current": "$599,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-raymond&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T01:47:34.254289+00:00"
+        }
+      ],
+      "static_asking_price_locations": 0,
+      "state": "verified_no_change"
+    },
+    {
+      "id": "3992739000251790036",
+      "name": "Enquiry - 332 Oxford Terrace - FHB and Owner-Occupier",
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/300-310-manchester-street-christchurch-central-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$599,000–$1,199,000",
+          "current": "$599,000–$1,199,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-manchester&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T01:47:33.600979+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/328-330-armagh-street-christchurch-central-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$899,000–$919,000",
+          "current": "$899,000–$919,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-armagh&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T01:47:33.848356+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/300-hereford-street-christchurch-central-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$459,000–$479,000",
+          "current": "$459,000–$479,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-hereford&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T01:47:33.727608+00:00"
+        },
+        {
+          "urls": [
+            "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch"
+          ],
+          "scope": "Available-stock minimum; Rolleston lots only for Rolleston header",
+          "old": "$629,000",
+          "current": "$629,000",
+          "xpath": "//h1/following-sibling::p[1]/span"
+        }
+      ],
+      "static_asking_price_locations": 0,
+      "state": "verified_no_change"
+    },
+    {
+      "id": "3992739000251809014",
+      "name": "Enquiry - 4 Oakridge Street - FHB and Owner-Occupier",
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/coe-street-halswell-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$679,000–$939,000",
+          "current": "$679,000–$929,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-coe&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T01:47:35.455240+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/52-creekside-drive-halswell-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$735,000–$765,000",
+          "current": "$735,000–$765,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-creekside&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T01:47:34.470064+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$559,000–$659,000",
+          "current": "$559,000–$659,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-hillier&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T01:47:34.114356+00:00"
+        },
+        {
+          "urls": [
+            "https://www.thepropertyfactory.co.nz/property/4-oakridge-street-halswell-christchurch"
+          ],
+          "scope": "Available-stock minimum; Rolleston lots only for Rolleston header",
+          "old": "$579,000",
+          "current": "$579,000",
+          "xpath": "//h1/following-sibling::p[1]/span"
+        }
+      ],
+      "static_asking_price_locations": 1,
+      "state": "change_planned"
+    },
+    {
+      "id": "3992739000251769056",
+      "name": "Enquiry - 44 Golf Links Road - FHB and Owner-Occupier",
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$569,000–$589,000",
+          "current": "$569,000–$589,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-warrington&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T01:47:32.988704+00:00"
+        },
+        {
+          "urls": [
+            "https://www.thepropertyfactory.co.nz/property/44-golf-links-road-shirley-christchurch"
+          ],
+          "scope": "Available-stock minimum; Rolleston lots only for Rolleston header",
+          "old": "$539,000",
+          "current": "$539,000",
+          "xpath": "//h1/following-sibling::p[1]/span"
+        }
+      ],
+      "static_asking_price_locations": 0,
+      "state": "verified_no_change"
+    },
+    {
+      "id": "3992739000252019012",
+      "name": "Enquiry - Rolleston House and Land Packages - Generic",
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/lot-476-arbor-green-rolleston",
+          "scope": "all currently Available published stock rows",
+          "old": "$809,000",
+          "current": "$809,000",
+          "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-lot476&\")]]//p[@class=\"home-price\"]",
+          "source_checked_at": "2026-12-04T01:47:35.551002+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/coe-street-halswell-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$679,000–$929,000",
+          "current": "$679,000–$929,000",
+          "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-coe&\")]]//p[@class=\"home-price\"]",
+          "source_checked_at": "2026-12-04T01:47:35.455240+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/lot-955-arbor-green-rolleston",
+          "scope": "all currently Available published stock rows",
+          "old": "$699,000",
+          "current": "$699,000",
+          "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-lot955&\")]]//p[@class=\"home-price\"]",
+          "source_checked_at": "2026-12-04T01:47:35.671260+00:00"
+        },
+        {
+          "urls": [
+            "https://www.thepropertyfactory.co.nz/property/lot-476-arbor-green-rolleston",
+            "https://www.thepropertyfactory.co.nz/property/lot-955-arbor-green-rolleston"
+          ],
+          "scope": "Available-stock minimum; Rolleston lots only for Rolleston header",
+          "old": "$699,000",
+          "current": "$699,000",
+          "xpath": "//h1/following-sibling::p[1]/span"
+        }
+      ],
+      "static_asking_price_locations": 0,
+      "state": "verified_no_change"
+    },
+    {
+      "id": "3992739000252046032",
+      "name": "Enquiry - Auckland New Builds - Generic",
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/114-coronation-road-mangere-bridge-auckland",
+          "scope": "all currently Available published stock rows",
+          "old": "$589,000",
+          "current": "$589,000",
+          "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-coronation&\")]]//p[@class=\"home-price\"]",
+          "source_checked_at": "2026-12-04T01:47:02.477163+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/2-william-avenue-cole-place-manurewa-auckland",
+          "scope": "all currently Available published stock rows",
+          "old": "$539,000–$579,000",
+          "current": "$539,000–$579,000",
+          "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-william&\")]]//p[@class=\"home-price\"]",
+          "source_checked_at": "2026-12-04T01:47:29.734561+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/82-beach-haven-road-beach-haven-auckland",
+          "scope": "all currently Available published stock rows",
+          "old": "$699,000–$849,000",
+          "current": "$699,000–$849,000",
+          "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-beachhaven&\")]]//p[@class=\"home-price\"]",
+          "source_checked_at": "2026-12-04T01:47:34.952007+00:00"
+        }
+      ],
+      "static_asking_price_locations": 0,
+      "state": "verified_no_change"
+    },
+    {
+      "id": "3992739000241939047",
+      "name": "114 Coronation Road, Mangere Bridge, Auckland - FHB/Owner Occupier",
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/114-coronation-road-mangere-bridge-auckland",
+          "scope": "2-bedroom / 1.5-bathroom group",
+          "stock_rows": [
+            {
+              "Beds": "2 BR",
+              "Baths": "1.5 BA",
+              "Price": 589000,
+              "Lot": 70,
+              "Unit/Lot": "6",
+              "Internal": 70.76,
+              "Status": "Available",
+              "Car Park": "0 Car"
+            },
+            {
+              "Beds": "2 BR",
+              "Baths": "1.5 BA",
+              "Price": 589000,
+              "Lot": 70,
+              "Unit/Lot": "4",
+              "Internal": 70.76,
+              "Status": "Available",
+              "Car Park": "0 Car"
+            },
+            {
+              "Beds": "2 BR",
+              "Baths": "1.5 BA",
+              "Price": 589000,
+              "Lot": 70,
+              "Unit/Lot": "5",
+              "Internal": 70.76,
+              "Status": "Available",
+              "Car Park": "0 Car"
+            },
+            {
+              "Beds": "2 BR",
+              "Baths": "1.5 BA",
+              "Price": 589000,
+              "Lot": 74,
+              "Unit/Lot": "3",
+              "Internal": 71.1,
+              "Status": "Available",
+              "Car Park": "0 Car"
+            }
+          ],
+          "source_checked_at": "2026-12-04T01:47:02.477163+00:00",
+          "preserved": "All rents, yields, historical comparisons and unrelated amounts"
+        }
+      ],
+      "static_asking_price_locations": 4,
+      "state": "change_planned"
+    },
+    {
+      "id": "3992739000241939033",
+      "name": "114 Coronation Road, Mangere Bridge, Auckland - Investor",
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/114-coronation-road-mangere-bridge-auckland",
+          "scope": "2-bedroom / 1.5-bathroom group; retain rents/yields",
+          "stock_rows": [
+            {
+              "Beds": "2 BR",
+              "Baths": "1.5 BA",
+              "Price": 589000,
+              "Lot": 70,
+              "Unit/Lot": "6",
+              "Internal": 70.76,
+              "Status": "Available",
+              "Car Park": "0 Car"
+            },
+            {
+              "Beds": "2 BR",
+              "Baths": "1.5 BA",
+              "Price": 589000,
+              "Lot": 70,
+              "Unit/Lot": "4",
+              "Internal": 70.76,
+              "Status": "Available",
+              "Car Park": "0 Car"
+            },
+            {
+              "Beds": "2 BR",
+              "Baths": "1.5 BA",
+              "Price": 589000,
+              "Lot": 70,
+              "Unit/Lot": "5",
+              "Internal": 70.76,
+              "Status": "Available",
+              "Car Park": "0 Car"
+            },
+            {
+              "Beds": "2 BR",
+              "Baths": "1.5 BA",
+              "Price": 589000,
+              "Lot": 74,
+              "Unit/Lot": "3",
+              "Internal": 71.1,
+              "Status": "Available",
+              "Car Park": "0 Car"
+            }
+          ],
+          "source_checked_at": "2026-12-04T01:47:02.477163+00:00",
+          "preserved": "All rents, yields, historical comparisons and unrelated amounts"
+        }
+      ],
+      "static_asking_price_locations": 4,
+      "state": "change_planned"
+    },
+    {
+      "id": "3992739000191026200",
+      "name": "187 Fitz transfer to 332 Oxford Terrace - Marketing Email_Cloned",
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
+          "scope": "development-wide From price",
+          "stock_rows": [
+            {
+              "External": 62,
+              "Car Park": "1 Garage",
+              "Baths": "1 BA",
+              "Price": 829000,
+              "Beds": "2 BR",
+              "Unit/Lot": "29",
+              "Short-Term Consent": "Yes",
+              "Status": "Available"
+            },
+            {
+              "External": 61,
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 699000,
+              "Beds": "2 BR",
+              "Unit/Lot": "4",
+              "Internal": 79.24,
+              "Short-Term Consent": "No",
+              "Status": "Available"
+            },
+            {
+              "External": 63,
+              "Car Park": "No Carpark",
+              "Baths": "1 BA",
+              "Price": 629000,
+              "Beds": "2 BR",
+              "Unit/Lot": "37",
+              "Internal": 62.55,
+              "Short-Term Consent": "No",
+              "Status": "Available"
+            },
+            {
+              "External": 50,
+              "Car Park": "1 Garage",
+              "Baths": "1 BA",
+              "Price": 799000,
+              "Beds": "2 BR",
+              "Unit/Lot": "24",
+              "Internal": 95.3,
+              "Short-Term Consent": "Yes",
+              "Status": "Available"
+            },
+            {
+              "External": 50,
+              "Car Park": "1 Garage",
+              "Baths": "1 BA",
+              "Price": 799000,
+              "Beds": "2 BR",
+              "Unit/Lot": "26",
+              "Internal": 95.3,
+              "Short-Term Consent": "Yes",
+              "Status": "Available"
+            },
+            {
+              "External": 62,
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 779000,
+              "Beds": "2 BR",
+              "Unit/Lot": "18",
+              "Internal": 79.11,
+              "Short-Term Consent": "Yes",
+              "Status": "Available"
+            },
+            {
+              "External": 50,
+              "Car Park": "1 Garage",
+              "Baths": "1 BA",
+              "Price": 799000,
+              "Beds": "2 BR",
+              "Unit/Lot": "25",
+              "Internal": 95.3,
+              "Short-Term Consent": "Yes",
+              "Status": "Available"
+            },
+            {
+              "External": 52,
+              "Car Park": "No Carpark",
+              "Baths": "1 BA",
+              "Price": 629000,
+              "Beds": "2 BR",
+              "Unit/Lot": "27",
+              "Internal": 65.21,
+              "Short-Term Consent": "Yes",
+              "Status": "Available"
+            }
+          ],
+          "source_checked_at": "2026-12-04T01:47:34.049069+00:00",
+          "preserved": "All rents, yields, historical comparisons and unrelated amounts"
+        }
+      ],
+      "static_asking_price_locations": 1,
+      "state": "change_planned"
+    },
+    {
+      "id": "3992739000202950699",
+      "name": "332 Oxford Terrace - Kim",
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
+          "scope": "development-wide From price",
+          "stock_rows": [
+            {
+              "External": 62,
+              "Car Park": "1 Garage",
+              "Baths": "1 BA",
+              "Price": 829000,
+              "Beds": "2 BR",
+              "Unit/Lot": "29",
+              "Short-Term Consent": "Yes",
+              "Status": "Available"
+            },
+            {
+              "External": 61,
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 699000,
+              "Beds": "2 BR",
+              "Unit/Lot": "4",
+              "Internal": 79.24,
+              "Short-Term Consent": "No",
+              "Status": "Available"
+            },
+            {
+              "External": 63,
+              "Car Park": "No Carpark",
+              "Baths": "1 BA",
+              "Price": 629000,
+              "Beds": "2 BR",
+              "Unit/Lot": "37",
+              "Internal": 62.55,
+              "Short-Term Consent": "No",
+              "Status": "Available"
+            },
+            {
+              "External": 50,
+              "Car Park": "1 Garage",
+              "Baths": "1 BA",
+              "Price": 799000,
+              "Beds": "2 BR",
+              "Unit/Lot": "24",
+              "Internal": 95.3,
+              "Short-Term Consent": "Yes",
+              "Status": "Available"
+            },
+            {
+              "External": 50,
+              "Car Park": "1 Garage",
+              "Baths": "1 BA",
+              "Price": 799000,
+              "Beds": "2 BR",
+              "Unit/Lot": "26",
+              "Internal": 95.3,
+              "Short-Term Consent": "Yes",
+              "Status": "Available"
+            },
+            {
+              "External": 62,
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 779000,
+              "Beds": "2 BR",
+              "Unit/Lot": "18",
+              "Internal": 79.11,
+              "Short-Term Consent": "Yes",
+              "Status": "Available"
+            },
+            {
+              "External": 50,
+              "Car Park": "1 Garage",
+              "Baths": "1 BA",
+              "Price": 799000,
+              "Beds": "2 BR",
+              "Unit/Lot": "25",
+              "Internal": 95.3,
+              "Short-Term Consent": "Yes",
+              "Status": "Available"
+            },
+            {
+              "External": 52,
+              "Car Park": "No Carpark",
+              "Baths": "1 BA",
+              "Price": 629000,
+              "Beds": "2 BR",
+              "Unit/Lot": "27",
+              "Internal": 65.21,
+              "Short-Term Consent": "Yes",
+              "Status": "Available"
+            }
+          ],
+          "source_checked_at": "2026-12-04T01:47:34.049069+00:00",
+          "preserved": "All rents, yields, historical comparisons and unrelated amounts"
+        }
+      ],
+      "static_asking_price_locations": 1,
+      "state": "change_planned"
+    },
+    {
+      "id": "3992739000200104013",
+      "name": "332 Oxford Terrace - Marketing Email_Luisa",
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
+          "scope": "development-wide From price",
+          "stock_rows": [
+            {
+              "External": 62,
+              "Car Park": "1 Garage",
+              "Baths": "1 BA",
+              "Price": 829000,
+              "Beds": "2 BR",
+              "Unit/Lot": "29",
+              "Short-Term Consent": "Yes",
+              "Status": "Available"
+            },
+            {
+              "External": 61,
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 699000,
+              "Beds": "2 BR",
+              "Unit/Lot": "4",
+              "Internal": 79.24,
+              "Short-Term Consent": "No",
+              "Status": "Available"
+            },
+            {
+              "External": 63,
+              "Car Park": "No Carpark",
+              "Baths": "1 BA",
+              "Price": 629000,
+              "Beds": "2 BR",
+              "Unit/Lot": "37",
+              "Internal": 62.55,
+              "Short-Term Consent": "No",
+              "Status": "Available"
+            },
+            {
+              "External": 50,
+              "Car Park": "1 Garage",
+              "Baths": "1 BA",
+              "Price": 799000,
+              "Beds": "2 BR",
+              "Unit/Lot": "24",
+              "Internal": 95.3,
+              "Short-Term Consent": "Yes",
+              "Status": "Available"
+            },
+            {
+              "External": 50,
+              "Car Park": "1 Garage",
+              "Baths": "1 BA",
+              "Price": 799000,
+              "Beds": "2 BR",
+              "Unit/Lot": "26",
+              "Internal": 95.3,
+              "Short-Term Consent": "Yes",
+              "Status": "Available"
+            },
+            {
+              "External": 62,
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 779000,
+              "Beds": "2 BR",
+              "Unit/Lot": "18",
+              "Internal": 79.11,
+              "Short-Term Consent": "Yes",
+              "Status": "Available"
+            },
+            {
+              "External": 50,
+              "Car Park": "1 Garage",
+              "Baths": "1 BA",
+              "Price": 799000,
+              "Beds": "2 BR",
+              "Unit/Lot": "25",
+              "Internal": 95.3,
+              "Short-Term Consent": "Yes",
+              "Status": "Available"
+            },
+            {
+              "External": 52,
+              "Car Park": "No Carpark",
+              "Baths": "1 BA",
+              "Price": 629000,
+              "Beds": "2 BR",
+              "Unit/Lot": "27",
+              "Internal": 65.21,
+              "Short-Term Consent": "Yes",
+              "Status": "Available"
+            }
+          ],
+          "source_checked_at": "2026-12-04T01:47:34.049069+00:00",
+          "preserved": "All rents, yields, historical comparisons and unrelated amounts"
+        }
+      ],
+      "static_asking_price_locations": 1,
+      "state": "change_planned"
+    },
+    {
+      "id": "3992739000211105171",
+      "name": "44 Golf Links Road",
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/44-golf-links-road-shirley-christchurch",
+          "scope": "development-wide From price in subject",
+          "stock_rows": [
+            {
+              "Baths": "2 BA",
+              "Short-Term Consent": "No",
+              "Unit/Lot": "2",
+              "Internal": 69.39,
+              "Status": "Available",
+              "External": 81,
+              "Car Park": "1 Carpark",
+              "Price": 539000,
+              "Beds": "2 BR"
+            }
+          ],
+          "source_checked_at": "2026-12-04T01:47:34.365156+00:00",
+          "preserved": "All rents, yields, historical comparisons and unrelated amounts"
+        }
+      ],
+      "static_asking_price_locations": 1,
+      "state": "change_planned"
+    }
+  ],
+  "mapping_exceptions": [
+    {
+      "id": "3992739000251807006",
+      "property": "https://www.thepropertyfactory.co.nz/property/138-simeon-street-spreydon-christchurch",
+      "issue": "No verified Available stock price"
+    },
+    {
+      "id": "3992739000251789033",
+      "property": "https://www.thepropertyfactory.co.nz/property/11-hobson-street-maeroa-hamilton",
+      "issue": "Header source unavailable"
+    },
+    {
+      "id": "3992739000251776004",
+      "property": "https://www.thepropertyfactory.co.nz/property/11-hobson-street-maeroa-hamilton",
+      "issue": "Header source unavailable"
+    },
+    {
+      "id": "3992739000251769056",
+      "property": "https://www.thepropertyfactory.co.nz/property/103-warden-street-richmond-christchurch",
+      "issue": "No verified Available stock price"
+    },
+    {
+      "id": "3992739000251769056",
+      "property": "https://www.thepropertyfactory.co.nz/property/104-north-parade-richmond-christchurch",
+      "issue": "No verified Available stock price"
+    },
+    {
+      "id": "3992739000252046032",
+      "property": "https://www.thepropertyfactory.co.nz/property/1-mangahoe-road-mount-wellington-auckland",
+      "issue": "No verified Available stock price"
+    },
+    {
+      "id": "3992739000252046032",
+      "property": null,
+      "issue": "Header source unavailable"
+    }
+  ]
+}

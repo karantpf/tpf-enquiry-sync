@@ -13885,18 +13885,6 @@
     "snapshot": "runs/all-template-price-scope/listings/1-mangahoe-road-mount-wellington-auckland.html"
   },
   {
-    "url": "https://www.thepropertyfactory.co.nz/property/100-peterborough-street-christchurch-central-christchurch",
-    "checked_at": "2026-12-04T02:24:04.157147+00:00",
-    "status": "exception",
-    "error": "HTTP 403 from source"
-  },
-  {
-    "url": "https://www.thepropertyfactory.co.nz/property/103-warden-street-richmond-christchurch",
-    "checked_at": "2026-12-04T02:24:04.157779+00:00",
-    "status": "exception",
-    "error": "Source transport failed: curl: (56) CONNECT tunnel failed, response 502\n"
-  },
-  {
     "url": "https://www.thepropertyfactory.co.nz/property/104-north-parade-richmond-christchurch",
     "final_url": "https://www.thepropertyfactory.co.nz/property/104-north-parade-richmond-christchurch",
     "checked_at": "2026-12-04T02:24:25.187501+00:00",
@@ -13960,12 +13948,6 @@
     "snapshot": "runs/all-template-price-scope/listings/11-cargill-place-richmond-christchurch.html"
   },
   {
-    "url": "https://www.thepropertyfactory.co.nz/property/11-hobson-street-maeroa-hamilton",
-    "checked_at": "2026-12-04T02:24:32.209220+00:00",
-    "status": "exception",
-    "error": "Source transport failed: curl: (56) CONNECT tunnel failed, response 502\n"
-  },
-  {
     "url": "https://www.thepropertyfactory.co.nz/property/11-humboldt-street-sydenham-christchurch-d6d1b",
     "final_url": "https://www.thepropertyfactory.co.nz/property/11-humboldt-street-sydenham-christchurch-d6d1b",
     "checked_at": "2026-12-04T02:24:38.268464+00:00",
@@ -14006,12 +13988,6 @@
     "snapshot_sha256": "2c0be00b80d0cb1f5b171e8694d29a82e4ad304d8719e70ed71b84076f767595",
     "snapshot_redacted": true,
     "snapshot": "runs/all-template-price-scope/listings/11-kain-avenue-fenton-park-rotorua.html"
-  },
-  {
-    "url": "https://www.thepropertyfactory.co.nz/property/136-ranolf-street-glenholme-rotorua",
-    "checked_at": "2026-12-04T02:24:55.446731+00:00",
-    "status": "exception",
-    "error": "HTTP 404 from source"
   },
   {
     "url": "https://www.thepropertyfactory.co.nz/property/138-simeon-street-spreydon-christchurch",
@@ -14098,12 +14074,6 @@
     "snapshot": "runs/all-template-price-scope/listings/16-moule-street-addington-christchurch-325ea.html"
   },
   {
-    "url": "https://www.thepropertyfactory.co.nz/property/160-clarence-street-riccarton-christchurch",
-    "checked_at": "2026-12-04T02:25:02.265136+00:00",
-    "status": "exception",
-    "error": "HTTP 404 from source"
-  },
-  {
     "url": "https://www.thepropertyfactory.co.nz/property/17-highsted-road-bishopdale-christchurch",
     "final_url": "https://www.thepropertyfactory.co.nz/property/17-highsted-road-bishopdale-christchurch",
     "checked_at": "2026-12-04T02:25:03.874319+00:00",
@@ -14167,12 +14137,6 @@
     "snapshot": "runs/all-template-price-scope/listings/2-500-te-atatu-road-te-atatu-peninsula-auckland.html"
   },
   {
-    "url": "https://www.thepropertyfactory.co.nz/property/2-allright-place-mount-wellington-auckland",
-    "checked_at": "2026-12-04T02:25:06.318792+00:00",
-    "status": "exception",
-    "error": "HTTP 404 from source"
-  },
-  {
     "url": "https://www.thepropertyfactory.co.nz/property/22-fitzherbert-road-wainuiomata-lower-hutt-653c1",
     "final_url": "https://www.thepropertyfactory.co.nz/property/22-fitzherbert-road-wainuiomata-lower-hutt-653c1",
     "checked_at": "2026-12-04T02:25:07.022082+00:00",
@@ -14192,12 +14156,6 @@
     "snapshot_sha256": "f51c6f127e97e3f61a28bb0f3473a281e80a35da9eb9006c41cb5820ecfdb122",
     "snapshot_redacted": true,
     "snapshot": "runs/all-template-price-scope/listings/22-fitzherbert-road-wainuiomata-lower-hutt-653c1.html"
-  },
-  {
-    "url": "https://www.thepropertyfactory.co.nz/property/22-mardon-road-enderley-hamilton",
-    "checked_at": "2026-12-04T02:25:07.269119+00:00",
-    "status": "exception",
-    "error": "Source transport failed: curl: (56) CONNECT tunnel failed, response 502\n"
   },
   {
     "url": "https://www.thepropertyfactory.co.nz/property/236-south-road-caversham-dunedin-3c9cd",
@@ -14240,12 +14198,6 @@
     "snapshot_sha256": "4f03dff9d29aecac0f9c651abecba0597bf9d922efd8684bcc94e93c7a3f70d2",
     "snapshot_redacted": true,
     "snapshot": "runs/all-template-price-scope/listings/24-devonport-lane-merivale-christchurch.html"
-  },
-  {
-    "url": "https://www.thepropertyfactory.co.nz/property/243-lichfield-street-christchurch-central-christchurch",
-    "checked_at": "2026-12-04T02:25:09.428514+00:00",
-    "status": "exception",
-    "error": "HTTP 403 from source"
   },
   {
     "url": "https://www.thepropertyfactory.co.nz/property/25-tranent-road-mangere-auckland",
@@ -14353,12 +14305,6 @@
     "snapshot": "runs/all-template-price-scope/listings/39-waltham-road-sydenham-christchurch-201f8.html"
   },
   {
-    "url": "https://www.thepropertyfactory.co.nz/property/41-43-portal-crescent-beerescourt-hamilton",
-    "checked_at": "2026-12-04T02:25:26.064893+00:00",
-    "status": "exception",
-    "error": "HTTP 404 from source"
-  },
-  {
     "url": "https://www.thepropertyfactory.co.nz/property/41-horseshoe-lake-road-shirley-christchurch",
     "final_url": "https://www.thepropertyfactory.co.nz/property/41-horseshoe-lake-road-shirley-christchurch",
     "checked_at": "2026-12-04T02:25:27.476496+00:00",
@@ -14378,12 +14324,6 @@
     "snapshot_sha256": "02e6dede2ac68c21e1f78c6071a2dc5850b3249280e596f0199e454711943de5",
     "snapshot_redacted": true,
     "snapshot": "runs/all-template-price-scope/listings/41-horseshoe-lake-road-shirley-christchurch.html"
-  },
-  {
-    "url": "https://www.thepropertyfactory.co.nz/property/48-king-street-sydenham-christchurch",
-    "checked_at": "2026-12-04T02:25:30.994076+00:00",
-    "status": "exception",
-    "error": "HTTP 404 from source"
   },
   {
     "url": "https://www.thepropertyfactory.co.nz/property/5-preston-avenue-henderson-auckland-94b06",
@@ -14447,5 +14387,485 @@
     "snapshot_sha256": "a76a2ce750729cacdaa6a9397389a43b7a7819b4c345a0c617464c2e09464753",
     "snapshot_redacted": true,
     "snapshot": "runs/all-template-price-scope/listings/9-grant-street-central-dunedin-dunedin-ee083.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/10-12-meadowville-avenue-spreydon-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/10-12-meadowville-avenue-spreydon-christchurch",
+    "checked_at": "2026-12-04T02:28:49.107885+00:00",
+    "title": "10-12 Meadowville Avenue, Spreydon, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": null,
+      "high": null
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": null,
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "4ffd6cddb562c7ae38ef4cc4d52898bb89eae526e5bb5638b2c7562f74c32662",
+    "snapshot_sha256": "57dcdf64ef80d48b40d54c3404882c5d078df4bf5effd7bf64447b390280b788",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/10-12-meadowville-avenue-spreydon-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/100-peterborough-street-christchurch-central-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/100-peterborough-street-christchurch-central-christchurch",
+    "checked_at": "2026-12-04T02:28:49.108567+00:00",
+    "title": "100 Peterborough Street, Christchurch Central, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 619000,
+      "high": 1050000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": null,
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "2588ababcaef20b9ab366b19285783e1f3bfde9398ec5b1f4884140f6b560ec2",
+    "snapshot_sha256": "0db663f006acfe5f2418921aa87ea4e2e1668e0df8ef648d162c0b3224211a7b",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/100-peterborough-street-christchurch-central-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/103-warden-street-richmond-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/103-warden-street-richmond-christchurch",
+    "checked_at": "2026-12-04T02:28:49.110354+00:00",
+    "title": "103 Warden Street, Richmond, Christchurch",
+    "status": "accessible",
+    "category": "current-properties",
+    "headline_price": {
+      "low": 499000,
+      "high": 639000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": null,
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
+    "source_sha256": "c5bcf2030e572a42e6aabf84ab54aff3d1266ad688beaed236ed837c25415d0e",
+    "snapshot_sha256": "3908117a382d6eb828a5bf42ce4334b1e8364b9c73169400a0f5df9dc625cfcc",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/103-warden-street-richmond-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/11-hobson-street-maeroa-hamilton",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/11-hobson-street-maeroa-hamilton",
+    "checked_at": "2026-12-04T02:28:51.740889+00:00",
+    "title": "11 Hobson Street, Maeroa, Hamilton",
+    "status": "accessible",
+    "category": "investment-picks",
+    "headline_price": {
+      "low": 599000,
+      "high": 629000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": null,
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
+    "source_sha256": "516e67d312adfc84d3ce496ef0a8001622a24542b03f32fe79ac33a8bb25cfd5",
+    "snapshot_sha256": "d76d0be1ed5ffc8f65c333916df57303bb28a7bf1d4aba0fc595d3ced204add3",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/11-hobson-street-maeroa-hamilton.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/1100-high-street-taita-lower-hutt-203f4",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/1100-high-street-taita-lower-hutt-203f4",
+    "checked_at": "2026-12-04T02:28:57.488242+00:00",
+    "title": "1100 High Street, Taita, Lower Hutt",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 599000,
+      "high": 699000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": null,
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "9eb6af7158aee303c933cb1e17a0986ab5045054538e4796a889aa3be1ffcd5c",
+    "snapshot_sha256": "fcdb98328d60ff6b67ab5dbe7beb042005298b810dfb1a214593b7378fe26a2c",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/1100-high-street-taita-lower-hutt-203f4.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/121-tenby-street-wanaka",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/121-tenby-street-wanaka",
+    "checked_at": "2026-12-04T02:28:58.684402+00:00",
+    "title": "6/121 Tenby Street, Wanaka",
+    "status": "accessible",
+    "category": "current-properties",
+    "headline_price": {
+      "low": 1200000,
+      "high": null
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": null,
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
+    "source_sha256": "7e686242cbc8039897a523248736c457b6977941cffb73c293eda013a0bbf7b8",
+    "snapshot_sha256": "2b14010247dd87c36b7c86050f8607ca1100c015bb023ddccc8ec27d05a05957",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/121-tenby-street-wanaka.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/136-ranolf-street-glenholme-rotorua",
+    "checked_at": "2026-12-04T02:29:01.484184+00:00",
+    "status": "exception",
+    "error": "HTTP 502 from source"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/160-clarence-street-riccarton-christchurch",
+    "checked_at": "2026-12-04T02:29:02.493309+00:00",
+    "status": "exception",
+    "error": "HTTP 502 from source"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/2-allright-place-mount-wellington-auckland",
+    "checked_at": "2026-12-04T02:29:08.186458+00:00",
+    "status": "exception",
+    "error": "HTTP 404 from source"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/22-mardon-road-enderley-hamilton",
+    "checked_at": "2026-12-04T02:29:09.358436+00:00",
+    "status": "exception",
+    "error": "HTTP 404 from source"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/243-lichfield-street-christchurch-central-christchurch",
+    "checked_at": "2026-12-04T02:29:16.828909+00:00",
+    "status": "exception",
+    "error": "HTTP 404 from source"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/3-9-8-wilmer-street-christchurch-central-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/3-9-8-wilmer-street-christchurch-central-christchurch",
+    "checked_at": "2026-12-04T02:29:20.338202+00:00",
+    "title": "3&9 8 Wilmer Street, Christchurch Central, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": null,
+      "high": null
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": null,
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "e0ee792cba231e76aa5823e10ae36e13c219b7c8549a2feeb2855aea4c110329",
+    "snapshot_sha256": "c70db3ec65e6726caac8fb89731cab8535ed681d38737123f6cbfad779dbf57b",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/3-9-8-wilmer-street-christchurch-central-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/305-armagh-street-chch-17x-townhouses",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/305-armagh-street-chch-17x-townhouses",
+    "checked_at": "2026-12-04T02:29:20.864759+00:00",
+    "title": "305 Armagh Street-Chch (17x Townhouses)",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": null,
+      "high": null
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": null,
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "adc040d40b1894411af3c16ef63692dbcc420118c636d22c220718ce19466667",
+    "snapshot_sha256": "74e0afe4353db07cd406ad24464da4d6fdc87c601dd00af2b430c7f6aeb04877",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/305-armagh-street-chch-17x-townhouses.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/41-43-portal-crescent-beerescourt-hamilton",
+    "checked_at": "2026-12-04T02:29:22.077602+00:00",
+    "status": "exception",
+    "error": "HTTP 404 from source"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/48-king-street-sydenham-christchurch",
+    "checked_at": "2026-12-04T02:29:22.813939+00:00",
+    "status": "exception",
+    "error": "HTTP 404 from source"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/61-cobham-street-spreydon-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/61-cobham-street-spreydon-christchurch",
+    "checked_at": "2026-12-04T02:29:25.169315+00:00",
+    "title": "61 Cobham Street, Spreydon, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 539000,
+      "high": 679000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": null,
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "67c29cbf835794b9704245cb7fcdcb79e1631c42e2f1c535b01a0f64db3e38ec",
+    "snapshot_sha256": "9280c729db83f702a68325aff8fee714028944a3eb2dc8e471e593b4ee3c63b3",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/61-cobham-street-spreydon-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/62-centennial-avenue-riccarton-christchurch-cb33a",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/62-centennial-avenue-riccarton-christchurch-cb33a",
+    "checked_at": "2026-12-04T02:29:25.184012+00:00",
+    "title": "62 Centennial Avenue, Riccarton, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 559000,
+      "high": 659000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": null,
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "410c084fb675de3342f24d63c9e211b2bd9d3aa97afae2b882289246e229916f",
+    "snapshot_sha256": "0be5614b7923badd60e3c49be5534463cb6e8db454a767006f46e5064cc8e718",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/62-centennial-avenue-riccarton-christchurch-cb33a.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/629-great-south-road-otahuhu-auckland",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/629-great-south-road-otahuhu-auckland",
+    "checked_at": "2026-12-04T02:29:25.198604+00:00",
+    "title": "629 Great South Road, \u014ct\u0101huhu, Auckland",
+    "status": "accessible",
+    "category": "current-properties",
+    "headline_price": {
+      "low": 470000,
+      "high": 520000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": null,
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
+    "source_sha256": "cd9f905e4b659c98125c4ba3a2e718b3879c8ef7c7bc8bd13ac068ddde7a8701",
+    "snapshot_sha256": "328c65aa376a7c8d8cf9eebacaccc4505cf16dd5134b305063276623ef46dfed",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/629-great-south-road-otahuhu-auckland.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/65-warrington-street-st-albans-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/65-warrington-street-st-albans-christchurch",
+    "checked_at": "2026-12-04T02:29:25.358661+00:00",
+    "title": "65 Warrington Street, St Albans, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": null,
+      "high": null
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": null,
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "ffc557f9eca2e9eeff4b5128d1b0e25af3963e4aae7ed537f7099b2006576b5b",
+    "snapshot_sha256": "8f2f4abb8a177e7723a3fa32cef374a8ffa9a060e4bbc41bae76d8a3945833e8",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/65-warrington-street-st-albans-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/7-odonn-avenue-beach-haven-auckland",
+    "checked_at": "2026-12-04T02:29:28.511710+00:00",
+    "status": "exception",
+    "error": "HTTP 404 from source"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/74-aldwins-road-phillipstown-christchurch-8062",
+    "checked_at": "2026-12-04T02:29:28.563736+00:00",
+    "status": "exception",
+    "error": "HTTP 404 from source"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/79-edmonton-road-henderson-auckland",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/79-edmonton-road-henderson-auckland",
+    "checked_at": "2026-12-04T02:29:29.077654+00:00",
+    "title": "79 Edmonton Road, Henderson, Auckland",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 689000,
+      "high": 889000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": null,
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "6faa56c76db220bd921a83f0851c4a06bf246c1a79883784343fc83fcdcd0a82",
+    "snapshot_sha256": "af34076d7463a209f820b5538c9daa402defdc25c969ef53ada21db3f4b583f8",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/79-edmonton-road-henderson-auckland.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/83-vardon-road-st-andrews-hamilton",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/83-vardon-road-st-andrews-hamilton",
+    "checked_at": "2026-12-04T02:29:30.288684+00:00",
+    "title": "83 Vardon Road, St Andrews, Hamilton",
+    "status": "accessible",
+    "category": "current-properties",
+    "headline_price": {
+      "low": 669000,
+      "high": null
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": null,
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
+    "source_sha256": "3e8c20ec14b3a0b268f80f9037498341f11d03c47df1ede00c37fd78153fa338",
+    "snapshot_sha256": "766a02cc434c7b8342c55968e7be6d756cd730c13189f477ce2ed594249cb6e8",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/83-vardon-road-st-andrews-hamilton.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/85-ridge-street-otumoetai-tauranga-dc412",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/85-ridge-street-otumoetai-tauranga-dc412",
+    "checked_at": "2026-12-04T02:29:30.669582+00:00",
+    "title": "85 Ridge Street, Otumoetai, Tauranga",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 684000,
+      "high": 787000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": null,
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "413874c7ccae5cba42d35a69c8a5d98eb4a988917936868b965e140ddbea8c21",
+    "snapshot_sha256": "4e30e6a0f18c7a835c1549d6fd25a58115b6ede4e7385d7aa7d9bc5ba9fea238",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/85-ridge-street-otumoetai-tauranga-dc412.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/86-randolph-street-woolston-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/86-randolph-street-woolston-christchurch",
+    "checked_at": "2026-12-04T02:29:30.786050+00:00",
+    "title": "86 Randolph Street, Woolston, Christchurch",
+    "status": "accessible",
+    "category": "current-properties",
+    "headline_price": {
+      "low": 559000,
+      "high": null
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": null,
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
+    "source_sha256": "88b86dcc5f39c4c4f4dc332d657ce2dae8b6c81c9928fe681eca52a446a0c176",
+    "snapshot_sha256": "e554dfeb40834a35d3033926a93ff379b2497e2084567138b267b3a52562c1ae",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/86-randolph-street-woolston-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/88-holly-road-merivale-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/88-holly-road-merivale-christchurch",
+    "checked_at": "2026-12-04T02:29:31.429814+00:00",
+    "title": "88 Holly Road, Merivale, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 619000,
+      "high": 1250000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": null,
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "3127dffdad1ca3f39f731c2f0f91d2d50a81fd7d5a585a8b0d3866d29c1a6ad5",
+    "snapshot_sha256": "d3eb28fdec646689a8d38263305f22d010323da2b2baf3b18f4c1ec24b7ad626",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/88-holly-road-merivale-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/89-rose-street-somerfield-christchurch-07ef1",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/89-rose-street-somerfield-christchurch-07ef1",
+    "checked_at": "2026-12-04T02:29:31.921954+00:00",
+    "title": "89 Rose Street, Somerfield, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 799000,
+      "high": 829000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": null,
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "c84f412799c10104c22f88ce7622490ac2202dd19ec8f346e500dabfcd7c5da1",
+    "snapshot_sha256": "8f3af70532c19effd63d1dfc41f6223119fb3b964df9b85706afb7b718c6276d",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/89-rose-street-somerfield-christchurch-07ef1.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/9-cunningham-road-beerescourt-hamilton",
+    "checked_at": "2026-12-04T02:29:33.698956+00:00",
+    "status": "exception",
+    "error": "HTTP 404 from source"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/9-matlock-street-woolston-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/9-matlock-street-woolston-christchurch",
+    "checked_at": "2026-12-04T02:29:34.379362+00:00",
+    "title": "9 Matlock Street, Woolston, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 499000,
+      "high": 529000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": null,
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "67f93e673b64446af9e0794b9239f46fe364a3b5cd3e4811f5091587b9df3ce1",
+    "snapshot_sha256": "1db16531333c76c1bb3c280951d1f921d2a89489301687b979a56bbbdd38e3cc",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/9-matlock-street-woolston-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/94-geraldine-street-edgeware-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/94-geraldine-street-edgeware-christchurch",
+    "checked_at": "2026-12-04T02:29:35.402046+00:00",
+    "title": "94 Geraldine Street, Edgeware, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 399000,
+      "high": 599000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": null,
+    "stock_rows": [],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "451dfe00abc07735ead1d643c6e3df39205b89a59abcb91e6a180ba12bfb200f",
+    "snapshot_sha256": "953c467150548b2d358be102e5aa4fb545a7ab09396225d72d4639c9abacb031",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/94-geraldine-street-edgeware-christchurch.html"
   }
 ]
