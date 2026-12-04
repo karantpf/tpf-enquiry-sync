@@ -11586,10 +11586,15 @@
       "content_type": "html",
       "rid": "5d97c0d5-636d-4465-b9d1-3d83d0fcec72",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [],
+        "subject_amounts": [],
+        "requires_price_mapping": false,
+        "classification": "no_static_currency_amounts"
+      },
+      "body_cache": "price-cache/3992739000238591622.json"
     },
     {
       "id": "3992739000238591619",
@@ -45084,10 +45089,10 @@
     "Developers": 2
   },
   "folder_count": 78,
-  "unindexed_body_count": 1310,
+  "unindexed_body_count": 1309,
   "status": "full_body_baseline_pending",
   "old_job_paused": true,
-  "body_indexed_count": 453,
+  "body_indexed_count": 454,
   "price_policy": "all templates regardless of folder/module/design/approval; cache only if same current modified_time at list API precision",
-  "indexed_at": "2026-12-04T02:06:52.500923+00:00"
+  "indexed_at": "2026-12-04T02:07:48.727235+00:00"
 }

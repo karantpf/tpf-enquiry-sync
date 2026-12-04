@@ -8859,5 +8859,485 @@
     "checked_at": "2026-12-04T01:52:56.538504+00:00",
     "status": "exception",
     "error": "<urlopen error Tunnel connection failed: 502 Bad Gateway>"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/36-marlow-street-st-kilda-dunedin",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/36-marlow-street-st-kilda-dunedin",
+    "checked_at": "2026-12-04T02:07:23.194202+00:00",
+    "title": "36 Marlow Street, St Kilda, Dunedin",
+    "status": "accessible",
+    "category": "investment-picks",
+    "headline_price": {
+      "low": 575000,
+      "high": null
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "36 Marlow Street - EWI Developments",
+    "stock_rows": [
+      {
+        "Beds": "2 BR",
+        "Baths": "2 BA",
+        "Price": 599000,
+        "Lot": "58",
+        "Unit/Lot": "4",
+        "Internal": 80,
+        "Status": "Sold",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Beds": "2 BR",
+        "Baths": "2 BA",
+        "Price": 619000,
+        "Lot": "93",
+        "Unit/Lot": "1",
+        "Internal": 81,
+        "Status": "Sold",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Beds": "2 BR",
+        "Baths": "2 BA",
+        "Price": 599000,
+        "Lot": "58",
+        "Unit/Lot": "3",
+        "Internal": 80,
+        "Status": "Sold",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Beds": "2 BR",
+        "Baths": "2 BA",
+        "Price": 599000,
+        "Lot": "65",
+        "Unit/Lot": "7",
+        "Internal": 85,
+        "Status": "Sold",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Beds": "2 BR",
+        "Baths": "2 BA",
+        "Price": 575000,
+        "Lot": "88",
+        "Unit/Lot": "5",
+        "Internal": 81,
+        "Status": "Under Contract",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Beds": "2 BR",
+        "Baths": "2 BA",
+        "Price": 599000,
+        "Lot": "99",
+        "Unit/Lot": "6",
+        "Internal": 83,
+        "Status": "Sold",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Beds": "2 BR",
+        "Baths": "2 BA",
+        "Price": 599000,
+        "Lot": "58",
+        "Unit/Lot": "2",
+        "Internal": 80,
+        "Status": "Sold",
+        "Car Park": "1 Carpark"
+      },
+      {
+        "Beds": "2 BR",
+        "Baths": "2 BA",
+        "Price": 599000,
+        "Lot": "108",
+        "Unit/Lot": "8",
+        "Internal": 83,
+        "Status": "Sold",
+        "Car Park": "1 Carpark"
+      }
+    ],
+    "stock_error": null,
+    "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
+    "source_sha256": "260bf7103bd9ae47a7b1e2109ad7c19e62207067443ef50b3d5cc97f48733a40",
+    "snapshot_sha256": "9afd109781be3a6b65c1de0e534f73568f7a5cbb8d485b775a5dcdb2e069bf22",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/36-marlow-street-st-kilda-dunedin.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/362-st-asaph-street-christchurch-central-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/362-st-asaph-street-christchurch-central-christchurch",
+    "checked_at": "2026-12-04T02:07:23.195344+00:00",
+    "title": "362 St Asaph Street, Christchurch Central, Christchurch",
+    "status": "active",
+    "category": "investment-picks",
+    "headline_price": {
+      "low": 599000,
+      "high": 769000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "362 St Asaph Street - Wilsons Limited",
+    "stock_rows": [
+      {
+        "Beds": "2 BR",
+        "Baths": "2 BA",
+        "Price": 609000,
+        "Unit/Lot": "8",
+        "Internal": 78,
+        "Status": "Available",
+        "External": 66,
+        "Car Park": "No Carpark"
+      },
+      {
+        "Beds": "2 BR",
+        "Baths": "2 BA",
+        "Price": 609000,
+        "Unit/Lot": "9",
+        "Internal": 79,
+        "Status": "Available",
+        "External": 66,
+        "Car Park": "No Carpark"
+      },
+      {
+        "Beds": "3 BR",
+        "Baths": "2 BA",
+        "Price": 749000,
+        "Unit/Lot": "7",
+        "Internal": 98,
+        "Status": "Available",
+        "External": 91,
+        "Car Park": "No Carpark"
+      },
+      {
+        "Beds": "3 BR",
+        "Baths": "2 BA",
+        "Price": 749000,
+        "Unit/Lot": "12",
+        "Internal": 98,
+        "Status": "Available",
+        "External": 91,
+        "Car Park": "No Carpark"
+      },
+      {
+        "Beds": "2 BR",
+        "Baths": "2 BA",
+        "Price": 599000,
+        "Unit/Lot": "4",
+        "Internal": 79,
+        "Status": "Available",
+        "External": 66,
+        "Car Park": "No Carpark"
+      },
+      {
+        "Beds": "2 BR",
+        "Baths": "2 BA",
+        "Price": 619000,
+        "Unit/Lot": "3",
+        "Internal": 79,
+        "Status": "Sold",
+        "External": 66,
+        "Car Park": "No Carpark"
+      },
+      {
+        "Beds": "3 BR",
+        "Baths": "2 BA",
+        "Price": 769000,
+        "Unit/Lot": "1",
+        "Internal": 98,
+        "Status": "Available",
+        "External": 91,
+        "Car Park": "No Carpark"
+      },
+      {
+        "Beds": "2 BR",
+        "Baths": "2 BA",
+        "Price": 609000,
+        "Unit/Lot": "10",
+        "Internal": 79,
+        "Status": "Available",
+        "External": 66,
+        "Car Park": "No Carpark"
+      },
+      {
+        "Beds": "2 BR",
+        "Baths": "2 BA",
+        "Price": 599000,
+        "Unit/Lot": "2",
+        "Internal": 78,
+        "Status": "Available",
+        "External": 66,
+        "Car Park": "No Carpark"
+      },
+      {
+        "Beds": "2 BR",
+        "Baths": "2 BA",
+        "Price": 609000,
+        "Unit/Lot": "11",
+        "Internal": 78,
+        "Status": "Available",
+        "External": 66,
+        "Car Park": "No Carpark"
+      },
+      {
+        "Beds": "2 BR",
+        "Baths": "2 BA",
+        "Price": 599000,
+        "Unit/Lot": "5",
+        "Internal": 78,
+        "Status": "Available",
+        "External": 66,
+        "Car Park": "No Carpark"
+      },
+      {
+        "Beds": "3 BR",
+        "Baths": "2 BA",
+        "Price": 749000,
+        "Unit/Lot": "6",
+        "Internal": 98,
+        "Status": "Available",
+        "External": 91,
+        "Car Park": "No Carpark"
+      }
+    ],
+    "stock_error": null,
+    "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
+    "source_sha256": "ff5cb11dd1ae5e1a8a6658d42f69d10e0e68b390281a2dc4f91d9984765705aa",
+    "snapshot_sha256": "8bbf98074115f2d33a6ece19f6d548f5fb758ccfa26153fffd209e46ef447c38",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/362-st-asaph-street-christchurch-central-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/41-43-portal-crescent-beerescourt-hamilton",
+    "checked_at": "2026-12-04T02:07:23.195793+00:00",
+    "status": "exception",
+    "error": "<urlopen error Tunnel connection failed: 502 Bad Gateway>"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/47-49-wychbury-street-spreydon-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/47-49-wychbury-street-spreydon-christchurch",
+    "checked_at": "2026-12-04T02:07:40.170321+00:00",
+    "title": "47-49 Wychbury Street, Spreydon, Christchurch",
+    "status": "active",
+    "category": "investment-picks",
+    "headline_price": {
+      "low": 659000,
+      "high": 759000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "49 Wychbury Street - MGroup",
+    "stock_rows": [
+      {
+        "Baths": "2 BA",
+        "Unit/Lot": "5",
+        "Internal": 125.39,
+        "Status": "Available",
+        "External": 124,
+        "Car Park": "1 Garage",
+        "Price": 739000,
+        "Beds": "3 BR"
+      },
+      {
+        "Baths": "2 BA",
+        "Unit/Lot": "11",
+        "Internal": 96.02,
+        "Status": "Available",
+        "External": 133,
+        "Car Park": "1 Carpark",
+        "Price": 709000,
+        "Beds": "3 BR"
+      },
+      {
+        "Baths": "2 BA",
+        "Unit/Lot": "4",
+        "Internal": 125.39,
+        "Status": "Available",
+        "External": 124,
+        "Car Park": "1 Garage",
+        "Price": 739000,
+        "Beds": "3 BR"
+      },
+      {
+        "Baths": "2 BA",
+        "Unit/Lot": "7",
+        "Internal": 97.08,
+        "Status": "Available",
+        "External": 152,
+        "Car Park": "1 Carpark",
+        "Price": 719000,
+        "Beds": "3 BR"
+      },
+      {
+        "Baths": "2 BA",
+        "Unit/Lot": "3",
+        "Internal": 125.39,
+        "Status": "Available",
+        "External": 124,
+        "Car Park": "1 Garage",
+        "Price": 739000,
+        "Beds": "3 BR"
+      },
+      {
+        "Baths": "2 BA",
+        "Unit/Lot": "10",
+        "Internal": 100.32,
+        "Status": "Available",
+        "External": 120,
+        "Car Park": "1 Garage",
+        "Price": 659000,
+        "Beds": "2 BR"
+      },
+      {
+        "Baths": "2 BA",
+        "Unit/Lot": "2",
+        "Internal": 125.39,
+        "Status": "Available",
+        "External": 124,
+        "Car Park": "1 Garage",
+        "Price": 739000,
+        "Beds": "3 BR"
+      },
+      {
+        "Baths": "2 BA",
+        "Unit/Lot": "12",
+        "Internal": 102.14,
+        "Status": "Available",
+        "External": 148,
+        "Car Park": "1 Garage",
+        "Price": 679000,
+        "Beds": "2 BR"
+      },
+      {
+        "Baths": "2 BA",
+        "Unit/Lot": "6",
+        "Internal": 125.39,
+        "Status": "Available",
+        "External": 158,
+        "Car Park": "1 Garage",
+        "Price": 739000,
+        "Beds": "3 BR"
+      },
+      {
+        "Baths": "2 BA",
+        "Unit/Lot": "1",
+        "Internal": 125.9,
+        "Status": "Available",
+        "External": 130,
+        "Car Park": "1 Garage",
+        "Price": 759000,
+        "Beds": "3 BR"
+      },
+      {
+        "Baths": "2 BA",
+        "Unit/Lot": "9",
+        "Internal": 96.02,
+        "Status": "Available",
+        "External": 133,
+        "Car Park": "1 Carpark",
+        "Price": 709000,
+        "Beds": "3 BR"
+      },
+      {
+        "Baths": "2 BA",
+        "Unit/Lot": "8",
+        "Internal": 100.69,
+        "Status": "Available",
+        "External": 120,
+        "Car Park": "1 Garage",
+        "Price": 659000,
+        "Beds": "2 BR"
+      }
+    ],
+    "stock_error": null,
+    "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
+    "source_sha256": "29d7afbf25c76bd60e8212bd52df9d89fef07e65bb475401244b2bda9bbfc9af",
+    "snapshot_sha256": "f941d9a46dc99635e479ca60a2553cb15bf2ea1d589e7cfce99ebc2166259649",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/47-49-wychbury-street-spreydon-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/48-king-street-sydenham-christchurch",
+    "checked_at": "2026-12-04T02:07:42.692277+00:00",
+    "status": "exception",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/584-worcester-street-linwood-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/584-worcester-street-linwood-christchurch",
+    "checked_at": "2026-12-04T02:07:43.007191+00:00",
+    "title": "584 Worcester Street, Linwood, Christchurch",
+    "status": "active",
+    "category": "current-properties",
+    "headline_price": {
+      "low": 489000,
+      "high": 499000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "584 Worcester Street - Wolfbrook",
+    "stock_rows": [
+      {
+        "Unit/Lot": "6",
+        "Internal": 73.5,
+        "Status": "Available",
+        "Beds": "2 BR",
+        "Lot": 93,
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 499000
+      },
+      {
+        "Unit/Lot": "3",
+        "Internal": 72.6,
+        "Status": "Available",
+        "Beds": "2 BR",
+        "Lot": 71,
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 489000
+      },
+      {
+        "Unit/Lot": "2",
+        "Internal": 75.1,
+        "Status": "Sold",
+        "Beds": "2 BR",
+        "Lot": 104,
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 499000
+      },
+      {
+        "Unit/Lot": "1",
+        "Internal": 75.9,
+        "Status": "Sold",
+        "Beds": "2 BR",
+        "Lot": 104,
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 509000
+      },
+      {
+        "Unit/Lot": "4",
+        "Internal": 73.9,
+        "Status": "Under Contract",
+        "Beds": "2 BR",
+        "Lot": 71,
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 489000
+      },
+      {
+        "Unit/Lot": "5",
+        "Internal": 72.6,
+        "Status": "Sold",
+        "Beds": "2 BR",
+        "Lot": 71,
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 489000
+      }
+    ],
+    "stock_error": null,
+    "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
+    "source_sha256": "32290eb56dc052802e73e6c0f05b188e6381d1edc00a08d196e23fb0639f481f",
+    "snapshot_sha256": "04b8de1b1cd27fe37868d81b66657c9fcb9dd1f5ce6aee421d33a454976a0167",
+    "snapshot_redacted": true,
+    "snapshot": "runs/all-template-price-scope/listings/584-worcester-street-linwood-christchurch.html"
   }
 ]
