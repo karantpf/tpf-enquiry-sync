@@ -1,3 +1,11 @@
+# Latest run:5December2026
+
+Eight confirmed live/current-use templates have source-verified stale prices but the API rejects their older editor (NOT_SUPPORTED, including subject-only); browser fallback also fails before connection. They remain eligible but blocked, never excluded for design. Three other in-use templates require asking-price group/stage clarification. Exact names, IDs, old/new prices, source evidence and decisions are in runs/20261204T132622Z/report.md and the canonical Slack task.
+
+Current HTML fixes completed: Rolleston headline665k→699k; prohibited Vardon comparisons in both Hobson templates restored to the previously approved complete43Raymond Street comparison. All three saved/read-back/static link/image/800/375checks passed.19enquiry templates checked,48mapped fields verified. No sends, activation or fallback/routing changes. Other current-use reconciliation remains incomplete; historical unread bodies are not current scope blockers.
+
+---
+
 # Current scope and exceptions — 4 December 2026
 
 Karan clarified two separate tasks: Jess’s column-K tags request creation; price maintenance covers live active properties and templates still in use. The historical-library body sweep is stopped. Prior17/19/all1763 scope statements are historical, preserved in history/global-price-scope-2026-12-04. Deleted/retired/unused/historical templates are not maintenance targets; absence of usage data alone does not prove retirement.

@@ -1,0 +1,192 @@
+{
+  "rule_policy": "Fresh body/version/quote-count check required; exact primary and source group only. Compute min/max/range each run, collapse a range only when equal. Preserve historical strike-through and unrelated amounts. If quotes drift, re-review rather than replace numbers blindly. See price-edit-capabilities.json.",
+  "templates": [
+    {
+      "id": "3992739000237759036",
+      "scope": "current Available development-wide2/3-bedroom asking-price range; both939k quotes are current upper bounds",
+      "reviewed_replacements": [
+        {
+          "field": "content",
+          "before": "$939,000",
+          "count": 2,
+          "source_aggregation": "max",
+          "current_quote": "$939,000"
+        }
+      ],
+      "source": "https://www.thepropertyfactory.co.nz/property/coe-street-halswell-christchurch",
+      "editor_capability": "blocked NOT_SUPPORTED in current connector; remain eligible, never an exclusion",
+      "quotes_are_current_asking_not_rent_or_history": true,
+      "source_filter": {
+        "Status": "Available"
+      }
+    },
+    {
+      "id": "3992739000206234913",
+      "scope": "development-wide Available From asking price; no named unit restriction",
+      "reviewed_replacements": [
+        {
+          "field": "content",
+          "before": "$619,000",
+          "count": 1,
+          "source_aggregation": "min",
+          "current_quote": "$619,000"
+        }
+      ],
+      "source": "https://www.thepropertyfactory.co.nz/property/300-310-manchester-street-christchurch-central-christchurch",
+      "editor_capability": "blocked NOT_SUPPORTED in current connector; remain eligible, never an exclusion",
+      "quotes_are_current_asking_not_rent_or_history": true,
+      "source_filter": {
+        "Status": "Available"
+      }
+    },
+    {
+      "id": "3992739000191026200",
+      "scope": "current Oxford offer: development-wide From price;187Fitzgerald is historical referral copy and316million is preserved",
+      "reviewed_replacements": [
+        {
+          "field": "content",
+          "before": "$639,000",
+          "count": 1,
+          "source_aggregation": "min",
+          "current_quote": "$639,000"
+        }
+      ],
+      "source": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
+      "editor_capability": "blocked NOT_SUPPORTED in current connector; remain eligible, never an exclusion",
+      "quotes_are_current_asking_not_rent_or_history": true,
+      "source_filter": {
+        "Status": "Available"
+      }
+    },
+    {
+      "id": "3992739000188322344",
+      "scope": "Available2/3-bedroom whole-development range; all599k/765k occurrences are current asking-price fields",
+      "reviewed_replacements": [
+        {
+          "field": "content",
+          "before": "$599,000",
+          "count": 1,
+          "source_aggregation": "min",
+          "current_quote": "$599,000"
+        },
+        {
+          "field": "content",
+          "before": "$765,000",
+          "count": 1,
+          "source_aggregation": "max",
+          "current_quote": "$765,000"
+        },
+        {
+          "field": "subject",
+          "before": "$599,000",
+          "count": 1,
+          "source_aggregation": "min",
+          "current_quote": "$599,000"
+        }
+      ],
+      "source": "https://www.thepropertyfactory.co.nz/property/31-bayfield-road-andersons-bay-dunedin",
+      "editor_capability": "blocked NOT_SUPPORTED in current connector; remain eligible, never an exclusion",
+      "quotes_are_current_asking_not_rent_or_history": true,
+      "source_filter": {
+        "Status": "Available"
+      }
+    },
+    {
+      "id": "3992739000216248174",
+      "scope": "Available2-bedroom/2-bathroom current From price;10k cashback claim preserved separately",
+      "reviewed_replacements": [
+        {
+          "field": "content",
+          "before": "$545'000",
+          "count": 1,
+          "source_aggregation": "min",
+          "current_quote": "$545'000"
+        }
+      ],
+      "source": "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch",
+      "editor_capability": "blocked NOT_SUPPORTED in current connector; remain eligible, never an exclusion",
+      "quotes_are_current_asking_not_rent_or_history": true,
+      "source_filter": {
+        "Status": "Available"
+      }
+    },
+    {
+      "id": "3992739000203336109",
+      "scope": "subject From price;659k struck-through historical body amount intentionally retained",
+      "reviewed_replacements": [
+        {
+          "field": "subject",
+          "before": "$659,000",
+          "count": 1,
+          "source_aggregation": "min",
+          "current_quote": "$659,000"
+        }
+      ],
+      "source": "https://www.thepropertyfactory.co.nz/property/27-29-kilmarnock-street-riccarton-christchurch",
+      "editor_capability": "blocked NOT_SUPPORTED in current connector; remain eligible, never an exclusion",
+      "quotes_are_current_asking_not_rent_or_history": true,
+      "source_filter": {
+        "Status": "Available"
+      }
+    },
+    {
+      "id": "3992739000211098161",
+      "scope": "Available development-wide current asking price; single remaining price collapses old range;45k comparison/yield preserved",
+      "reviewed_replacements": [
+        {
+          "field": "content",
+          "before": "$529,000 \u2013 $569,000",
+          "count": 1,
+          "source_aggregation": "range",
+          "current_quote": "$529,000 \u2013 $569,000"
+        },
+        {
+          "field": "content",
+          "before": "$529,000",
+          "count": 1,
+          "source_aggregation": "min",
+          "current_quote": "$529,000"
+        }
+      ],
+      "source": "https://www.thepropertyfactory.co.nz/property/44-golf-links-road-shirley-christchurch",
+      "editor_capability": "blocked NOT_SUPPORTED in current connector; remain eligible, never an exclusion",
+      "quotes_are_current_asking_not_rent_or_history": true,
+      "source_filter": {
+        "Status": "Available"
+      }
+    },
+    {
+      "id": "3992739000219959636",
+      "scope": "Available2-bedroom single-level current asking price; single remaining price collapses old range",
+      "reviewed_replacements": [
+        {
+          "field": "content",
+          "before": "$509,000 \u2013 $529,000",
+          "count": 1,
+          "source_aggregation": "range",
+          "current_quote": "$509,000 \u2013 $529,000"
+        },
+        {
+          "field": "content",
+          "before": "$499,000",
+          "count": 2,
+          "source_aggregation": "min",
+          "current_quote": "$499,000"
+        },
+        {
+          "field": "subject",
+          "before": "$499,000",
+          "count": 1,
+          "source_aggregation": "min",
+          "current_quote": "$499,000"
+        }
+      ],
+      "source": "https://www.thepropertyfactory.co.nz/property/75-randolph-street-woolston-christchurch",
+      "editor_capability": "blocked NOT_SUPPORTED in current connector; remain eligible, never an exclusion",
+      "quotes_are_current_asking_not_rent_or_history": true,
+      "source_filter": {
+        "Status": "Available"
+      }
+    }
+  ]
+}

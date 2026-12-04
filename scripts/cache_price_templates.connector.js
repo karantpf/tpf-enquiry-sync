@@ -18,8 +18,8 @@ async function cachePriceTemplateBodies(items) {
  async function worker(){while(queue.length){const m=queue.shift();try{
   const r=unpack(await tools.mcp__codex_apps__zoho_crm_zohomcp_executetool({body:{tool_name:"ZohoCRM_getEmailTemplateById",arguments:{path_variables:{emailTemplateIdentifier:m.id}}}}));
   if(r.status!=="success"||!r.data?.email_templates?.[0])throw Error("Full-body fetch failed: "+(r.data?.code??r.error_code??"unknown"));
-  const d=r.data.email_templates[0],body={id:d.id,name:d.name,subject:d.subject,modified_time:d.modified_time,folder:d.folder,category:d.category,content_type:d.content_type,primary_module:d.primary_module,content:d.mail_content||d.content};
-  if(typeof body.content!=="string")throw Error("No complete body returned");enqueue(body);
+  const d=r.data.email_templates[0],body=d;
+  if(typeof (body.mail_content||body.content)!=="string")throw Error("No complete body returned");enqueue(body);
  }catch(e){results.push({id:m.id,status:"exception",error:String(e)});}}}
  const settled=await Promise.allSettled(Array.from({length:Math.min(4,queue.length)},()=>worker()));
  for(const r of settled)if(r.status==="rejected")throw r.reason;

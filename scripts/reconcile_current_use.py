@@ -1,0 +1,40 @@
+"""Discover current-use/property candidates without reopening the historical body sweep."""
+from pathlib import Path
+from lxml import etree
+import json,re,datetime,unicodedata,os,sys
+ROOT=Path(__file__).resolve().parents[1];RUN=ROOT/'runs'/os.environ['TPF_SYNC_RUN_ID']
+sys.path.insert(0,str(ROOT/'scripts'));from read_live_listing import get
+meta=json.loads((RUN/'metadata.json').read_text());p=ROOT/'price-inventory.json';idx=json.loads(p.read_text());byid={t['id']:t for t in idx['templates']}
+for m in meta:
+ t=byid.get(m['id'])
+ if t is None:t={'id':m['id'],'price_scope_state':'needs_live_and_current_use_reconciliation','price_check_enabled':False};idx['templates'].append(t);byid[m['id']]=t
+ for k in ['name','subject','modified_time','folder','category','content_type','primary_module','active','associated','last_used_time']:t[k]=m.get(k)
+idx['count']=len(meta);p.write_text(json.dumps(idx,indent=2)+'\n')
+sitemap=RUN/'public-sitemap.xml'
+if not sitemap.exists():sitemap.write_text(get('https://www.thepropertyfactory.co.nz/sitemap.xml')[0])
+urls=etree.fromstring(sitemap.read_bytes()).xpath('//*[local-name()="loc"]/text()');urls=[u for u in urls if '/property/' in u]
+suffix={'st':'street','rd':'road','ave':'avenue','pl':'place','ln':'lane','dr':'drive'};ends=set(suffix.values())|{'terrace','way','crescent','close','court','parade','grove','esplanade','boulevard','rise'}
+def words(s):return [suffix.get(t,t) for t in re.findall('[a-z0-9]+',unicodedata.normalize('NFKD',s).encode('ascii','ignore').decode().lower())]
+def key(u):
+ w=words(u.rsplit('/',1)[-1])
+ for i,t in enumerate(w):
+  if t in ends:return w[:i+1]
+ return w[:4] if len(w)>3 and w[0]=='lot' and w[1].isdigit() else []
+known={t['id'] for t in json.loads((ROOT/'active-price-scope.json').read_text())['templates']};now=datetime.datetime.now(datetime.timezone.utc);candidates=[];decisions=[]
+for m in meta:
+ if m['id'] in known:continue
+ used=None
+ try:used=datetime.datetime.fromisoformat(m.get('last_used_time') or '')
+ except ValueError:pass
+ recent=used is not None and now-datetime.timedelta(days=30)<=used<=now+datetime.timedelta(minutes=5)
+ if not m.get('active') or not (m.get('associated') or recent):continue
+ if re.search(r'open.?home|webinar|\bevent\b|build update|settlement|construction update',m['name'],re.I):
+  decisions.append({'id':m['id'],'name':m['name'],'state':'historical_event_or_non_asking_price_workflow','basis':'event/build/settlement name; not automatically maintained as a current property offer'});continue
+ w=words(m['name']);matches=[]
+ for u in urls:
+  k=key(u)
+  if len(k)>=2 and any(w[i:i+len(k)]==k for i in range(len(w)-len(k)+1)):matches.append(u)
+ if len(matches)==1:candidates.append({'id':m['id'],'name':m['name'],'primary_candidate':matches[0],'associated':m.get('associated'),'last_used_time':m.get('last_used_time'),'basis':'exact address tokens in template name plus current association/recent actual use','state':'live_and_body_scope_review_required'})
+ else:decisions.append({'id':m['id'],'name':m['name'],'state':'identity_reconciliation_pending','candidate_urls':matches,'basis':'No unique exact named-property match; never guessed'})
+(RUN/'current-use-candidates.json').write_text(json.dumps(candidates,indent=2)+'\n');(RUN/'current-use-reconciliation.json').write_text(json.dumps(decisions,indent=2)+'\n')
+print(json.dumps({'metadata':len(meta),'named_property_current_use_candidates':len(candidates),'other_current_use_records':len(decisions),'candidate_properties':len({c['primary_candidate'] for c in candidates})}))

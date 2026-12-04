@@ -1,0 +1,192 @@
+[
+  {
+    "id": "3992739000237759036",
+    "name": "Coe Street - Christchurch",
+    "state": "price_edit_blocked_not_excluded",
+    "reason": "Zoho update endpoint returns NOT_SUPPORTED for the existing editor content_type, including a subject-only probe; current browser runtime also fails before opening Zoho",
+    "direct_probes": [
+      "3992739000237759036",
+      "3992739000203336109"
+    ],
+    "planned_price_changes": [
+      {
+        "field": "content",
+        "before": "$939,000",
+        "after": "$929,000",
+        "count": 2
+      }
+    ],
+    "source_verified": true,
+    "not_applied": true
+  },
+  {
+    "id": "3992739000206234913",
+    "name": "300 - 310 Manchester Street - Marketing Email",
+    "state": "price_edit_blocked_not_excluded",
+    "reason": "Zoho update endpoint returns NOT_SUPPORTED for the existing editor content_type, including a subject-only probe; current browser runtime also fails before opening Zoho",
+    "direct_probes": [
+      "3992739000237759036",
+      "3992739000203336109"
+    ],
+    "planned_price_changes": [
+      {
+        "field": "content",
+        "before": "$619,000",
+        "after": "$599,000",
+        "count": 1
+      }
+    ],
+    "source_verified": true,
+    "not_applied": true
+  },
+  {
+    "id": "3992739000191026200",
+    "name": "187 Fitz transfer to 332 Oxford Terrace - Marketing Email_Cloned",
+    "state": "price_edit_blocked_not_excluded",
+    "reason": "Zoho update endpoint returns NOT_SUPPORTED for the existing editor content_type, including a subject-only probe; current browser runtime also fails before opening Zoho",
+    "direct_probes": [
+      "3992739000237759036",
+      "3992739000203336109"
+    ],
+    "planned_price_changes": [
+      {
+        "field": "content",
+        "before": "$639,000",
+        "after": "$629,000",
+        "count": 1
+      }
+    ],
+    "source_verified": true,
+    "not_applied": true
+  },
+  {
+    "id": "3992739000188322344",
+    "name": "31 Bayfield Road, Dunedin - Marketing Email",
+    "state": "price_edit_blocked_not_excluded",
+    "reason": "Zoho update endpoint returns NOT_SUPPORTED for the existing editor content_type, including a subject-only probe; current browser runtime also fails before opening Zoho",
+    "direct_probes": [
+      "3992739000237759036",
+      "3992739000203336109"
+    ],
+    "planned_price_changes": [
+      {
+        "field": "content",
+        "before": "$599,000",
+        "after": "$615,000",
+        "count": 1
+      },
+      {
+        "field": "content",
+        "before": "$765,000",
+        "after": "$715,000",
+        "count": 1
+      },
+      {
+        "field": "subject",
+        "before": "$599,000",
+        "after": "$615,000",
+        "count": 1
+      }
+    ],
+    "source_verified": true,
+    "not_applied": true
+  },
+  {
+    "id": "3992739000216248174",
+    "name": "46-48 Rosebery Street Spredon_",
+    "state": "price_edit_blocked_not_excluded",
+    "reason": "Zoho update endpoint returns NOT_SUPPORTED for the existing editor content_type, including a subject-only probe; current browser runtime also fails before opening Zoho",
+    "direct_probes": [
+      "3992739000237759036",
+      "3992739000203336109"
+    ],
+    "planned_price_changes": [
+      {
+        "field": "content",
+        "before": "$545'000",
+        "after": "$539,000",
+        "count": 1
+      }
+    ],
+    "source_verified": true,
+    "not_applied": true
+  },
+  {
+    "id": "3992739000203336109",
+    "name": "27 -  29 Kilmarnock Street, Riccarton",
+    "state": "price_edit_blocked_not_excluded",
+    "reason": "Zoho update endpoint returns NOT_SUPPORTED for the existing editor content_type, including a subject-only probe; current browser runtime also fails before opening Zoho",
+    "direct_probes": [
+      "3992739000237759036",
+      "3992739000203336109"
+    ],
+    "planned_price_changes": [
+      {
+        "field": "subject",
+        "before": "$659,000",
+        "after": "$599,000",
+        "count": 1
+      }
+    ],
+    "source_verified": true,
+    "not_applied": true
+  },
+  {
+    "id": "3992739000211098161",
+    "name": "44 Golf Links Road - Marketing",
+    "state": "price_edit_blocked_not_excluded",
+    "reason": "Zoho update endpoint returns NOT_SUPPORTED for the existing editor content_type, including a subject-only probe; current browser runtime also fails before opening Zoho",
+    "direct_probes": [
+      "3992739000237759036",
+      "3992739000203336109"
+    ],
+    "planned_price_changes": [
+      {
+        "field": "content",
+        "before": "$529,000 \u2013 $569,000",
+        "after": "$539,000",
+        "count": 1
+      },
+      {
+        "field": "content",
+        "before": "$529,000",
+        "after": "$539,000",
+        "count": 1
+      }
+    ],
+    "source_verified": true,
+    "not_applied": true
+  },
+  {
+    "id": "3992739000219959636",
+    "name": "75 Randolph Street, Woolston",
+    "state": "price_edit_blocked_not_excluded",
+    "reason": "Zoho update endpoint returns NOT_SUPPORTED for the existing editor content_type, including a subject-only probe; current browser runtime also fails before opening Zoho",
+    "direct_probes": [
+      "3992739000237759036",
+      "3992739000203336109"
+    ],
+    "planned_price_changes": [
+      {
+        "field": "content",
+        "before": "$509,000 \u2013 $529,000",
+        "after": "$509,000",
+        "count": 1
+      },
+      {
+        "field": "content",
+        "before": "$499,000",
+        "after": "$509,000",
+        "count": 2
+      },
+      {
+        "field": "subject",
+        "before": "$499,000",
+        "after": "$509,000",
+        "count": 1
+      }
+    ],
+    "source_verified": true,
+    "not_applied": true
+  }
+]

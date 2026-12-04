@@ -1,0 +1,1974 @@
+{
+  "created_at": "2026-12-04T13:31:26.469939+00:00",
+  "scope": "live active and confirmed in-use templates only; exact reviewed price fields plus standing approved no-Vardon repair",
+  "planned_template_updates": [
+    {
+      "id": "3992739000252019012",
+      "name": "Enquiry - Rolleston House and Land Packages - Generic",
+      "content_type": "html",
+      "expected_modified_time": "2026-12-04T21:55:47+13:00",
+      "expected_body_sha256": "f2cb910481dd78ea15e33ff48285deaf1a625196d8c2d437722bb8a8f9c826c3",
+      "expected_subject": "Your Rolleston house & land enquiry | Homes to compare",
+      "replacements": [
+        {
+          "field": "content",
+          "before": "$665,000",
+          "after": "$699,000",
+          "count": 1
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/lot-476-arbor-green-rolleston",
+          "scope": "all currently Available published stock rows",
+          "old": "$809,000",
+          "current": "$809,000",
+          "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-lot476&\")]]//p[@class=\"home-price\"]",
+          "source_checked_at": "2026-12-04T13:28:38.007067+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/coe-street-halswell-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$679,000\u2013$929,000",
+          "current": "$679,000\u2013$929,000",
+          "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-coe&\")]]//p[@class=\"home-price\"]",
+          "source_checked_at": "2026-12-04T13:28:37.977701+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/lot-955-arbor-green-rolleston",
+          "scope": "all currently Available published stock rows",
+          "old": "$699,000",
+          "current": "$699,000",
+          "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-lot955&\")]]//p[@class=\"home-price\"]",
+          "source_checked_at": "2026-12-04T13:28:39.621773+00:00"
+        },
+        {
+          "urls": [
+            "https://www.thepropertyfactory.co.nz/property/lot-476-arbor-green-rolleston",
+            "https://www.thepropertyfactory.co.nz/property/lot-955-arbor-green-rolleston"
+          ],
+          "scope": "Available-stock minimum; Rolleston lots only for Rolleston header",
+          "old": "$665,000",
+          "current": "$699,000",
+          "xpath": "//h1/following-sibling::p[1]/span"
+        }
+      ]
+    },
+    {
+      "id": "3992739000237759036",
+      "name": "Coe Street - Christchurch",
+      "content_type": "drag_and_drop_json",
+      "expected_modified_time": "2026-09-10T09:35:36+12:00",
+      "expected_body_sha256": "36517419972570603343c0a957e3887419f92dd67bed6772e2825f9097d478b9",
+      "expected_subject": "Brand-New Halswell Homes \u2014 From $679,000",
+      "replacements": [
+        {
+          "field": "content",
+          "before": "$939,000",
+          "after": "$929,000",
+          "count": 2
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/coe-street-halswell-christchurch",
+          "scope": "current Available development-wide2/3-bedroom asking-price range; both939k quotes are current upper bounds",
+          "source_checked_at": "2026-12-04T13:28:37.977701+00:00",
+          "stock_rows": [
+            {
+              "Price": 929000,
+              "Internal": 157.23,
+              "Status": "Available",
+              "Car Park": "Double Garage + 1 Carpark",
+              "Baths": "2 BA",
+              "Beds": "3 BR",
+              "External": 312,
+              "Unit/Lot": "48"
+            },
+            {
+              "Price": 849000,
+              "Internal": 140.14,
+              "Status": "Available",
+              "Car Park": "1 Garage + 1 Carpark",
+              "Baths": "2 BA",
+              "Beds": "3 BR",
+              "External": 278,
+              "Unit/Lot": "40"
+            },
+            {
+              "Price": 679000,
+              "Internal": 97.85,
+              "Status": "Available",
+              "Car Park": "1 Garage + 1 Carpark",
+              "Baths": "1 BA",
+              "Beds": "2 BR",
+              "External": 193,
+              "Unit/Lot": "33"
+            },
+            {
+              "Price": 879000,
+              "Internal": 135.53,
+              "Status": "Available",
+              "Car Park": "1 Garage + 1 Carpark",
+              "Baths": "2 BA",
+              "Beds": "3 BR",
+              "External": 288,
+              "Unit/Lot": "35"
+            },
+            {
+              "Price": 849000,
+              "Internal": 137.84,
+              "Status": "Available",
+              "Car Park": "1 Garage + 1 Carpark",
+              "Baths": "2 BA",
+              "Beds": "3 BR",
+              "External": 270,
+              "Unit/Lot": "44"
+            },
+            {
+              "Price": 679000,
+              "Internal": 97.85,
+              "Status": "Available",
+              "Car Park": "1 Garage + 1 Carpark",
+              "Baths": "1 BA",
+              "Beds": "2 BR",
+              "External": 193,
+              "Unit/Lot": "34"
+            },
+            {
+              "Price": 709000,
+              "Internal": 104.43,
+              "Status": "Available",
+              "Car Park": "1 Garage + 1 Carpark",
+              "Baths": "2 BA",
+              "Beds": "2 BR",
+              "External": 183,
+              "Unit/Lot": "51"
+            },
+            {
+              "Price": 849000,
+              "Internal": 138,
+              "Status": "Available",
+              "Car Park": "1 Garage + 1 Carpark",
+              "Baths": "2 BA",
+              "Beds": "3 BR",
+              "External": 278,
+              "Unit/Lot": "41"
+            },
+            {
+              "Price": 679000,
+              "Internal": 99.23,
+              "Status": "Available",
+              "Car Park": "1 Garage + 1 Carpark",
+              "Baths": "1 BA",
+              "Beds": "2 BR",
+              "External": 193,
+              "Unit/Lot": "31"
+            },
+            {
+              "Price": 889000,
+              "Internal": 137.84,
+              "Status": "Available",
+              "Car Park": "1 Garage + 1 Carpark",
+              "Baths": "2 BA",
+              "Beds": "3 BR",
+              "External": 332,
+              "Unit/Lot": "46"
+            },
+            {
+              "Price": 849000,
+              "Internal": 140.14,
+              "Status": "Available",
+              "Car Park": "1 Garage + 1 Carpark",
+              "Baths": "2 BA",
+              "Beds": "3 BR",
+              "External": 278,
+              "Unit/Lot": "38"
+            },
+            {
+              "Price": 849000,
+              "Internal": 140.58,
+              "Status": "Available",
+              "Car Park": "1 Garage + 1 Carpark",
+              "Baths": "2 BA",
+              "Beds": "3 BR",
+              "External": 270,
+              "Unit/Lot": "45"
+            },
+            {
+              "Price": 849000,
+              "Internal": 138,
+              "Status": "Available",
+              "Car Park": "1 Garage + 1 Carpark",
+              "Baths": "2 BA",
+              "Beds": "3 BR",
+              "External": 278,
+              "Unit/Lot": "37"
+            },
+            {
+              "Price": 879000,
+              "Internal": 145.83,
+              "Status": "Available",
+              "Car Park": "1 Garage + 1 Carpark",
+              "Baths": "2 BA",
+              "Beds": "3 BR",
+              "External": 349,
+              "Unit/Lot": "36"
+            },
+            {
+              "Price": 849000,
+              "Internal": 138,
+              "Status": "Available",
+              "Car Park": "1 Garage + 1 Carpark",
+              "Baths": "2 BA",
+              "Beds": "3 BR",
+              "External": 278,
+              "Unit/Lot": "39"
+            },
+            {
+              "Price": 869000,
+              "Internal": 138.71,
+              "Status": "Available",
+              "Car Park": "1 Garage + 1 Carpark",
+              "Baths": "2 BA",
+              "Beds": "3 BR",
+              "External": 277,
+              "Unit/Lot": "43"
+            },
+            {
+              "Price": 869000,
+              "Internal": 139.15,
+              "Status": "Available",
+              "Car Park": "1 Garage + 1 Carpark",
+              "Baths": "2 BA",
+              "Beds": "3 BR",
+              "External": 271,
+              "Unit/Lot": "42"
+            }
+          ],
+          "preserved": "rents/deposits/yields/historical comparisons and unrelated copy"
+        }
+      ]
+    },
+    {
+      "id": "3992739000206234913",
+      "name": "300 - 310 Manchester Street - Marketing Email",
+      "content_type": "drag_and_drop_json",
+      "expected_modified_time": "2026-07-17T16:16:29+12:00",
+      "expected_body_sha256": "83023d9e9b301fa304f388f976841739845a0daedef1f7931158070948c0ce0c",
+      "expected_subject": "Rare Central City Opportunity\r\n\r\n- Christchurch",
+      "replacements": [
+        {
+          "field": "content",
+          "before": "$619,000",
+          "after": "$599,000",
+          "count": 1
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/300-310-manchester-street-christchurch-central-christchurch",
+          "scope": "development-wide Available From asking price; no named unit restriction",
+          "source_checked_at": "2026-12-04T13:28:26.821094+00:00",
+          "stock_rows": [
+            {
+              "Internal": 80.88,
+              "Status": "Available",
+              "Beds": "2 BR",
+              "Lot": 68,
+              "Unit/Lot": "32",
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 649000
+            },
+            {
+              "Internal": 89.62,
+              "Status": "Available",
+              "Beds": "2 BR",
+              "Lot": 62,
+              "Unit/Lot": "13A",
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 649000
+            },
+            {
+              "Internal": 82.29,
+              "Status": "Available",
+              "Beds": "2 BR",
+              "Lot": 61,
+              "Unit/Lot": "26",
+              "Car Park": "No Carpark",
+              "Baths": "2 BA",
+              "Price": 599000
+            },
+            {
+              "Internal": 115.97,
+              "Status": "Available",
+              "Beds": "2 BR",
+              "Lot": 70,
+              "Unit/Lot": "57",
+              "Car Park": "1 Garage",
+              "Baths": "2 BA",
+              "Price": 829000
+            },
+            {
+              "Internal": 114.02,
+              "Status": "Available",
+              "Beds": "3 BR",
+              "Lot": 85,
+              "Unit/Lot": "58",
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 955000
+            },
+            {
+              "Internal": 163.82,
+              "Status": "Available",
+              "Beds": "3 BR",
+              "Lot": 81,
+              "Unit/Lot": "39",
+              "Car Park": "1 Garage",
+              "Baths": "3 BA",
+              "Price": 1199000
+            },
+            {
+              "Internal": 89.61,
+              "Status": "Available",
+              "Beds": "2 BR",
+              "Lot": 59,
+              "Unit/Lot": "11",
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 649000
+            },
+            {
+              "Internal": 152.65,
+              "Status": "Available",
+              "Beds": "3 BR",
+              "Lot": 65,
+              "Unit/Lot": "64",
+              "Car Park": "1 Garage",
+              "Baths": "3 BA",
+              "Price": 1055000
+            },
+            {
+              "Internal": 80.88,
+              "Status": "Available",
+              "Beds": "2 BR",
+              "Lot": 68,
+              "Unit/Lot": "33",
+              "Car Park": "No Carpark",
+              "Baths": "2 BA",
+              "Price": 599000
+            },
+            {
+              "Internal": 89.67,
+              "Status": "Available",
+              "Beds": "2 BR",
+              "Lot": 62,
+              "Unit/Lot": "13",
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 649000
+            },
+            {
+              "Internal": 83.39,
+              "Status": "Available",
+              "Beds": "2 BR",
+              "Lot": 88,
+              "Unit/Lot": "28",
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 649000
+            },
+            {
+              "Internal": 87.8,
+              "Status": "Available",
+              "Beds": "2 BR",
+              "Lot": 63,
+              "Unit/Lot": "6",
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 649000
+            },
+            {
+              "Internal": 163.68,
+              "Status": "Available",
+              "Beds": "3 BR",
+              "Lot": 81,
+              "Unit/Lot": "38",
+              "Car Park": "1 Garage",
+              "Baths": "3 BA",
+              "Price": 1199000
+            },
+            {
+              "Internal": 82.89,
+              "Status": "Available",
+              "Beds": "2 BR",
+              "Lot": 61,
+              "Unit/Lot": "25",
+              "Car Park": "No Carpark",
+              "Baths": "2 BA",
+              "Price": 599000
+            },
+            {
+              "Internal": 81.39,
+              "Status": "Available",
+              "Beds": "2 BR",
+              "Lot": 68,
+              "Unit/Lot": "45",
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 709000
+            },
+            {
+              "Internal": 80.89,
+              "Status": "Available",
+              "Beds": "2 BR",
+              "Lot": 65,
+              "Unit/Lot": "42",
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 649000
+            },
+            {
+              "Internal": 89.2,
+              "Status": "Available",
+              "Beds": "2 BR",
+              "Lot": 59,
+              "Unit/Lot": "9",
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 649000
+            },
+            {
+              "Internal": 89.43,
+              "Status": "Available",
+              "Beds": "2 BR",
+              "Lot": 62,
+              "Unit/Lot": "20",
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 649000
+            },
+            {
+              "Internal": 87.8,
+              "Status": "Available",
+              "Beds": "2 BR",
+              "Lot": 63,
+              "Unit/Lot": "7",
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 649000
+            },
+            {
+              "Internal": 89.81,
+              "Status": "Available",
+              "Beds": "2 BR",
+              "Lot": 62,
+              "Unit/Lot": "18",
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 649000
+            },
+            {
+              "Internal": 82.89,
+              "Status": "Available",
+              "Beds": "2 BR",
+              "Lot": 61,
+              "Unit/Lot": "27",
+              "Car Park": "No Carpark",
+              "Baths": "2 BA",
+              "Price": 599000
+            },
+            {
+              "Internal": 80.88,
+              "Status": "Available",
+              "Beds": "2 BR",
+              "Lot": 67,
+              "Unit/Lot": "30",
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 649000
+            },
+            {
+              "Internal": 80.88,
+              "Status": "Available",
+              "Beds": "2 BR",
+              "Lot": 67,
+              "Unit/Lot": "31",
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 649000
+            },
+            {
+              "Internal": 114.8,
+              "Status": "Available",
+              "Beds": "2 BR",
+              "Lot": 70,
+              "Unit/Lot": "54",
+              "Car Park": "1 Garage",
+              "Baths": "2 BA",
+              "Price": 829000
+            },
+            {
+              "Internal": 89.13,
+              "Status": "Available",
+              "Beds": "2 BR",
+              "Lot": 59,
+              "Unit/Lot": "10",
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 649000
+            },
+            {
+              "Internal": 89.12,
+              "Status": "Available",
+              "Beds": "2 BR",
+              "Lot": 62,
+              "Unit/Lot": "21",
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 649000
+            },
+            {
+              "Internal": 89.3,
+              "Status": "Available",
+              "Beds": "2 BR",
+              "Lot": 62,
+              "Unit/Lot": "19",
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 649000
+            },
+            {
+              "Internal": 83.89,
+              "Status": "Available",
+              "Beds": "2 BR",
+              "Lot": 64,
+              "Unit/Lot": "23",
+              "Car Park": "No Carpark",
+              "Baths": "2 BA",
+              "Price": 599000
+            },
+            {
+              "Internal": 115.67,
+              "Status": "Available",
+              "Beds": "2 BR",
+              "Lot": 70,
+              "Unit/Lot": "53",
+              "Car Park": "1 Garage",
+              "Baths": "2 BA",
+              "Price": 829000
+            },
+            {
+              "Internal": 88.78,
+              "Status": "Available",
+              "Beds": "2 BR",
+              "Lot": 68,
+              "Unit/Lot": "50",
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 669000
+            },
+            {
+              "Internal": 152.62,
+              "Status": "Available",
+              "Beds": "3 BR",
+              "Lot": 65,
+              "Unit/Lot": "60",
+              "Car Park": "1 Garage",
+              "Baths": "3 BA",
+              "Price": 1055000
+            },
+            {
+              "Internal": 115.65,
+              "Status": "Available",
+              "Beds": "2 BR",
+              "Lot": 70,
+              "Unit/Lot": "55",
+              "Car Park": "1 Garage",
+              "Baths": "2 BA",
+              "Price": 829000
+            },
+            {
+              "Internal": 156.72,
+              "Status": "Available",
+              "Beds": "4 BR",
+              "Lot": 65,
+              "Unit/Lot": "65",
+              "Car Park": "1 Carpark",
+              "Baths": "3 BA",
+              "Price": 1079000
+            },
+            {
+              "Internal": 89.88,
+              "Status": "Available",
+              "Beds": "2 BR",
+              "Lot": 68,
+              "Unit/Lot": "51",
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 679000
+            },
+            {
+              "Internal": 152.62,
+              "Status": "Available",
+              "Beds": "3 BR",
+              "Lot": 65,
+              "Unit/Lot": "62",
+              "Car Park": "1 Garage",
+              "Baths": "3 BA",
+              "Price": 1055000
+            },
+            {
+              "Internal": 89.63,
+              "Status": "Available",
+              "Beds": "2 BR",
+              "Lot": 62,
+              "Unit/Lot": "17",
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 649000
+            },
+            {
+              "Internal": 81.88,
+              "Status": "Available",
+              "Beds": "2 BR",
+              "Lot": 89,
+              "Unit/Lot": "34",
+              "Car Park": "No Carpark",
+              "Baths": "2 BA",
+              "Price": 599000
+            }
+          ],
+          "preserved": "rents/deposits/yields/historical comparisons and unrelated copy"
+        }
+      ]
+    },
+    {
+      "id": "3992739000191026200",
+      "name": "187 Fitz transfer to 332 Oxford Terrace - Marketing Email_Cloned",
+      "content_type": "drag_and_drop_json",
+      "expected_modified_time": "2025-11-06T16:40:18+13:00",
+      "expected_body_sha256": "ef1808bbbffc46fe90dd64405f6bf3c7a242bccc769d4bfb6ee7efec2326a515",
+      "expected_subject": "Riverside Living, Prime Location \u2013 332 Oxford Terrace, Christchurch Central",
+      "replacements": [
+        {
+          "field": "content",
+          "before": "$639,000",
+          "after": "$629,000",
+          "count": 1
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
+          "scope": "current Oxford offer: development-wide From price;187Fitzgerald is historical referral copy and316million is preserved",
+          "source_checked_at": "2026-12-04T13:28:29.588191+00:00",
+          "stock_rows": [
+            {
+              "External": 62,
+              "Car Park": "1 Garage",
+              "Baths": "1 BA",
+              "Price": 829000,
+              "Beds": "2 BR",
+              "Unit/Lot": "29",
+              "Short-Term Consent": "Yes",
+              "Status": "Available"
+            },
+            {
+              "External": 61,
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 699000,
+              "Beds": "2 BR",
+              "Unit/Lot": "4",
+              "Internal": 79.24,
+              "Short-Term Consent": "No",
+              "Status": "Available"
+            },
+            {
+              "External": 63,
+              "Car Park": "No Carpark",
+              "Baths": "1 BA",
+              "Price": 629000,
+              "Beds": "2 BR",
+              "Unit/Lot": "37",
+              "Internal": 62.55,
+              "Short-Term Consent": "No",
+              "Status": "Available"
+            },
+            {
+              "External": 50,
+              "Car Park": "1 Garage",
+              "Baths": "1 BA",
+              "Price": 799000,
+              "Beds": "2 BR",
+              "Unit/Lot": "24",
+              "Internal": 95.3,
+              "Short-Term Consent": "Yes",
+              "Status": "Available"
+            },
+            {
+              "External": 50,
+              "Car Park": "1 Garage",
+              "Baths": "1 BA",
+              "Price": 799000,
+              "Beds": "2 BR",
+              "Unit/Lot": "26",
+              "Internal": 95.3,
+              "Short-Term Consent": "Yes",
+              "Status": "Available"
+            },
+            {
+              "External": 62,
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 779000,
+              "Beds": "2 BR",
+              "Unit/Lot": "18",
+              "Internal": 79.11,
+              "Short-Term Consent": "Yes",
+              "Status": "Available"
+            },
+            {
+              "External": 50,
+              "Car Park": "1 Garage",
+              "Baths": "1 BA",
+              "Price": 799000,
+              "Beds": "2 BR",
+              "Unit/Lot": "25",
+              "Internal": 95.3,
+              "Short-Term Consent": "Yes",
+              "Status": "Available"
+            },
+            {
+              "External": 52,
+              "Car Park": "No Carpark",
+              "Baths": "1 BA",
+              "Price": 629000,
+              "Beds": "2 BR",
+              "Unit/Lot": "27",
+              "Internal": 65.21,
+              "Short-Term Consent": "Yes",
+              "Status": "Available"
+            }
+          ],
+          "preserved": "rents/deposits/yields/historical comparisons and unrelated copy"
+        }
+      ]
+    },
+    {
+      "id": "3992739000188322344",
+      "name": "31 Bayfield Road, Dunedin - Marketing Email",
+      "content_type": "drag_and_drop_json",
+      "expected_modified_time": "2025-11-28T16:55:50+13:00",
+      "expected_body_sha256": "da2a4b16917ac828fc75f331c28bd89724605bb60d82ed7c48a36504b55cf34e",
+      "expected_subject": "Dunedin\u2019s Hidden Gem for Savvy Investors - from $599,000",
+      "replacements": [
+        {
+          "field": "content",
+          "before": "$599,000",
+          "after": "$615,000",
+          "count": 1
+        },
+        {
+          "field": "content",
+          "before": "$765,000",
+          "after": "$715,000",
+          "count": 1
+        },
+        {
+          "field": "subject",
+          "before": "$599,000",
+          "after": "$615,000",
+          "count": 1
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/31-bayfield-road-andersons-bay-dunedin",
+          "scope": "Available2/3-bedroom whole-development range; all599k/765k occurrences are current asking-price fields",
+          "source_checked_at": "2026-12-04T13:29:20.882031+00:00",
+          "stock_rows": [
+            {
+              "Land": 94,
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 715000,
+              "Beds": "3 BR",
+              "Unit/Lot": "3",
+              "Internal": 100,
+              "Status": "Available"
+            },
+            {
+              "Land": 66,
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 615000,
+              "Beds": "2 BR",
+              "Unit/Lot": "9",
+              "Internal": 81,
+              "Status": "Available"
+            },
+            {
+              "Land": 94,
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 715000,
+              "Beds": "3 BR",
+              "Unit/Lot": "2",
+              "Internal": 100,
+              "Status": "Available"
+            },
+            {
+              "Land": 91,
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 715000,
+              "Beds": "3 BR",
+              "Unit/Lot": "1",
+              "Internal": 100,
+              "Status": "Available"
+            }
+          ],
+          "preserved": "rents/deposits/yields/historical comparisons and unrelated copy"
+        }
+      ]
+    },
+    {
+      "id": "3992739000216248174",
+      "name": "46-48 Rosebery Street Spredon_",
+      "content_type": "drag_and_drop_json",
+      "expected_modified_time": "2026-11-23T13:20:30+13:00",
+      "expected_body_sha256": "eca81ed43f8ed8bec99dd3ddf1cdb60da5c49ad9cbe260472727982904601d64",
+      "expected_subject": "Zero deposit for a limited time to secure - Cashmere High Zone",
+      "replacements": [
+        {
+          "field": "content",
+          "before": "$545'000",
+          "after": "$539,000",
+          "count": 1
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch",
+          "scope": "Available2-bedroom/2-bathroom current From price;10k cashback claim preserved separately",
+          "source_checked_at": "2026-12-04T13:28:33.202916+00:00",
+          "stock_rows": [
+            {
+              "Beds": "2 BR",
+              "Baths": "2 BA",
+              "Price": 539000,
+              "Unit/Lot": "3",
+              "Internal": 70.99,
+              "Status": "Available",
+              "External": 81,
+              "Car Park": "1 Carpark"
+            },
+            {
+              "Beds": "2 BR",
+              "Baths": "2 BA",
+              "Price": 539000,
+              "Unit/Lot": "10",
+              "Internal": 67.11,
+              "Status": "Available",
+              "External": 67,
+              "Car Park": "1 Carpark"
+            },
+            {
+              "Beds": "2 BR",
+              "Baths": "2 BA",
+              "Price": 539000,
+              "Unit/Lot": "8",
+              "Internal": 67.11,
+              "Status": "Available",
+              "External": 67,
+              "Car Park": "1 Carpark"
+            },
+            {
+              "Beds": "2 BR",
+              "Baths": "2 BA",
+              "Price": 539000,
+              "Unit/Lot": "2",
+              "Internal": 70.98,
+              "Status": "Available",
+              "External": 81,
+              "Car Park": "1 Carpark"
+            },
+            {
+              "Beds": "2 BR",
+              "Baths": "2 BA",
+              "Price": 539000,
+              "Unit/Lot": "7",
+              "Internal": 67.11,
+              "Status": "Available",
+              "External": 67,
+              "Car Park": "1 Carpark"
+            },
+            {
+              "Beds": "2 BR",
+              "Baths": "2 BA",
+              "Price": 539000,
+              "Unit/Lot": "9",
+              "Internal": 67.11,
+              "Status": "Available",
+              "External": 67,
+              "Car Park": "1 Carpark"
+            },
+            {
+              "Beds": "2 BR",
+              "Baths": "2 BA",
+              "Price": 539000,
+              "Unit/Lot": "6",
+              "Internal": 67.11,
+              "Status": "Available",
+              "External": 67,
+              "Car Park": "1 Carpark"
+            },
+            {
+              "Beds": "2 BR",
+              "Baths": "2 BA",
+              "Price": 539000,
+              "Unit/Lot": "11",
+              "Internal": 67.11,
+              "Status": "Available",
+              "External": 67,
+              "Car Park": "1 Carpark"
+            }
+          ],
+          "preserved": "rents/deposits/yields/historical comparisons and unrelated copy"
+        }
+      ]
+    },
+    {
+      "id": "3992739000203336109",
+      "name": "27 -  29 Kilmarnock Street, Riccarton",
+      "content_type": "drag_and_drop_json",
+      "expected_modified_time": "2026-05-06T16:04:02+12:00",
+      "expected_body_sha256": "2ae8cb7643798fb6f2ac3d8ea845c8e3d08e5a5bd6eb3eb5661579018625eb1b",
+      "expected_subject": "Ultimate City Fringe Living, Christchurch from $659,000",
+      "replacements": [
+        {
+          "field": "subject",
+          "before": "$659,000",
+          "after": "$599,000",
+          "count": 1
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/27-29-kilmarnock-street-riccarton-christchurch",
+          "scope": "subject From price;659k struck-through historical body amount intentionally retained",
+          "source_checked_at": "2026-12-04T13:28:25.262302+00:00",
+          "stock_rows": [
+            {
+              "Airbnb Consented": "No",
+              "Baths": "2 BA",
+              "Lot": 100,
+              "Unit/Lot": "55",
+              "Internal": 135.26,
+              "Status": "Available",
+              "Car Park": "1 Garage + 1 Carpark",
+              "Price": 899000,
+              "Beds": "3 BR"
+            },
+            {
+              "Airbnb Consented": "No",
+              "Baths": "2 BA",
+              "Lot": 92,
+              "Unit/Lot": "53",
+              "Internal": 135.96,
+              "Status": "Available",
+              "Car Park": "1 Garage + 1 Carpark",
+              "Price": 899000,
+              "Beds": "3 BR"
+            },
+            {
+              "Airbnb Consented": "No",
+              "Baths": "2 BA",
+              "Lot": 62,
+              "Unit/Lot": "17",
+              "Internal": 80.52,
+              "Status": "Available",
+              "Car Park": "1 Carpark",
+              "Price": 599000,
+              "Beds": "2 BR"
+            },
+            {
+              "Airbnb Consented": "No",
+              "Baths": "2 BA",
+              "Lot": 62,
+              "Unit/Lot": "18",
+              "Internal": 79.57,
+              "Status": "Available",
+              "Car Park": "1 Carpark",
+              "Price": 599000,
+              "Beds": "2 BR"
+            },
+            {
+              "Airbnb Consented": "No",
+              "Baths": "2 BA",
+              "Lot": 62,
+              "Unit/Lot": "27",
+              "Internal": 80.52,
+              "Status": "Available",
+              "Car Park": "1 Carpark",
+              "Price": 599000,
+              "Beds": "2 BR"
+            },
+            {
+              "Airbnb Consented": "No",
+              "Baths": "2 BA",
+              "Lot": 62,
+              "Unit/Lot": "24",
+              "Internal": 80.21,
+              "Status": "Available",
+              "Car Park": "1 Carpark",
+              "Price": 599000,
+              "Beds": "2 BR"
+            },
+            {
+              "Airbnb Consented": "No",
+              "Baths": "2 BA",
+              "Lot": 80,
+              "Unit/Lot": "15",
+              "Internal": 86.13,
+              "Status": "Available",
+              "Car Park": "1 Carpark",
+              "Price": 619000,
+              "Beds": "2 BR"
+            },
+            {
+              "Airbnb Consented": "No",
+              "Baths": "2 BA",
+              "Lot": 77,
+              "Unit/Lot": "26",
+              "Internal": 85.6,
+              "Status": "Available",
+              "Car Park": "1 Carpark",
+              "Price": 619000,
+              "Beds": "2 BR"
+            },
+            {
+              "Airbnb Consented": "No",
+              "Baths": "2 BA",
+              "Lot": 93,
+              "Unit/Lot": "52",
+              "Internal": 135.98,
+              "Status": "Available",
+              "Car Park": "1 Garage + 1 Carpark",
+              "Price": 899000,
+              "Beds": "3 BR"
+            },
+            {
+              "Airbnb Consented": "No",
+              "Baths": "2 BA",
+              "Lot": 62,
+              "Unit/Lot": "12",
+              "Internal": 80.69,
+              "Status": "Available",
+              "Car Park": "1 Carpark",
+              "Price": 599000,
+              "Beds": "2 BR"
+            },
+            {
+              "Airbnb Consented": "No",
+              "Baths": "2 BA",
+              "Lot": 78,
+              "Unit/Lot": "21",
+              "Internal": 85.31,
+              "Status": "Available",
+              "Car Park": "1 Carpark",
+              "Price": 619000,
+              "Beds": "2 BR"
+            },
+            {
+              "Airbnb Consented": "No",
+              "Baths": "2 BA",
+              "Lot": 82,
+              "Unit/Lot": "37",
+              "Internal": 150.24,
+              "Status": "Available",
+              "Car Park": "1 Garage + 1 Carpark",
+              "Price": 999000,
+              "Beds": "3 BR"
+            },
+            {
+              "Airbnb Consented": "No",
+              "Baths": "2 BA",
+              "Lot": 93,
+              "Unit/Lot": "48",
+              "Internal": 136.12,
+              "Status": "Available",
+              "Car Park": "1 Garage + 1 Carpark",
+              "Price": 899000,
+              "Beds": "3 BR"
+            },
+            {
+              "Airbnb Consented": "No",
+              "Baths": "2 BA",
+              "Lot": 92,
+              "Unit/Lot": "49",
+              "Internal": 136.03,
+              "Status": "Available",
+              "Car Park": "1 Garage + 1 Carpark",
+              "Price": 899000,
+              "Beds": "3 BR"
+            },
+            {
+              "Airbnb Consented": "Yes ",
+              "Baths": "2 BA",
+              "Lot": 87,
+              "Unit/Lot": "38",
+              "Internal": 153.48,
+              "Status": "Available",
+              "Car Park": "1 Garage + 1 Carpark",
+              "Price": 999000,
+              "Beds": "3 BR"
+            },
+            {
+              "Airbnb Consented": "No",
+              "Baths": "2 BA",
+              "Lot": 112,
+              "Unit/Lot": "50",
+              "Internal": 136.17,
+              "Status": "Available",
+              "Car Park": "1 Garage + 1 Carpark",
+              "Price": 899000,
+              "Beds": "3 BR"
+            },
+            {
+              "Airbnb Consented": "No",
+              "Baths": "2 BA",
+              "Lot": 77,
+              "Unit/Lot": "36",
+              "Internal": 150.22,
+              "Status": "Available",
+              "Car Park": "1 Garage + 1 Carpark",
+              "Price": 999000,
+              "Beds": "3 BR"
+            },
+            {
+              "Airbnb Consented": "No",
+              "Baths": "2 BA",
+              "Lot": 80,
+              "Unit/Lot": "30",
+              "Internal": 86.25,
+              "Status": "Available",
+              "Car Park": "1 Carpark",
+              "Price": 619000,
+              "Beds": "2 BR"
+            },
+            {
+              "Airbnb Consented": "No",
+              "Baths": "2 BA",
+              "Lot": 93,
+              "Unit/Lot": "45",
+              "Internal": 135.58,
+              "Status": "Available",
+              "Car Park": "1 Garage + 1 Carpark",
+              "Price": 899000,
+              "Beds": "3 BR"
+            },
+            {
+              "Airbnb Consented": "No",
+              "Baths": "2 BA",
+              "Lot": 62,
+              "Unit/Lot": "33",
+              "Internal": 80.39,
+              "Status": "Available",
+              "Car Park": "1 Carpark",
+              "Price": 599000,
+              "Beds": "2 BR"
+            },
+            {
+              "Airbnb Consented": "No",
+              "Baths": "2 BA",
+              "Lot": 62,
+              "Unit/Lot": "2",
+              "Internal": 80.69,
+              "Status": "Available",
+              "Car Park": "1 Carpark",
+              "Price": 599000,
+              "Beds": "2 BR"
+            },
+            {
+              "Airbnb Consented": "No",
+              "Baths": "2 BA",
+              "Lot": 62,
+              "Unit/Lot": "23",
+              "Internal": 80.39,
+              "Status": "Available",
+              "Car Park": "1 Carpark",
+              "Price": 599000,
+              "Beds": "2 BR"
+            },
+            {
+              "Airbnb Consented": "Yes ",
+              "Baths": "2 BA",
+              "Lot": 62,
+              "Unit/Lot": "22",
+              "Internal": 80.69,
+              "Status": "Available",
+              "Car Park": "1 Carpark",
+              "Price": 599000,
+              "Beds": "2 BR"
+            },
+            {
+              "Airbnb Consented": "No",
+              "Baths": "2 BA",
+              "Lot": 62,
+              "Unit/Lot": "14",
+              "Internal": 80.21,
+              "Status": "Available",
+              "Car Park": "1 Carpark",
+              "Price": 599000,
+              "Beds": "2 BR"
+            },
+            {
+              "Airbnb Consented": "No",
+              "Baths": "2 BA",
+              "Lot": 63,
+              "Unit/Lot": "41",
+              "Internal": 80.39,
+              "Status": "Available",
+              "Car Park": "1 Carpark",
+              "Price": 629000,
+              "Beds": "2 BR"
+            }
+          ],
+          "preserved": "rents/deposits/yields/historical comparisons and unrelated copy"
+        }
+      ]
+    },
+    {
+      "id": "3992739000211098161",
+      "name": "44 Golf Links Road - Marketing",
+      "content_type": "drag_and_drop_json",
+      "expected_modified_time": "2026-06-19T14:27:46+12:00",
+      "expected_body_sha256": "f1b3f99873fdb5695bc8dfe8ac6e349df84959bedf90c836f07d44bca9614736",
+      "expected_subject": "Exceptional Investment Opportunity - Christchurch",
+      "replacements": [
+        {
+          "field": "content",
+          "before": "$529,000 \u2013 $569,000",
+          "after": "$539,000",
+          "count": 1
+        },
+        {
+          "field": "content",
+          "before": "$529,000",
+          "after": "$539,000",
+          "count": 1
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/44-golf-links-road-shirley-christchurch",
+          "scope": "Available development-wide current asking price; single remaining price collapses old range;45k comparison/yield preserved",
+          "source_checked_at": "2026-12-04T13:28:33.078053+00:00",
+          "stock_rows": [
+            {
+              "Baths": "2 BA",
+              "Short-Term Consent": "No",
+              "Unit/Lot": "2",
+              "Internal": 69.39,
+              "Status": "Available",
+              "External": 81,
+              "Car Park": "1 Carpark",
+              "Price": 539000,
+              "Beds": "2 BR"
+            }
+          ],
+          "preserved": "rents/deposits/yields/historical comparisons and unrelated copy"
+        }
+      ]
+    },
+    {
+      "id": "3992739000219959636",
+      "name": "75 Randolph Street, Woolston",
+      "content_type": "drag_and_drop_json",
+      "expected_modified_time": "2026-05-12T16:35:38+12:00",
+      "expected_body_sha256": "de6076be351884dfffc6ac1cc3f43ae05627226362c7fc5f544a918cc0ef194e",
+      "expected_subject": "Single level, Stand alone homes - Now from $499,000",
+      "replacements": [
+        {
+          "field": "content",
+          "before": "$509,000 \u2013 $529,000",
+          "after": "$509,000",
+          "count": 1
+        },
+        {
+          "field": "content",
+          "before": "$499,000",
+          "after": "$509,000",
+          "count": 2
+        },
+        {
+          "field": "subject",
+          "before": "$499,000",
+          "after": "$509,000",
+          "count": 1
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/75-randolph-street-woolston-christchurch",
+          "scope": "Available2-bedroom single-level current asking price; single remaining price collapses old range",
+          "source_checked_at": "2026-12-04T13:29:27.039390+00:00",
+          "stock_rows": [
+            {
+              "Beds": "2 BR",
+              "Baths": "1 BA",
+              "Price": 509000,
+              "Lot": 102,
+              "Lot Number": "5",
+              "Internal": 65.11,
+              "Status": "Available",
+              "Car Park": "1 Carpark"
+            }
+          ],
+          "preserved": "rents/deposits/yields/historical comparisons and unrelated copy"
+        }
+      ]
+    },
+    {
+      "id": "3992739000251789033",
+      "name": "Enquiry - 11 Hobson Street - FHB and Owner-Occupier",
+      "content_type": "html",
+      "expected_modified_time": "2026-12-04T23:25:21+13:00",
+      "expected_body_sha256": "ca0170e15342d0c0e921cde6e5c1078642ed33e7373b73b87a07b6efa260ae5f",
+      "expected_subject": "Your 11 Hobson Street enquiry | Maeroa homes",
+      "replacements": [
+        {
+          "field": "content",
+          "before": "<tr><td class=\"compare-image-cell\" width=\"176\" valign=\"top\" style=\"font-family: Arial, Helvetica, sans-serif !important; width: 176px; padding-top: 4px; vertical-align: top\"><a href=\"https://www.thepropertyfactory.co.nz/property/83-vardon-road-st-andrews-hamilton?utm_source=zoho&amp;utm_medium=email&amp;utm_campaign=enquiry-11-hobson-street-maeroa-hamilton-home&amp;utm_content=compare-vardon-image&amp;pf_prop=83-vardon-road-st-andrews-hamilton&amp;pf_cid=${!Contacts.id}\" target=\"_blank\" style=\"font-family: Arial, Helvetica, sans-serif !important; display: block; text-decoration: none\"><img class=\"compare-image\" src=\"https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08b6cc70d0cb11b10d16a6_6b08b4490d3c1d53d2316436_83-vardon-road-st-andrews-hamilton-thumb.jpeg\" width=\"176\" alt=\"83 Vardon Road, St Andrews, Hamilton.\" style=\"font-family: Arial, Helvetica, sans-serif !important; display: block; width: 176px; max-width: 100%; height: auto; border: 0; border-radius: 7px; background-color: rgb(242, 245, 249); color: rgb(14, 34, 64); font-size: 14px; line-height: 20px\"/></a></td><td class=\"compare-copy\" valign=\"top\" style=\"font-family: Arial, Helvetica, sans-serif !important; padding-left: 20px; vertical-align: top\"><a href=\"https://www.thepropertyfactory.co.nz/property/83-vardon-road-st-andrews-hamilton?utm_source=zoho&amp;utm_medium=email&amp;utm_campaign=enquiry-11-hobson-street-maeroa-hamilton-home&amp;utm_content=compare-vardon&amp;pf_prop=83-vardon-road-st-andrews-hamilton&amp;pf_cid=${!Contacts.id}\" target=\"_blank\" style=\"font-family: Arial, Helvetica, sans-serif !important; display: block; padding: 0 0 3px; font-size: 18px; line-height: 25px; font-weight: 700; color: rgb(28, 95, 191); text-decoration: underline\">83 Vardon <span style=\"font-family: Arial, Helvetica, sans-serif !important; white-space: nowrap\">Road&nbsp;\u2192</span></a><p style=\"font-family: Arial, Helvetica, sans-serif !important; margin: 0 0 8px; font-size: 14px; line-height: 21px; font-weight: 400; color: rgb(90, 107, 135)\">St Andrews</p><p style=\"font-family: Arial, Helvetica, sans-serif !important; margin: 0 0 6px; font-size: 16px; line-height: 24px; font-weight: 700; color: rgb(14, 34, 64)\">$669,000</p><p style=\"font-family: Arial, Helvetica, sans-serif !important; margin: 0; font-size: 14px; line-height: 22px; font-weight: 400; color: rgb(51, 71, 111)\">2 beds \u00b7 1 bath<br/>1 off-street car park</p></td></tr>",
+          "after": "<tr><td class=\"compare-image-cell\" width=\"176\" valign=\"top\" style=\"font-family: Arial, Helvetica, sans-serif !important; width: 176px; padding-top: 4px; vertical-align: top\"><a href=\"https://www.thepropertyfactory.co.nz/property/43-raymond-street-fairview-downs-hamilton?utm_source=zoho&amp;utm_medium=email&amp;utm_campaign=enquiry-11-hobson-street-maeroa-hamilton-home&amp;utm_content=compare-raymond-image&amp;pf_prop=43-raymond-street-fairview-downs-hamilton&amp;pf_cid=${!Contacts.id}\" target=\"_blank\" style=\"font-family: Arial, Helvetica, sans-serif !important; display: block; text-decoration: none\"><img class=\"compare-image\" src=\"https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6abaf9400bec50990d5f1378__1_of_5_Render_1.jpg\" width=\"176\" alt=\"43 Raymond Street, Fairview Downs, Hamilton.\" style=\"font-family: Arial, Helvetica, sans-serif !important; display: block; width: 176px; max-width: 100%; height: auto; border: 0; border-radius: 7px; background-color: rgb(242, 245, 249); color: rgb(14, 34, 64); font-size: 14px; line-height: 20px\"/></a></td><td class=\"compare-copy\" valign=\"top\" style=\"font-family: Arial, Helvetica, sans-serif !important; padding-left: 20px; vertical-align: top\"><a href=\"https://www.thepropertyfactory.co.nz/property/43-raymond-street-fairview-downs-hamilton?utm_source=zoho&amp;utm_medium=email&amp;utm_campaign=enquiry-11-hobson-street-maeroa-hamilton-home&amp;utm_content=compare-raymond&amp;pf_prop=43-raymond-street-fairview-downs-hamilton&amp;pf_cid=${!Contacts.id}\" target=\"_blank\" style=\"font-family: Arial, Helvetica, sans-serif !important; display: block; padding: 0 0 3px; font-size: 18px; line-height: 25px; font-weight: 700; color: rgb(28, 95, 191); text-decoration: underline\">43 Raymond <span style=\"font-family: Arial, Helvetica, sans-serif !important; white-space: nowrap\">Street&nbsp;\u2192</span></a><p style=\"font-family: Arial, Helvetica, sans-serif !important; margin: 0 0 8px; font-size: 14px; line-height: 21px; font-weight: 400; color: rgb(90, 107, 135)\">Fairview Downs</p><p style=\"font-family: Arial, Helvetica, sans-serif !important; margin: 0 0 6px; font-size: 16px; line-height: 24px; font-weight: 700; color: rgb(14, 34, 64)\">$599,000</p><p style=\"font-family: Arial, Helvetica, sans-serif !important; margin: 0; font-size: 14px; line-height: 22px; font-weight: 400; color: rgb(51, 71, 111)\">2 beds \u00b7 1 bath<br/>1 off-street car park</p></td></tr>",
+          "count": 1
+        }
+      ],
+      "evidence": [
+        {
+          "approval": "standing no-Vardon instruction; restore previously approved complete Raymond comparison without redesign",
+          "url": "https://www.thepropertyfactory.co.nz/property/43-raymond-street-fairview-downs-hamilton",
+          "stock_rows": [
+            {
+              "Car Park": "1 Car",
+              "Beds": "2 BR",
+              "Unit/Lot": "5",
+              "Internal": 57,
+              "Status": "Available",
+              "Baths": "1 BA",
+              "Price": 599000,
+              "Land Size": 167
+            },
+            {
+              "Car Park": "1 Car",
+              "Beds": "2 BR",
+              "Unit/Lot": "3",
+              "Internal": 57,
+              "Status": "Available",
+              "Baths": "1 BA",
+              "Price": 599000,
+              "Land Size": 107
+            },
+            {
+              "Car Park": "1 Car",
+              "Beds": "2 BR",
+              "Unit/Lot": "4",
+              "Internal": 57,
+              "Status": "Available",
+              "Baths": "1 BA",
+              "Price": 599000,
+              "Land Size": 107
+            },
+            {
+              "Car Park": "1 Car",
+              "Beds": "2 BR",
+              "Unit/Lot": "1",
+              "Internal": 57,
+              "Status": "Available",
+              "Baths": "1 BA",
+              "Price": 599000,
+              "Land Size": 131
+            },
+            {
+              "Car Park": "1 Car",
+              "Beds": "2 BR",
+              "Unit/Lot": "2",
+              "Internal": 57,
+              "Status": "Available",
+              "Baths": "1 BA",
+              "Price": 599000,
+              "Land Size": 107
+            }
+          ],
+          "source_checked_at": "2026-12-04T13:28:31.415657+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3992739000251776004",
+      "name": "Enquiry - 11 Hobson Street - Investor",
+      "content_type": "html",
+      "expected_modified_time": "2026-12-04T23:26:17+13:00",
+      "expected_body_sha256": "484a2ffd320d5616aca6eacbe45d1769c32d1ef5f25df6b45ecfe1954d63aafd",
+      "expected_subject": "11 Hobson Street | Hamilton investment enquiry",
+      "replacements": [
+        {
+          "field": "content",
+          "before": "<tr><td class=\"compare-image-cell\" width=\"176\" valign=\"top\" style=\"font-family: Arial, Helvetica, sans-serif !important; width: 176px; padding-top: 4px; vertical-align: top\"><a href=\"https://www.thepropertyfactory.co.nz/property/83-vardon-road-st-andrews-hamilton?utm_source=zoho&amp;utm_medium=email&amp;utm_campaign=enquiry-11-hobson-street-maeroa-hamilton-investor&amp;utm_content=compare-vardon-image&amp;pf_prop=83-vardon-road-st-andrews-hamilton&amp;pf_cid=${!Contacts.id}\" target=\"_blank\" style=\"font-family: Arial, Helvetica, sans-serif !important; display: block; text-decoration: none\"><img class=\"compare-image\" src=\"https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08b6cc70d0cb11b10d16a6_6b08b4490d3c1d53d2316436_83-vardon-road-st-andrews-hamilton-thumb.jpeg\" width=\"176\" alt=\"83 Vardon Road, St Andrews, Hamilton.\" style=\"font-family: Arial, Helvetica, sans-serif !important; display: block; width: 176px; max-width: 100%; height: auto; border: 0; border-radius: 7px; background-color: rgb(242, 245, 249); color: rgb(14, 34, 64); font-size: 14px; line-height: 20px\"/></a></td><td class=\"compare-copy\" valign=\"top\" style=\"font-family: Arial, Helvetica, sans-serif !important; padding-left: 20px; vertical-align: top\"><a href=\"https://www.thepropertyfactory.co.nz/property/83-vardon-road-st-andrews-hamilton?utm_source=zoho&amp;utm_medium=email&amp;utm_campaign=enquiry-11-hobson-street-maeroa-hamilton-investor&amp;utm_content=compare-vardon&amp;pf_prop=83-vardon-road-st-andrews-hamilton&amp;pf_cid=${!Contacts.id}\" target=\"_blank\" style=\"font-family: Arial, Helvetica, sans-serif !important; display: block; padding: 0 0 3px; font-size: 18px; line-height: 25px; font-weight: 700; color: rgb(28, 95, 191); text-decoration: underline\">83 Vardon <span style=\"font-family: Arial, Helvetica, sans-serif !important; white-space: nowrap\">Road&nbsp;\u2192</span></a><p style=\"font-family: Arial, Helvetica, sans-serif !important; margin: 0 0 8px; font-size: 14px; line-height: 21px; font-weight: 400; color: rgb(90, 107, 135)\">St Andrews</p><p style=\"font-family: Arial, Helvetica, sans-serif !important; margin: 0 0 6px; font-size: 16px; line-height: 24px; font-weight: 700; color: rgb(14, 34, 64)\">$669,000</p><p style=\"font-family: Arial, Helvetica, sans-serif !important; margin: 0; font-size: 14px; line-height: 22px; font-weight: 400; color: rgb(51, 71, 111)\">2 beds \u00b7 1 bath<br/>1 off-street car park</p></td></tr>",
+          "after": "<tr><td class=\"compare-image-cell\" width=\"176\" valign=\"top\" style=\"font-family: Arial, Helvetica, sans-serif !important; width: 176px; padding-top: 4px; vertical-align: top\"><a href=\"https://www.thepropertyfactory.co.nz/property/43-raymond-street-fairview-downs-hamilton?utm_source=zoho&amp;utm_medium=email&amp;utm_campaign=enquiry-11-hobson-street-maeroa-hamilton-investor&amp;utm_content=compare-raymond-image&amp;pf_prop=43-raymond-street-fairview-downs-hamilton&amp;pf_cid=${!Contacts.id}\" target=\"_blank\" style=\"font-family: Arial, Helvetica, sans-serif !important; display: block; text-decoration: none\"><img class=\"compare-image\" src=\"https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6abaf9400bec50990d5f1378__1_of_5_Render_1.jpg\" width=\"176\" alt=\"43 Raymond Street, Fairview Downs, Hamilton.\" style=\"font-family: Arial, Helvetica, sans-serif !important; display: block; width: 176px; max-width: 100%; height: auto; border: 0; border-radius: 7px; background-color: rgb(242, 245, 249); color: rgb(14, 34, 64); font-size: 14px; line-height: 20px\"/></a></td><td class=\"compare-copy\" valign=\"top\" style=\"font-family: Arial, Helvetica, sans-serif !important; padding-left: 20px; vertical-align: top\"><a href=\"https://www.thepropertyfactory.co.nz/property/43-raymond-street-fairview-downs-hamilton?utm_source=zoho&amp;utm_medium=email&amp;utm_campaign=enquiry-11-hobson-street-maeroa-hamilton-investor&amp;utm_content=compare-raymond&amp;pf_prop=43-raymond-street-fairview-downs-hamilton&amp;pf_cid=${!Contacts.id}\" target=\"_blank\" style=\"font-family: Arial, Helvetica, sans-serif !important; display: block; padding: 0 0 3px; font-size: 18px; line-height: 25px; font-weight: 700; color: rgb(28, 95, 191); text-decoration: underline\">43 Raymond <span style=\"font-family: Arial, Helvetica, sans-serif !important; white-space: nowrap\">Street&nbsp;\u2192</span></a><p style=\"font-family: Arial, Helvetica, sans-serif !important; margin: 0 0 8px; font-size: 14px; line-height: 21px; font-weight: 400; color: rgb(90, 107, 135)\">Fairview Downs</p><p style=\"font-family: Arial, Helvetica, sans-serif !important; margin: 0 0 6px; font-size: 16px; line-height: 24px; font-weight: 700; color: rgb(14, 34, 64)\">$599,000</p><p style=\"font-family: Arial, Helvetica, sans-serif !important; margin: 0; font-size: 14px; line-height: 22px; font-weight: 400; color: rgb(51, 71, 111)\">2 beds \u00b7 1 bath<br/>1 off-street car park</p></td></tr>",
+          "count": 1
+        }
+      ],
+      "evidence": [
+        {
+          "approval": "standing no-Vardon instruction; restore previously approved complete Raymond comparison without redesign",
+          "url": "https://www.thepropertyfactory.co.nz/property/43-raymond-street-fairview-downs-hamilton",
+          "stock_rows": [
+            {
+              "Car Park": "1 Car",
+              "Beds": "2 BR",
+              "Unit/Lot": "5",
+              "Internal": 57,
+              "Status": "Available",
+              "Baths": "1 BA",
+              "Price": 599000,
+              "Land Size": 167
+            },
+            {
+              "Car Park": "1 Car",
+              "Beds": "2 BR",
+              "Unit/Lot": "3",
+              "Internal": 57,
+              "Status": "Available",
+              "Baths": "1 BA",
+              "Price": 599000,
+              "Land Size": 107
+            },
+            {
+              "Car Park": "1 Car",
+              "Beds": "2 BR",
+              "Unit/Lot": "4",
+              "Internal": 57,
+              "Status": "Available",
+              "Baths": "1 BA",
+              "Price": 599000,
+              "Land Size": 107
+            },
+            {
+              "Car Park": "1 Car",
+              "Beds": "2 BR",
+              "Unit/Lot": "1",
+              "Internal": 57,
+              "Status": "Available",
+              "Baths": "1 BA",
+              "Price": 599000,
+              "Land Size": 131
+            },
+            {
+              "Car Park": "1 Car",
+              "Beds": "2 BR",
+              "Unit/Lot": "2",
+              "Internal": 57,
+              "Status": "Available",
+              "Baths": "1 BA",
+              "Price": 599000,
+              "Land Size": 107
+            }
+          ],
+          "source_checked_at": "2026-12-04T13:28:31.415657+00:00"
+        }
+      ]
+    }
+  ],
+  "mapped_templates": [
+    {
+      "id": "3992739000251792041",
+      "name": "Enquiry - Spreydon New Builds - Generic",
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$559,000\u2013$659,000",
+          "current": "$559,000\u2013$659,000",
+          "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-hillier&\")]]//p[@class=\"home-price\"]",
+          "source_checked_at": "2026-12-04T13:28:29.977818+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$539,000",
+          "current": "$539,000",
+          "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-rosebery&\")]]//p[@class=\"home-price\"]",
+          "source_checked_at": "2026-12-04T13:28:33.202916+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$539,000\u2013$555,000",
+          "current": "$539,000\u2013$555,000",
+          "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-forsyth&\")]]//p[@class=\"home-price\"]",
+          "source_checked_at": "2026-12-04T13:28:36.866365+00:00"
+        },
+        {
+          "urls": [
+            "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
+            "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch",
+            "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch"
+          ],
+          "scope": "Available-stock minimum; Rolleston lots only for Rolleston header",
+          "old": "$539,000",
+          "current": "$539,000",
+          "xpath": "//h1/following-sibling::p[1]/span"
+        }
+      ],
+      "static_asking_price_locations": 0,
+      "state": "verified_no_change"
+    },
+    {
+      "id": "3992739000251784049",
+      "name": "Enquiry - 300 and 310 Manchester Street - FHB and Owner-Occupier",
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/328-330-armagh-street-christchurch-central-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$899,000\u2013$919,000",
+          "current": "$899,000\u2013$919,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-armagh&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T13:28:28.060455+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$629,000\u2013$829,000",
+          "current": "$629,000\u2013$829,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-oxford&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T13:28:29.588191+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/287-barbadoes-street-christchurch-central-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$679,000\u2013$719,000",
+          "current": "$679,000\u2013$719,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-barbadoes&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T13:28:26.048021+00:00"
+        },
+        {
+          "urls": [
+            "https://www.thepropertyfactory.co.nz/property/300-310-manchester-street-christchurch-central-christchurch"
+          ],
+          "scope": "Available-stock minimum; Rolleston lots only for Rolleston header",
+          "old": "$599,000",
+          "current": "$599,000",
+          "xpath": "//h1/following-sibling::p[1]/span"
+        }
+      ],
+      "static_asking_price_locations": 0,
+      "state": "verified_no_change"
+    },
+    {
+      "id": "3992739000251807011",
+      "name": "Enquiry - 300 Hereford Street - FHB and Owner-Occupier",
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/29-berry-street-st-albans-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$435,000\u2013$460,000",
+          "current": "$435,000\u2013$460,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-berry&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T13:28:26.410715+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/2-138-fitzgerald-avenue-christchurch-central-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$560,000",
+          "current": "$560,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-fitzgerald&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T13:28:23.372698+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/14-whiteleigh-avenue-addington-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$415,000",
+          "current": "$415,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-whiteleigh&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T13:28:22.674766+00:00"
+        },
+        {
+          "urls": [
+            "https://www.thepropertyfactory.co.nz/property/300-hereford-street-christchurch-central-christchurch"
+          ],
+          "scope": "Available-stock minimum; Rolleston lots only for Rolleston header",
+          "old": "$459,000",
+          "current": "$459,000",
+          "xpath": "//h1/following-sibling::p[1]/span"
+        }
+      ],
+      "static_asking_price_locations": 0,
+      "state": "verified_no_change"
+    },
+    {
+      "id": "3992739000251807006",
+      "name": "Enquiry - 46\u201348 Rosebery Street - FHB and Owner-Occupier",
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$559,000\u2013$659,000",
+          "current": "$559,000\u2013$659,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-hillier&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T13:28:29.977818+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/138-simeon-street-spreydon-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$699,000",
+          "current": "$699,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-simeon&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T13:28:22.479750+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$539,000\u2013$555,000",
+          "current": "$539,000\u2013$555,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-forsyth&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T13:28:36.866365+00:00"
+        },
+        {
+          "urls": [
+            "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch"
+          ],
+          "scope": "Available-stock minimum; Rolleston lots only for Rolleston header",
+          "old": "$539,000",
+          "current": "$539,000",
+          "xpath": "//h1/following-sibling::p[1]/span"
+        }
+      ],
+      "static_asking_price_locations": 0,
+      "state": "verified_no_change"
+    },
+    {
+      "id": "3992739000251782039",
+      "name": "Enquiry - 60 Division Street - FHB and Owner-Occupier",
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/27-29-kilmarnock-street-riccarton-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$599,000\u2013$999,000",
+          "current": "$599,000\u2013$999,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-kilmarnock&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T13:28:25.262302+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/15-picton-avenue-riccarton-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$639,000\u2013$859,000",
+          "current": "$639,000\u2013$859,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-picton&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T13:28:22.955257+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/canopy-55-deans-avenue-addington-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$709,000\u2013$1,109,000",
+          "current": "$709,000\u2013$1,109,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-canopy&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T13:28:37.401131+00:00"
+        },
+        {
+          "urls": [
+            "https://www.thepropertyfactory.co.nz/property/60-division-street-riccarton-christchurch"
+          ],
+          "scope": "Available-stock minimum; Rolleston lots only for Rolleston header",
+          "old": "$550,000",
+          "current": "$550,000",
+          "xpath": "//h1/following-sibling::p[1]/span"
+        }
+      ],
+      "static_asking_price_locations": 0,
+      "state": "verified_no_change"
+    },
+    {
+      "id": "3992739000251789033",
+      "name": "Enquiry - 11 Hobson Street - FHB and Owner-Occupier",
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/54-rutherford-street-chedworth-hamilton",
+          "scope": "all currently Available published stock rows",
+          "old": "$599,000\u2013$619,000",
+          "current": "$599,000\u2013$619,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-rutherford&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T13:28:33.387257+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/68-storey-avenue-forest-lake-hamilton",
+          "scope": "all currently Available published stock rows",
+          "old": "$599,000\u2013$699,000",
+          "current": "$599,000\u2013$699,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-storey&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T13:28:33.603532+00:00"
+        },
+        {
+          "urls": [
+            "https://www.thepropertyfactory.co.nz/property/11-hobson-street-maeroa-hamilton"
+          ],
+          "scope": "Available-stock minimum; Rolleston lots only for Rolleston header",
+          "old": "$599,000",
+          "current": "$599,000",
+          "xpath": "//h1/following-sibling::p[1]/span"
+        }
+      ],
+      "static_asking_price_locations": 0,
+      "state": "verified_no_change"
+    },
+    {
+      "id": "3992739000251776004",
+      "name": "Enquiry - 11 Hobson Street - Investor",
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/54-rutherford-street-chedworth-hamilton",
+          "scope": "all currently Available published stock rows",
+          "old": "$599,000\u2013$619,000",
+          "current": "$599,000\u2013$619,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-rutherford&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T13:28:33.387257+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/68-storey-avenue-forest-lake-hamilton",
+          "scope": "all currently Available published stock rows",
+          "old": "$599,000\u2013$699,000",
+          "current": "$599,000\u2013$699,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-storey&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T13:28:33.603532+00:00"
+        },
+        {
+          "urls": [
+            "https://www.thepropertyfactory.co.nz/property/11-hobson-street-maeroa-hamilton"
+          ],
+          "scope": "Available-stock minimum; Rolleston lots only for Rolleston header",
+          "old": "$599,000",
+          "current": "$599,000",
+          "xpath": "//h1/following-sibling::p[1]/span"
+        }
+      ],
+      "static_asking_price_locations": 0,
+      "state": "verified_no_change"
+    },
+    {
+      "id": "3992739000251790036",
+      "name": "Enquiry - 332 Oxford Terrace - FHB and Owner-Occupier",
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/300-310-manchester-street-christchurch-central-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$599,000\u2013$1,199,000",
+          "current": "$599,000\u2013$1,199,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-manchester&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T13:28:26.821094+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/328-330-armagh-street-christchurch-central-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$899,000\u2013$919,000",
+          "current": "$899,000\u2013$919,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-armagh&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T13:28:28.060455+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/300-hereford-street-christchurch-central-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$459,000\u2013$479,000",
+          "current": "$459,000\u2013$479,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-hereford&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T13:28:27.771894+00:00"
+        },
+        {
+          "urls": [
+            "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch"
+          ],
+          "scope": "Available-stock minimum; Rolleston lots only for Rolleston header",
+          "old": "$629,000",
+          "current": "$629,000",
+          "xpath": "//h1/following-sibling::p[1]/span"
+        }
+      ],
+      "static_asking_price_locations": 0,
+      "state": "verified_no_change"
+    },
+    {
+      "id": "3992739000251809014",
+      "name": "Enquiry - 4 Oakridge Street - FHB and Owner-Occupier",
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/coe-street-halswell-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$679,000\u2013$929,000",
+          "current": "$679,000\u2013$929,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-coe&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T13:28:37.977701+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/52-creekside-drive-halswell-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$735,000\u2013$765,000",
+          "current": "$735,000\u2013$765,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-creekside&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T13:28:33.301902+00:00"
+        },
+        {
+          "urls": [
+            "https://www.thepropertyfactory.co.nz/property/4-oakridge-street-halswell-christchurch"
+          ],
+          "scope": "Available-stock minimum; Rolleston lots only for Rolleston header",
+          "old": "$579,000",
+          "current": "$579,000",
+          "xpath": "//h1/following-sibling::p[1]/span"
+        }
+      ],
+      "static_asking_price_locations": 0,
+      "state": "verified_no_change"
+    },
+    {
+      "id": "3992739000251769056",
+      "name": "Enquiry - 44 Golf Links Road - FHB and Owner-Occupier",
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/103-warden-street-richmond-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$509,000\u2013$639,000",
+          "current": "$509,000\u2013$639,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-warden&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T13:28:20.669988+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/104-north-parade-richmond-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$599,000\u2013$659,000",
+          "current": "$599,000\u2013$659,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-north&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T13:28:20.670555+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$569,000\u2013$589,000",
+          "current": "$569,000\u2013$589,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-warrington&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-04T13:28:25.734817+00:00"
+        },
+        {
+          "urls": [
+            "https://www.thepropertyfactory.co.nz/property/44-golf-links-road-shirley-christchurch"
+          ],
+          "scope": "Available-stock minimum; Rolleston lots only for Rolleston header",
+          "old": "$539,000",
+          "current": "$539,000",
+          "xpath": "//h1/following-sibling::p[1]/span"
+        }
+      ],
+      "static_asking_price_locations": 0,
+      "state": "verified_no_change"
+    },
+    {
+      "id": "3992739000252019012",
+      "name": "Enquiry - Rolleston House and Land Packages - Generic",
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/lot-476-arbor-green-rolleston",
+          "scope": "all currently Available published stock rows",
+          "old": "$809,000",
+          "current": "$809,000",
+          "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-lot476&\")]]//p[@class=\"home-price\"]",
+          "source_checked_at": "2026-12-04T13:28:38.007067+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/coe-street-halswell-christchurch",
+          "scope": "all currently Available published stock rows",
+          "old": "$679,000\u2013$929,000",
+          "current": "$679,000\u2013$929,000",
+          "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-coe&\")]]//p[@class=\"home-price\"]",
+          "source_checked_at": "2026-12-04T13:28:37.977701+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/lot-955-arbor-green-rolleston",
+          "scope": "all currently Available published stock rows",
+          "old": "$699,000",
+          "current": "$699,000",
+          "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-lot955&\")]]//p[@class=\"home-price\"]",
+          "source_checked_at": "2026-12-04T13:28:39.621773+00:00"
+        },
+        {
+          "urls": [
+            "https://www.thepropertyfactory.co.nz/property/lot-476-arbor-green-rolleston",
+            "https://www.thepropertyfactory.co.nz/property/lot-955-arbor-green-rolleston"
+          ],
+          "scope": "Available-stock minimum; Rolleston lots only for Rolleston header",
+          "old": "$665,000",
+          "current": "$699,000",
+          "xpath": "//h1/following-sibling::p[1]/span"
+        }
+      ],
+      "static_asking_price_locations": 1,
+      "state": "change_planned"
+    },
+    {
+      "id": "3992739000252046032",
+      "name": "Enquiry - Auckland New Builds - Generic",
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/1-mangahoe-road-mount-wellington-auckland",
+          "scope": "all currently Available published stock rows",
+          "old": "$795,000\u2013$925,000",
+          "current": "$795,000\u2013$925,000",
+          "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-mangahoe&\")]]//p[@class=\"home-price\"]",
+          "source_checked_at": "2026-12-04T13:28:20.669657+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/114-coronation-road-mangere-bridge-auckland",
+          "scope": "all currently Available published stock rows",
+          "old": "$589,000",
+          "current": "$589,000",
+          "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-coronation&\")]]//p[@class=\"home-price\"]",
+          "source_checked_at": "2026-12-04T13:28:22.140854+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/2-william-avenue-cole-place-manurewa-auckland",
+          "scope": "all currently Available published stock rows",
+          "old": "$539,000\u2013$579,000",
+          "current": "$539,000\u2013$579,000",
+          "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-william&\")]]//p[@class=\"home-price\"]",
+          "source_checked_at": "2026-12-04T13:28:24.042556+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/82-beach-haven-road-beach-haven-auckland",
+          "scope": "all currently Available published stock rows",
+          "old": "$699,000\u2013$849,000",
+          "current": "$699,000\u2013$849,000",
+          "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-beachhaven&\")]]//p[@class=\"home-price\"]",
+          "source_checked_at": "2026-12-04T13:28:35.533239+00:00"
+        },
+        {
+          "urls": [
+            "https://www.thepropertyfactory.co.nz/property/1-mangahoe-road-mount-wellington-auckland",
+            "https://www.thepropertyfactory.co.nz/property/114-coronation-road-mangere-bridge-auckland",
+            "https://www.thepropertyfactory.co.nz/property/2-william-avenue-cole-place-manurewa-auckland",
+            "https://www.thepropertyfactory.co.nz/property/82-beach-haven-road-beach-haven-auckland"
+          ],
+          "scope": "Available-stock minimum; Rolleston lots only for Rolleston header",
+          "old": "$539,000",
+          "current": "$539,000",
+          "xpath": "//h1/following-sibling::p[1]/span"
+        }
+      ],
+      "static_asking_price_locations": 0,
+      "state": "verified_no_change"
+    }
+  ],
+  "mapping_exceptions": []
+}
