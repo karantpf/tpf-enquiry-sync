@@ -1,0 +1,18 @@
+{
+  "id": "3992739000238591625",
+  "name": "5. Re-Engage - First Home Buyer - Call 5 - Follow Up Sequence",
+  "subject": "What's actually holding it up?",
+  "modified_time": "2026-09-17T05:45:06.328Z",
+  "folder": {
+    "name": "Re-Engage - Follow Up Sequence",
+    "id": "3992739000238587078",
+    "rid": "df2c71be-2da7-4780-9c31-05703fef36e6"
+  },
+  "category": "static",
+  "content_type": "html",
+  "primary_module": {
+    "api_name": "Contacts",
+    "id": "3992739000000002179"
+  },
+  "content": "<html><head/><body><div style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4\"><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">Hi ${!Contacts.First_Name},</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">I've tried a few times over the last couple of weeks to reach you.</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">What's actually in the way? I'd guess one of these.</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 4px 0\">1. The deposit isn't there yet</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 4px 0\">2. You don't know what you could borrow</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 4px 0\">3. Waiting on something else: a job, a partner, a year of saving</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">4. It's off the table, or you've already bought</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">Reply with the number. If it's something else, let me know.</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">Kind regards,</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 0 0\">${!userSignature}</p></div></body></html>"
+}

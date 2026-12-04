@@ -1,0 +1,18 @@
+{
+  "id": "3992739000238591589",
+  "name": "5. New Inquiry - Existing Investor - Call 5 - Follow Up Sequence",
+  "subject": "What the next one does to the portfolio",
+  "modified_time": "2026-09-17T06:09:31.221Z",
+  "folder": {
+    "name": "New Inquiry - Follow Up Sequence",
+    "id": "3992739000238591522",
+    "rid": "112d93de-5c85-4f30-9371-ffbe6436abde"
+  },
+  "category": "static",
+  "content_type": "html",
+  "primary_module": {
+    "api_name": "Contacts",
+    "id": "3992739000000002179"
+  },
+  "content": "<html><head/><body><div style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4\"><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">Hi ${!Contacts.First_Name},</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">No luck on the phone, so here's something more useful than another missed call.</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">Here's what adding one more actually does, with the numbers.</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">A $750,000 new build. The deposit is 20%, so $150,000, and on a new build it can come from equity you've already built rather than cash. On an existing rental at the same price the bank wants 30%, which is $225,000. Same equity, one more property.</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">It rents for about $720 a week. The mortgage at 4.5% is $702 a week, and rates, insurance, management and maintenance come to roughly $180.</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">So about $160 a week to hold, before deductions.</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">Against that, close to $9,700 of the tenant's rent comes off the principal in year one, and it grows every year after.</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">Those are example numbers, not a quote. What it looks like against your actual position is the conversation.</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">Want me to run it against what you've already got?</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">Kind regards,</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 0 0\">${!userSignature}</p></div></body></html>"
+}

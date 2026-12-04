@@ -1,0 +1,18 @@
+{
+  "id": "3992739000238591607",
+  "name": "3. Re-Engage - Generic - Call 3 - Follow Up Sequence",
+  "subject": "How people are actually getting in",
+  "modified_time": "2026-09-17T05:44:54.113Z",
+  "folder": {
+    "name": "Re-Engage - Follow Up Sequence",
+    "id": "3992739000238587078",
+    "rid": "df2c71be-2da7-4780-9c31-05703fef36e6"
+  },
+  "category": "static",
+  "content_type": "html",
+  "primary_module": {
+    "api_name": "Contacts",
+    "id": "3992739000000002179"
+  },
+  "content": "<html><head/><body><div style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4\"><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">Hi ${!Contacts.First_Name},</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">Couldn't reach you on the phone, but here's something for you.</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">3 things come up again and again with people who enquire, park it, then buy a year or two later.</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">The deposit was smaller than they thought. 10% on a new build with most banks, 5% for eligible first home buyers, 20% for investors against 30% on an existing rental.</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">The deposit didn't have to be cash. If you own a home that's gone up in value, the equity does the job.</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">The weekly cost was less than the number in their head, once a flatmate, a partner, or the rent on an investment was counted.</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">Have you considered any of this before?</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">Kind regards,</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 0 0\">${!userSignature}</p></div></body></html>"
+}

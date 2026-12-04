@@ -1,0 +1,18 @@
+{
+  "id": "3992739000238591601",
+  "name": "3. Re-Engage - Existing Investor - Call 3 - Follow Up Sequence",
+  "subject": "How investors are funding the next one",
+  "modified_time": "2026-09-17T05:44:50.288Z",
+  "folder": {
+    "name": "Re-Engage - Follow Up Sequence",
+    "id": "3992739000238587078",
+    "rid": "df2c71be-2da7-4780-9c31-05703fef36e6"
+  },
+  "category": "static",
+  "content_type": "html",
+  "primary_module": {
+    "api_name": "Contacts",
+    "id": "3992739000000002179"
+  },
+  "content": "<html><head/><body><div style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4\"><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">Hi ${!Contacts.First_Name},</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">Couldn't reach you on the phone, but here's something for you.</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">The investors adding to their portfolio right now are almost all doing it on equity rather than cash, and they're using new builds to make the equity go further: 20% deposit against the 30% an existing rental needs.</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">The second thing they're doing is structuring it so the cashflow works.</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">They go Interest-only on the lending while the rent covers it. Then principal &amp; interest on the non-deductible debt such as their own home. That's a conversation for your broker and accountant, but it's what the ones who keep buying have in common.</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">With that strategy, a new build usually sits at $50 to $150 a week before deductions, which is what makes a third or a fourth one possible rather than theoretical.</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">Have you considered any of this before?</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">Kind regards,</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 0 0\">${!userSignature}</p></div></body></html>"
+}

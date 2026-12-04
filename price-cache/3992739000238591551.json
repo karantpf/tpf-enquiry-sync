@@ -1,0 +1,18 @@
+{
+  "id": "3992739000238591551",
+  "name": "3. New Inquiry - First Home Buyer - Call 3 - Follow Up Sequence",
+  "subject": "What got you looking?",
+  "modified_time": "2026-09-17T06:09:13.057Z",
+  "folder": {
+    "name": "New Inquiry - Follow Up Sequence",
+    "id": "3992739000238591522",
+    "rid": "112d93de-5c85-4f30-9371-ffbe6436abde"
+  },
+  "category": "static",
+  "content_type": "html",
+  "primary_module": {
+    "api_name": "Contacts",
+    "id": "3992739000000002179"
+  },
+  "content": "<html><head/><body><div style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4\"><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">Hi ${!Contacts.First_Name},</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">Tried to reach you a couple of times but we haven't been able to connect.</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">Out of curiosity, what got you looking?</p><ul style=\"margin: 0 0 14px 0; padding-left: 24px\"><li style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 7px 0\">Sick of paying off someone else's mortgage</li><li style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 7px 0\">Your KiwiSaver has built up and you want to know if it's enough</li><li style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 7px 0\">The rent went up, or the landlord is selling</li><li style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 7px 0\">Honestly just having a look</li></ul><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">Any of those is a fine answer. Reply with whichever fits and I'll send you something actually useful rather than the general version.</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">Kind regards,</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 0 0\">${!userSignature}</p></div></body></html>"
+}

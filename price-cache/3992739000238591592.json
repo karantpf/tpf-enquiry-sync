@@ -1,0 +1,18 @@
+{
+  "id": "3992739000238591592",
+  "name": "5. New Inquiry - Owner Occupier - Call 5 - Follow Up Sequence",
+  "subject": "What a new build actually costs to run",
+  "modified_time": "2026-09-17T06:09:39.240Z",
+  "folder": {
+    "name": "New Inquiry - Follow Up Sequence",
+    "id": "3992739000238591522",
+    "rid": "112d93de-5c85-4f30-9371-ffbe6436abde"
+  },
+  "category": "static",
+  "content_type": "html",
+  "primary_module": {
+    "api_name": "Contacts",
+    "id": "3992739000000002179"
+  },
+  "content": "<html><head/><body><div style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4\"><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">Hi ${!Contacts.First_Name},</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">No luck on the phone, so here's something more useful than another missed call.</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">Here's the part of a move most people never cost out.</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">Take a $749,000 new build. Most banks lend on it with 10% down against 20% on an existing home, so $74,900 rather than $149,800, and the equity in your current place usually covers it. The mortgage at 4.5% is about $788 a week.</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">Then the running costs. A home built to the current code is fully insulated and double glazed with a heat pump sized for the space. Against a 1970s three bedroom, the power bill is usually around half, the insurance is lower, and there's no maintenance list for the first decade.</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">The honest counterpoint: the section is smaller than what you're probably in now, and some developments carry body corporate fees. Both are worth weighing against what you'd be giving up.</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">And the timing. You sign now, pay nothing until you go unconditional, and settle when the build is finished, so you sell your place properly instead of in three weeks.</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">Those are example numbers, not a quote.</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">Want me to run it on something real?</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">Kind regards,</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 0 0\">${!userSignature}</p></div></body></html>"
+}

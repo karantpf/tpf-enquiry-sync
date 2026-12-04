@@ -1,0 +1,18 @@
+{
+  "id": "3992739000238591586",
+  "name": "5. New Inquiry - First Time Investor - Call 5 - Follow Up Sequence",
+  "subject": "What a first rental actually costs to hold",
+  "modified_time": "2026-09-17T06:09:35.089Z",
+  "folder": {
+    "name": "New Inquiry - Follow Up Sequence",
+    "id": "3992739000238591522",
+    "rid": "112d93de-5c85-4f30-9371-ffbe6436abde"
+  },
+  "category": "static",
+  "content_type": "html",
+  "primary_module": {
+    "api_name": "Contacts",
+    "id": "3992739000000002179"
+  },
+  "content": "<html><head/><body><div style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4\"><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">Hi ${!Contacts.First_Name},</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">No luck on the phone, so here's something more useful than another missed call.</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">Here's what a first rental actually looks like, with the numbers.</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">A 3 bedroom new build townhouse at $629,000. The deposit is 20% because it's a new build, so $125,800, against the 30% an existing rental needs. If you own your own home, that usually comes out of your equity rather than your bank account.</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">It rents for about $650 a week. The mortgage at 4.5% is $588 a week, and rates, insurance, management and maintenance come to roughly $170.</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">So you're topping it up about $110 a week, before any tax deductions.</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">Against that, about $8,000 of the tenant's rent comes off your principal in the first year alone, and more every year after.</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">Everything in it is new, so for the first decade there's no roof, no hot water cylinder and no rotten deck. That's usually where an older rental quietly eats the difference.</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">Those are example numbers on a typical property, not a quote.</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">Want me to run it on something real?</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">Kind regards,</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 0 0\">${!userSignature}</p></div></body></html>"
+}
