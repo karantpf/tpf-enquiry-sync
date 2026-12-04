@@ -37,9 +37,9 @@
   "generic_equal_weight_pilot": {
     "template_id": "3992739000252046032",
     "name": "Enquiry - Auckland New Builds - Generic",
-    "status": "awaiting_karan_design_feedback",
+    "status": "approved_by_karan",
     "other_generic_templates_changed": false,
-    "rollout_authorized": false,
+    "rollout_authorized": true,
     "html": "deliverables/generic-equal-weight-pilot/auckland.html",
     "screenshots": {
       "800": "deliverables/generic-equal-weight-pilot/auckland-800.png",
@@ -47,9 +47,15 @@
       "320": "deliverables/generic-equal-weight-pilot/auckland-320.png",
       "414": "deliverables/generic-equal-weight-pilot/auckland-414.png"
     },
-    "sync_enabled": false,
+    "sync_enabled": true,
     "native_metadata_and_tokens": "unchanged",
     "emails_sent": 0,
-    "activation_or_generic_rule_changes": 0
+    "activation_or_generic_rule_changes": 0,
+    "rollout_complete": true,
+    "approved_at": "2026-12-04T01:26:05.818419+00:00",
+    "rolled_out_ids": [
+      "3992739000251792041",
+      "3992739000252019012"
+    ]
   }
 }

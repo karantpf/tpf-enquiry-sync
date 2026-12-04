@@ -17,14 +17,7 @@
       "city": "Christchurch",
       "header_price": 539000,
       "header_price_xpath": "//h1/following-sibling::p[1]/span",
-      "layouts": [
-        {
-          "beds": 2.0,
-          "bathrooms": "1–2",
-          "parking": "1 off-street car park / 1 garage",
-          "description": "Available 2-bedroom plans with 1–2 bathrooms."
-        }
-      ],
+      "layouts": [],
       "hero": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62c82e9062e043c4b4f_email-46-48-rosebery-street-spreydon-christchurch-3d64f887.jpg",
       "intro_before": "Thanks for enquiring about new builds in Spreydon. I’ve included four developments below so you can compare the plans and see which homes you’d like to look at more closely.",
       "intro_after": "Thanks for enquiring about new builds in Spreydon. I’ve included three developments below so you can compare the plans and see which homes you’d like to look at more closely.",
@@ -39,8 +32,71 @@
           "specs": "2 beds · 1–2 baths · 1 off-street car park / 1 garage",
           "image_placement": "compare-hillier-image",
           "text_placement": "compare-hillier",
-          "price_xpath": "//a[contains(@href,\"utm_content=compare-hillier&\")]/following-sibling::p[2]",
-          "source_checked_at": "2026-12-03T19:44:00.194212+00:00"
+          "price_xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-hillier&\")]]//p[@class=\"home-price\"]",
+          "source_checked_at": "2026-12-03T19:44:00.194212+00:00",
+          "stock_rows": [
+            {
+              "Internal": 73,
+              "Status": "Available",
+              "External": 59,
+              "Beds": "2 BR",
+              "Unit/Lot": "2",
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 565000
+            },
+            {
+              "Internal": 74,
+              "Status": "Available",
+              "External": 98,
+              "Beds": "2 BR",
+              "Unit/Lot": "6",
+              "Car Park": "1 Carpark",
+              "Baths": "1 BA",
+              "Price": 559000
+            },
+            {
+              "Internal": 73,
+              "Status": "Available",
+              "External": 75,
+              "Beds": "2 BR",
+              "Unit/Lot": "4",
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 565000
+            },
+            {
+              "Internal": 73,
+              "Status": "Available",
+              "External": 59,
+              "Beds": "2 BR",
+              "Unit/Lot": "3",
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 565000
+            },
+            {
+              "Internal": 108,
+              "Status": "Available",
+              "External": 106,
+              "Beds": "2 BR",
+              "Unit/Lot": "7",
+              "Car Park": "1 Garage",
+              "Baths": "2 BA",
+              "Price": 639000
+            },
+            {
+              "Internal": 99,
+              "Status": "Available",
+              "External": 135,
+              "Beds": "2 BR",
+              "Unit/Lot": "5",
+              "Car Park": "1 Garage",
+              "Baths": "2 BA",
+              "Price": 659000
+            }
+          ],
+          "button_placement": "compare-hillier-cta"
         },
         {
           "slug": "46-48-rosebery-street-spreydon-christchurch",
@@ -52,8 +108,91 @@
           "specs": "2 beds · 2 baths · 1 off-street car park",
           "image_placement": "compare-rosebery-image",
           "text_placement": "compare-rosebery",
-          "price_xpath": "//a[contains(@href,\"utm_content=compare-rosebery&\")]/following-sibling::p[2]",
-          "source_checked_at": "2026-12-03T19:44:00.572249+00:00"
+          "price_xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-rosebery&\")]]//p[@class=\"home-price\"]",
+          "source_checked_at": "2026-12-03T19:44:00.572249+00:00",
+          "stock_rows": [
+            {
+              "Beds": "2 BR",
+              "Baths": "2 BA",
+              "Price": 539000,
+              "Unit/Lot": "3",
+              "Internal": 70.99,
+              "Status": "Available",
+              "External": 81,
+              "Car Park": "1 Carpark"
+            },
+            {
+              "Beds": "2 BR",
+              "Baths": "2 BA",
+              "Price": 539000,
+              "Unit/Lot": "10",
+              "Internal": 67.11,
+              "Status": "Available",
+              "External": 67,
+              "Car Park": "1 Carpark"
+            },
+            {
+              "Beds": "2 BR",
+              "Baths": "2 BA",
+              "Price": 539000,
+              "Unit/Lot": "8",
+              "Internal": 67.11,
+              "Status": "Available",
+              "External": 67,
+              "Car Park": "1 Carpark"
+            },
+            {
+              "Beds": "2 BR",
+              "Baths": "2 BA",
+              "Price": 539000,
+              "Unit/Lot": "2",
+              "Internal": 70.98,
+              "Status": "Available",
+              "External": 81,
+              "Car Park": "1 Carpark"
+            },
+            {
+              "Beds": "2 BR",
+              "Baths": "2 BA",
+              "Price": 539000,
+              "Unit/Lot": "7",
+              "Internal": 67.11,
+              "Status": "Available",
+              "External": 67,
+              "Car Park": "1 Carpark"
+            },
+            {
+              "Beds": "2 BR",
+              "Baths": "2 BA",
+              "Price": 539000,
+              "Unit/Lot": "9",
+              "Internal": 67.11,
+              "Status": "Available",
+              "External": 67,
+              "Car Park": "1 Carpark"
+            },
+            {
+              "Beds": "2 BR",
+              "Baths": "2 BA",
+              "Price": 539000,
+              "Unit/Lot": "6",
+              "Internal": 67.11,
+              "Status": "Available",
+              "External": 67,
+              "Car Park": "1 Carpark"
+            },
+            {
+              "Beds": "2 BR",
+              "Baths": "2 BA",
+              "Price": 539000,
+              "Unit/Lot": "11",
+              "Internal": 67.11,
+              "Status": "Available",
+              "External": 67,
+              "Car Park": "1 Carpark"
+            }
+          ],
+          "button_placement": "compare-rosebery-cta"
         },
         {
           "slug": "9-forsyth-street-spreydon-christchurch",
@@ -61,19 +200,52 @@
           "city": "Christchurch",
           "suburb": "Spreydon",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62cfb4e54569bdb52d0_email-9-forsyth-street-spreydon-christchurch-005766ff.jpg",
-          "price": "$539,000–$689,000",
+          "price": "$539,000–$555,000",
           "specs": "2 beds · 1–2 baths · 1 off-street car park",
           "image_placement": "compare-forsyth-image",
           "text_placement": "compare-forsyth",
-          "price_xpath": "//a[contains(@href,\"utm_content=compare-forsyth&\")]/following-sibling::p[2]",
-          "source_checked_at": "2026-12-03T19:44:01.105027+00:00"
+          "price_xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-forsyth&\")]]//p[@class=\"home-price\"]",
+          "source_checked_at": "2026-12-03T19:44:01.105027+00:00",
+          "stock_rows": [
+            {
+              "Beds": "2 BR",
+              "Baths": "1 BA",
+              "Price": 539000,
+              "Unit/Lot": "5",
+              "Internal": 69,
+              "Status": "Available",
+              "External": 76,
+              "Car Park": "1 Carpark"
+            },
+            {
+              "Beds": "2 BR",
+              "Baths": "2 BA",
+              "Price": 549000,
+              "Unit/Lot": "8",
+              "Internal": 73,
+              "Status": "Available",
+              "External": 67,
+              "Car Park": "1 Carpark"
+            },
+            {
+              "Beds": "2 BR",
+              "Baths": "2 BA",
+              "Price": 555000,
+              "Unit/Lot": "3",
+              "Internal": 73,
+              "Status": "Available",
+              "External": 75,
+              "Car Park": "1 Carpark"
+            }
+          ],
+          "button_placement": "compare-forsyth-cta"
         }
       ],
       "campaign": "enquiry-spreydon-new-builds-generic",
       "generic_price_scope": "minimum across the three featured active Spreydon developments",
       "saved": true,
-      "verified_at": "2026-12-03T20:03:56.228950+00:00",
-      "saved_html": "runs/neutral-rollout-2026-12-03/saved/3992739000251792041.html",
+      "verified_at": "2026-12-04T01:26:05.818419+00:00",
+      "saved_html": "runs/generic-approved-rollout/3992739000251792041-saved.html",
       "sha256": "f40e78fea8ffc6db00d8b65b948ffd2ce624f12f075fa8c717833032337c5ab0",
       "link_check": "runs/neutral-rollout-2026-12-03/link-checks/saved/3992739000251792041.json",
       "renders": [
@@ -81,7 +253,231 @@
         "runs/neutral-rollout-2026-12-03/qa/saved/3992739000251792041-375.png"
       ],
       "mso_wrapper_retained": false,
-      "mso_properties_retained": false
+      "mso_properties_retained": false,
+      "cards": [
+        {
+          "slug": "34-hillier-place-spreydon-christchurch",
+          "url": "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
+          "city": "Christchurch",
+          "suburb": "Spreydon",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62a0a26a9c36fdb1a4f_email-34-hillier-place-spreydon-christchurch-ea709a3e.jpg",
+          "price": "$559,000–$659,000",
+          "specs": "2 beds · 1–2 baths · 1 off-street car park / 1 garage",
+          "image_placement": "compare-hillier-image",
+          "text_placement": "compare-hillier",
+          "price_xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-hillier&\")]]//p[@class=\"home-price\"]",
+          "source_checked_at": "2026-12-03T19:44:00.194212+00:00",
+          "stock_rows": [
+            {
+              "Internal": 73,
+              "Status": "Available",
+              "External": 59,
+              "Beds": "2 BR",
+              "Unit/Lot": "2",
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 565000
+            },
+            {
+              "Internal": 74,
+              "Status": "Available",
+              "External": 98,
+              "Beds": "2 BR",
+              "Unit/Lot": "6",
+              "Car Park": "1 Carpark",
+              "Baths": "1 BA",
+              "Price": 559000
+            },
+            {
+              "Internal": 73,
+              "Status": "Available",
+              "External": 75,
+              "Beds": "2 BR",
+              "Unit/Lot": "4",
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 565000
+            },
+            {
+              "Internal": 73,
+              "Status": "Available",
+              "External": 59,
+              "Beds": "2 BR",
+              "Unit/Lot": "3",
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 565000
+            },
+            {
+              "Internal": 108,
+              "Status": "Available",
+              "External": 106,
+              "Beds": "2 BR",
+              "Unit/Lot": "7",
+              "Car Park": "1 Garage",
+              "Baths": "2 BA",
+              "Price": 639000
+            },
+            {
+              "Internal": 99,
+              "Status": "Available",
+              "External": 135,
+              "Beds": "2 BR",
+              "Unit/Lot": "5",
+              "Car Park": "1 Garage",
+              "Baths": "2 BA",
+              "Price": 659000
+            }
+          ],
+          "button_placement": "compare-hillier-cta"
+        },
+        {
+          "slug": "46-48-rosebery-street-spreydon-christchurch",
+          "url": "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch",
+          "city": "Christchurch",
+          "suburb": "Spreydon",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62c82e9062e043c4b4f_email-46-48-rosebery-street-spreydon-christchurch-3d64f887.jpg",
+          "price": "$539,000",
+          "specs": "2 beds · 2 baths · 1 off-street car park",
+          "image_placement": "compare-rosebery-image",
+          "text_placement": "compare-rosebery",
+          "price_xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-rosebery&\")]]//p[@class=\"home-price\"]",
+          "source_checked_at": "2026-12-03T19:44:00.572249+00:00",
+          "stock_rows": [
+            {
+              "Beds": "2 BR",
+              "Baths": "2 BA",
+              "Price": 539000,
+              "Unit/Lot": "3",
+              "Internal": 70.99,
+              "Status": "Available",
+              "External": 81,
+              "Car Park": "1 Carpark"
+            },
+            {
+              "Beds": "2 BR",
+              "Baths": "2 BA",
+              "Price": 539000,
+              "Unit/Lot": "10",
+              "Internal": 67.11,
+              "Status": "Available",
+              "External": 67,
+              "Car Park": "1 Carpark"
+            },
+            {
+              "Beds": "2 BR",
+              "Baths": "2 BA",
+              "Price": 539000,
+              "Unit/Lot": "8",
+              "Internal": 67.11,
+              "Status": "Available",
+              "External": 67,
+              "Car Park": "1 Carpark"
+            },
+            {
+              "Beds": "2 BR",
+              "Baths": "2 BA",
+              "Price": 539000,
+              "Unit/Lot": "2",
+              "Internal": 70.98,
+              "Status": "Available",
+              "External": 81,
+              "Car Park": "1 Carpark"
+            },
+            {
+              "Beds": "2 BR",
+              "Baths": "2 BA",
+              "Price": 539000,
+              "Unit/Lot": "7",
+              "Internal": 67.11,
+              "Status": "Available",
+              "External": 67,
+              "Car Park": "1 Carpark"
+            },
+            {
+              "Beds": "2 BR",
+              "Baths": "2 BA",
+              "Price": 539000,
+              "Unit/Lot": "9",
+              "Internal": 67.11,
+              "Status": "Available",
+              "External": 67,
+              "Car Park": "1 Carpark"
+            },
+            {
+              "Beds": "2 BR",
+              "Baths": "2 BA",
+              "Price": 539000,
+              "Unit/Lot": "6",
+              "Internal": 67.11,
+              "Status": "Available",
+              "External": 67,
+              "Car Park": "1 Carpark"
+            },
+            {
+              "Beds": "2 BR",
+              "Baths": "2 BA",
+              "Price": 539000,
+              "Unit/Lot": "11",
+              "Internal": 67.11,
+              "Status": "Available",
+              "External": 67,
+              "Car Park": "1 Carpark"
+            }
+          ],
+          "button_placement": "compare-rosebery-cta"
+        },
+        {
+          "slug": "9-forsyth-street-spreydon-christchurch",
+          "url": "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch",
+          "city": "Christchurch",
+          "suburb": "Spreydon",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62cfb4e54569bdb52d0_email-9-forsyth-street-spreydon-christchurch-005766ff.jpg",
+          "price": "$539,000–$555,000",
+          "specs": "2 beds · 1–2 baths · 1 off-street car park",
+          "image_placement": "compare-forsyth-image",
+          "text_placement": "compare-forsyth",
+          "price_xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-forsyth&\")]]//p[@class=\"home-price\"]",
+          "source_checked_at": "2026-12-03T19:44:01.105027+00:00",
+          "stock_rows": [
+            {
+              "Beds": "2 BR",
+              "Baths": "1 BA",
+              "Price": 539000,
+              "Unit/Lot": "5",
+              "Internal": 69,
+              "Status": "Available",
+              "External": 76,
+              "Car Park": "1 Carpark"
+            },
+            {
+              "Beds": "2 BR",
+              "Baths": "2 BA",
+              "Price": 549000,
+              "Unit/Lot": "8",
+              "Internal": 73,
+              "Status": "Available",
+              "External": 67,
+              "Car Park": "1 Carpark"
+            },
+            {
+              "Beds": "2 BR",
+              "Baths": "2 BA",
+              "Price": 555000,
+              "Unit/Lot": "3",
+              "Internal": 73,
+              "Status": "Available",
+              "External": 75,
+              "Car Park": "1 Carpark"
+            }
+          ],
+          "button_placement": "compare-forsyth-cta"
+        }
+      ],
+      "design": "approved equal-weight property cards",
+      "sync_enabled": true,
+      "design_status": "approved_equal_property_generic",
+      "hero_slug": null
     },
     {
       "id": "3992739000251784049",
@@ -856,21 +1252,8 @@
         "lot-476-arbor-green-rolleston",
         "lot-955-arbor-green-rolleston"
       ],
-      "hero_slug": "lot-476-arbor-green-rolleston",
-      "layouts": [
-        {
-          "beds": 3.0,
-          "baths": "2",
-          "parking": "1 garage",
-          "description": "Lot 955 has a walk-in pantry off the kitchen."
-        },
-        {
-          "beds": 4.0,
-          "baths": "2",
-          "parking": "2 garages",
-          "description": "Lot 476 includes a family bathroom and an ensuite."
-        }
-      ],
+      "hero_slug": null,
+      "layouts": [],
       "comparisons": [
         {
           "slug": "lot-476-arbor-green-rolleston",
@@ -882,7 +1265,7 @@
           "stock_rows": [
             {
               "External": 420,
-              "Car Park": "2 GAR",
+              "Car Park": "Double Garage",
               "Subdivision": "Arbor Green",
               "Baths": "2 BA",
               "Price": 809000,
@@ -896,7 +1279,8 @@
           "specs": "4 beds · 2 baths · 2 garages",
           "text_placement": "compare-lot476",
           "image_placement": "compare-lot476-image",
-          "price_xpath": "//a[contains(@href,\"utm_content=compare-lot476&\")]/following-sibling::p[2]"
+          "price_xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-lot476&\")]]//p[@class=\"home-price\"]",
+          "button_placement": "compare-lot476-cta"
         },
         {
           "slug": "coe-street-halswell-christchurch",
@@ -910,7 +1294,7 @@
               "Price": 929000,
               "Internal": 157.23,
               "Status": "Available",
-              "Car Park": "2 Gar + Carpark",
+              "Car Park": "Double Garage + 1 Carpark",
               "Baths": "2 BA",
               "Beds": "3 BR",
               "External": 312,
@@ -920,7 +1304,7 @@
               "Price": 849000,
               "Internal": 140.14,
               "Status": "Available",
-              "Car Park": "1 Gar + Carpark",
+              "Car Park": "1 Garage + 1 Carpark",
               "Baths": "2 BA",
               "Beds": "3 BR",
               "External": 278,
@@ -930,7 +1314,7 @@
               "Price": 679000,
               "Internal": 97.85,
               "Status": "Available",
-              "Car Park": "1 Gar + Carpark",
+              "Car Park": "1 Garage + 1 Carpark",
               "Baths": "1 BA",
               "Beds": "2 BR",
               "External": 193,
@@ -940,7 +1324,7 @@
               "Price": 879000,
               "Internal": 135.53,
               "Status": "Available",
-              "Car Park": "1 Gar + Carpark",
+              "Car Park": "1 Garage + 1 Carpark",
               "Baths": "2 BA",
               "Beds": "3 BR",
               "External": 288,
@@ -950,7 +1334,7 @@
               "Price": 849000,
               "Internal": 137.84,
               "Status": "Available",
-              "Car Park": "1 Gar + Carpark",
+              "Car Park": "1 Garage + 1 Carpark",
               "Baths": "2 BA",
               "Beds": "3 BR",
               "External": 270,
@@ -960,7 +1344,7 @@
               "Price": 679000,
               "Internal": 97.85,
               "Status": "Available",
-              "Car Park": "1 Gar + Carpark",
+              "Car Park": "1 Garage + 1 Carpark",
               "Baths": "1 BA",
               "Beds": "2 BR",
               "External": 193,
@@ -970,7 +1354,7 @@
               "Price": 709000,
               "Internal": 104.43,
               "Status": "Available",
-              "Car Park": "1 Gar + Carpark",
+              "Car Park": "1 Garage + 1 Carpark",
               "Baths": "2 BA",
               "Beds": "2 BR",
               "External": 183,
@@ -980,7 +1364,7 @@
               "Price": 849000,
               "Internal": 138,
               "Status": "Available",
-              "Car Park": "1 Gar + Carpark",
+              "Car Park": "1 Garage + 1 Carpark",
               "Baths": "2 BA",
               "Beds": "3 BR",
               "External": 278,
@@ -990,7 +1374,7 @@
               "Price": 679000,
               "Internal": 99.23,
               "Status": "Available",
-              "Car Park": "1 Gar + Carpark",
+              "Car Park": "1 Garage + 1 Carpark",
               "Baths": "1 BA",
               "Beds": "2 BR",
               "External": 193,
@@ -1000,7 +1384,7 @@
               "Price": 889000,
               "Internal": 137.84,
               "Status": "Available",
-              "Car Park": "1 Gar + Carpark",
+              "Car Park": "1 Garage + 1 Carpark",
               "Baths": "2 BA",
               "Beds": "3 BR",
               "External": 332,
@@ -1010,7 +1394,7 @@
               "Price": 849000,
               "Internal": 140.14,
               "Status": "Available",
-              "Car Park": "1 Gar + Carpark",
+              "Car Park": "1 Garage + 1 Carpark",
               "Baths": "2 BA",
               "Beds": "3 BR",
               "External": 278,
@@ -1020,7 +1404,7 @@
               "Price": 849000,
               "Internal": 140.58,
               "Status": "Available",
-              "Car Park": "1 Gar + Carpark",
+              "Car Park": "1 Garage + 1 Carpark",
               "Baths": "2 BA",
               "Beds": "3 BR",
               "External": 270,
@@ -1030,7 +1414,7 @@
               "Price": 849000,
               "Internal": 138,
               "Status": "Available",
-              "Car Park": "1 Gar + Carpark",
+              "Car Park": "1 Garage + 1 Carpark",
               "Baths": "2 BA",
               "Beds": "3 BR",
               "External": 278,
@@ -1040,7 +1424,7 @@
               "Price": 879000,
               "Internal": 145.83,
               "Status": "Available",
-              "Car Park": "1 Gar + Carpark",
+              "Car Park": "1 Garage + 1 Carpark",
               "Baths": "2 BA",
               "Beds": "3 BR",
               "External": 349,
@@ -1050,7 +1434,7 @@
               "Price": 849000,
               "Internal": 138,
               "Status": "Available",
-              "Car Park": "1 Gar + Carpark",
+              "Car Park": "1 Garage + 1 Carpark",
               "Baths": "2 BA",
               "Beds": "3 BR",
               "External": 278,
@@ -1060,7 +1444,7 @@
               "Price": 869000,
               "Internal": 138.71,
               "Status": "Available",
-              "Car Park": "1 Gar + Carpark",
+              "Car Park": "1 Garage + 1 Carpark",
               "Baths": "2 BA",
               "Beds": "3 BR",
               "External": 277,
@@ -1070,7 +1454,7 @@
               "Price": 869000,
               "Internal": 139.15,
               "Status": "Available",
-              "Car Park": "1 Gar + Carpark",
+              "Car Park": "1 Garage + 1 Carpark",
               "Baths": "2 BA",
               "Beds": "3 BR",
               "External": 271,
@@ -1078,10 +1462,11 @@
             }
           ],
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62ddf6265ff4c546d5c_email-coe-street-halswell-christchurch-17c30e29.jpg",
-          "specs": "2–3 beds · 1–2 baths · 1 garage + car park / 2 garages + car park",
+          "specs": "2–3 beds · 1–2 baths · 2 garages + 1 car park / 1 garage + 1 car park",
           "text_placement": "compare-coe",
           "image_placement": "compare-coe-image",
-          "price_xpath": "//a[contains(@href,\"utm_content=compare-coe&\")]/following-sibling::p[2]"
+          "price_xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-coe&\")]]//p[@class=\"home-price\"]",
+          "button_placement": "compare-coe-cta"
         },
         {
           "slug": "lot-955-arbor-green-rolleston",
@@ -1093,7 +1478,7 @@
           "stock_rows": [
             {
               "External": 297,
-              "Car Park": "1 GAR",
+              "Car Park": "1 Garage",
               "Subdivision": "Arbor Green",
               "Baths": "2 BA",
               "Price": 699000,
@@ -1107,7 +1492,8 @@
           "specs": "3 beds · 2 baths · 1 garage",
           "text_placement": "compare-lot955",
           "image_placement": "compare-lot955-image",
-          "price_xpath": "//a[contains(@href,\"utm_content=compare-lot955&\")]/following-sibling::p[2]"
+          "price_xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-lot955&\")]]//p[@class=\"home-price\"]",
+          "button_placement": "compare-lot955-cta"
         }
       ],
       "campaign": "enquiry-rolleston-house-land-generic",
@@ -1132,11 +1518,256 @@
       "saved": true,
       "id": "3992739000252019012",
       "saved_at": "2026-12-03T20:57:42.283314+00:00",
-      "saved_html": "runs/generic-additions-2026-12-04/saved/rolleston-house-land.html",
+      "saved_html": "runs/generic-approved-rollout/3992739000252019012-saved.html",
       "saved_sha256": "8c53614bb5d869724b5cb8404720235dae1ec9325f8da52945b41d68e5fc0a53",
-      "sync_enabled": false,
+      "sync_enabled": true,
       "sync_pending_reason": "Karan confirmed the other ChatGPT job has NOT excluded these IDs yet; keep this cloud sync pending until ownership is confirmed.",
-      "browser_ui_verified": false
+      "browser_ui_verified": false,
+      "cards": [
+        {
+          "slug": "lot-476-arbor-green-rolleston",
+          "url": "https://www.thepropertyfactory.co.nz/property/lot-476-arbor-green-rolleston",
+          "city": "Rolleston",
+          "area": "Rolleston",
+          "price": "$809,000",
+          "price_scope": "minimum and maximum of explicit Available stock rows",
+          "stock_rows": [
+            {
+              "External": 420,
+              "Car Park": "Double Garage",
+              "Subdivision": "Arbor Green",
+              "Baths": "2 BA",
+              "Price": 809000,
+              "Beds": "4 BR",
+              "Lot#": "Lot 476",
+              "Internal": 158,
+              "Status": "Available"
+            }
+          ],
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11d4e30bbf70ca37e7196a_email-lot-476-arbor-green-rolleston-1b3de7f4.jpg",
+          "specs": "4 beds · 2 baths · 2 garages",
+          "text_placement": "compare-lot476",
+          "image_placement": "compare-lot476-image",
+          "price_xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-lot476&\")]]//p[@class=\"home-price\"]",
+          "button_placement": "compare-lot476-cta"
+        },
+        {
+          "slug": "coe-street-halswell-christchurch",
+          "url": "https://www.thepropertyfactory.co.nz/property/coe-street-halswell-christchurch",
+          "city": "Christchurch",
+          "area": "Halswell, Christchurch",
+          "price": "$679,000–$929,000",
+          "price_scope": "minimum and maximum of explicit Available stock rows",
+          "stock_rows": [
+            {
+              "Price": 929000,
+              "Internal": 157.23,
+              "Status": "Available",
+              "Car Park": "Double Garage + 1 Carpark",
+              "Baths": "2 BA",
+              "Beds": "3 BR",
+              "External": 312,
+              "Unit/Lot": "48"
+            },
+            {
+              "Price": 849000,
+              "Internal": 140.14,
+              "Status": "Available",
+              "Car Park": "1 Garage + 1 Carpark",
+              "Baths": "2 BA",
+              "Beds": "3 BR",
+              "External": 278,
+              "Unit/Lot": "40"
+            },
+            {
+              "Price": 679000,
+              "Internal": 97.85,
+              "Status": "Available",
+              "Car Park": "1 Garage + 1 Carpark",
+              "Baths": "1 BA",
+              "Beds": "2 BR",
+              "External": 193,
+              "Unit/Lot": "33"
+            },
+            {
+              "Price": 879000,
+              "Internal": 135.53,
+              "Status": "Available",
+              "Car Park": "1 Garage + 1 Carpark",
+              "Baths": "2 BA",
+              "Beds": "3 BR",
+              "External": 288,
+              "Unit/Lot": "35"
+            },
+            {
+              "Price": 849000,
+              "Internal": 137.84,
+              "Status": "Available",
+              "Car Park": "1 Garage + 1 Carpark",
+              "Baths": "2 BA",
+              "Beds": "3 BR",
+              "External": 270,
+              "Unit/Lot": "44"
+            },
+            {
+              "Price": 679000,
+              "Internal": 97.85,
+              "Status": "Available",
+              "Car Park": "1 Garage + 1 Carpark",
+              "Baths": "1 BA",
+              "Beds": "2 BR",
+              "External": 193,
+              "Unit/Lot": "34"
+            },
+            {
+              "Price": 709000,
+              "Internal": 104.43,
+              "Status": "Available",
+              "Car Park": "1 Garage + 1 Carpark",
+              "Baths": "2 BA",
+              "Beds": "2 BR",
+              "External": 183,
+              "Unit/Lot": "51"
+            },
+            {
+              "Price": 849000,
+              "Internal": 138,
+              "Status": "Available",
+              "Car Park": "1 Garage + 1 Carpark",
+              "Baths": "2 BA",
+              "Beds": "3 BR",
+              "External": 278,
+              "Unit/Lot": "41"
+            },
+            {
+              "Price": 679000,
+              "Internal": 99.23,
+              "Status": "Available",
+              "Car Park": "1 Garage + 1 Carpark",
+              "Baths": "1 BA",
+              "Beds": "2 BR",
+              "External": 193,
+              "Unit/Lot": "31"
+            },
+            {
+              "Price": 889000,
+              "Internal": 137.84,
+              "Status": "Available",
+              "Car Park": "1 Garage + 1 Carpark",
+              "Baths": "2 BA",
+              "Beds": "3 BR",
+              "External": 332,
+              "Unit/Lot": "46"
+            },
+            {
+              "Price": 849000,
+              "Internal": 140.14,
+              "Status": "Available",
+              "Car Park": "1 Garage + 1 Carpark",
+              "Baths": "2 BA",
+              "Beds": "3 BR",
+              "External": 278,
+              "Unit/Lot": "38"
+            },
+            {
+              "Price": 849000,
+              "Internal": 140.58,
+              "Status": "Available",
+              "Car Park": "1 Garage + 1 Carpark",
+              "Baths": "2 BA",
+              "Beds": "3 BR",
+              "External": 270,
+              "Unit/Lot": "45"
+            },
+            {
+              "Price": 849000,
+              "Internal": 138,
+              "Status": "Available",
+              "Car Park": "1 Garage + 1 Carpark",
+              "Baths": "2 BA",
+              "Beds": "3 BR",
+              "External": 278,
+              "Unit/Lot": "37"
+            },
+            {
+              "Price": 879000,
+              "Internal": 145.83,
+              "Status": "Available",
+              "Car Park": "1 Garage + 1 Carpark",
+              "Baths": "2 BA",
+              "Beds": "3 BR",
+              "External": 349,
+              "Unit/Lot": "36"
+            },
+            {
+              "Price": 849000,
+              "Internal": 138,
+              "Status": "Available",
+              "Car Park": "1 Garage + 1 Carpark",
+              "Baths": "2 BA",
+              "Beds": "3 BR",
+              "External": 278,
+              "Unit/Lot": "39"
+            },
+            {
+              "Price": 869000,
+              "Internal": 138.71,
+              "Status": "Available",
+              "Car Park": "1 Garage + 1 Carpark",
+              "Baths": "2 BA",
+              "Beds": "3 BR",
+              "External": 277,
+              "Unit/Lot": "43"
+            },
+            {
+              "Price": 869000,
+              "Internal": 139.15,
+              "Status": "Available",
+              "Car Park": "1 Garage + 1 Carpark",
+              "Baths": "2 BA",
+              "Beds": "3 BR",
+              "External": 271,
+              "Unit/Lot": "42"
+            }
+          ],
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62ddf6265ff4c546d5c_email-coe-street-halswell-christchurch-17c30e29.jpg",
+          "specs": "2–3 beds · 1–2 baths · 2 garages + 1 car park / 1 garage + 1 car park",
+          "text_placement": "compare-coe",
+          "image_placement": "compare-coe-image",
+          "price_xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-coe&\")]]//p[@class=\"home-price\"]",
+          "button_placement": "compare-coe-cta"
+        },
+        {
+          "slug": "lot-955-arbor-green-rolleston",
+          "url": "https://www.thepropertyfactory.co.nz/property/lot-955-arbor-green-rolleston",
+          "city": "Rolleston",
+          "area": "Rolleston",
+          "price": "$699,000",
+          "price_scope": "minimum and maximum of explicit Available stock rows",
+          "stock_rows": [
+            {
+              "External": 297,
+              "Car Park": "1 Garage",
+              "Subdivision": "Arbor Green",
+              "Baths": "2 BA",
+              "Price": 699000,
+              "Beds": "3 BR",
+              "Lot#": "Lot 955",
+              "Internal": 113,
+              "Status": "Available"
+            }
+          ],
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08b6cd70d0cb11b10d16f3_6b08b44aa3c53d6adf48625a_lot-955-arbor-green-rolleston-thumb.jpeg",
+          "specs": "3 beds · 2 baths · 1 garage",
+          "text_placement": "compare-lot955",
+          "image_placement": "compare-lot955-image",
+          "price_xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-lot955&\")]]//p[@class=\"home-price\"]",
+          "button_placement": "compare-lot955-cta"
+        }
+      ],
+      "design": "approved equal-weight property cards",
+      "verified_at": "2026-12-04T01:26:05.818419+00:00",
+      "design_status": "approved_equal_property_generic"
     },
     {
       "key": "auckland-new-builds",
@@ -1577,10 +2208,10 @@
       "saved_at": "2026-12-03T20:57:42.283314+00:00",
       "saved_html": "runs/generic-equal-weight-pilot/saved.html",
       "saved_sha256": "0983be98524f28b8077a7c6d55490b9f2df09f7974ffa34e58fbd3c0dd32e82f",
-      "sync_enabled": false,
+      "sync_enabled": true,
       "sync_pending_reason": "Karan confirmed the other ChatGPT job has NOT excluded these IDs yet; keep this cloud sync pending until ownership is confirmed.",
       "browser_ui_verified": false,
-      "design_status": "equal_weight_generic_pilot_awaiting_karan_review",
+      "design_status": "approved_equal_property_generic",
       "design": "four equal property cards; no single-property hero; properties before quiz",
       "pilot_manifest": "runs/generic-equal-weight-pilot/manifest.json"
     }

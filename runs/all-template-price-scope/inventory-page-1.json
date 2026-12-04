@@ -1,0 +1,3317 @@
+{
+  "templates": [
+    {
+      "id": "3992739000195669098",
+      "name": "$20,000 Bonus",
+      "subject": "Delicious Free Money - $20,000 BONUS",
+      "folder": {
+        "name": "Mark's Folder",
+        "id": "3992739000182265037"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-12-02T13:59:58+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000078407003",
+      "name": "$25,000 Discount on Next Sale 3 Derrett Place",
+      "subject": "$25,000 Discount on Next  Sale 3 Derrett Place, Mangere Bridge",
+      "folder": {
+        "name": "Chrissie's Templates",
+        "id": "3992739000074264003"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2022-11-25T14:47:30+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000172086026",
+      "name": "02/07/2025 - Attended  Webinar Follow Up",
+      "subject": "Spreadsheet + Webinar Recording",
+      "folder": {
+        "name": "Jonathan's templates",
+        "id": "3992739000027331561"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-07-03T11:06:36+12:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000172086017",
+      "name": "02/07/2025 - No Attendance  Webinar Follow Up",
+      "subject": "Last night's recording",
+      "folder": {
+        "name": "Jonathan's templates",
+        "id": "3992739000027331561"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-07-03T10:47:37+12:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000037863096",
+      "name": "02/09/21 Webinar Reminder",
+      "subject": "Join us for our upcoming webinar this Thursday!",
+      "folder": {
+        "name": "Public Email Templates",
+        "id": "3992739000000000077"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-08-18T08:58:08+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000140499037",
+      "name": "07/11/2024 - Attended Webinar Follow Up",
+      "subject": "Webinar Recording",
+      "folder": {
+        "name": "Jonathan's templates",
+        "id": "3992739000027331561"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-11-07T11:09:30+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000140499044",
+      "name": "07/11/2024 - No Attended Webinar Follow Up",
+      "subject": "Webinar Recording",
+      "folder": {
+        "name": "Jonathan's templates",
+        "id": "3992739000027331561"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-11-07T11:20:47+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000108120068",
+      "name": "07/12/23 - Attended Webinar Follow Up",
+      "subject": "Thanks for coming to the webinar last night!",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2023-12-07T14:25:55+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000108120110",
+      "name": "07/12/23 - No Attendance Webinar Follow Up",
+      "subject": "Missed the webinar last night?",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2023-12-12T16:58:31+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000251809121",
+      "name": "1 Mangahoe Road - Investor - Review",
+      "subject": "Considering a rental in Mount Wellington?",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-12-04T14:11:22+13:00",
+      "content_type": "html",
+      "rid": "be6e62f6-d797-4804-be02-ea8901f20c58"
+    },
+    {
+      "id": "3992739000251766105",
+      "name": "1 Mangahoe Road - Owner Occupier and FHB - Review",
+      "subject": "A three-bedroom home at The Glade, Mount Wellington",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-12-04T14:11:07+13:00",
+      "content_type": "html",
+      "rid": "23802729-c960-42ea-9091-20abdedbb090"
+    },
+    {
+      "id": "3992739000236454216",
+      "name": "1. CHC First Home Buyer 2026 - Email Confirmation",
+      "subject": "You're locked in for Wednesday 23 September",
+      "folder": {
+        "name": "Christchurch First Home Buyer Event 2026",
+        "id": "3992739000236454214",
+        "rid": "e9402b26-0fe8-4a71-ad63-63bf3de4a7a5"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-08-28T09:34:02+12:00",
+      "content_type": "html",
+      "rid": "974dd9e1-be27-4a02-9333-8f8467c3ec8f"
+    },
+    {
+      "id": "3992739000248049534",
+      "name": "1. CHC Investment Evening 2026 - Email Confirmation",
+      "subject": "You’re booked in for Wednesday 25 November",
+      "folder": {
+        "name": "CHC Investment Evening 2026",
+        "id": "3992739000248049532",
+        "rid": "6fdf5fb3-5ac9-4b90-90a8-f4a9e0f62893"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-11-13T18:29:46+13:00",
+      "content_type": "html",
+      "rid": "34efbfe3-f6fb-4bce-bc48-df14064963a5"
+    },
+    {
+      "id": "3992739000220818032",
+      "name": "1. CHC Investment Trade Show 2026 - Email Confirmation",
+      "subject": "You're booked in for Wednesday 27 May",
+      "folder": {
+        "name": "Christchurch Trade Show 2026",
+        "id": "3992739000220818030",
+        "rid": "91fbfb30-4f26-42bb-9310-1f8b634b82a3"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-05-01T10:52:29+12:00",
+      "content_type": "html",
+      "rid": "5e4cf739-dbbe-4783-8e97-3e293f3b98dd"
+    },
+    {
+      "id": "3992739000086787257",
+      "name": "1. EI Guide - Nurture Cold Emails",
+      "subject": "This might be helpful for growing your property portfolio",
+      "folder": {
+        "name": "Contact Re-Engaging",
+        "id": "3992739000033198227"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-06-20T11:59:35+12:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000101906256",
+      "name": "1. FHB - Market Heating Up",
+      "subject": "The market is heating up, time to talk ${!Contacts.First_Name}?",
+      "folder": {
+        "name": "Contact Re-Engaging",
+        "id": "3992739000033198227"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2023-10-06T12:30:36+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000086787027",
+      "name": "1. FHB Guide - Nurture Cold Emails",
+      "subject": "Thought this might help you find your first home!",
+      "folder": {
+        "name": "Contact Re-Engaging",
+        "id": "3992739000033198227"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2023-03-24T11:44:04+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000086787046",
+      "name": "1. FTI Guide - Nurture Cold Emails",
+      "subject": "This might be helpful in hunting for your first investment property",
+      "folder": {
+        "name": "Contact Re-Engaging",
+        "id": "3992739000033198227"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2023-03-22T12:10:10+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000238591542",
+      "name": "1. New Inquiry - Existing Investor - Call 1 - Follow Up Sequence",
+      "subject": "Tried calling you",
+      "folder": {
+        "name": "New Inquiry - Follow Up Sequence",
+        "id": "3992739000238591522",
+        "rid": "112d93de-5c85-4f30-9371-ffbe6436abde"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-09-17T18:32:40+12:00",
+      "content_type": "html",
+      "rid": "518f21b7-4c36-4146-8f30-169bb604b87b"
+    },
+    {
+      "id": "3992739000238591536",
+      "name": "1. New Inquiry - First Home Buyer - Call 1 - Follow Up Sequence",
+      "subject": "Tried calling you",
+      "folder": {
+        "name": "New Inquiry - Follow Up Sequence",
+        "id": "3992739000238591522",
+        "rid": "112d93de-5c85-4f30-9371-ffbe6436abde"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-09-17T18:32:43+12:00",
+      "content_type": "html",
+      "rid": "f2bb863a-70af-471b-b2d9-2a54cbcfb42b"
+    },
+    {
+      "id": "3992739000238591539",
+      "name": "1. New Inquiry - First Time Investor - Call 1 - Follow Up Sequence",
+      "subject": "Tried calling you",
+      "folder": {
+        "name": "New Inquiry - Follow Up Sequence",
+        "id": "3992739000238591522",
+        "rid": "112d93de-5c85-4f30-9371-ffbe6436abde"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-09-17T18:32:48+12:00",
+      "content_type": "html",
+      "rid": "a325fd27-344e-4ac9-ac22-74b4199b2112"
+    },
+    {
+      "id": "3992739000238591548",
+      "name": "1. New Inquiry - Generic - Call 1 - Follow Up Sequence",
+      "subject": "Tried calling you",
+      "folder": {
+        "name": "New Inquiry - Follow Up Sequence",
+        "id": "3992739000238591522",
+        "rid": "112d93de-5c85-4f30-9371-ffbe6436abde"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-09-17T18:32:51+12:00",
+      "content_type": "html",
+      "rid": "9f51b1b1-16b1-49b8-9b7f-30dab58af95a"
+    },
+    {
+      "id": "3992739000238591545",
+      "name": "1. New Inquiry - Owner Occupier - Call 1 - Follow Up Sequence",
+      "subject": "Tried calling you",
+      "folder": {
+        "name": "New Inquiry - Follow Up Sequence",
+        "id": "3992739000238591522",
+        "rid": "112d93de-5c85-4f30-9371-ffbe6436abde"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-09-17T18:32:54+12:00",
+      "content_type": "html",
+      "rid": "6c100353-72d6-4d0d-8f47-a97e28ba4011"
+    },
+    {
+      "id": "3992739000238587090",
+      "name": "1. Re-Engage - Existing Investor - Call 1 - Follow Up Sequence",
+      "subject": "Did you end up buying?",
+      "folder": {
+        "name": "Re-Engage - Follow Up Sequence",
+        "id": "3992739000238587078",
+        "rid": "df2c71be-2da7-4780-9c31-05703fef36e6"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-09-17T16:28:08+12:00",
+      "content_type": "html",
+      "rid": "b0c4c3a4-b548-4add-8a8b-be030cec9b60"
+    },
+    {
+      "id": "3992739000238587080",
+      "name": "1. Re-Engage - First Home Buyer - Call 1 - Follow Up Sequence",
+      "subject": "Did you end up buying?",
+      "folder": {
+        "name": "Re-Engage - Follow Up Sequence",
+        "id": "3992739000238587078",
+        "rid": "df2c71be-2da7-4780-9c31-05703fef36e6"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-09-17T16:28:06+12:00",
+      "content_type": "html",
+      "rid": "821fa6a9-208f-4bec-bc70-acfd1366f488"
+    },
+    {
+      "id": "3992739000238587083",
+      "name": "1. Re-Engage - First Time Investor - Call 1 - Follow Up Sequence",
+      "subject": "Did you end up buying?",
+      "folder": {
+        "name": "Re-Engage - Follow Up Sequence",
+        "id": "3992739000238587078",
+        "rid": "df2c71be-2da7-4780-9c31-05703fef36e6"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-09-17T16:28:07+12:00",
+      "content_type": "html",
+      "rid": "c6b543df-b531-485b-a389-a443655e5089"
+    },
+    {
+      "id": "3992739000238587096",
+      "name": "1. Re-Engage - Generic - Call 1 - Follow Up Sequence",
+      "subject": "Did you end up buying?",
+      "folder": {
+        "name": "Re-Engage - Follow Up Sequence",
+        "id": "3992739000238587078",
+        "rid": "df2c71be-2da7-4780-9c31-05703fef36e6"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-09-17T16:28:10+12:00",
+      "content_type": "html",
+      "rid": "b51e884a-7e26-4918-9eaf-8093a9ef3582"
+    },
+    {
+      "id": "3992739000238587093",
+      "name": "1. Re-Engage - Owner Occupier - Call 1 - Follow Up Sequence",
+      "subject": "Did you end up buying?",
+      "folder": {
+        "name": "Re-Engage - Follow Up Sequence",
+        "id": "3992739000238587078",
+        "rid": "df2c71be-2da7-4780-9c31-05703fef36e6"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-09-17T16:28:09+12:00",
+      "content_type": "html",
+      "rid": "ba92a15b-549c-44dd-a793-14f835eccc23"
+    },
+    {
+      "id": "3992739000127333071",
+      "name": "1.1 EI Cashflow - Nurture Cold Emails 2024",
+      "subject": "Cashflow spreadsheet attached",
+      "folder": {
+        "name": "Contact Re-Engaging",
+        "id": "3992739000033198227"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-06-20T12:19:38+12:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000127333080",
+      "name": "1.1 FTI Cashflow - Nurture Cold Emails 2024",
+      "subject": "Cashflow spreadsheet attached",
+      "folder": {
+        "name": "Contact Re-Engaging",
+        "id": "3992739000033198227"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-06-20T12:24:17+12:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000116601227",
+      "name": "1/500 Te Atatu Road with RFC Button",
+      "subject": "$530,000 for a 1 Bedroom in Te Atatu Peninsula!",
+      "folder": {
+        "name": "Old Templates",
+        "id": "3992739000111339044"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-03-04T11:27:40+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000134960171",
+      "name": "10 Goldsmith Place - Marketing Email",
+      "subject": "Homes from $549,000",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-09-13T15:53:05+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000243933041",
+      "name": "104 North Parade, Richmond, Christchurch - Generic",
+      "subject": "Single-level in Richmond from $599,000",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-10-19T17:49:09+13:00",
+      "content_type": "html",
+      "rid": "72249779-c4a2-4807-9dfc-dbb38c5c07d6"
+    },
+    {
+      "id": "3992739000189776302",
+      "name": "11 Bernard Street, Christchurch - Marketing Email_Cloned",
+      "subject": "Smart Investment — 500m from Hagley Park, Christchurch",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-11-05T16:20:23+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000246688421",
+      "name": "11 Cargill - Excellent value",
+      "subject": "Standout Investment Property - Christchurch",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-12-03T14:26:18+13:00",
+      "content_type": "html",
+      "rid": "f24729d2-dfd9-48f0-a11e-407f90713d03"
+    },
+    {
+      "id": "3992739000246982095",
+      "name": "11 Cargill - First Home Buyers Dream",
+      "subject": "First Home Buyers Dream -  $539,000 -  Christchurch",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-11-06T16:14:30+13:00",
+      "content_type": "html",
+      "rid": "65cdf379-caf5-4dd6-9253-e8fad089b4a2"
+    },
+    {
+      "id": "3992739000247231385",
+      "name": "11 Cargill Place Richmond - Owner Occupier and FHB",
+      "subject": "2 bed, 2 bath -  large 84m2 - from $539,000",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-11-09T16:03:19+13:00",
+      "content_type": "html",
+      "rid": "94c73bf7-fe06-47f9-8c54-a9f3cf8c157c"
+    },
+    {
+      "id": "3992739000246360062",
+      "name": "11 Cargill Place Richmond - Owner Occupier and FHB - Final",
+      "subject": "Richmond homes with two bathrooms, from $539,000",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-11-09T16:01:17+13:00",
+      "content_type": "html",
+      "rid": "425a80bd-c61d-47f1-a70e-77b3a166715e"
+    },
+    {
+      "id": "3992739000217330328",
+      "name": "11 Hobson Street, Hamilton - $10K cashback__Luisa",
+      "subject": "11 Hobson Street - High-Growth Hamilton Investment Opportunity from $589k",
+      "folder": {
+        "name": "Luisas Templates",
+        "id": "3992739000162191023"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-04-09T14:37:58+12:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "25b4a410-1c85-4d58-a6e0-1f4f7c9ac212"
+    },
+    {
+      "id": "3992739000189776338",
+      "name": "11 Hobson Street, Hamilton - Marketing Email_",
+      "subject": "High-Growth Hamilton Investment Opportunity",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-10-30T13:35:57+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000182546394",
+      "name": "11 Humboldt Street - Christchurch - Marketing Email",
+      "subject": "Standalone Townhouses - 5% yield - 11 Humboldt Street, Christchurch",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-09-11T13:09:41+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000182476774",
+      "name": "11 Humboldt Street, Sydenham",
+      "subject": "NEW Release - 2 bedroom 2 bath in Sydenham, Christchurch from $539k",
+      "folder": {
+        "name": "Alfred",
+        "id": "3992739000127507021"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-09-11T11:28:56+12:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000241204315",
+      "name": "11 Kain Ave",
+      "subject": "Rotorua - Perfect high-yield Investment or smart owner occupier?",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-10-01T16:16:35+13:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "fba6cd54-2957-41d3-a182-481c3947523b"
+    },
+    {
+      "id": "3992739000241204552",
+      "name": "11 Kain Ave - Owner Occupier",
+      "subject": "Rotorua - Your Next Home Awaits",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-10-01T16:38:36+13:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "22a62899-4140-43f9-9824-aa7a3458f5a8"
+    },
+    {
+      "id": "3992739000111499084",
+      "name": "110 Alfriston Road, Manurewa with RFC Button",
+      "subject": "110 Alfriston Road, Manurewa. Almost Complete!",
+      "folder": {
+        "name": "Old Templates",
+        "id": "3992739000111339044"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-01-11T14:12:09+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000222582317",
+      "name": "111 Haverstock Road - Auckland",
+      "subject": "Mt Albert Grammar Zoned Homes in the heart of Sandringham From $799K",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-05-14T14:14:16+12:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "7b9beb4f-e8b9-4d6e-996a-3c31861fd27f"
+    },
+    {
+      "id": "3992739000184026133",
+      "name": "111 Settlers Ave - Hobsonville, Auckland - Marketing Email",
+      "subject": "Cashflow Positive Options - 6.52% Yield - Hobsonville, Auckland",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-10-09T16:37:54+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000113023153",
+      "name": "112 Wildberry Street",
+      "subject": "3 bedroom and garage - Only 2 left!",
+      "folder": {
+        "name": "Old Templates",
+        "id": "3992739000111339044"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-02-16T15:52:09+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000117642051",
+      "name": "112 Wildberry Street - 1 left",
+      "subject": "Only 1 unit left - 3 bedroom and garage from $650,000",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-05-09T16:05:53+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000113109125",
+      "name": "112 Wildberry Street - Anzar",
+      "subject": "3 bedroom and garage just $639,000 - 5.12% Yield!",
+      "folder": {
+        "name": "Old Templates",
+        "id": "3992739000111339044"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-01-30T15:35:49+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000241939047",
+      "name": "114 Coronation Road, Mangere Bridge, Auckland - FHB/Owner Occupier",
+      "subject": "Mangere Bridge, Auckland from $599,000",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-10-08T11:12:28+13:00",
+      "content_type": "html",
+      "rid": "388a6842-0a70-4c8d-8c25-88bb6ee5fc4a"
+    },
+    {
+      "id": "3992739000241939033",
+      "name": "114 Coronation Road, Mangere Bridge, Auckland - Investor",
+      "subject": "Mangere Bridge, Auckland from $599,000",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-10-08T09:59:13+13:00",
+      "content_type": "html",
+      "rid": "0946c148-8442-450d-bbea-f6d13c300630"
+    },
+    {
+      "id": "3992739000203223249",
+      "name": "118 McFaddens Road, St Albans - Marketing",
+      "subject": "Smart Buying in St Albans: Brand-New Townhouses from $579,000",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-01-15T17:40:37+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000161805303",
+      "name": "120 Hastings Street East - Christchurch",
+      "subject": "Pre-Release Offer: $10K Cashback - 5.31% Gross Yield - Christchurch",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-05-22T08:55:59+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000164212088",
+      "name": "120 Hastings Street East - Christchurch_Ben",
+      "subject": "120 Hastings Street East, Christchurch - 5.21% Gross Yield",
+      "folder": {
+        "name": "Ben's Templates",
+        "id": "3992739000164212082"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-05-21T16:14:14+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000115014031",
+      "name": "124 Lonsdale Street, Christchurch",
+      "subject": "3 Bedroom Coastal Living from $699,000",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-02-21T09:38:27+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000134170019",
+      "name": "13 Warrington Street- Marketing Email",
+      "subject": "Homes from $489,000",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-09-10T11:47:07+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000134739023",
+      "name": "13 Warrington Street- Marketing TEST Training",
+      "subject": "The Property Factory - Homes from $489,000",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-09-10T11:04:05+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000195043092",
+      "name": "136 Ranolf Street, Glenholme, Rotorua",
+      "subject": "136 Ranolf Street, Glenholme, Rotorua",
+      "folder": {
+        "name": "New Template _ Ivy",
+        "id": "3992739000162566130"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-11-27T14:20:39+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000184409544",
+      "name": "136 Ranolf Street, Glenholme, Rotorua",
+      "subject": "New Release in Rotorua  - Single level 2 bed Townhouses only $610,000",
+      "folder": {
+        "name": "Alfred",
+        "id": "3992739000127507021"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-09-25T12:17:14+12:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000209630172",
+      "name": "136 Ranolf Street, Rotorua - Marketing Email_Luisa",
+      "subject": "136 Ranolf Street - Rotorua - two bedroom, two bathroom homes priced at  $599,000",
+      "folder": {
+        "name": "Luisas Templates",
+        "id": "3992739000162191023"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-02-26T13:51:31+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000245432676",
+      "name": "14 Brighton Street, Kaikōura - Generic",
+      "subject": "Own a slice of Kaikōura - 14 Brighton Street",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-10-28T20:34:51+13:00",
+      "content_type": "html",
+      "rid": "acc1d6e0-2ff7-4fb8-a288-f90fb83292c5"
+    },
+    {
+      "id": "3992739000129400005",
+      "name": "14 Roland Hill - 4 bedroom - $799,000",
+      "subject": "1 left - completed 4 Bedroom New Build for $799,000 in Auckland",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-07-10T09:38:01+12:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000130651168",
+      "name": "14 Roland Hill - 4 bedroom - $799,000_Alfred Unit 2",
+      "subject": "1 left - completed 4 Bedroom New Build for $799,000 in Auckland",
+      "folder": {
+        "name": "Alfred",
+        "id": "3992739000127507021"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-07-23T10:57:36+12:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000127479642",
+      "name": "14 Roland Hill - Frankie",
+      "subject": "Completed 4 Bedroom New Build for $799,000 in Auckland",
+      "folder": {
+        "name": "Frankie",
+        "id": "3992739000123190488"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-06-21T16:00:47+12:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000127474317",
+      "name": "14 Roland Hill - Personal Email",
+      "subject": "4 bedroom completed new build for $799,000 in Auckland",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-06-21T11:18:17+12:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000127507027",
+      "name": "14 Roland Hill - Personal Email_Alfred",
+      "subject": "4 bedroom completed new build for $799,000 in Glen Eden, Auckland",
+      "folder": {
+        "name": "Alfred",
+        "id": "3992739000127507021"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-06-21T11:33:10+12:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000243933038",
+      "name": "14 Whiteleigh Avenue, Addington, Christchurch - FHB/Owner Occupier",
+      "subject": "Brand new in Addington at $415,000",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-10-19T17:47:37+13:00",
+      "content_type": "html",
+      "rid": "28c2a93e-4402-413a-a653-975e889ae64c"
+    },
+    {
+      "id": "3992739000243933035",
+      "name": "14 Whiteleigh Avenue, Addington, Christchurch - Investors",
+      "subject": "Entry Level Christchurch Investment | Priced from $415,000",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-10-19T17:46:27+13:00",
+      "content_type": "html",
+      "rid": "8ec53041-ac04-4412-bcd5-cbbc1d41b955"
+    },
+    {
+      "id": "3992739000160899066",
+      "name": "149 Purchas Street - Christchuch_Kim",
+      "subject": "Presale Opportunity - Christchurch City Fringe - $519,000 - Christchurch",
+      "folder": {
+        "name": "Kim's Templates",
+        "id": "3992739000152895959"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-05-02T14:16:20+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000160909250",
+      "name": "149 Purchas Street - Christchurch",
+      "subject": "Off Market Opportunity - Christchurch City Fringe -  from $519,000 - Christchurch",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-05-02T09:47:03+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000162191029",
+      "name": "149 Purchas Street - Christchurch_Luisa",
+      "subject": "Off Market Opportunity - Christchurch City Fringe -  from $519,000 - Christchurch",
+      "folder": {
+        "name": "Luisas Templates",
+        "id": "3992739000162191023"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-05-09T11:17:30+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000181212722",
+      "name": "15 Cargill Place - Christchurch - Marketing Email",
+      "subject": "Smart Investment Opportunity – Richmond, Christchurch",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-09-04T13:54:04+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000181560028",
+      "name": "15 Cargill Place - Christchurch - Marketing Email_Kim",
+      "subject": "Smart Investment Opportunity – Richmond, Christchurch",
+      "folder": {
+        "name": "Kim's Templates",
+        "id": "3992739000152895959"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-09-10T16:56:40+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000076052097",
+      "name": "15 JOLLIE STREET, LINWOOD, CHRISTCHURCH  INV",
+      "subject": "Hi ${!Contacts.First_Name}, NEW LISTING: Christchurch 2 bed with Garage!",
+      "folder": {
+        "name": "Aizaz Templates",
+        "id": "3992739000047966150"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2022-10-21T12:20:58+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000076052073",
+      "name": "15 JOLLIE STREET, LINWOOD, CHRISTCHURCH FHB",
+      "subject": "Hi ${!Contacts.First_Name}, NEW LISTING: Christchurch 2 bed with Garage!",
+      "folder": {
+        "name": "Aizaz Templates",
+        "id": "3992739000047966150"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2022-10-21T12:10:12+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000111870028",
+      "name": "15 Line Road with RFC Button",
+      "subject": "Starting from $839,000 in Glen Innes!",
+      "folder": {
+        "name": "Old Templates",
+        "id": "3992739000111339044"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-01-16T14:01:41+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000247626152",
+      "name": "15 Picton Avenue Riccarton - Investor",
+      "subject": "Stand Out Riccarton Investment: 3 beds, 3 baths + garage",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-11-12T11:59:24+13:00",
+      "content_type": "html",
+      "rid": "d86b14fe-387b-464f-8508-da54f4e75111"
+    },
+    {
+      "id": "3992739000247811316",
+      "name": "15 Picton Avenue Riccarton - Investor Sales Team",
+      "subject": "Stand Out Riccarton Investment: 3 beds, 3 baths + garage - $819,000",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-11-12T12:00:56+13:00",
+      "content_type": "html",
+      "rid": "edc61174-022b-4858-9dc0-96f6f56b6feb"
+    },
+    {
+      "id": "3992739000247556060",
+      "name": "15 Picton Avenue Riccarton - Owner Occupier and FHB",
+      "subject": "Picton Avenue: 3 beds, garage & north-facing living",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-11-12T11:26:37+13:00",
+      "content_type": "html",
+      "rid": "46e0d829-8887-48f9-ae13-56b098b2d71d"
+    },
+    {
+      "id": "3992739000247811275",
+      "name": "15 Picton Avenue Riccarton - Owner Occupier and FHB_Cloned",
+      "subject": "Picton Avenue: 3 beds, garage & north-facing living",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-11-12T11:46:20+13:00",
+      "content_type": "html",
+      "rid": "47f0aaea-0fed-4b8a-b32e-ce3c48e4f82c"
+    },
+    {
+      "id": "3992739000180975152",
+      "name": "152 C Hills Road",
+      "subject": "Luxury Architecturally Designed stand alone home near completion",
+      "folder": {
+        "name": "Kim's Templates",
+        "id": "3992739000152895959"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-09-02T13:42:44+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000180821436",
+      "name": "152 Hills road, edgeware",
+      "subject": "3bedroom double garage Standalone Homes in Hills Road, Edgeware - Alfred from the Property Factory",
+      "folder": {
+        "name": "Alfred",
+        "id": "3992739000127507021"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-08-30T13:48:35+12:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000188248740",
+      "name": "16 Darley Street",
+      "subject": "High-Growth Hamilton Investment | 5.3–5.4% Yields | 10% Deposit",
+      "folder": {
+        "name": "Kim's Templates",
+        "id": "3992739000152895959"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-10-22T17:12:27+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000209185376",
+      "name": "16 Darley Street, Hamilton - Marketing Email__Luisa",
+      "subject": "High-Growth Hamilton Investment Opportunity",
+      "folder": {
+        "name": "Luisas Templates",
+        "id": "3992739000162191023"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-02-24T13:00:41+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000136818001",
+      "name": "16 Moule Street - Marketing Email",
+      "subject": "3 bedroom and Garage starting at $709,000 - Addington , Christchurch",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-10-02T09:59:27+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000125418001",
+      "name": "16 Sladden Street - Marketing Email",
+      "subject": "Wellington New Builds With 6.06% Gross Yield",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-05-29T16:15:19+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000126441079",
+      "name": "16 Sladden Street - Marketing Email_Training",
+      "subject": "Only 1 left at $565,000!!",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-06-12T10:02:25+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000125418022",
+      "name": "16 Sladden Street - Personal Email",
+      "subject": "Wellington New Builds $60,000 Below Valuation",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-05-29T16:25:52+12:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000127474481",
+      "name": "16 Sladden Street - Personal Email - Frankie",
+      "subject": "Wellington New Builds $60,000 Below Valuation",
+      "folder": {
+        "name": "Frankie",
+        "id": "3992739000123190488"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-06-25T11:11:48+12:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000175589954",
+      "name": "16 Sladden Street - Personal Email_Cloned Alfred",
+      "subject": "Priced reduced to $499,000 - Brand new 2 bedroom townhouses 5 min walk from Naenae train station in Lower Hutt",
+      "folder": {
+        "name": "Alfred",
+        "id": "3992739000127507021"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-07-28T11:43:28+12:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000090391531",
+      "name": "16 Stackwood Ave",
+      "subject": "Reduced Price Turnkey almost completed House and Land Package",
+      "folder": {
+        "name": "Chrissie's Templates",
+        "id": "3992739000074264003"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2023-05-04T15:00:41+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000227839012",
+      "name": "160 Clarence Street - Riccarton, Christchurch",
+      "subject": "Entry Level Investment | $439,000 | Airbnb Consent",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-06-25T16:46:16+12:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "864375e7-8a1c-454f-a20f-f4841ee6c072"
+    },
+    {
+      "id": "3992739000248517066",
+      "name": "163 Deans Avenue Christchurch - Investor",
+      "subject": "A Hagley Park address for your next investment",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-12-02T02:16:19+13:00",
+      "content_type": "html",
+      "rid": "e91a532b-4671-4922-97df-a83bd2280f85"
+    },
+    {
+      "id": "3992739000248534066",
+      "name": "163 Deans Avenue Christchurch - Owner Occupier and FHB",
+      "subject": "Hagley Park opposite, a private lift at home",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-12-02T02:16:28+13:00",
+      "content_type": "html",
+      "rid": "087e74b4-a639-497f-9f17-d133a102ad59"
+    },
+    {
+      "id": "3992739000065629602",
+      "name": "164 BORDESLEY STREET, PHILLIPSTOWN FHB",
+      "subject": "Hi ${!Contacts.First_Name}, New Development on Bordesley Street Christchurch from $589,000",
+      "folder": {
+        "name": "Aizaz Templates",
+        "id": "3992739000047966150"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2022-06-23T11:56:50+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000065629616",
+      "name": "164 BORDESLEY STREET, PHILLIPSTOWN investor",
+      "subject": "Hi ${!Contacts.First_Name}, New Development with 4% Yields on Bordesley Street  from $589,000",
+      "folder": {
+        "name": "Aizaz Templates",
+        "id": "3992739000047966150"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2022-06-23T12:06:56+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000219269060",
+      "name": "165 Cranford Street, St Albans",
+      "subject": "St Albans, Single Level - 1 bed, 1 bath and Parking,  $460,000",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-04-21T13:09:28+12:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "e9629d37-be30-4958-8358-4e3f07a117d8"
+    },
+    {
+      "id": "3992739000111739001",
+      "name": "17 Highsted with RFC Button",
+      "subject": "Last one left at 17 Highsted for only $599,000!",
+      "folder": {
+        "name": "Old Templates",
+        "id": "3992739000111339044"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-01-13T14:18:23+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000048813113",
+      "name": "176 HASTINGS STREET, WALTHAM, CHRISTCHURCH, TOWNHOUSES",
+      "subject": "Hi ${!Contacts.First_Name}, Brand New Development - Waltham Christchurch Townhouses",
+      "folder": {
+        "name": "Aizaz Templates",
+        "id": "3992739000047966150"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2021-12-22T15:44:52+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000191026200",
+      "name": "187 Fitz transfer to 332 Oxford Terrace - Marketing Email_Cloned",
+      "subject": "Riverside Living, Prime Location – 332 Oxford Terrace, Christchurch Central",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-11-06T16:40:18+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000142817077",
+      "name": "187 Fitzgerald - Christchurch - Marketing Email",
+      "subject": "CBD Christchurch Location, last 2 bed home a whopping 90m2 - Priced at $599,000",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-07-23T19:07:14+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000092352839",
+      "name": "192 Hills Rd",
+      "subject": "Christchurch Townhouses",
+      "folder": {
+        "name": "Chrissie's Templates",
+        "id": "3992739000074264003"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2023-05-31T14:59:49+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000069762659",
+      "name": "2  bedroom Tauranga",
+      "subject": "Hi ${!Contacts.First_Name}, 2 beds in Tauranga from $789,000",
+      "folder": {
+        "name": "Aizaz Templates",
+        "id": "3992739000047966150"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2022-08-05T11:14:44+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000238552129",
+      "name": "2 Allright Place, Mount Wellington",
+      "subject": "Mount Wellington, Auckland — From $499,000",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-09-17T14:37:59+12:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "8a0cdd43-b313-4224-bb5c-d20014acbf55"
+    },
+    {
+      "id": "3992739000226104018",
+      "name": "2 Eversley Street - Timaru",
+      "subject": "3 Bedroom New Builds in Timaru - $575k",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-06-11T09:45:35+12:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "cf1950cd-a80c-41da-82e9-d1adce798f38"
+    },
+    {
+      "id": "3992739000053917645",
+      "name": "2 months ago PMC email",
+      "subject": "Hi ${!Contacts.First_Name}, are you still searching for property?",
+      "folder": {
+        "name": "Kyle Templates",
+        "id": "3992739000047967535"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2022-02-18T15:14:14+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000236667036",
+      "name": "2. CHC First Home Buyer 2026 - Reminder 2",
+      "subject": "1 week to go - Wed 23 September",
+      "folder": {
+        "name": "Christchurch First Home Buyer Event 2026",
+        "id": "3992739000236454214",
+        "rid": "e9402b26-0fe8-4a71-ad63-63bf3de4a7a5"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-08-28T09:51:48+12:00",
+      "content_type": "html",
+      "rid": "e5a4661b-9b08-47dc-9a86-6af2ff842645"
+    },
+    {
+      "id": "3992739000248049563",
+      "name": "2. CHC Investment Evening 2026 - Reminder 1",
+      "subject": "1 week to go: Wed 25 November",
+      "folder": {
+        "name": "CHC Investment Evening 2026",
+        "id": "3992739000248049532",
+        "rid": "6fdf5fb3-5ac9-4b90-90a8-f4a9e0f62893"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-11-13T18:37:13+13:00",
+      "content_type": "html",
+      "rid": "96d0fa73-b1e7-4947-8e97-03288fb1cf57"
+    },
+    {
+      "id": "3992739000220818035",
+      "name": "2. CHC Investment Trade Show 2026 - Reminder 2",
+      "subject": "1 week to go - Wed 27 May",
+      "folder": {
+        "name": "Christchurch Trade Show 2026",
+        "id": "3992739000220818030",
+        "rid": "91fbfb30-4f26-42bb-9310-1f8b634b82a3"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-05-01T11:52:13+12:00",
+      "content_type": "html",
+      "rid": "13fbbe26-8441-4112-8b09-439a2c0c8e51"
+    },
+    {
+      "id": "3992739000088263239",
+      "name": "2. EI ICR - Nurture Cold Emails",
+      "subject": "${!Contacts.First_Name}, how much do you know about your buying power?",
+      "folder": {
+        "name": "Contact Re-Engaging",
+        "id": "3992739000033198227"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2023-04-06T11:42:00+12:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000087800177",
+      "name": "2. FHB ICR - Nurture Cold Emails",
+      "subject": "${!Contacts.First_Name}, do you know how much you can afford for your first home?",
+      "folder": {
+        "name": "Contact Re-Engaging",
+        "id": "3992739000033198227"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2023-03-31T14:37:28+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000087800184",
+      "name": "2. FTI ICR - Nurture Cold Emails",
+      "subject": "${!Contacts.First_Name}, how much do you know about your buying power?",
+      "folder": {
+        "name": "Contact Re-Engaging",
+        "id": "3992739000033198227"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2023-04-04T17:06:38+12:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000238591485",
+      "name": "2. Re-Engage - Existing Investor - Call 2 - Follow Up Sequence",
+      "subject": "Two years is never just two years",
+      "folder": {
+        "name": "Re-Engage - Follow Up Sequence",
+        "id": "3992739000238587078",
+        "rid": "df2c71be-2da7-4780-9c31-05703fef36e6"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-09-17T17:57:48+12:00",
+      "content_type": "html",
+      "rid": "52ab9611-9656-48a3-a1b8-eb2d9b49a73f"
+    },
+    {
+      "id": "3992739000238591514",
+      "name": "2. Re-Engage - First Home Buyer - Call 2 - Follow Up Sequence",
+      "subject": "What two years of renting actually costs",
+      "folder": {
+        "name": "Re-Engage - Follow Up Sequence",
+        "id": "3992739000238587078",
+        "rid": "df2c71be-2da7-4780-9c31-05703fef36e6"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-09-17T17:57:46+12:00",
+      "content_type": "html",
+      "rid": "67702e8c-e2c8-4b37-b7ae-86bf9902b75b"
+    },
+    {
+      "id": "3992739000238591476",
+      "name": "2. Re-Engage - First Time Investor - Call 2 - Follow Up Sequence",
+      "subject": "The property you didn't buy",
+      "folder": {
+        "name": "Re-Engage - Follow Up Sequence",
+        "id": "3992739000238587078",
+        "rid": "df2c71be-2da7-4780-9c31-05703fef36e6"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-09-17T17:44:38+12:00",
+      "content_type": "html",
+      "rid": "aa99b4af-53cc-4f8f-9efa-2f0b04cf2dcb"
+    },
+    {
+      "id": "3992739000238591496",
+      "name": "2. Re-Engage - Generic - Call 2 - Follow Up Sequence",
+      "subject": "What waiting actually costs",
+      "folder": {
+        "name": "Re-Engage - Follow Up Sequence",
+        "id": "3992739000238587078",
+        "rid": "df2c71be-2da7-4780-9c31-05703fef36e6"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-09-17T17:44:44+12:00",
+      "content_type": "html",
+      "rid": "ce732e59-4375-4e3b-b7f9-8599b677be25"
+    },
+    {
+      "id": "3992739000238591493",
+      "name": "2. Re-Engage - Owner Occupier - Call 2 - Follow Up Sequence",
+      "subject": "Waiting doesn't close the gap",
+      "folder": {
+        "name": "Re-Engage - Follow Up Sequence",
+        "id": "3992739000238587078",
+        "rid": "df2c71be-2da7-4780-9c31-05703fef36e6"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-09-17T17:44:42+12:00",
+      "content_type": "html",
+      "rid": "c013b31b-8808-4bfb-b365-67bd8a4bb4f7"
+    },
+    {
+      "id": "3992739000128591356",
+      "name": "2.1 Investor ICR - Nurture Cold Emails 2024",
+      "subject": "Do you know how much the banks will lend you?",
+      "folder": {
+        "name": "Contact Re-Engaging",
+        "id": "3992739000033198227"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-07-02T16:14:33+12:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000115300001",
+      "name": "2/500 Te Atatu Road with RFC Button",
+      "subject": "$620,000 for a 2 Bedroom in Te Atatu Peninsula!",
+      "folder": {
+        "name": "Old Templates",
+        "id": "3992739000111339044"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-02-20T13:13:09+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000208341729",
+      "name": "20 Brake road - investment",
+      "subject": "Rare Investment find - 4 bed 4 bath in Riccarton, Christchurch at $829,000!",
+      "folder": {
+        "name": "Alfred",
+        "id": "3992739000127507021"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-02-18T12:45:02+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000205544103",
+      "name": "20 Brake Street",
+      "subject": "Minutes’ Walk to UC – Prime Opportunity Just Released",
+      "folder": {
+        "name": "New Template _ Ivy",
+        "id": "3992739000162566130"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-01-30T16:15:34+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000112805009",
+      "name": "20 Fitzherbert Road with RFC Button",
+      "subject": "NO DEPOSIT & starting from $585,000 in Wainuiomata!",
+      "folder": {
+        "name": "Old Templates",
+        "id": "3992739000111339044"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-01-25T13:13:00+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000239932914",
+      "name": "2026 Event - Attended - First Home Buyer",
+      "subject": "Everything from last night (and Lachie's details)",
+      "folder": {
+        "name": "Christchurch First Home Buyer Event 2026",
+        "id": "3992739000236454214",
+        "rid": "e9402b26-0fe8-4a71-ad63-63bf3de4a7a5"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-09-24T13:27:15+12:00",
+      "content_type": "html",
+      "rid": "ccc4a5b5-d267-497d-9f91-de14eb657a2f"
+    },
+    {
+      "id": "3992739000239932926",
+      "name": "2026 Event - No Attendance - First Home Buyer",
+      "subject": "We missed you last night",
+      "folder": {
+        "name": "Christchurch First Home Buyer Event 2026",
+        "id": "3992739000236454214",
+        "rid": "e9402b26-0fe8-4a71-ad63-63bf3de4a7a5"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-09-24T13:34:26+12:00",
+      "content_type": "html",
+      "rid": "262cb95e-83a9-4c55-a821-7f100d53c54c"
+    },
+    {
+      "id": "3992739000236454196",
+      "name": "2026 Webinar - Attended - First Home Buyer",
+      "subject": "Thanks for last night",
+      "folder": {
+        "name": "August 2026 Webinar - First Home Buyers",
+        "id": "3992739000232559036",
+        "rid": "bdc28376-6d4b-464b-a9a1-60f5afa88d78"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-08-27T12:37:07+12:00",
+      "content_type": "html",
+      "rid": "c825a12b-cb0e-4dee-a626-8866fa5411ae"
+    },
+    {
+      "id": "3992739000236454199",
+      "name": "2026 Webinar - Did NOT Attend - First Home Buyer",
+      "subject": "We missed you last night",
+      "folder": {
+        "name": "August 2026 Webinar - First Home Buyers",
+        "id": "3992739000232559036",
+        "rid": "bdc28376-6d4b-464b-a9a1-60f5afa88d78"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-08-27T12:37:24+12:00",
+      "content_type": "html",
+      "rid": "49221f7e-12ed-428b-8277-d67bdf359729"
+    },
+    {
+      "id": "3992739000232559038",
+      "name": "2026 Webinar Registered 1 - First Home Buyer",
+      "subject": "You're all registered for the webinar",
+      "folder": {
+        "name": "August 2026 Webinar - First Home Buyers",
+        "id": "3992739000232559036",
+        "rid": "bdc28376-6d4b-464b-a9a1-60f5afa88d78"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-07-29T17:59:31+12:00",
+      "content_type": "html",
+      "rid": "ca42eafc-f2e8-410a-934d-c4b61ae99a14"
+    },
+    {
+      "id": "3992739000232559043",
+      "name": "2026 Webinar Registered 2 - First Home Buyer",
+      "subject": "Reminder - Webinar @ Wed Aug 26, 2026 7:00pm - 8:00pm",
+      "folder": {
+        "name": "August 2026 Webinar - First Home Buyers",
+        "id": "3992739000232559036",
+        "rid": "bdc28376-6d4b-464b-a9a1-60f5afa88d78"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-07-29T18:09:27+12:00",
+      "content_type": "html",
+      "rid": "b3db169d-6b1e-4c7c-a3fb-fb7bccab3ec9"
+    },
+    {
+      "id": "3992739000232559046",
+      "name": "2026 Webinar Registered 3 - First Home Buyer",
+      "subject": "Your Zoom link for tonight’s webinar",
+      "folder": {
+        "name": "August 2026 Webinar - First Home Buyers",
+        "id": "3992739000232559036",
+        "rid": "bdc28376-6d4b-464b-a9a1-60f5afa88d78"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-07-29T18:06:34+12:00",
+      "content_type": "html",
+      "rid": "7ac68294-bd36-4d15-a3f6-c30f4afb0d87"
+    },
+    {
+      "id": "3992739000218637227",
+      "name": "204 High Street",
+      "subject": "Dunedin New Builds in St Kilda, completed now $10,000 cash back on remaining units",
+      "folder": {
+        "name": "Mandi's Templates",
+        "id": "3992739000208018143"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-04-17T15:00:20+12:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "b589708a-c9ac-4061-ba97-d393bfc094a4"
+    },
+    {
+      "id": "3992739000219772302",
+      "name": "204 High Street, Dunedin Central",
+      "subject": "Dunedin Central homes from $384,000!",
+      "folder": {
+        "name": "Alfred",
+        "id": "3992739000127507021"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-04-25T11:23:22+12:00",
+      "content_type": "html",
+      "rid": "fe193bee-734c-43e2-896f-16842fcfcc88"
+    },
+    {
+      "id": "3992739000228111436",
+      "name": "204 High Street, Dunedin City_Luisa",
+      "subject": "Dunedin 1-2 Bedroom City Apartments - Priced from $384,000!",
+      "folder": {
+        "name": "Luisas Templates",
+        "id": "3992739000162191023"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-06-26T16:35:45+12:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "c1d42075-aa0c-4794-ab52-679e430bf5b8"
+    },
+    {
+      "id": "3992739000240074002",
+      "name": "208 Bankwood Road - Pre-settlement Inspections",
+      "subject": "208 Bankwood Road - Pre-settlement Inspections",
+      "folder": {
+        "name": "Sadie Hance's Templates",
+        "id": "3992739000229370017",
+        "rid": "820b1b49-23c8-41ac-baf8-9160ad5ca613"
+      },
+      "primary_module": {
+        "api_name": "Deals",
+        "id": "3992739000000002181"
+      },
+      "category": "static",
+      "modified_time": "2026-09-25T14:33:21+12:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "c3dfc41b-4afa-4e9b-8404-497cafc693cc"
+    },
+    {
+      "id": "3992739000174141134",
+      "name": "208 Bankwood Road, Chartwell, Hamilton",
+      "subject": "Exclusive New Build Investment Opportunities in Hamilton",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-07-17T13:31:49+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000174518269",
+      "name": "208 Bankwood Road, Chartwell, Hamilton_Fleur",
+      "subject": "Exclusive New Build Investment Opportunities in Hamilton",
+      "folder": {
+        "name": "Fleur's Templates",
+        "id": "3992739000018715087"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-07-21T10:01:14+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000181463040",
+      "name": "208 Bankwood Road, Chartwell, Hamilton_mattlovrich",
+      "subject": "Exclusive New Build Investment Opportunit in Hamilton",
+      "folder": {
+        "name": "Matt's Templates",
+        "id": "3992739000177953631"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-09-04T09:36:43+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000248491514",
+      "name": "21st November Open Homes - Spreydon",
+      "subject": "Are you free on Saturday? Open homes for you.",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-11-18T16:06:46+13:00",
+      "content_type": "html",
+      "rid": "65c2a57e-61da-43e9-a801-a9d04f43b9e1"
+    },
+    {
+      "id": "3992739000245432679",
+      "name": "22 Colchester Avenue, Glendowie, Auckland",
+      "subject": "New homes in Glendowie, Auckland from $899k",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-10-28T20:43:34+13:00",
+      "content_type": "html",
+      "rid": "a85cf3d6-7917-48b0-b8df-861abaac8d5a"
+    },
+    {
+      "id": "3992739000224434050",
+      "name": "22 Mardon Road Enderley, Hamilton - Marketing",
+      "subject": "Hamilton Property Opportunity with Strong Rental & Growth Potential",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-05-29T09:04:42+12:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "09acc641-4552-4bcd-b779-e0f30b0fc0d7"
+    },
+    {
+      "id": "3992739000170581263",
+      "name": "230 Armagh Street",
+      "subject": "Move-In Ready: Premium 2-Bed, 2-Bath + Carpark in Central Christchurch",
+      "folder": {
+        "name": "New Template _ Ivy",
+        "id": "3992739000162566130"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-06-26T10:55:23+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000114524407",
+      "name": "236 South Road with RFC Button",
+      "subject": "Starting from $639,000 in Dunedin!",
+      "folder": {
+        "name": "Old Templates",
+        "id": "3992739000111339044"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-02-12T16:09:00+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000103156026",
+      "name": "236 South Road, Dunedin",
+      "subject": "Investing in Dunedin",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2023-11-15T14:04:36+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000077796140",
+      "name": "24 Devonport Lane",
+      "subject": "$599,000",
+      "folder": {
+        "name": "Chrissie's Templates",
+        "id": "3992739000074264003"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2023-02-27T12:22:44+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000151314055",
+      "name": "24 New Brighton Raod, 2 bedroom, Christchurch - Marketing Email",
+      "subject": "2 bed, 2 bath and Parking - $539,000 - Christchurch",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-04-09T14:29:00+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000122139703",
+      "name": "24/04/2024 - Attended Webinar Follow Up",
+      "subject": "Cash flow spreadsheet attached",
+      "folder": {
+        "name": "Jonathan's templates",
+        "id": "3992739000027331561"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-04-25T09:46:09+12:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000122139729",
+      "name": "24/04/2024 - No Attendance Webinar Follow Up",
+      "subject": "Cash flow spreadsheet attached",
+      "folder": {
+        "name": "Jonathan's templates",
+        "id": "3992739000027331561"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-04-25T09:58:26+12:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000223439061",
+      "name": "240 Worcester - Christchurch",
+      "subject": "300m from Stadium - 3 bedroom, 3 bathrooms and Garage",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-05-21T13:25:11+12:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "b8311c5e-dedd-48c6-9abc-d0451f4ed684"
+    },
+    {
+      "id": "3992739000227839017",
+      "name": "242 Blenheim Road - Christchurch",
+      "subject": "This isn't being released to the public until mid-July",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-06-25T17:20:52+12:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "4044d468-17a0-4ea5-8ea3-13229d4c2d56"
+    },
+    {
+      "id": "3992739000235622283",
+      "name": "243 Lichfield - Christchurch",
+      "subject": "4 Bedrooms - High yield - Short Stay - Central Christchurch",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-08-20T10:39:16+12:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "5ffe1485-a857-412b-974e-e1d46e0ef237"
+    },
+    {
+      "id": "3992739000235867020",
+      "name": "243 Lichfield - Christchurch_Cheryl SG",
+      "subject": "4 Bedrooms - High yield - Short Stay - Central Christchurch",
+      "folder": {
+        "name": "Cheryl's templates",
+        "id": "3992739000192856617"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-08-20T12:12:35+12:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "80496a2a-49f6-4155-a731-22fbc4181b0c"
+    },
+    {
+      "id": "3992739000248319002",
+      "name": "245 Grange Road Tauranga - Investor",
+      "subject": "Otūmoetai investment: two-bed homes from $719,000",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-11-17T11:01:56+13:00",
+      "content_type": "html",
+      "rid": "81237851-3d15-45a3-8801-136cbe3f4fc0"
+    },
+    {
+      "id": "3992739000248248002",
+      "name": "245 Grange Road Tauranga - Owner Occupier and FHB",
+      "subject": "Otūmoetai: balcony living from $759,000",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-11-19T11:46:21+13:00",
+      "content_type": "html",
+      "rid": "6ba7efda-801b-4aac-83d2-1c55a47a2ae1"
+    },
+    {
+      "id": "3992739000100665672",
+      "name": "248 Manchester Street",
+      "subject": "248 Manchester Street, Christchurch a few two bedroom townhouses left ...",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-02-08T13:48:48+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000228627024",
+      "name": "25 Cornwall Street - Christchurch",
+      "subject": "St Albans 3-bed homes in the Boys' & Girls' High zone",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-07-02T16:51:55+12:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "5218e99a-f241-4e69-b9a4-718daeadaeeb"
+    },
+    {
+      "id": "3992739000103911071",
+      "name": "25 The Strand - Parnell",
+      "subject": "Apartment Lifestyle in Auckland",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2023-10-25T14:54:12+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000114639001",
+      "name": "25 Tranent Road - Complete  1 remaining",
+      "subject": "2 Bedroom townhouse with parking only $699,000 in Mangere East!",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-03-11T16:08:28+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000112508121",
+      "name": "25 Tranent Road with RFC Button",
+      "subject": "2 Bedroom townhouse for $619,000 in Mangere East!",
+      "folder": {
+        "name": "Old Templates",
+        "id": "3992739000111339044"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-02-12T13:56:14+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000103911101",
+      "name": "250 Great North Road",
+      "subject": "The best in the west!",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2023-10-25T16:31:19+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000044533300",
+      "name": "250 Great North Road, Henderson",
+      "subject": "Just 5% on pre-market release in Henderson!",
+      "folder": {
+        "name": "Amy's new templates",
+        "id": "3992739000044533773"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2021-11-04T12:54:25+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000096528150",
+      "name": "250 GREAT NORTH ROAD, HENDERSON, AUCKLAND",
+      "subject": "West Auckland from $629,000",
+      "folder": {
+        "name": "Jess' Templates",
+        "id": "3992739000092619090"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2023-07-27T13:57:20+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000208254140",
+      "name": "25th Feb webinar mass email invite_Luisa__Cloned",
+      "subject": "The Property Factory - Webinar Registration \r\n\r\n25th February  - New ways to find new build properties in New Zealand",
+      "folder": {
+        "name": "Luisas Templates",
+        "id": "3992739000162191023"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-02-17T22:18:08+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000209605095",
+      "name": "26/02/2026 - Attended Webinar Follow Up",
+      "subject": "Webinar Recording",
+      "folder": {
+        "name": "Jonathan's templates",
+        "id": "3992739000027331561"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-02-26T11:31:32+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000209605106",
+      "name": "26/02/2026 - No Attendance Webinar Follow Up",
+      "subject": "Webinar Recording",
+      "folder": {
+        "name": "Jonathan's templates",
+        "id": "3992739000027331561"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-02-26T11:34:12+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000155328115",
+      "name": "26/03/2025 - Attended Webinar Follow Up",
+      "subject": "Webinar Recording",
+      "folder": {
+        "name": "Jonathan's templates",
+        "id": "3992739000027331561"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-04-01T12:12:39+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000155328007",
+      "name": "26/03/2025 - No Attendance Webinar Follow Up",
+      "subject": "Webinar Recording",
+      "folder": {
+        "name": "Jonathan's templates",
+        "id": "3992739000027331561"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-03-27T11:58:40+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000128148073",
+      "name": "26/06/2024 - Attended Webinar Follow Up",
+      "subject": "Thanks for coming along!",
+      "folder": {
+        "name": "Jonathan's templates",
+        "id": "3992739000027331561"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-06-27T11:44:44+12:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000128148084",
+      "name": "26/06/2024 - No Attendance Webinar Follow Up",
+      "subject": "Webinar Recording",
+      "folder": {
+        "name": "Jonathan's templates",
+        "id": "3992739000027331561"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-06-27T11:49:24+12:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000194957054",
+      "name": "26/11/2025 - Attended Webinar Follow Up",
+      "subject": "Webinar Recording",
+      "folder": {
+        "name": "Jonathan's templates",
+        "id": "3992739000027331561"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-11-27T12:35:10+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000194957063",
+      "name": "26/11/2025 - No Attendance Webinar Follow Up",
+      "subject": "Webinar Recording",
+      "folder": {
+        "name": "Jonathan's templates",
+        "id": "3992739000027331561"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-11-27T12:35:43+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000122574097",
+      "name": "266 Kilmore Street",
+      "subject": "3 bedroom for $819,000 - Central location heritage style buildings!",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-04-29T11:32:16+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000122590062",
+      "name": "266 Kilmore Street - Marketing Email",
+      "subject": "3 bedroom for $799,000 - Central location heritage style homes!",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-08-05T14:16:08+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000127780072",
+      "name": "266 Kilmore Street - Marketing Email_Alfred",
+      "subject": "3 bedroom for $799,000 - Central location heritage style buildings!",
+      "folder": {
+        "name": "Alfred",
+        "id": "3992739000127507021"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-06-25T10:19:41+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000123190494",
+      "name": "266 Kilmore Street - Marketing Frankie",
+      "subject": "Christchurch CBD Heritage Homes - 3 Bedrooms, 2.5 Bathrooms, Car Park from $819,000",
+      "folder": {
+        "name": "Frankie",
+        "id": "3992739000123190488"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-05-07T11:16:30+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000234629037",
+      "name": "26th August Webinar Details_Luisa",
+      "subject": "The Property Factory - Buying Your First Home: What No One Actually Tells You - Webinar 26th August",
+      "folder": {
+        "name": "Luisas Templates",
+        "id": "3992739000162191023"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-08-13T11:47:10+12:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "12dbe1dd-b79a-4e61-8724-b2aae4b89b40"
+    },
+    {
+      "id": "3992739000221479549",
+      "name": "27 -  29 Kilmarnock Street",
+      "subject": "Price Reduced! High-Demand Christchurch School Zones with Short-Term Accommodation Options",
+      "folder": {
+        "name": "New Template _ Ivy",
+        "id": "3992739000162566130"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-05-07T12:12:27+12:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "5fdb64ee-ec1d-47f9-8900-d52ab124e458"
+    },
+    {
+      "id": "3992739000203336109",
+      "name": "27 -  29 Kilmarnock Street, Riccarton",
+      "subject": "Ultimate City Fringe Living, Christchurch from $659,000",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-05-06T16:04:02+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000218834171",
+      "name": "27 -  29 Kilmarnock Street, Riccarton_Cloned",
+      "subject": "You might like this one…",
+      "folder": {
+        "name": "Mandi's Templates",
+        "id": "3992739000208018143"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-04-18T13:26:42+12:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "fe2a9f7f-6c2a-4dd0-a987-3bfb47816929"
+    },
+    {
+      "id": "3992739000223454105",
+      "name": "27 -  29 Kilmarnock Street, Riccarton_Luisa",
+      "subject": "27-29 Kilmarnock Street - Extra carpark with e=selected three bedroom homes with gargaing - Ultimate City Fringe Living, Christchurch from $659,000",
+      "folder": {
+        "name": "Luisas Templates",
+        "id": "3992739000162191023"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-05-20T15:17:25+12:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "6275f914-621a-44e9-9d65-762ab264079c"
+    },
+    {
+      "id": "3992739000107203001",
+      "name": "27 - 29 Dawnhaven Drive -Te Atatu",
+      "subject": "Exquisite Development  - Dawnhaven Drive - Te Atatu Peninsula Auckland",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2023-12-01T16:53:46+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000179874012",
+      "name": "27 Checketts Avenue-Marketing",
+      "subject": "Single Level  Halswell Homes from $629,000 - 2 bedrooms with garage",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-08-20T14:38:44+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000182510126",
+      "name": "27 Checketts Avenue-Marketing_luisa",
+      "subject": "Single Level  Halswell Homes from $629,000 - 2 bedrooms with garage",
+      "folder": {
+        "name": "Luisas Templates",
+        "id": "3992739000162191023"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-09-10T13:40:22+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000053468398",
+      "name": "27 Red Hill Road, Papkura",
+      "subject": "Hi ${!Contacts.First_Name}, thanks for requesting  more information on this fantastic Red Hill development",
+      "folder": {
+        "name": "Property Snapshots",
+        "id": "3992739000002371833"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2022-03-11T11:03:30+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000152043045",
+      "name": "27/02/2025 - Attended Webinar Follow Up",
+      "subject": "Webinar Recording",
+      "folder": {
+        "name": "Jonathan's templates",
+        "id": "3992739000027331561"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-02-27T11:23:54+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000152043054",
+      "name": "27/02/2025 - No Attendance Webinar Follow Up",
+      "subject": "Webinar Recording",
+      "folder": {
+        "name": "Jonathan's templates",
+        "id": "3992739000027331561"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-02-27T11:25:42+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000119300003",
+      "name": "27/03/2024 - Attended Webinar Follow Up",
+      "subject": "Hope you enjoyed last night!",
+      "folder": {
+        "name": "Jonathan's templates",
+        "id": "3992739000027331561"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-03-28T12:03:43+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000119300023",
+      "name": "27/03/2024 - No Attendance Webinar Follow Up",
+      "subject": "Filling you in on what you missed",
+      "folder": {
+        "name": "Jonathan's templates",
+        "id": "3992739000027331561"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-03-28T12:22:53+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000119284410",
+      "name": "27/03/2024 - No Attendance Webinar Follow Up ST",
+      "subject": "Filling you in on what you missed",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-03-28T15:25:55+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000180523426",
+      "name": "27/08/2025 - Attended  Webinar Follow Up",
+      "subject": "Recording + Invite for Tonight",
+      "folder": {
+        "name": "Jonathan's templates",
+        "id": "3992739000027331561"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-08-28T10:42:18+12:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000180523433",
+      "name": "27/08/2025 - No Attendance  Webinar Follow Up",
+      "subject": "Recording + Invite for Tonight",
+      "folder": {
+        "name": "Jonathan's templates",
+        "id": "3992739000027331561"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-08-28T10:43:52+12:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000220997116",
+      "name": "27th May 2026 CHC Client Evening Registration invite_Luisa_",
+      "subject": "The Property Factory - Christchurch Client Night  Registration Link - 27th May  2026",
+      "folder": {
+        "name": "Luisas Templates",
+        "id": "3992739000162191023"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-05-03T20:31:04+12:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "c6a28c1a-2956-41f3-abc4-d4331ef23e1d"
+    },
+    {
+      "id": "3992739000168213324",
+      "name": "28 Tippet Cres mail out",
+      "subject": "3 bed townhouse",
+      "folder": {
+        "name": "Callum",
+        "id": "3992739000156982794"
+      },
+      "primary_module": {
+        "api_name": "Leads",
+        "id": "3992739000000002175"
+      },
+      "category": "static",
+      "modified_time": "2025-06-11T13:16:28+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000168213355",
+      "name": "28 Tippet Crescent- Wigram 3 bed, double garage",
+      "subject": "3 Bed homes",
+      "folder": {
+        "name": "Callum",
+        "id": "3992739000156982794"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-06-11T13:28:51+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000214221931",
+      "name": "28 Warrington Street",
+      "subject": "New Release - St Albans Park, Christchurch",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-03-26T12:00:52+13:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "b5bb49ba-e9b7-4513-81a5-4c3a0bebeef1"
+    },
+    {
+      "id": "3992739000214300240",
+      "name": "28 Warrington Street MP",
+      "subject": "New Release - Stand Alone Option",
+      "folder": {
+        "name": "Mark's Folder",
+        "id": "3992739000182265037"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-03-26T12:51:41+13:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "c5b4fbd3-8f17-410a-b64c-c623536bc1d0"
+    },
+    {
+      "id": "3992739000214245476",
+      "name": "28 Warrington Street St Albans",
+      "subject": "2  bed 2 bath Townhouses with carpark in St Albans from $589,000",
+      "folder": {
+        "name": "Alfred",
+        "id": "3992739000127507021"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-03-26T11:56:56+13:00",
+      "content_type": "html",
+      "rid": "0a26a703-8df7-40cc-b5a0-d58a4a11e28b"
+    },
+    {
+      "id": "3992739000215094346",
+      "name": "28 Warrington Street_Arun- Cloned",
+      "subject": "New Release - St Albans Park, Christchurch",
+      "folder": {
+        "name": "Arun's Templates",
+        "id": "3992739000215094340",
+        "rid": "01fba25b-29a4-4465-8cb9-3be05ba8a941"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-03-31T14:49:12+13:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "39ba9d0a-a99f-449e-b534-96e92daa9d0f"
+    },
+    {
+      "id": "3992739000116349327",
+      "name": "28/02/2024 - Attended Webinar Follow Up",
+      "subject": "Hope you enjoyed last night!",
+      "folder": {
+        "name": "Jonathan's templates",
+        "id": "3992739000027331561"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-02-29T12:16:28+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000165409544",
+      "name": "28/05/2025 - Attended Webinar Follow Up",
+      "subject": "what did you think?",
+      "folder": {
+        "name": "Jonathan's templates",
+        "id": "3992739000027331561"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-05-29T11:54:38+12:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000165409553",
+      "name": "28/05/2025 - No Attendance  Webinar Follow Up",
+      "subject": "Webinar recording",
+      "folder": {
+        "name": "Jonathan's templates",
+        "id": "3992739000027331561"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-05-29T11:51:04+12:00",
+      "content_type": "html"
+    }
+  ],
+  "info": {
+    "per_page": 200,
+    "count": 200,
+    "page": 1,
+    "more_records": true
+  }
+}

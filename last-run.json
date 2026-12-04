@@ -1,31 +1,29 @@
 {
-  "run_id": "generic-equal-weight-pilot",
-  "operation": "single Auckland generic design pilot",
-  "template_id": "3992739000252046032",
-  "name": "Enquiry - Auckland New Builds - Generic",
-  "status": "saved_verified_awaiting_design_feedback",
-  "four_equal_property_cards": true,
-  "single_property_hero_removed": true,
-  "properties_before_quiz": true,
-  "metadata_and_merge_fields": "preserved",
-  "static_hrefs_passed": 15,
-  "images_passed": 5,
-  "saved_html_renders": [
+  "run_id": "generic-approved-rollout-and-global-prices",
+  "completed_at": "2026-12-04T01:26:44.151657+00:00",
+  "generic_design_approved": true,
+  "generic_templates_updated": [
+    "3992739000251792041",
+    "3992739000252019012"
+  ],
+  "approved_Auckland_unchanged": true,
+  "saved_metadata_links_images_copy_verified": true,
+  "static_hrefs_passed": 24,
+  "images_passed": 8,
+  "render_widths": [
     800,
     375,
     320,
     414
   ],
-  "desktop_cards_equal_dimensions": true,
-  "mobile_cards": "same photo frame and button styles; text wraps naturally",
-  "other_templates_changed": 0,
-  "sync_ownership": "still pending for Auckland/Rolleston per prior Karan instruction",
-  "existing_schedule_changed": false,
-  "routing_changes": 0,
-  "generic_rule_changes": 0,
+  "global_price_metadata_discovery": 1763,
+  "global_price_full_bodies_cached": 53,
+  "global_price_baseline_pending": 1710,
+  "price_audit_complete": false,
+  "price_check_scope": "all templates regardless of module/folder/design, including drafts/new templates",
+  "old_price_job_paused_confirmed": true,
+  "new_cloud_scope_confirmation": "pending scheduler readback",
   "emails_sent": 0,
-  "source": "runs/generic-equal-weight-pilot/live.json",
-  "snapshots": "snapshots/generic-equal-weight-pilot",
-  "review": "generic-design-review.json",
-  "completed_at": "2026-12-04T01:04:03.333974+00:00"
+  "routing_changes": 0,
+  "generic_fallback_changes": 0
 }

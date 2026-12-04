@@ -1,3 +1,9 @@
+# Generic design approved; all-template price checks
+
+Karan approved the equal-property Auckland generic design. It is now saved/verified in Spreydon and Rolleston too: three matching cards for each; Auckland keeps four. See deliverables/generic-approved-rollout/report.md. Other investor redesign approval remains pending, independently of price maintenance.
+
+Asking prices must be checked across ALL accessible Zoho email templates, regardless of template/design/folder/module/identity approval status. Preserve each other template's current design during price-only updates. The cloud job is sole owner; the other price job is paused. Older price scope and generic pilot holds below are superseded. See price-policy.json and sync.md.
+
 # Equal-property generic pilot — awaiting Karan review
 
 Karan requested equal visual prominence for properties in generic enquiries, keeping TPF branding, with ONE trial before replication. Auckland generic 3992739000252046032 is the only edited pilot. Its current saved HTML is deliverables/generic-equal-weight-pilot/auckland.html; desktop/mobile screenshots and verification are in the same folder. Four matching property cards replace the singled-out hero, combined-layout cards and single-property CTA; the cards precede the budget quiz. Two columns on desktop, stacked on mobile; each has the same 180px image frame (original proportions preserved), address/suburb, current Available-stock price/specs and identical navy button. Mobile text wraps naturally without fixed-height blank space. Existing navy/blue/Arial/logo/footer/merge-field styling remains.

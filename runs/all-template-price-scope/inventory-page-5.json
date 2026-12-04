@@ -1,0 +1,3277 @@
+{
+  "templates": [
+    {
+      "id": "3992739000182266068",
+      "name": "CHCH new to investors",
+      "subject": "Christchurch Property Market Update - Prices on the Rise",
+      "folder": {
+        "name": "Team Templates",
+        "id": "3992739000182266021"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-09-09T11:34:56+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000182266027",
+      "name": "CHCH on the rise",
+      "subject": "Christchurch Property Market Update - Prices on the Rise",
+      "folder": {
+        "name": "Team Templates",
+        "id": "3992739000182266021"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-09-09T10:53:10+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000086606007",
+      "name": "Cheap completed townhouses Auckland",
+      "subject": "Cheap completed townhouses in Auckland & Christchurch",
+      "folder": {
+        "name": "Ryan's Templates",
+        "id": "3992739000027331556"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2023-03-20T15:23:38+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000041534344",
+      "name": "Cheap Mackworth St Listing",
+      "subject": "Low-priced listing in Christchurch - be quick",
+      "folder": {
+        "name": "Ryan's Templates",
+        "id": "3992739000027331556"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2021-10-01T15:25:52+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000139289009",
+      "name": "Chelsea Rise - Marketing",
+      "subject": "Stunning Views, \r\n\r\nHigh Yields,  Exceptional Living - Auckland's North Shore",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-09-11T15:30:16+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000118164060",
+      "name": "Chelsea Rise - Project Showcase Final Reminder",
+      "subject": "Reminder - 6:30pm Thursday, 21 March",
+      "folder": {
+        "name": "Old Templates",
+        "id": "3992739000111339044"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-03-20T12:49:32+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000220865072",
+      "name": "Cheryl Final email",
+      "subject": "Permission to close your file, \r\n\r\n${!Contacts.First_Name}",
+      "folder": {
+        "name": "Cheryl's templates",
+        "id": "3992739000192856617"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-05-01T14:16:21+12:00",
+      "content_type": "html",
+      "rid": "9a8b0975-cf94-4a9a-92de-63464346792e"
+    },
+    {
+      "id": "3992739000219563855",
+      "name": "Cheryl first home buyer intro",
+      "subject": "Property stocklist and Affordability calculator",
+      "folder": {
+        "name": "Cheryl's templates",
+        "id": "3992739000192856617"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-09-13T12:42:22+12:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "884cb260-3a42-455e-a925-f4baff302c4f"
+    },
+    {
+      "id": "3992739000210452107",
+      "name": "Cheryl ICR",
+      "subject": "Hi ${!Contacts.First_Name}, welcome to The Property Factory",
+      "folder": {
+        "name": "Cheryl's templates",
+        "id": "3992739000192856617"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-03-03T11:47:14+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000223994357",
+      "name": "Cheryl NZ buyer - Intro",
+      "subject": "Cheryl here from The Property Factory",
+      "folder": {
+        "name": "Cheryl's templates",
+        "id": "3992739000192856617"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-09-17T14:56:26+12:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "02933dd6-cbd7-474c-bc02-a990e1cd72a0"
+    },
+    {
+      "id": "3992739000227347783",
+      "name": "Cheryl RFC with pic",
+      "subject": "Unit Reservation - Request for Contract",
+      "folder": {
+        "name": "Cheryl's templates",
+        "id": "3992739000192856617"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-08-31T15:30:57+12:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "2bf1a1cc-e7f5-45a3-8219-71c21e1ce9b8"
+    },
+    {
+      "id": "3992739000223066350",
+      "name": "Cheryl SG buyer - Intro",
+      "subject": "Your NZ Property Inquiry: Independent Advice & Curated Deals",
+      "folder": {
+        "name": "Cheryl's templates",
+        "id": "3992739000192856617"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-09-10T14:27:22+12:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "e50e4f4f-13c5-4d04-9eee-d731e7982e12"
+    },
+    {
+      "id": "3992739000222730004",
+      "name": "Cheryl SG buyer Hook 1",
+      "subject": "Why Singaporeans hold an exclusive advantage in the NZ property market",
+      "folder": {
+        "name": "Cheryl's templates",
+        "id": "3992739000192856617"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-05-16T17:51:20+12:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "b5abc605-b69c-43f7-9fb9-7a3ab7458889"
+    },
+    {
+      "id": "3992739000223691140",
+      "name": "Cheryl SG buyer hook 2",
+      "subject": "What most Singaporean investors don't know about NZ property",
+      "folder": {
+        "name": "Cheryl's templates",
+        "id": "3992739000192856617"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-06-13T13:00:07+12:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "b39e0888-6eb6-4083-8816-6ab9f86c8044"
+    },
+    {
+      "id": "3992739000224812669",
+      "name": "Cheryl SG Buyer Hook 3",
+      "subject": "Protect your capital: True freehold property with zero stamp duty",
+      "folder": {
+        "name": "Cheryl's templates",
+        "id": "3992739000192856617"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-06-13T14:38:43+12:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "3a64d731-b042-47ef-9085-f5a8b9727cae"
+    },
+    {
+      "id": "3992739000227347183",
+      "name": "Cheryl SG Buyer Hook 4",
+      "subject": "Secure Your Wealth in the World's 2nd Safest Country",
+      "folder": {
+        "name": "Cheryl's templates",
+        "id": "3992739000192856617"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-06-19T18:20:50+12:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "67d22b01-5516-4481-bf00-14d4d45340bd"
+    },
+    {
+      "id": "3992739000226469025",
+      "name": "Cheryl unconditional",
+      "subject": "Congratulations on your new property!",
+      "folder": {
+        "name": "Cheryl's templates",
+        "id": "3992739000192856617"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-06-12T14:16:40+12:00",
+      "content_type": "html",
+      "rid": "744720f0-3d2c-4914-ad1a-e01ff2138c12"
+    },
+    {
+      "id": "3992739000106668002",
+      "name": "Christchurch House and Land Packages",
+      "subject": "The Kiwi Dream - house and land packages  in Christchurch",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2023-11-21T16:45:23+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000103758063",
+      "name": "Christchurch Investment Properties",
+      "subject": "The best off-the-plan property in Christchurch!",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2023-11-07T12:45:56+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000103022509",
+      "name": "Christchurch Investment Properties",
+      "subject": "Are you still interested in having a chat about buying an off the plan property ${!Contacts.First_Name}?",
+      "folder": {
+        "name": "Rachelle Hyde",
+        "id": "3992739000103022498"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2023-10-17T13:52:06+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000219960292",
+      "name": "Christchurch Market",
+      "subject": "Why Christchurch Property Is Heating Up – And Why Timing Matters",
+      "folder": {
+        "name": "Mandi's Templates",
+        "id": "3992739000208018143"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-04-28T12:27:40+12:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "e30448c5-5573-4543-959d-1f4b6e01983b"
+    },
+    {
+      "id": "3992739000225940209",
+      "name": "Christchurch NEWS May 10th - Template",
+      "subject": "One of NZ's Strongest Property Markets Just Got Stronger",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-06-10T11:40:52+12:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "b30e989f-0592-4d29-8e46-ae7acd86f713"
+    },
+    {
+      "id": "3992739000225972051",
+      "name": "Christchurch NEWS May 10th - Template_Luisa",
+      "subject": "One of NZ's Strongest Property Markets Just Got Stronger",
+      "folder": {
+        "name": "Luisas Templates",
+        "id": "3992739000162191023"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-06-10T15:03:48+12:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "919f6edc-527a-4c53-b03d-1f39b666a7e5"
+    },
+    {
+      "id": "3992739000112015013",
+      "name": "Christchurch Open Homes - Saturday - Jan 27",
+      "subject": "Harmen Street - Open Home Jan 27",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-01-25T15:26:13+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000072685124",
+      "name": "Christchurch Properties - FHB",
+      "subject": "Hi ${!Contacts.First_Name}, Welcome Home... New Builds in Christchurch",
+      "folder": {
+        "name": "Aizaz Templates",
+        "id": "3992739000047966150"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2022-09-06T13:07:16+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000120550137",
+      "name": "Christchurch Properties Cloned",
+      "subject": "Looking for Christchurch Properties?",
+      "folder": {
+        "name": "Rachelle Hyde",
+        "id": "3992739000103022498"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-04-10T14:50:09+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000167235093",
+      "name": "Christchurch Property Investment Workshop",
+      "subject": "Christchurch Property Investment Workshop  -  June 12",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-06-10T09:43:41+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000223466001",
+      "name": "Christchurch Rent ALL TIME HIGH",
+      "subject": "On the fence? Get off of it!",
+      "folder": {
+        "name": "Mark's Folder",
+        "id": "3992739000182265037"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-05-20T12:27:43+12:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "ca0f8054-5b2e-4ccc-8597-ce878e562d31"
+    },
+    {
+      "id": "3992739000172479601",
+      "name": "Client Appreciation Night - Mailout",
+      "subject": "You are Invited! Client Appreciation Night - July 24",
+      "folder": {
+        "name": "Jonathan's templates",
+        "id": "3992739000027331561"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-07-15T13:11:07+12:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000102029578",
+      "name": "Client Review - Deals",
+      "subject": "Follow up",
+      "folder": {
+        "name": "Deals",
+        "id": "3992739000008147055"
+      },
+      "primary_module": {
+        "api_name": "Deals",
+        "id": "3992739000000002181"
+      },
+      "category": "static",
+      "modified_time": "2024-02-20T13:59:58+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000250222036",
+      "name": "Code Compliance Certificate - 332 Oxford Terrace",
+      "subject": "Code Compliance Certificate - 332 Oxford Terrace",
+      "folder": {
+        "name": "Sadie Hance's Templates",
+        "id": "3992739000229370017",
+        "rid": "820b1b49-23c8-41ac-baf8-9160ad5ca613"
+      },
+      "primary_module": {
+        "api_name": "Deals",
+        "id": "3992739000000002181"
+      },
+      "category": "static",
+      "modified_time": "2026-11-24T13:53:46+13:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "e40c1f5b-46a6-4a8f-a1df-b332c980e7ec"
+    },
+    {
+      "id": "3992739000237759036",
+      "name": "Coe Street - Christchurch",
+      "subject": "Brand-New Halswell Homes — From $679,000",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-09-10T09:35:36+12:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "ca66930c-fe86-490a-bbbe-5abb4b9aec1b"
+    },
+    {
+      "id": "3992739000168812265",
+      "name": "Colombo - 2 bed available",
+      "subject": "Exclusive Opportunity - Don't Miss Out",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Leads",
+        "id": "3992739000000002175"
+      },
+      "category": "static",
+      "modified_time": "2025-06-17T18:51:55+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000168812250",
+      "name": "Colombo - last 2 bed available",
+      "subject": "Exclusive Opportuntiy - Don't Miss Out",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Leads",
+        "id": "3992739000000002175"
+      },
+      "category": "static",
+      "modified_time": "2025-06-17T18:43:53+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000168812280",
+      "name": "Colombo - Last 3 bed",
+      "subject": "Exclusive Opportunity - Don't Miss Out",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-07-25T16:18:13+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000190945849",
+      "name": "Coming soon 332 Oxford Terrace - Alfred",
+      "subject": "332 Oxford Terrace, Christchurch Central townhouses - This will not last long!",
+      "folder": {
+        "name": "Alfred",
+        "id": "3992739000127507021"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-11-05T15:24:06+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000053833147",
+      "name": "Complementary call offer",
+      "subject": "Would you like to book a complementary property call ?",
+      "folder": {
+        "name": "Sam 2.0",
+        "id": "3992739000052131173"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2022-02-23T11:44:47+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000193201379",
+      "name": "Completed New Build Homes Christchurch!",
+      "subject": "Completed New Build Homes - Christchurch from $499,000",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-11-20T13:43:44+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000121047598",
+      "name": "Completing Q2 2025",
+      "subject": "Looking for a long completion on your next investment?",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-04-22T11:17:44+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000120793001",
+      "name": "Completing Q2 2025",
+      "subject": "Looking for a long completion on your next investment?",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-04-12T09:59:53+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000008147197",
+      "name": "Confirmation is approaching",
+      "subject": "Are your client/s ready to confirm?",
+      "folder": {
+        "name": "Not in use",
+        "id": "3992739000002930011"
+      },
+      "primary_module": {
+        "api_name": "Deals",
+        "id": "3992739000000002181"
+      },
+      "category": "static",
+      "modified_time": "2020-09-25T12:10:54+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000035006193",
+      "name": "Congratulations - Unconditional",
+      "subject": "Congratulations -You're Now Unconditional!",
+      "folder": {
+        "name": "Sam's Templates",
+        "id": "3992739000018715205"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2021-07-29T10:35:39+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000034234001",
+      "name": "Congratulations - Unconditional",
+      "subject": "Congratulations -You're Now Unconditional!",
+      "folder": {
+        "name": "Public Email Templates",
+        "id": "3992739000000000077"
+      },
+      "primary_module": {
+        "api_name": "Leads",
+        "id": "3992739000000002175"
+      },
+      "category": "static",
+      "modified_time": "2021-07-20T14:54:10+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000172888448",
+      "name": "Congratulations- Due Diligence Summary",
+      "subject": "What Happens Now",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-07-09T10:54:24+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000158697122",
+      "name": "Congrtulations",
+      "subject": "Congratulations on your approval",
+      "folder": {
+        "name": "Mortgage",
+        "id": "3992739000158697116"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-04-17T13:19:20+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000055152786",
+      "name": "Contact again in 3 months time email",
+      "subject": "Hi ${!Contacts.First_Name} - Speak soon",
+      "folder": {
+        "name": "Aizaz Templates",
+        "id": "3992739000047966150"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2022-03-01T11:19:57+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000063588769",
+      "name": "Contact attempt for someone elses lead",
+      "subject": "Hi ${!Contacts.First_Name}, Still looking for a property this year?",
+      "folder": {
+        "name": "Aizaz Templates",
+        "id": "3992739000047966150"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2022-07-01T17:02:00+12:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000046078144",
+      "name": "Contact Change",
+      "subject": "Change of contact at The Property Factory",
+      "folder": {
+        "name": "Ryan's Templates",
+        "id": "3992739000027331556"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2021-11-23T09:13:38+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000219016069",
+      "name": "Contact Re-Assignment Warning - 2 Hours",
+      "subject": "Contact Re-Assignment in 2 Hours - ${!Contacts.First_Name} ${!Contacts.Last_Name}",
+      "folder": {
+        "name": "Alerts",
+        "id": "3992739000008592048"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-04-19T17:52:44+12:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "548c4c5b-f1e5-4145-8eb7-c29389dd77e9"
+    },
+    {
+      "id": "3992739000030044266",
+      "name": "Contract has been sent for signing",
+      "subject": "${!Contacts.First_Name}'s S&P agreement has been sent for signing",
+      "folder": {
+        "name": "Alerts",
+        "id": "3992739000008592048"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2021-08-12T16:00:08+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000099746522",
+      "name": "Contract Is Conditional",
+      "subject": "${!Contacts.First_Name}'s S&P agreement is now conditional",
+      "folder": {
+        "name": "Alerts",
+        "id": "3992739000008592048"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2023-09-08T11:26:16+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000030044320",
+      "name": "Contract signed and dated",
+      "subject": "${!Contacts.First_Name}'s S&P agreement for ${!Contacts.Property_purchase_choice_1}",
+      "folder": {
+        "name": "Alerts",
+        "id": "3992739000008592048"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2021-08-05T07:46:04+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000099746312",
+      "name": "Contract With Vendor",
+      "subject": "${!Deals.Contact_Name}'s S&P Agreement With Vendor",
+      "folder": {
+        "name": "Alerts",
+        "id": "3992739000008592048"
+      },
+      "primary_module": {
+        "api_name": "Deals",
+        "id": "3992739000000002181"
+      },
+      "category": "static",
+      "modified_time": "2023-09-08T11:02:03+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000010588148",
+      "name": "Contract with Vendor",
+      "subject": "Contract with Vendor",
+      "folder": {
+        "name": "Not in use",
+        "id": "3992739000002930011"
+      },
+      "primary_module": {
+        "api_name": "Deals",
+        "id": "3992739000000002181"
+      },
+      "category": "static",
+      "modified_time": "2020-09-25T12:09:34+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000159315407",
+      "name": "Conversion Code Final Re-engagement",
+      "subject": "Still interested in investing?",
+      "folder": {
+        "name": "Tim's Template",
+        "id": "3992739000068259075"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-04-22T14:35:42+12:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000159315340",
+      "name": "Conversion Code First Email",
+      "subject": "A quick question,  ${!Contacts.First_Name}",
+      "folder": {
+        "name": "Tim's Template",
+        "id": "3992739000068259075"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-05-06T15:13:07+12:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000175241108",
+      "name": "Conversion Code First Email alternative",
+      "subject": "A quick question,  ${!Contacts.First_Name}",
+      "folder": {
+        "name": "Tim's Template",
+        "id": "3992739000068259075"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-08-17T12:04:44+12:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000159315414",
+      "name": "Conversion Code Follow up with value",
+      "subject": "More information you might like",
+      "folder": {
+        "name": "Tim's Template",
+        "id": "3992739000068259075"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-04-22T14:40:33+12:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000117234022",
+      "name": "Cromwell Property Release...",
+      "subject": "Don't miss this NEW Cromwell development!",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-03-24T10:46:11+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000238286427",
+      "name": "CSC E1 Existing Investor",
+      "subject": "The Property Factory: your call with ${!Contacts.Owner}, ${!Contacts.Property_Discussion_When}",
+      "folder": {
+        "name": "CSC Meeting Emails",
+        "id": "3992739000238286402",
+        "rid": "0555099e-4db9-4e74-b2bc-17306ebd5767"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-09-16T11:27:45+12:00",
+      "content_type": "html",
+      "rid": "a43511fc-91f7-47c9-9266-e3debf19bcec"
+    },
+    {
+      "id": "3992739000238286404",
+      "name": "CSC E1 First Home Buyer",
+      "subject": "The Property Factory: Call with ${!Contacts.Owner}, ${!Contacts.Property_Discussion_When}",
+      "folder": {
+        "name": "CSC Meeting Emails",
+        "id": "3992739000238286402",
+        "rid": "0555099e-4db9-4e74-b2bc-17306ebd5767"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-09-16T11:26:53+12:00",
+      "content_type": "html",
+      "rid": "ead3f80c-aa9f-4ba4-9bab-c929f0b5a48a"
+    },
+    {
+      "id": "3992739000238286422",
+      "name": "CSC E1 First Time Investor",
+      "subject": "The Property Factory: your call with ${!Contacts.Owner}, ${!Contacts.Property_Discussion_When}",
+      "folder": {
+        "name": "CSC Meeting Emails",
+        "id": "3992739000238286402",
+        "rid": "0555099e-4db9-4e74-b2bc-17306ebd5767"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-09-16T11:26:35+12:00",
+      "content_type": "html",
+      "rid": "8632d02f-1ba5-46b3-91ff-daeaab4675f0"
+    },
+    {
+      "id": "3992739000238286433",
+      "name": "CSC E1 General",
+      "subject": "The Property Factory: your call with ${!Contacts.Owner}, ${!Contacts.Property_Discussion_When}",
+      "folder": {
+        "name": "CSC Meeting Emails",
+        "id": "3992739000238286402",
+        "rid": "0555099e-4db9-4e74-b2bc-17306ebd5767"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-09-16T11:31:15+12:00",
+      "content_type": "html",
+      "rid": "8cd4ecc2-44ec-4f2f-b8c8-ace8e656795c"
+    },
+    {
+      "id": "3992739000238286430",
+      "name": "CSC E1 Owner Occupier",
+      "subject": "The Property Factory: your call with ${!Contacts.Owner}, ${!Contacts.Property_Discussion_When}",
+      "folder": {
+        "name": "CSC Meeting Emails",
+        "id": "3992739000238286402",
+        "rid": "0555099e-4db9-4e74-b2bc-17306ebd5767"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-09-16T11:28:25+12:00",
+      "content_type": "html",
+      "rid": "46773902-c5cb-4824-9560-fe942fa39255"
+    },
+    {
+      "id": "3992739000238286786",
+      "name": "CSC E2 Day before",
+      "subject": "Tomorrow: Call with ${!Contacts.Owner} from The Property Factory - ${!Contacts.Property_Discussion_When}",
+      "folder": {
+        "name": "CSC Meeting Emails",
+        "id": "3992739000238286402",
+        "rid": "0555099e-4db9-4e74-b2bc-17306ebd5767"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-09-16T18:59:06+12:00",
+      "content_type": "html",
+      "rid": "a3dce40b-91b6-4324-8cef-d3d2fb62a614"
+    },
+    {
+      "id": "3992739000116348003",
+      "name": "Custom Email",
+      "subject": "REPLACE SUBJECT",
+      "folder": {
+        "name": "Old Templates",
+        "id": "3992739000111339044"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-02-29T11:14:44+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000007994135",
+      "name": "Customer has requested contract",
+      "subject": "${!Contacts.First_Name} has requested a contract on ${!Contacts.Property_purchase_choice_1}",
+      "folder": {
+        "name": "Alerts",
+        "id": "3992739000008592048"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2021-08-05T07:45:20+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000043026528",
+      "name": "Darfield House and land listing",
+      "subject": "Cheap house & land investment available in Darfield",
+      "folder": {
+        "name": "Ryan's Templates",
+        "id": "3992739000027331556"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2021-10-20T11:04:39+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000229487678",
+      "name": "Dated Cash Back Agreement",
+      "subject": "Signed Cash Back Agreement - ${!Deals.Deal_Name}",
+      "folder": {
+        "name": "Deals",
+        "id": "3992739000008147055"
+      },
+      "primary_module": {
+        "api_name": "Deals",
+        "id": "3992739000000002181"
+      },
+      "category": "static",
+      "modified_time": "2026-07-09T09:18:36+12:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "0ce4c010-160f-4874-85b3-6fba738cf5f6"
+    },
+    {
+      "id": "3992739000004422047",
+      "name": "Dated Sale and Purchase Agreement - CONTRACTS",
+      "subject": "Sale & Purchase Agreement - ${!Deals.Deal_Name}",
+      "folder": {
+        "name": "Deals",
+        "id": "3992739000008147055"
+      },
+      "primary_module": {
+        "api_name": "Deals",
+        "id": "3992739000000002181"
+      },
+      "category": "static",
+      "modified_time": "2023-11-14T11:08:06+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000110342037",
+      "name": "Dawnhaven Drive with RFC Button",
+      "subject": "Final 3 left at 27 & 29 Dawnhaven!",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-02-20T11:37:04+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000111515008",
+      "name": "Dawnhaven Open Homes - Jan 20-21",
+      "subject": "Dawnhaven Open Homes - This Saturday & Sunday",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-01-18T12:19:58+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000112295037",
+      "name": "Dawnhaven Open Homes - Jan 20-21 - Anzar",
+      "subject": "In Auckland? Come see me tomorrow 10am-11am!",
+      "folder": {
+        "name": "Old Templates",
+        "id": "3992739000111339044"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-01-19T11:53:43+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000042771265",
+      "name": "DD Email",
+      "subject": "Due Diligence Summary",
+      "folder": {
+        "name": "Ryan's Templates",
+        "id": "3992739000027331556"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2021-12-09T16:21:09+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000099746369",
+      "name": "Deal Lost",
+      "subject": "${!Deals.Deal_Name} - ${!Deals.Stage}",
+      "folder": {
+        "name": "Alerts",
+        "id": "3992739000008592048"
+      },
+      "primary_module": {
+        "api_name": "Deals",
+        "id": "3992739000000002181"
+      },
+      "category": "static",
+      "modified_time": "2026-08-19T10:07:32+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000099746360",
+      "name": "Deal Won",
+      "subject": "Congrats! ${!Deals.Contact_Name} is closed and won",
+      "folder": {
+        "name": "Alerts",
+        "id": "3992739000008592048"
+      },
+      "primary_module": {
+        "api_name": "Deals",
+        "id": "3992739000000002181"
+      },
+      "category": "static",
+      "modified_time": "2023-09-08T11:10:37+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000107221056",
+      "name": "Deposit savings plan -",
+      "subject": "Savings plan for Investment property",
+      "folder": {
+        "name": "Public Email Templates",
+        "id": "3992739000000000077"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2023-11-27T14:39:15+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000071066013",
+      "name": "Derrett Place Mangere Bridge",
+      "subject": "Looking for a place to call home in Auckland?",
+      "folder": {
+        "name": "Aizaz Templates",
+        "id": "3992739000047966150"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2022-08-19T10:30:42+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000130019121",
+      "name": "Did you hear about the inflation news?",
+      "subject": "Lowest rate in 3 years",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-07-17T15:24:48+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000219580613",
+      "name": "Divesh ICR tempate",
+      "subject": "Hi ${!Contacts.First_Name}, welcome to The Property Factory",
+      "folder": {
+        "name": "Divesh templates",
+        "id": "3992739000219580592",
+        "rid": "ce05c305-9e58-49aa-9955-cc1d9644191a"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-04-24T10:39:44+12:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "80be12c7-cf09-48cb-b2bc-470435983daa"
+    },
+    {
+      "id": "3992739000108068042",
+      "name": "DO NOT USE Open Homes - Week ending 14/01/24",
+      "subject": "The Property Factory Open Homes",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-01-09T11:23:30+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000063099773",
+      "name": "Don buck Massey 1 2 bedroom remaining",
+      "subject": "Hi ${!Contacts.First_Name}, ONLY ONE 2 Bedroom Remaining in Auckland!",
+      "folder": {
+        "name": "Aizaz Templates",
+        "id": "3992739000047966150"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2022-05-23T16:31:58+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000042297483",
+      "name": "Don Buck Road mass mail",
+      "subject": "Well-priced listing in Auckland- get in fast",
+      "folder": {
+        "name": "Ryan's Templates",
+        "id": "3992739000027331556"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2021-10-12T16:57:36+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000069104660",
+      "name": "DUAL-KEY APARTMENTS Wellington",
+      "subject": "Dual-Key Apartments in Wellington - 5% Yields!!! $40,000 Price Drop!!!",
+      "folder": {
+        "name": "Aizaz Templates",
+        "id": "3992739000047966150"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2022-09-06T11:17:55+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000043659286",
+      "name": "Dual-key townhouses WLG",
+      "subject": "High cashflow dual-key units in Wellington",
+      "folder": {
+        "name": "Ryan's Templates",
+        "id": "3992739000027331556"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2021-11-02T08:59:50+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000030083753",
+      "name": "Due Diligence Instructions for Client",
+      "subject": "Due Diligence for ${!Contacts.Property_purchase_choice_1}",
+      "folder": {
+        "name": "Rachel's Templates",
+        "id": "3992739000016765403"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2021-06-02T15:34:27+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000030044215",
+      "name": "Due Diligence Instructions for Client",
+      "subject": "Due Diligence for ${!Contacts.Property_purchase_choice_1}",
+      "folder": {
+        "name": "Alerts",
+        "id": "3992739000008592048"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2021-07-06T15:02:50+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000033457773",
+      "name": "Due Diligence Instructions for Client - Deals",
+      "subject": "Due Diligence for ${!Deals.Contact_Name.Property_purchase_choice_1}",
+      "folder": {
+        "name": "Deals",
+        "id": "3992739000008147055"
+      },
+      "primary_module": {
+        "api_name": "Deals",
+        "id": "3992739000000002181"
+      },
+      "category": "static",
+      "modified_time": "2025-07-09T11:28:28+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000030044346",
+      "name": "Due Diligence period notification",
+      "subject": "${!Contacts.First_Name}'s S&P agreement for ${!Contacts.Property_purchase_choice_1}",
+      "folder": {
+        "name": "Alerts",
+        "id": "3992739000008592048"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2021-08-05T07:44:54+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000033457765",
+      "name": "Due Diligence period notification - Deals",
+      "subject": "${!Deals.Contact_Name.First_Name}'s S&P agreement for ${!Deals.Contact_Name.Property_purchase_choice_1}",
+      "folder": {
+        "name": "Deals",
+        "id": "3992739000008147055"
+      },
+      "primary_module": {
+        "api_name": "Deals",
+        "id": "3992739000000002181"
+      },
+      "category": "static",
+      "modified_time": "2021-07-09T12:53:43+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000103300043",
+      "name": "Due Diligence Summary",
+      "subject": "Request for Contract & Due Diligence Summary",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2023-10-19T13:18:08+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000070612633",
+      "name": "Dunedin investment",
+      "subject": "Investment Option Yielding 4.8%",
+      "folder": {
+        "name": "Ryan's Templates",
+        "id": "3992739000027331556"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2022-08-16T09:37:24+12:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000188197079",
+      "name": "Dunedin NEW",
+      "subject": "Dunedin 2-3 Bedrooms homes - Short term rental consented!",
+      "folder": {
+        "name": "Mark's Folder",
+        "id": "3992739000182265037"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-10-22T14:02:25+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000120550174",
+      "name": "Dunedin Property_Cloned",
+      "subject": "Looking for Dunedin Properties?",
+      "folder": {
+        "name": "Rachelle Hyde",
+        "id": "3992739000103022498"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-04-10T14:45:36+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000108892012",
+      "name": "Dyer Street Property",
+      "subject": "Lower Hutt, 2 bedrooms with parking from just $689,000!",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2023-12-14T17:45:52+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000039223064",
+      "name": "Ellerslie Apartments",
+      "subject": "Affordable cashflow positive properties in Auckland",
+      "folder": {
+        "name": "Ryan's Templates",
+        "id": "3992739000027331556"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2021-09-10T09:30:23+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000064094031",
+      "name": "Email Failed To Send",
+      "subject": "Your email to ${!Contacts.Full_Name} has failed to send",
+      "folder": {
+        "name": "Alerts",
+        "id": "3992739000008592048"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2022-06-03T09:38:53+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000156076287",
+      "name": "Email follow up - Amy",
+      "subject": "The Property Factory",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-04-28T13:45:50+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000251789033",
+      "name": "Enquiry - 11 Hobson Street - FHB and Owner-Occupier",
+      "subject": "Your 11 Hobson Street enquiry | Maeroa homes",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-12-04T08:57:45+13:00",
+      "content_type": "html",
+      "rid": "f2a8fc64-b091-4b0d-be91-a309384f5916"
+    },
+    {
+      "id": "3992739000251776004",
+      "name": "Enquiry - 11 Hobson Street - Investor",
+      "subject": "11 Hobson Street | Hamilton investment enquiry",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-12-04T08:57:18+13:00",
+      "content_type": "html",
+      "rid": "5ed98e5b-66e2-4cb5-8df0-f00e747be598"
+    },
+    {
+      "id": "3992739000251784049",
+      "name": "Enquiry - 300 and 310 Manchester Street - FHB and Owner-Occupier",
+      "subject": "Your Manchester Street enquiry | city townhouses",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-12-04T08:58:41+13:00",
+      "content_type": "html",
+      "rid": "70f89f68-6fb1-404e-8d77-1f0a0c71e6c4"
+    },
+    {
+      "id": "3992739000251766044",
+      "name": "Enquiry - 300 and 310 Manchester Street - Investor",
+      "subject": "300 & 310 Manchester Street | investment enquiry",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-12-03T13:49:10+13:00",
+      "content_type": "html",
+      "rid": "74300d21-66ad-4c60-8475-e90b1140cf23"
+    },
+    {
+      "id": "3992739000251807011",
+      "name": "Enquiry - 300 Hereford Street - FHB and Owner-Occupier",
+      "subject": "Your 300 Hereford Street enquiry | city homes",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-12-04T08:59:09+13:00",
+      "content_type": "html",
+      "rid": "1d07a26b-3bd1-4c48-977d-f6db48b5cf73"
+    },
+    {
+      "id": "3992739000251793008",
+      "name": "Enquiry - 300 Hereford Street - Investor",
+      "subject": "300 Hereford Street | investment enquiry",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-12-03T13:49:45+13:00",
+      "content_type": "html",
+      "rid": "8f8c39ac-2e28-48b9-b5e1-32dc3b8b397e"
+    },
+    {
+      "id": "3992739000251790036",
+      "name": "Enquiry - 332 Oxford Terrace - FHB and Owner-Occupier",
+      "subject": "Your enquiry about riverside Oxford Terrace homes",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-12-04T09:00:40+13:00",
+      "content_type": "html",
+      "rid": "7c3ed5b9-41de-4bb3-8b59-eb3a42d4a092"
+    },
+    {
+      "id": "3992739000251808032",
+      "name": "Enquiry - 332 Oxford Terrace - Investor",
+      "subject": "332 Oxford Terrace | investment enquiry",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-12-03T13:53:11+13:00",
+      "content_type": "html",
+      "rid": "9f1f1aac-23c0-40ce-855a-d7a903f870a6"
+    },
+    {
+      "id": "3992739000251809014",
+      "name": "Enquiry - 4 Oakridge Street - FHB and Owner-Occupier",
+      "subject": "Your enquiry about 4 Oakridge Street, Halswell",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-12-04T09:01:07+13:00",
+      "content_type": "html",
+      "rid": "fd289787-bb0b-4e4f-b1b8-d3d38108d9f8"
+    },
+    {
+      "id": "3992739000251809019",
+      "name": "Enquiry - 4 Oakridge Street - Investor",
+      "subject": "4 Oakridge Street | Halswell investment enquiry",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-12-03T13:52:53+13:00",
+      "content_type": "html",
+      "rid": "8b04666c-e5e4-4564-aff4-8b9a51d403a5"
+    },
+    {
+      "id": "3992739000251769056",
+      "name": "Enquiry - 44 Golf Links Road - FHB and Owner-Occupier",
+      "subject": "Open-plan Shirley homes at 44 Golf Links Road",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-12-04T09:01:32+13:00",
+      "content_type": "html",
+      "rid": "3c695063-5f82-4a64-a093-fcf145bc1161"
+    },
+    {
+      "id": "3992739000251784044",
+      "name": "Enquiry - 44 Golf Links Road - Investor",
+      "subject": "44 Golf Links Road | Shirley investment enquiry",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-12-03T13:54:24+13:00",
+      "content_type": "html",
+      "rid": "57b99c5a-b788-47a6-a0ae-a0748d104209"
+    },
+    {
+      "id": "3992739000251807006",
+      "name": "Enquiry - 46–48 Rosebery Street - FHB and Owner-Occupier",
+      "subject": "Your Rosebery Street enquiry | Spreydon homes",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-12-04T08:59:43+13:00",
+      "content_type": "html",
+      "rid": "95ea6d4c-a112-44cf-bff6-4f18ab80fae7"
+    },
+    {
+      "id": "3992739000251769061",
+      "name": "Enquiry - 46–48 Rosebery Street - Investor",
+      "subject": "46–48 Rosebery Street | investment enquiry",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-12-03T13:50:50+13:00",
+      "content_type": "html",
+      "rid": "646665be-71d9-4c0c-a02f-a4fe95fc7da4"
+    },
+    {
+      "id": "3992739000251782039",
+      "name": "Enquiry - 60 Division Street - FHB and Owner-Occupier",
+      "subject": "Your 60 Division Street enquiry | Riccarton homes",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-12-04T09:00:09+13:00",
+      "content_type": "html",
+      "rid": "b1a25f37-22c6-4ca8-9eb3-5c078585c264"
+    },
+    {
+      "id": "3992739000251789038",
+      "name": "Enquiry - 60 Division Street - Investor",
+      "subject": "60 Division Street | Riccarton investment enquiry",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-12-03T13:51:07+13:00",
+      "content_type": "html",
+      "rid": "4d390fec-62f1-4ff8-b44f-59669e7b790b"
+    },
+    {
+      "id": "3992739000252046032",
+      "name": "Enquiry - Auckland New Builds - Generic",
+      "subject": "Your Auckland new-build enquiry | Homes to compare",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-12-04T14:03:11+13:00",
+      "content_type": "html",
+      "rid": "34b1b9fe-707a-4de6-8def-7f5b58b7399c"
+    },
+    {
+      "id": "3992739000252019012",
+      "name": "Enquiry - Rolleston House and Land Packages - Generic",
+      "subject": "Your Rolleston house & land enquiry | Homes to compare",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-12-04T14:00:22+13:00",
+      "content_type": "html",
+      "rid": "cd615171-bb48-4afe-96da-940776527363"
+    },
+    {
+      "id": "3992739000251792041",
+      "name": "Enquiry - Spreydon New Builds - Generic",
+      "subject": "Your enquiry about new builds in Spreydon",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-12-04T08:58:15+13:00",
+      "content_type": "html",
+      "rid": "2f7587b0-57f4-455e-9872-af1c3db04fa9"
+    },
+    {
+      "id": "3992739000165143406",
+      "name": "Enquiry follow up Luisa_",
+      "subject": "Welcome to The Property Factory!",
+      "folder": {
+        "name": "Luisas Templates",
+        "id": "3992739000162191023"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-05-28T10:25:15+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000151594177",
+      "name": "Ev- clone - Invite - Property Investment Trade Show Christchurch",
+      "subject": "Invitation:  Thu 6 March, 5:30pm",
+      "folder": {
+        "name": "Ev",
+        "id": "3992739000151594171"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-02-24T16:26:26+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000002371959",
+      "name": "Events and Webinars Instructions",
+      "subject": "Here is where you find out about our webinars & events",
+      "folder": {
+        "name": "Not in use",
+        "id": "3992739000002930011"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2020-09-24T13:30:24+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000109248131",
+      "name": "Everard Info with RFC Button",
+      "subject": "Cashmere High School Zoned From $489,000!",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-01-29T13:10:47+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000047617058",
+      "name": "Existing Investors",
+      "subject": "Access our Investor Properties",
+      "folder": {
+        "name": "CSC Templates",
+        "id": "3992739000034856021"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2022-03-11T11:39:18+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000010588049",
+      "name": "Extension Granted",
+      "subject": "Extension has been granted",
+      "folder": {
+        "name": "Not in use",
+        "id": "3992739000002930011"
+      },
+      "primary_module": {
+        "api_name": "Deals",
+        "id": "3992739000000002181"
+      },
+      "category": "static",
+      "modified_time": "2020-09-25T12:07:39+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000041211001",
+      "name": "Favona Price Reduction",
+      "subject": "One-off townhouse price reduction with a motivated vendor",
+      "folder": {
+        "name": "Ryan's Templates",
+        "id": "3992739000027331556"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2021-09-29T09:17:23+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000035906229",
+      "name": "Favona Townhouse One-Off",
+      "subject": "${!Contacts.First_Name}, completed 3 Bed 2 bath Favona Townhouse for $870,000",
+      "folder": {
+        "name": "Rachel's Templates",
+        "id": "3992739000016765403"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2021-08-10T14:59:47+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000111192020",
+      "name": "Feb 1st - Top 3 Properties",
+      "subject": "<b>These investment properties are worth a look</b>",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-01-31T16:13:14+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000115243204",
+      "name": "Feb 20 - Top 3 Properties",
+      "subject": "These investment properties are worth a look",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-02-20T13:25:46+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000208370123",
+      "name": "Feb 2026 Webinar Registered 1 - The New Way to Find New Builds in NZ",
+      "subject": "Registered for the webinar",
+      "folder": {
+        "name": "Jonathan's templates",
+        "id": "3992739000027331561"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-02-18T14:12:22+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000208398001",
+      "name": "Feb 2026 Webinar Registered 2 - The New Way to Find New Builds in NZ",
+      "subject": "Reminder: 7:00pm 25 February 2025",
+      "folder": {
+        "name": "Jonathan's templates",
+        "id": "3992739000027331561"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-02-18T15:58:57+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000208398008",
+      "name": "Feb 2026 Webinar Registered 3 - The New Way to Find New Builds in NZ",
+      "subject": "Your Webinar Zoom Link",
+      "folder": {
+        "name": "Jonathan's templates",
+        "id": "3992739000027331561"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-02-18T16:02:20+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000180523510",
+      "name": "Feedback Form - Auckland Property Investment Workshop",
+      "subject": "Thanks for coming last night",
+      "folder": {
+        "name": "Jonathan's templates",
+        "id": "3992739000027331561"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-08-28T12:26:28+12:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000192041013",
+      "name": "Feedback Form - Christchurch Property Investment Evening - 2025",
+      "subject": "Thanks for coming last night",
+      "folder": {
+        "name": "Jonathan's templates",
+        "id": "3992739000027331561"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-11-13T16:54:29+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000132674137",
+      "name": "Feedback Form - Christchurch Property Investment Trade Show",
+      "subject": "Thanks for coming to our Trade Show",
+      "folder": {
+        "name": "Jonathan's templates",
+        "id": "3992739000027331561"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-03-10T11:10:03+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000168617019",
+      "name": "Feedback Form - Christchurch Property Investment Workshop",
+      "subject": "Thanks for coming last night",
+      "folder": {
+        "name": "Jonathan's templates",
+        "id": "3992739000027331561"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-06-13T11:19:37+12:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000092492655",
+      "name": "FHB",
+      "subject": "FHB",
+      "folder": {
+        "name": "Chrissie's Templates",
+        "id": "3992739000074264003"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2023-07-18T15:15:43+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000079994026",
+      "name": "FHB - CSC Template",
+      "subject": "Still looking for your first home?",
+      "folder": {
+        "name": "CSC Templates",
+        "id": "3992739000034856021"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2023-01-30T12:24:10+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000092605269",
+      "name": "FHB - Old contact",
+      "subject": "Are You Looking For a First Home?",
+      "folder": {
+        "name": "Jess' Templates",
+        "id": "3992739000092619090"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2023-07-31T15:42:13+12:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000233129009",
+      "name": "FHB Webinar Invite - Salesperson",
+      "subject": "Before you buy your first home",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-08-04T15:36:50+12:00",
+      "content_type": "html",
+      "rid": "e3c262a2-aa08-4b2e-b259-8c6ab473de2e"
+    },
+    {
+      "id": "3992739000209879651",
+      "name": "File Download follow up_Luisa__",
+      "subject": "The Property Factory - File download follow up",
+      "folder": {
+        "name": "Luisas Templates",
+        "id": "3992739000162191023"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-09-15T11:02:44+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000238295146",
+      "name": "Final Bye",
+      "subject": "Final check-in regarding",
+      "folder": {
+        "name": "Arun's Templates",
+        "id": "3992739000215094340",
+        "rid": "01fba25b-29a4-4465-8cb9-3be05ba8a941"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-09-14T12:13:56+12:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "87857062-ea6f-496d-b724-3dbfd8bbc145"
+    },
+    {
+      "id": "3992739000171355137",
+      "name": "Final Call",
+      "subject": "I missed you again",
+      "folder": {
+        "name": "Varun's Templates",
+        "id": "3992739000134874253"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-07-16T13:37:07+12:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000030083745",
+      "name": "First contact no phone number",
+      "subject": "Just tried calling!",
+      "folder": {
+        "name": "Fleur's Templates",
+        "id": "3992739000018715087"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2021-06-02T14:02:39+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000085764029",
+      "name": "First Home Buyer 5 percent Deposit",
+      "subject": "Kainga Ora",
+      "folder": {
+        "name": "Chrissie's Templates",
+        "id": "3992739000074264003"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2023-03-08T15:42:32+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000208013512",
+      "name": "First home buyer enquiry FUP _Luisa",
+      "subject": "Are you still looking for your first home? - We would love to help!",
+      "folder": {
+        "name": "Luisas Templates",
+        "id": "3992739000162191023"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-02-16T15:54:39+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000236454233",
+      "name": "First Home Buyer Webinar - What next?",
+      "subject": "(Update) First Home Buyer Event - Christchurch",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-08-28T14:03:29+12:00",
+      "content_type": "html",
+      "rid": "332f7ebf-c188-4205-b706-5f665ea9ed19"
+    },
+    {
+      "id": "3992739000030076015",
+      "name": "First Home Buyers",
+      "subject": "Access our First Home Buyers Properties",
+      "folder": {
+        "name": "Sam's Templates",
+        "id": "3992739000018715205"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2021-06-01T12:02:09+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000029936891",
+      "name": "First Home Buyers",
+      "subject": "Access our First Home Buyers' Properties",
+      "folder": {
+        "name": "CSC Templates",
+        "id": "3992739000034856021"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2022-03-11T11:38:41+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000202126167",
+      "name": "First home buyers engagment",
+      "subject": "<ul data-end=\"423\" data-start=\"264\"><li data-end=\"423\" data-start=\"371\"><p data-end=\"423\" data-start=\"373\">First home buyers: here’s how we make it simpler</p>\r\n</li>\r\n</ul>",
+      "folder": {
+        "name": "Kim's Templates",
+        "id": "3992739000152895959"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-01-08T10:34:21+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000215165200",
+      "name": "First home buyers guide - Luisa",
+      "subject": "Are you still looking for your first home? - We would love to help!",
+      "folder": {
+        "name": "Luisas Templates",
+        "id": "3992739000162191023"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-03-31T14:49:07+13:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "b8aa40e9-4237-4d37-904a-42a622124e99"
+    },
+    {
+      "id": "3992739000147626015",
+      "name": "First Time / Existing Investors Email",
+      "subject": "Invitation:  Wed 14 August, 5:30pm",
+      "folder": {
+        "name": "Alex's Templates",
+        "id": "3992739000147626009"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-01-21T20:55:22+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000044120089",
+      "name": "First Time Investors",
+      "subject": "Access our First Time Investor Properties",
+      "folder": {
+        "name": "CSC Templates",
+        "id": "3992739000034856021"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2022-03-11T11:37:57+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000249035025",
+      "name": "Fitzgerald Lane Stage 2 - Now Released",
+      "subject": "Fitzgerald Lane Stage 2 - Now Released",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-11-26T11:34:07+13:00",
+      "content_type": "html",
+      "rid": "bb1ac21f-4c6f-43f3-ba90-8e9ca9d67b15"
+    },
+    {
+      "id": "3992739000227148081",
+      "name": "Fitzgerald Lane, Lincoln",
+      "subject": "Fitzgerald Lane – Price Reduced + 6% Rental Guarantee & Cashback",
+      "folder": {
+        "name": "New Template _ Ivy",
+        "id": "3992739000162566130"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-06-18T21:27:03+12:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "37c95393-a173-4143-bae5-7e15d43a14b7"
+    },
+    {
+      "id": "3992739000224282008",
+      "name": "Fitzgerald Lane, Lincoln SELLING OUT",
+      "subject": "Moving Quick - Priced From $579,000",
+      "folder": {
+        "name": "Mark's Folder",
+        "id": "3992739000182265037"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-05-27T15:09:36+12:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "d52fc9a2-a7b4-476d-bea1-40fb7fef1fa6"
+    },
+    {
+      "id": "3992739000220792051",
+      "name": "Fitzgerald Lane, Lincoln,  - Deal of the Year",
+      "subject": "Fitzgerald Lane - $20,000 cash AND Price Drop",
+      "folder": {
+        "name": "Mark's Folder",
+        "id": "3992739000182265037"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-05-01T12:45:53+12:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "dc1a8554-cda3-4b0a-9a23-8b9d495aee60"
+    },
+    {
+      "id": "3992739000206266031",
+      "name": "Fitzgerald Lane, Lincoln,  - Marketing Email",
+      "subject": "Fitzgerald Lane, Deserves Serious Consideration -  Priced From $559,000",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-06-19T13:27:47+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000150668060",
+      "name": "Fitzgerald leads for Hereford St",
+      "subject": "UNIT 5 IS BACK ON  MARKET - 358 Hereford Steet - Christchurch Central",
+      "folder": {
+        "name": "Rachelle Hyde",
+        "id": "3992739000103022498"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-02-27T15:37:51+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000069099097",
+      "name": "Fleur - 2 Campbell Terrace_Cloned",
+      "subject": "Hi ${!Contacts.First_Name}, check out this exciting high yield or home and income development in Petone, Wellington.",
+      "folder": {
+        "name": "Fleur's Templates",
+        "id": "3992739000018715087"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2022-07-28T13:39:20+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000044174015",
+      "name": "Fleur - Matai Park",
+      "subject": "Hi ${!Contacts.First_Name}, check out this exciting new development in Wainuiomata",
+      "folder": {
+        "name": "Fleur's Templates",
+        "id": "3992739000018715087"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2021-11-01T15:21:56+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000062082171",
+      "name": "Fleur Munro - SP Auto Email Follow Up",
+      "subject": "${!Contacts.First_Name}, thanks for enquiring on more information!",
+      "folder": {
+        "name": "Fleur's Templates",
+        "id": "3992739000018715087"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2022-05-12T14:37:48+12:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000103758025",
+      "name": "Follow Up - 20 Henderson Street, Dunedin",
+      "subject": "Massive short term yields in Dunedin",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2023-10-24T15:41:21+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000100910803",
+      "name": "Follow Up - 248 Manchester Street",
+      "subject": "${!Contacts.First_Name}, what did you think of our latest development?",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2023-09-22T14:35:57+12:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000100112041",
+      "name": "Follow Up - 340 St Asaph Street",
+      "subject": "${!Contacts.First_Name}, what did you think of our latest development?",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2023-09-13T11:39:52+12:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000050990205",
+      "name": "Follow up - haven't heard from investor",
+      "subject": "Hello ${!Contacts.First_Name} - Let's talk Property Investment",
+      "folder": {
+        "name": "Aizaz Templates",
+        "id": "3992739000047966150"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2022-01-14T15:25:41+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000219999500",
+      "name": "Follow up email Divesh",
+      "subject": "Enhance your property search experience",
+      "folder": {
+        "name": "Divesh templates",
+        "id": "3992739000219580592",
+        "rid": "ce05c305-9e58-49aa-9955-cc1d9644191a"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-05-01T10:03:18+12:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "2b7f6c8c-a5a4-42fc-a370-da053b9969b1"
+    },
+    {
+      "id": "3992739000096610035",
+      "name": "Follow up From Pitch Meeting",
+      "subject": "Follow-Up on Our Property Meeting: Recap and Next Steps",
+      "folder": {
+        "name": "Jess' Templates",
+        "id": "3992739000092619090"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2023-08-02T11:22:10+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000038813603",
+      "name": "Follow up old contact",
+      "subject": "Still in the market for a property?",
+      "folder": {
+        "name": "Ryan's Templates",
+        "id": "3992739000027331556"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2022-02-15T17:19:31+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000165143545",
+      "name": "Former  Enquiry reignite Luisa_",
+      "subject": "Welcome to The Property Factory!",
+      "folder": {
+        "name": "Luisas Templates",
+        "id": "3992739000162191023"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-05-28T10:31:54+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000223453020",
+      "name": "From Previous Conversation",
+      "subject": "Finding a Home",
+      "folder": {
+        "name": "Divesh templates",
+        "id": "3992739000219580592",
+        "rid": "ce05c305-9e58-49aa-9955-cc1d9644191a"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-05-20T12:38:09+12:00",
+      "content_type": "html",
+      "rid": "40cc008a-9a27-4222-abe6-16e910e6de6f"
+    },
+    {
+      "id": "3992739000068352052",
+      "name": "Futurebound Referral Introduction",
+      "subject": "${!Contacts.First_Name} - Important referral from The Property Factory",
+      "folder": {
+        "name": "Public Email Templates",
+        "id": "3992739000000000077"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2022-08-22T14:40:33+12:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000047966155",
+      "name": "General Contact reach out",
+      "subject": "Hi ${!Contacts.First_Name} - Thanks for enquiring - The Property Factory",
+      "folder": {
+        "name": "Aizaz Templates",
+        "id": "3992739000047966150"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2022-05-11T17:14:17+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000063747893",
+      "name": "Generic email_Thrive Prospect",
+      "subject": "Have you heard about Thrive Investment Partners?",
+      "folder": {
+        "name": "CSC Templates",
+        "id": "3992739000034856021"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2022-06-01T13:27:04+12:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000053472201",
+      "name": "Generic South Auckland",
+      "subject": "Hi ${!Contacts.First_Name}, thanks for enquiring on this unique investment opportunity",
+      "folder": {
+        "name": "Property Snapshots",
+        "id": "3992739000002371833"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2022-02-14T16:59:07+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000053468866",
+      "name": "Generic West Auckland",
+      "subject": "Hi ${!Contacts.First_Name}, thanks for enquiring on this unique investment opportunity",
+      "folder": {
+        "name": "Property Snapshots",
+        "id": "3992739000002371833"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2022-06-02T13:48:37+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000127197367",
+      "name": "Getting ready for your next purchase",
+      "subject": "Have you considered these options?",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-06-19T15:40:51+12:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000127182066",
+      "name": "Getting ready for your next purchase",
+      "subject": "Buying a property not quite within your grasp?",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-06-19T14:06:18+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000156982800",
+      "name": "Getting ready for your next purchase_Callum",
+      "subject": "Have you considered these options?",
+      "folder": {
+        "name": "Callum",
+        "id": "3992739000156982794"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-04-07T15:34:44+12:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000033988010",
+      "name": "Glen Eden - Latest Release",
+      "subject": "Glen Eden Townhouses  - availability update",
+      "folder": {
+        "name": "Rachel's Templates",
+        "id": "3992739000016765403"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2021-08-10T12:24:16+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000040270083",
+      "name": "Glen Eden 4 remaining units",
+      "subject": "Only 4 excellent West Auckland investments left",
+      "folder": {
+        "name": "Ryan's Templates",
+        "id": "3992739000027331556"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2021-09-22T10:19:08+12:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000053461399",
+      "name": "Glen Eden Development - Feb 2022 Jabuka",
+      "subject": "Hey ${!Contacts.First_Name} - Just Released in Glen Eden",
+      "folder": {
+        "name": "Aizaz Templates",
+        "id": "3992739000047966150"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2022-02-14T11:51:09+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000172233001",
+      "name": "Gloucester Green, 232 Armagh Street",
+      "subject": "Live, Work, and Invest in the City’s Most Walkable Neighborhood",
+      "folder": {
+        "name": "New Template _ Ivy",
+        "id": "3992739000162566130"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-07-03T22:41:15+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000074532295",
+      "name": "Golden Homes Rental Guarantee",
+      "subject": "House & land packages with guaranteed rent and yields up over 5.5%!",
+      "folder": {
+        "name": "Public Email Templates",
+        "id": "3992739000000000077"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2022-09-27T13:41:36+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000116343093",
+      "name": "Grafton with RFC Button_Cloned",
+      "subject": "Searching for high yields at a low purchase price?",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-02-29T14:11:53+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000069537004",
+      "name": "GRAND VESTA, 68 DAVID STREET, CAVERSHAM, investor",
+      "subject": "Invest in Dunedin - 2 Year Rental Guarantee at 5% Yields - $20,000 CASH BACK!",
+      "folder": {
+        "name": "Aizaz Templates",
+        "id": "3992739000047966150"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2022-09-30T15:04:37+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000207979743",
+      "name": "H and L CHC",
+      "subject": "Current House and Land options in CHC",
+      "folder": {
+        "name": "New Template _ Ivy",
+        "id": "3992739000162566130"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-03-04T15:11:07+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000074247599",
+      "name": "H and L Rental Guarantees",
+      "subject": "Hi ${!Contacts.First_Name}, House and Land 2 Year Rental Guarantees!!",
+      "folder": {
+        "name": "Aizaz Templates",
+        "id": "3992739000047966150"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2022-09-22T22:14:51+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000130324001",
+      "name": "Hamilton - Marketing Email",
+      "subject": "NZ's Fastest Growing City",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-07-18T15:01:41+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000237320687",
+      "name": "Hamilton Latest",
+      "subject": "Hamilton - Where Growth Meets Opportunity",
+      "folder": {
+        "name": "Mark's Folder",
+        "id": "3992739000182265037"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-09-08T11:01:33+12:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "1ba11846-a5e4-4bec-bba3-0533fc3fc26c"
+    },
+    {
+      "id": "3992739000183302424",
+      "name": "Hamilton New Release -  Marketing Email_Mark",
+      "subject": "Hamilton New Releases",
+      "folder": {
+        "name": "Mark's Folder",
+        "id": "3992739000182265037"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-09-18T15:55:36+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000048917617",
+      "name": "Happy Holidays",
+      "subject": "Hi ${!Contacts.First_Name}, Happy Holidays!",
+      "folder": {
+        "name": "Aizaz Templates",
+        "id": "3992739000047966150"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2021-12-23T17:16:24+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000107767039",
+      "name": "Happy Holidays 2024 / 2025",
+      "subject": "Wishing You a Joyous Holiday Season & Exciting Opportunities in 2025!",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-12-16T13:00:49+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000108680011",
+      "name": "Harman Info with RFC button",
+      "subject": "76 Harman Street - 2 Bed with Garage Starting from $689,000",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2024-02-15T15:30:35+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000052606391",
+      "name": "Haven't heard back 1 - FHB - Plaintext",
+      "subject": "Hi ${!Contacts.First_Name} - Haven't heard from you, still interesting in chatting about your first property?",
+      "folder": {
+        "name": "Aizaz Templates",
+        "id": "3992739000047966150"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2022-02-04T15:45:29+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000052606402",
+      "name": "Haven't heard back 1 - Investor",
+      "subject": "Hi ${!Contacts.First_Name}, I've not heard from you since your enquiry - still interested in investing?",
+      "folder": {
+        "name": "Aizaz Templates",
+        "id": "3992739000047966150"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2022-02-04T15:52:24+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000053803818",
+      "name": "Haven't heard from - Still looking for property?",
+      "subject": "Hi ${!Contacts.First_Name}, Would you like to book a complimentary property call?",
+      "folder": {
+        "name": "Aizaz Templates",
+        "id": "3992739000047966150"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2022-02-17T16:25:16+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000223972149",
+      "name": "Haverstock - Auckland. No Deposit!",
+      "subject": "Mt Albert Grammar Zoned Homes",
+      "folder": {
+        "name": "Mark's Folder",
+        "id": "3992739000182265037"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-05-26T12:05:20+12:00",
+      "content_type": "drag_and_drop_json",
+      "rid": "539d6132-99a2-450d-9954-c0ec0ce39206"
+    },
+    {
+      "id": "3992739000032618346",
+      "name": "Helensville Mail Out",
+      "subject": "Hey ${!Contacts.First_Name}, these stunning freehold homes in Auckland are available now!!",
+      "folder": {
+        "name": "Rachel's Templates",
+        "id": "3992739000016765403"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2021-07-27T13:11:52+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000182545645",
+      "name": "Help me with some info",
+      "subject": "Quick questions about your property plans",
+      "folder": {
+        "name": "Kim's Templates",
+        "id": "3992739000152895959"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2025-09-11T14:36:44+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000044575365",
+      "name": "Henderson Townhouses",
+      "subject": "Pre-release Henderson Townhouses",
+      "folder": {
+        "name": "Ryan's Templates",
+        "id": "3992739000027331556"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2021-11-05T09:44:02+13:00",
+      "content_type": "html"
+    },
+    {
+      "id": "3992739000057084426",
+      "name": "Hereford St cashflow neutral",
+      "subject": "Cashflow neutral townhouses within the Four Ave's",
+      "folder": {
+        "name": "Ryan's Templates",
+        "id": "3992739000027331556"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2022-03-21T17:16:28+13:00",
+      "content_type": "html"
+    }
+  ],
+  "info": {
+    "per_page": 200,
+    "count": 200,
+    "page": 5,
+    "more_records": true
+  }
+}

@@ -51,8 +51,10 @@
         }
       ],
       "related_published_prices": [],
-      "sync_enabled": false,
-      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
+      "sync_enabled": true,
+      "exclusion_reason": null,
+      "price_check_enabled": true,
+      "design_changes_authorized": false
     },
     {
       "id": "3992739000251766105",
@@ -76,8 +78,10 @@
       "identity_exception": "Legacy, multi-property or no exact current listing; manual match required before automated edits",
       "price_locations": [],
       "related_published_prices": [],
-      "sync_enabled": false,
-      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
+      "sync_enabled": true,
+      "exclusion_reason": null,
+      "price_check_enabled": true,
+      "design_changes_authorized": false
     },
     {
       "id": "3992739000251766044",
@@ -142,7 +146,10 @@
       "last_checked_at": "2026-12-03T01:22:56.243509+00:00",
       "price_scope": "No quoted price: verify links and status only; do not invent new price text",
       "design_status": "awaiting_hobson_investor_pilot_approval",
-      "design_note": "Existing copy/format preserved; maintain unambiguous existing prices only. Do not insert new price fields or redesign before Karan approval."
+      "design_note": "Existing copy/format preserved; maintain unambiguous existing prices only. Do not insert new price fields or redesign before Karan approval.",
+      "price_check_enabled": true,
+      "exclusion_reason": null,
+      "design_changes_authorized": false
     },
     {
       "id": "3992739000251792041",
@@ -175,31 +182,29 @@
       "price_locations": [
         {
           "kind": "header",
-          "url": null,
-          "price": 539000,
           "xpath": "//h1/following-sibling::p[1]/span",
-          "scope": "minimum across the three featured active Spreydon developments"
+          "price": 539000
         },
         {
-          "kind": "comparison",
+          "kind": "property_card",
+          "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-hillier&\")]]//p[@class=\"home-price\"]",
           "url": "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
           "price": "$559,000–$659,000",
-          "xpath": "//a[contains(@href,\"utm_content=compare-hillier&\")]/following-sibling::p[2]",
-          "scope": "published development price/range"
+          "scope": "Available stock min/max"
         },
         {
-          "kind": "comparison",
+          "kind": "property_card",
+          "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-rosebery&\")]]//p[@class=\"home-price\"]",
           "url": "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch",
           "price": "$539,000",
-          "xpath": "//a[contains(@href,\"utm_content=compare-rosebery&\")]/following-sibling::p[2]",
-          "scope": "published development price/range"
+          "scope": "Available stock min/max"
         },
         {
-          "kind": "comparison",
+          "kind": "property_card",
+          "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-forsyth&\")]]//p[@class=\"home-price\"]",
           "url": "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch",
-          "price": "$539,000–$689,000",
-          "xpath": "//a[contains(@href,\"utm_content=compare-forsyth&\")]/following-sibling::p[2]",
-          "scope": "published development price/range"
+          "price": "$539,000–$555,000",
+          "scope": "Available stock min/max"
         }
       ],
       "related_published_prices": [
@@ -239,10 +244,13 @@
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:39.034038+00:00",
       "price_scope": "No quoted price: verify links and status only; do not invent new price text",
-      "design_status": "reference_verified_neutral_approved",
+      "design_status": "approved_equal_property_generic",
       "design_manifest": "design-manifests.json",
       "design_manifest_id": "3992739000251792041",
-      "current_snapshot": "runs/neutral-rollout-2026-12-03/saved/3992739000251792041.html"
+      "current_snapshot": "runs/generic-approved-rollout/3992739000251792041-saved.html",
+      "price_check_enabled": true,
+      "exclusion_reason": null,
+      "design_changes_authorized": true
     },
     {
       "id": "3992739000251784049",
@@ -337,7 +345,10 @@
       "price_scope": "No quoted price: verify links and status only; do not invent new price text",
       "design_status": "reference_verified_neutral_approved",
       "design_manifest": "design-manifests.json",
-      "design_manifest_id": "3992739000251784049"
+      "design_manifest_id": "3992739000251784049",
+      "price_check_enabled": true,
+      "exclusion_reason": null,
+      "design_changes_authorized": true
     },
     {
       "id": "3992739000251793008",
@@ -402,7 +413,10 @@
       "last_checked_at": "2026-12-03T01:18:37.428594+00:00",
       "price_scope": "No quoted price: verify links and status only; do not invent new price text",
       "design_status": "awaiting_hobson_investor_pilot_approval",
-      "design_note": "Existing copy/format preserved; maintain unambiguous existing prices only. Do not insert new price fields or redesign before Karan approval."
+      "design_note": "Existing copy/format preserved; maintain unambiguous existing prices only. Do not insert new price fields or redesign before Karan approval.",
+      "price_check_enabled": true,
+      "exclusion_reason": null,
+      "design_changes_authorized": false
     },
     {
       "id": "3992739000251807011",
@@ -497,7 +511,10 @@
       "price_scope": "No quoted price: verify links and status only; do not invent new price text",
       "design_status": "reference_verified_neutral_approved",
       "design_manifest": "design-manifests.json",
-      "design_manifest_id": "3992739000251807011"
+      "design_manifest_id": "3992739000251807011",
+      "price_check_enabled": true,
+      "exclusion_reason": null,
+      "design_changes_authorized": true
     },
     {
       "id": "3992739000251769061",
@@ -562,7 +579,10 @@
       "last_checked_at": "2026-12-03T01:18:39.034038+00:00",
       "price_scope": "No quoted price: verify links and status only; do not invent new price text",
       "design_status": "awaiting_hobson_investor_pilot_approval",
-      "design_note": "Existing copy/format preserved; maintain unambiguous existing prices only. Do not insert new price fields or redesign before Karan approval."
+      "design_note": "Existing copy/format preserved; maintain unambiguous existing prices only. Do not insert new price fields or redesign before Karan approval.",
+      "price_check_enabled": true,
+      "exclusion_reason": null,
+      "design_changes_authorized": false
     },
     {
       "id": "3992739000251789038",
@@ -627,7 +647,10 @@
       "last_checked_at": "2026-12-03T01:18:39.490171+00:00",
       "price_scope": "No quoted price: verify links and status only; do not invent new price text",
       "design_status": "awaiting_hobson_investor_pilot_approval",
-      "design_note": "Existing copy/format preserved; maintain unambiguous existing prices only. Do not insert new price fields or redesign before Karan approval."
+      "design_note": "Existing copy/format preserved; maintain unambiguous existing prices only. Do not insert new price fields or redesign before Karan approval.",
+      "price_check_enabled": true,
+      "exclusion_reason": null,
+      "design_changes_authorized": false
     },
     {
       "id": "3992739000251807006",
@@ -722,7 +745,10 @@
       "price_scope": "No quoted price: verify links and status only; do not invent new price text",
       "design_status": "reference_verified_neutral_approved",
       "design_manifest": "design-manifests.json",
-      "design_manifest_id": "3992739000251807006"
+      "design_manifest_id": "3992739000251807006",
+      "price_check_enabled": true,
+      "exclusion_reason": null,
+      "design_changes_authorized": true
     },
     {
       "id": "3992739000251782039",
@@ -817,7 +843,10 @@
       "price_scope": "No quoted price: verify links and status only; do not invent new price text",
       "design_status": "reference_verified_neutral_approved",
       "design_manifest": "design-manifests.json",
-      "design_manifest_id": "3992739000251782039"
+      "design_manifest_id": "3992739000251782039",
+      "price_check_enabled": true,
+      "exclusion_reason": null,
+      "design_changes_authorized": true
     },
     {
       "id": "3992739000251789033",
@@ -911,7 +940,10 @@
       "design_standard": "STANDARD.md",
       "design_manifest": "design-manifests.json",
       "header_price": 599000,
-      "design_manifest_id": "3992739000251789033"
+      "design_manifest_id": "3992739000251789033",
+      "price_check_enabled": true,
+      "exclusion_reason": null,
+      "design_changes_authorized": true
     },
     {
       "id": "3992739000251776004",
@@ -998,7 +1030,10 @@
       "price_scope": "No quoted price: verify links and status only; do not invent new price text",
       "design_status": "reference_verified_investor_pilot_awaiting_approval",
       "design_manifest": "design-manifests.json",
-      "design_manifest_id": "3992739000251776004"
+      "design_manifest_id": "3992739000251776004",
+      "price_check_enabled": true,
+      "exclusion_reason": null,
+      "design_changes_authorized": false
     },
     {
       "id": "3992739000251809019",
@@ -1054,7 +1089,10 @@
       "last_checked_at": "2026-12-03T01:18:39.507490+00:00",
       "price_scope": "No quoted price: verify links and status only; do not invent new price text",
       "design_status": "awaiting_hobson_investor_pilot_approval",
-      "design_note": "Existing copy/format preserved; maintain unambiguous existing prices only. Do not insert new price fields or redesign before Karan approval."
+      "design_note": "Existing copy/format preserved; maintain unambiguous existing prices only. Do not insert new price fields or redesign before Karan approval.",
+      "price_check_enabled": true,
+      "exclusion_reason": null,
+      "design_changes_authorized": false
     },
     {
       "id": "3992739000251808032",
@@ -1119,7 +1157,10 @@
       "last_checked_at": "2026-12-03T01:22:56.243509+00:00",
       "price_scope": "No quoted price: verify links and status only; do not invent new price text",
       "design_status": "awaiting_hobson_investor_pilot_approval",
-      "design_note": "Existing copy/format preserved; maintain unambiguous existing prices only. Do not insert new price fields or redesign before Karan approval."
+      "design_note": "Existing copy/format preserved; maintain unambiguous existing prices only. Do not insert new price fields or redesign before Karan approval.",
+      "price_check_enabled": true,
+      "exclusion_reason": null,
+      "design_changes_authorized": false
     },
     {
       "id": "3992739000251790036",
@@ -1214,7 +1255,10 @@
       "price_scope": "No quoted price: verify links and status only; do not invent new price text",
       "design_status": "reference_verified_neutral_approved",
       "design_manifest": "design-manifests.json",
-      "design_manifest_id": "3992739000251790036"
+      "design_manifest_id": "3992739000251790036",
+      "price_check_enabled": true,
+      "exclusion_reason": null,
+      "design_changes_authorized": true
     },
     {
       "id": "3992739000251809014",
@@ -1301,7 +1345,10 @@
       "price_scope": "No quoted price: verify links and status only; do not invent new price text",
       "design_status": "reference_verified_neutral_approved",
       "design_manifest": "design-manifests.json",
-      "design_manifest_id": "3992739000251809014"
+      "design_manifest_id": "3992739000251809014",
+      "price_check_enabled": true,
+      "exclusion_reason": null,
+      "design_changes_authorized": true
     },
     {
       "id": "3992739000251784044",
@@ -1366,7 +1413,10 @@
       "last_checked_at": "2026-12-03T01:18:38.168742+00:00",
       "price_scope": "No quoted price: verify links and status only; do not invent new price text",
       "design_status": "awaiting_hobson_investor_pilot_approval",
-      "design_note": "Existing copy/format preserved; maintain unambiguous existing prices only. Do not insert new price fields or redesign before Karan approval."
+      "design_note": "Existing copy/format preserved; maintain unambiguous existing prices only. Do not insert new price fields or redesign before Karan approval.",
+      "price_check_enabled": true,
+      "exclusion_reason": null,
+      "design_changes_authorized": false
     },
     {
       "id": "3992739000251769056",
@@ -1461,7 +1511,10 @@
       "price_scope": "No quoted price: verify links and status only; do not invent new price text",
       "design_status": "reference_verified_neutral_approved",
       "design_manifest": "design-manifests.json",
-      "design_manifest_id": "3992739000251769056"
+      "design_manifest_id": "3992739000251769056",
+      "price_check_enabled": true,
+      "exclusion_reason": null,
+      "design_changes_authorized": true
     },
     {
       "id": "3992739000248534066",
@@ -1512,10 +1565,12 @@
         "high": "2,395,000"
       },
       "related_published_prices": [],
-      "sync_enabled": false,
+      "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:36.079852+00:00",
       "price_scope": "163 Deans Home 1 exact row",
-      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
+      "exclusion_reason": null,
+      "price_check_enabled": true,
+      "design_changes_authorized": false
     },
     {
       "id": "3992739000248517066",
@@ -1598,10 +1653,12 @@
         "high": "2,395,000"
       },
       "related_published_prices": [],
-      "sync_enabled": false,
+      "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:36.079852+00:00",
       "price_scope": "163 Deans Home 2 exact row",
-      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
+      "exclusion_reason": null,
+      "price_check_enabled": true,
+      "design_changes_authorized": false
     },
     {
       "id": "3992739000211967377",
@@ -1663,10 +1720,12 @@
           "price_hold": false
         }
       ],
-      "sync_enabled": false,
+      "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:40.034148+00:00",
       "price_scope": "Quill Lane development headline minimum/range",
-      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
+      "exclusion_reason": null,
+      "price_check_enabled": true,
+      "design_changes_authorized": false
     },
     {
       "id": "3992739000249204003",
@@ -1749,10 +1808,12 @@
         "high": "2,195,000"
       },
       "related_published_prices": [],
-      "sync_enabled": false,
+      "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:38.945623+00:00",
       "price_scope": "88 Office Home 2 exact row",
-      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
+      "exclusion_reason": null,
+      "price_check_enabled": true,
+      "design_changes_authorized": false
     },
     {
       "id": "3992739000249134010",
@@ -1813,10 +1874,12 @@
         "high": "2,195,000"
       },
       "related_published_prices": [],
-      "sync_enabled": false,
+      "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:38.945623+00:00",
       "price_scope": "88 Office Home 2 exact row",
-      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
+      "exclusion_reason": null,
+      "price_check_enabled": true,
+      "design_changes_authorized": false
     },
     {
       "id": "3992739000248319002",
@@ -1889,10 +1952,12 @@
         "high": "809,000"
       },
       "related_published_prices": [],
-      "sync_enabled": false,
+      "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:36.273389+00:00",
       "price_scope": "245 Grange Homes 5 and 6 exact rows",
-      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
+      "exclusion_reason": null,
+      "price_check_enabled": true,
+      "design_changes_authorized": false
     },
     {
       "id": "3992739000247669128",
@@ -1943,10 +2008,12 @@
         "high": "699,000"
       },
       "related_published_prices": [],
-      "sync_enabled": false,
+      "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:38.740894+00:00",
       "price_scope": "68 Storey two-bedroom available configuration minimum",
-      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
+      "exclusion_reason": null,
+      "price_check_enabled": true,
+      "design_changes_authorized": false
     },
     {
       "id": "3992739000247626152",
@@ -2007,10 +2074,12 @@
         "high": "859,000"
       },
       "related_published_prices": [],
-      "sync_enabled": false,
+      "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:35.881910+00:00",
       "price_scope": "15 Picton three-bedroom garage configuration minimum, not development minimum",
-      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
+      "exclusion_reason": null,
+      "price_check_enabled": true,
+      "design_changes_authorized": false
     },
     {
       "id": "3992739000247556060",
@@ -2071,10 +2140,12 @@
         "high": "859,000"
       },
       "related_published_prices": [],
-      "sync_enabled": false,
+      "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:35.881910+00:00",
       "price_scope": "15 Picton three-bedroom garage configuration minimum, not development minimum",
-      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
+      "exclusion_reason": null,
+      "price_check_enabled": true,
+      "design_changes_authorized": false
     },
     {
       "id": "3992739000246360062",
@@ -2125,10 +2196,12 @@
         "high": ""
       },
       "related_published_prices": [],
-      "sync_enabled": false,
+      "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:34.667452+00:00",
       "price_scope": "11 Cargill development minimum",
-      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
+      "exclusion_reason": null,
+      "price_check_enabled": true,
+      "design_changes_authorized": false
     },
     {
       "id": "3992739000246982095",
@@ -2189,10 +2262,12 @@
         "high": ""
       },
       "related_published_prices": [],
-      "sync_enabled": false,
+      "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:34.667452+00:00",
       "price_scope": "11 Cargill Units 2 and 4 exact rows and development minimum",
-      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
+      "exclusion_reason": null,
+      "price_check_enabled": true,
+      "design_changes_authorized": false
     },
     {
       "id": "3992739000062937011",
@@ -2306,8 +2381,10 @@
           "price_hold": false
         }
       ],
-      "sync_enabled": false,
-      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
+      "sync_enabled": true,
+      "exclusion_reason": null,
+      "price_check_enabled": true,
+      "design_changes_authorized": false
     },
     {
       "id": "3992739000246688421",
@@ -2402,12 +2479,14 @@
         "high": ""
       },
       "related_published_prices": [],
-      "sync_enabled": false,
+      "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:34.667452+00:00",
       "price_scope": "11 Cargill Units 2 and 4 exact rows and development minimum; preserve $550k comparison, $10k hypothetical cashback and $520 rental estimate",
       "current_snapshot": "snapshots/2026-12-03-approval-sync/3992739000246688421-after.html",
       "current_sha256": "af2e43fcdd1919e4429d6018fb2441ca276000cef225e8447ac9be6d95c6bca5",
-      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
+      "exclusion_reason": null,
+      "price_check_enabled": true,
+      "design_changes_authorized": false
     },
     {
       "id": "3992739000246455089",
@@ -2448,10 +2527,12 @@
         "high": "919,000"
       },
       "related_published_prices": [],
-      "sync_enabled": false,
+      "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:37.670406+00:00",
       "price_scope": "Armagh Mews three-bedroom garage configuration minimum",
-      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
+      "exclusion_reason": null,
+      "price_check_enabled": true,
+      "design_changes_authorized": false
     },
     {
       "id": "3992739000246434070",
@@ -2502,10 +2583,12 @@
         "high": "799,000"
       },
       "related_published_prices": [],
-      "sync_enabled": false,
+      "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:39.318174+00:00",
       "price_scope": "Arbor Green featured 3-bedroom $749k configuration versus published development headline $725k; keep scopes distinct",
-      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
+      "exclusion_reason": null,
+      "price_check_enabled": true,
+      "design_changes_authorized": false
     },
     {
       "id": "3992739000191190650",
@@ -2529,8 +2612,10 @@
       "identity_exception": "Non-property referral/general template; no single primary listing",
       "price_locations": [],
       "related_published_prices": [],
-      "sync_enabled": false,
-      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
+      "sync_enabled": true,
+      "exclusion_reason": null,
+      "price_check_enabled": true,
+      "design_changes_authorized": false
     },
     {
       "id": "3992739000179790609",
@@ -2591,10 +2676,12 @@
           "price_hold": false
         }
       ],
-      "sync_enabled": false,
+      "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:39.158508+00:00",
       "price_scope": "No quoted price: verify links and status only; do not invent new price text",
-      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
+      "exclusion_reason": null,
+      "price_check_enabled": true,
+      "design_changes_authorized": false
     },
     {
       "id": "3992739000163998239",
@@ -2650,8 +2737,10 @@
         }
       ],
       "related_published_prices": [],
-      "sync_enabled": false,
-      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
+      "sync_enabled": true,
+      "exclusion_reason": null,
+      "price_check_enabled": true,
+      "design_changes_authorized": false
     },
     {
       "id": "3992739000138757001",
@@ -2675,8 +2764,10 @@
       "identity_exception": "Non-property referral/general template; no single primary listing",
       "price_locations": [],
       "related_published_prices": [],
-      "sync_enabled": false,
-      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
+      "sync_enabled": true,
+      "exclusion_reason": null,
+      "price_check_enabled": true,
+      "design_changes_authorized": false
     },
     {
       "id": "3992739000135018169",
@@ -2734,10 +2825,12 @@
           "price_hold": false
         }
       ],
-      "sync_enabled": false,
+      "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:38.786681+00:00",
       "price_scope": "No quoted price: verify links and status only; do not invent new price text",
-      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
+      "exclusion_reason": null,
+      "price_check_enabled": true,
+      "design_changes_authorized": false
     },
     {
       "id": "3992739000134739023",
@@ -2782,10 +2875,12 @@
         "high": "525,000"
       },
       "related_published_prices": [],
-      "sync_enabled": false,
+      "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:40.236655+00:00",
       "price_scope": "No quoted price: verify links and status only; do not invent new price text",
-      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
+      "exclusion_reason": null,
+      "price_check_enabled": true,
+      "design_changes_authorized": false
     },
     {
       "id": "3992739000131435228",
@@ -2857,8 +2952,10 @@
         }
       ],
       "related_published_prices": [],
-      "sync_enabled": false,
-      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
+      "sync_enabled": true,
+      "exclusion_reason": null,
+      "price_check_enabled": true,
+      "design_changes_authorized": false
     },
     {
       "id": "3992739000117848191",
@@ -2978,8 +3075,10 @@
           "price_hold": false
         }
       ],
-      "sync_enabled": false,
-      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
+      "sync_enabled": true,
+      "exclusion_reason": null,
+      "price_check_enabled": true,
+      "design_changes_authorized": false
     },
     {
       "id": "3992739000127182066",
@@ -3003,8 +3102,10 @@
       "identity_exception": "Non-property referral/general template; no single primary listing",
       "price_locations": [],
       "related_published_prices": [],
-      "sync_enabled": false,
-      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
+      "sync_enabled": true,
+      "exclusion_reason": null,
+      "price_check_enabled": true,
+      "design_changes_authorized": false
     },
     {
       "id": "3992739000126441079",
@@ -3081,10 +3182,12 @@
         "high": "575,000"
       },
       "related_published_prices": [],
-      "sync_enabled": false,
+      "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:35.964254+00:00",
       "price_scope": "No quoted price: verify links and status only; do not invent new price text",
-      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
+      "exclusion_reason": null,
+      "price_check_enabled": true,
+      "design_changes_authorized": false
     },
     {
       "id": "3992739000123975153",
@@ -3155,10 +3258,12 @@
         "high": "895,000"
       },
       "related_published_prices": [],
-      "sync_enabled": false,
+      "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:39.278308+00:00",
       "price_scope": "No quoted price: verify links and status only; do not invent new price text",
-      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
+      "exclusion_reason": null,
+      "price_check_enabled": true,
+      "design_changes_authorized": false
     },
     {
       "id": "3992739000123117502",
@@ -3207,8 +3312,10 @@
         }
       ],
       "related_published_prices": [],
-      "sync_enabled": false,
-      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
+      "sync_enabled": true,
+      "exclusion_reason": null,
+      "price_check_enabled": true,
+      "design_changes_authorized": false
     },
     {
       "id": "3992739000122574097",
@@ -3282,10 +3389,12 @@
         "high": "825,000"
       },
       "related_published_prices": [],
-      "sync_enabled": false,
+      "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:36.413081+00:00",
       "price_scope": "No quoted price: verify links and status only; do not invent new price text",
-      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
+      "exclusion_reason": null,
+      "price_check_enabled": true,
+      "design_changes_authorized": false
     },
     {
       "id": "3992739000121503260",
@@ -3324,8 +3433,10 @@
         }
       ],
       "related_published_prices": [],
-      "sync_enabled": false,
-      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
+      "sync_enabled": true,
+      "exclusion_reason": null,
+      "price_check_enabled": true,
+      "design_changes_authorized": false
     },
     {
       "id": "3992739000120793026",
@@ -3422,8 +3533,10 @@
           "price_hold": false
         }
       ],
-      "sync_enabled": false,
-      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
+      "sync_enabled": true,
+      "exclusion_reason": null,
+      "price_check_enabled": true,
+      "design_changes_authorized": false
     },
     {
       "id": "3992739000120793001",
@@ -3498,8 +3611,10 @@
           "price_hold": false
         }
       ],
-      "sync_enabled": false,
-      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
+      "sync_enabled": true,
+      "exclusion_reason": null,
+      "price_check_enabled": true,
+      "design_changes_authorized": false
     },
     {
       "id": "3992739000118303001",
@@ -3568,10 +3683,12 @@
         "high": "1,099,000"
       },
       "related_published_prices": [],
-      "sync_enabled": false,
+      "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:39.001023+00:00",
       "price_scope": "No quoted price: verify links and status only; do not invent new price text",
-      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
+      "exclusion_reason": null,
+      "price_check_enabled": true,
+      "design_changes_authorized": false
     },
     {
       "id": "3992739000111181108",
@@ -3595,8 +3712,10 @@
       "identity_exception": "Non-property referral/general template; no single primary listing",
       "price_locations": [],
       "related_published_prices": [],
-      "sync_enabled": false,
-      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
+      "sync_enabled": true,
+      "exclusion_reason": null,
+      "price_check_enabled": true,
+      "design_changes_authorized": false
     },
     {
       "id": "3992739000112745556",
@@ -3620,8 +3739,10 @@
       "identity_exception": "Non-property referral/general template; no single primary listing",
       "price_locations": [],
       "related_published_prices": [],
-      "sync_enabled": false,
-      "exclusion_reason": "Other ChatGPT price job owns every template outside the exclusive 17 enquiry IDs, per Karan 3 Dec"
+      "sync_enabled": true,
+      "exclusion_reason": null,
+      "price_check_enabled": true,
+      "design_changes_authorized": false
     },
     {
       "id": "3992739000252019012",
@@ -3631,7 +3752,7 @@
       "content_type": "html",
       "folder_id": "3992739000110561098",
       "snapshot": "runs/generic-additions-2026-12-04/saved/rolleston-house-land.html",
-      "current_snapshot": "runs/generic-additions-2026-12-04/saved/rolleston-house-land.html",
+      "current_snapshot": "runs/generic-approved-rollout/3992739000252019012-saved.html",
       "primary_url": null,
       "primary_match": "generic campaign / collection",
       "related_urls": [
@@ -3641,51 +3762,44 @@
       ],
       "route_key": "Lot 49, Arbor Green | Christchurch",
       "scope": "generic_enquiry",
-      "sync_enabled": false,
+      "sync_enabled": true,
       "identity_exception": false,
-      "exclusion_reason": "Explicit Karan hold: other ChatGPT price job not yet excluding this new ID. Do not read/edit/alert from scheduled cloud sync until ownership confirmation.",
-      "design_status": "reference_verified_neutral_generic",
+      "exclusion_reason": null,
+      "design_status": "approved_equal_property_generic",
       "design_manifest": "design-manifests.json",
       "design_manifest_id": "3992739000252019012",
       "price_locations": [
         {
           "kind": "header",
-          "price": 699000,
           "xpath": "//h1/following-sibling::p[1]/span",
-          "scope": "minimum Available stock price across the two Rolleston lots; Coe Street excluded from the Rolleston headline",
-          "source_slugs": [
-            "lot-476-arbor-green-rolleston",
-            "lot-955-arbor-green-rolleston"
-          ],
-          "price_source": "Available stock minimum"
+          "price": 699000
         },
         {
-          "kind": "comparison",
+          "kind": "property_card",
+          "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-lot476&\")]]//p[@class=\"home-price\"]",
           "url": "https://www.thepropertyfactory.co.nz/property/lot-476-arbor-green-rolleston",
           "price": "$809,000",
-          "xpath": "//a[contains(@href,\"utm_content=compare-lot476&\")]/following-sibling::p[2]",
-          "scope": "minimum and maximum of explicit Available stock rows",
-          "price_source": "Available stock min/max"
+          "scope": "minimum and maximum of explicit Available stock rows"
         },
         {
-          "kind": "comparison",
+          "kind": "property_card",
+          "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-coe&\")]]//p[@class=\"home-price\"]",
           "url": "https://www.thepropertyfactory.co.nz/property/coe-street-halswell-christchurch",
           "price": "$679,000–$929,000",
-          "xpath": "//a[contains(@href,\"utm_content=compare-coe&\")]/following-sibling::p[2]",
-          "scope": "minimum and maximum of explicit Available stock rows",
-          "price_source": "Available stock min/max"
+          "scope": "minimum and maximum of explicit Available stock rows"
         },
         {
-          "kind": "comparison",
+          "kind": "property_card",
+          "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-lot955&\")]]//p[@class=\"home-price\"]",
           "url": "https://www.thepropertyfactory.co.nz/property/lot-955-arbor-green-rolleston",
           "price": "$699,000",
-          "xpath": "//a[contains(@href,\"utm_content=compare-lot955&\")]/following-sibling::p[2]",
-          "scope": "minimum and maximum of explicit Available stock rows",
-          "price_source": "Available stock min/max"
+          "scope": "minimum and maximum of explicit Available stock rows"
         }
       ],
       "primary_cta_url": "https://www.thepropertyfactory.co.nz/property/arbor-green-house-and-land-rolleston",
-      "campaign_value": "Lot 49, Arbor Green | Christchurch"
+      "campaign_value": "Lot 49, Arbor Green | Christchurch",
+      "price_check_enabled": true,
+      "design_changes_authorized": true
     },
     {
       "id": "3992739000252046032",
@@ -3706,9 +3820,9 @@
       ],
       "route_key": "Auckland New Builds",
       "scope": "generic_enquiry",
-      "sync_enabled": false,
+      "sync_enabled": true,
       "identity_exception": false,
-      "exclusion_reason": "Explicit Karan hold: other ChatGPT price job not yet excluding this new ID. Do not read/edit/alert from scheduled cloud sync until ownership confirmation.",
+      "exclusion_reason": null,
       "design_status": "equal_weight_generic_pilot_awaiting_karan_review",
       "design_manifest": "design-manifests.json",
       "design_manifest_id": "3992739000252046032",
@@ -3749,7 +3863,9 @@
         }
       ],
       "primary_cta_url": "https://www.thepropertyfactory.co.nz/properties/auckland",
-      "campaign_value": "Auckland New Builds"
+      "campaign_value": "Auckland New Builds",
+      "price_check_enabled": true,
+      "design_changes_authorized": false
     }
   ],
   "properties": [
@@ -13660,10 +13776,7 @@
     ],
     "scope": "same featured unit/configuration or development price; never substitute unrelated units"
   },
-  "scope_note": "17 enabled enquiry IDs remain exclusive to this cloud sync. Two new generic templates are saved for review but explicitly held OUT of sync because the other ChatGPT price job has not excluded them yet. No additional routing is activated.",
+  "scope_note": "All Zoho email templates receive price checks using dynamic price-inventory.json; register is only known property mappings, never an allowlist.",
   "last_sync_run": "neutral-rollout-2026-12-03",
-  "pending_addition_ids": [
-    "3992739000252019012",
-    "3992739000252046032"
-  ]
+  "pending_addition_ids": []
 }

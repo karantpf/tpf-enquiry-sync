@@ -1,3 +1,11 @@
+# Latest approvals — all-template prices and generic rollout
+
+Karan approved the Auckland equal-property generic design; replicate to Spreydon and Rolleston. He instructed that asking prices be checked/updated in ALL Zoho email templates regardless of template/design/folder/module/age/audience/identity bucket. He explicitly chose this cloud job as sole owner and requested pausing the other ChatGPT Sync Zoho Property Prices job. Prior Auckland/Rolleston ownership holds and every earlier price-scope exclusion are superseded. Design beyond mapped prices, other investor redesigns, sends, routing and generic activation remain separately gated. Exact live listing/unit scope is required; missing/ambiguous values are reported, never guessed. Include future templates and drafts. price-policy.json and sync.md are authoritative.
+
+Earlier price-scope and generic pilot/ownership gates below are historical.
+
+---
+
 # Latest design request — equal prominence for generic properties
 
 Karan asked that generic enquiries give their suggested properties equal weight while keeping TPF branding. Try ONE template, discuss/refine the design until Karan is happy, then replicate only after approval. Auckland generic 3992739000252046032 is the selected pilot. Other generic templates remain unchanged. This design request does not approve investor rollout, new sync ownership, email sending, routing activation or generic fallback changes.

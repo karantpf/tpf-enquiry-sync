@@ -1,0 +1,123 @@
+{
+  "templates": [
+    {
+      "id": "3992739000251752091",
+      "name": "TPF sync capability check DO NOT SEND",
+      "subject": "Internal sync capability check DO NOT SEND",
+      "folder": {
+        "name": "Draft Templates",
+        "id": "3992739000047639462"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "draft",
+      "modified_time": "2026-12-03T13:44:21+13:00",
+      "content_type": "html",
+      "rid": "353da718-4951-4ea8-be9c-49cad7397b34"
+    },
+    {
+      "id": "3992739000192815354",
+      "name": "House and Land - Marketing Email",
+      "subject": "Christchurch City Fringe Homes - Price up to 31K Under Valuation",
+      "folder": {
+        "name": "Draft Templates",
+        "id": "3992739000047639462"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "draft",
+      "modified_time": "2025-11-19T13:52:54+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000174149113",
+      "name": "36 Marlow Street, St Kilda_Luisa",
+      "subject": "Exciting new investment opportunity in Dunedin",
+      "folder": {
+        "name": "Draft Templates",
+        "id": "3992739000047639462"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "draft",
+      "modified_time": "2025-07-17T12:59:08+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000162191123",
+      "name": "ICR Luisa",
+      "subject": "Off Market Opportunity - Christchurch City Fringe -  from $519,000 - Christchurch",
+      "folder": {
+        "name": "Draft Templates",
+        "id": "3992739000047639462"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "draft",
+      "modified_time": "2025-05-09T13:58:19+12:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000111870105",
+      "name": "Call Back in 2 days",
+      "subject": "Schedule a call for when it suits you best!",
+      "folder": {
+        "name": "Draft Templates",
+        "id": "3992739000047639462"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "draft",
+      "modified_time": "2024-01-16T16:37:40+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000110852080",
+      "name": "DRAFT ANZAR WELLINGTON",
+      "subject": "DRAFT",
+      "folder": {
+        "name": "Draft Templates",
+        "id": "3992739000047639462"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "draft",
+      "modified_time": "2024-01-04T12:34:53+13:00",
+      "content_type": "drag_and_drop_json"
+    },
+    {
+      "id": "3992739000074368001",
+      "name": "Golden Homes Rental Guarantees",
+      "subject": "Hi ${!Contacts.First_Name}, House and Land 2 Year Rental Guarantees!!",
+      "folder": {
+        "name": "Draft Templates",
+        "id": "3992739000047639462"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "draft",
+      "modified_time": "2022-09-23T15:16:42+12:00",
+      "content_type": "drag_and_drop_json"
+    }
+  ],
+  "info": {
+    "per_page": 200,
+    "count": 7,
+    "page": 1,
+    "more_records": false
+  }
+}
