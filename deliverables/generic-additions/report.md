@@ -1,3 +1,5 @@
+**Auckland design update:** a newer equal-property pilot is saved for review. [Latest desktop/mobile/HTML](../generic-equal-weight-pilot/report.md). The report below records the earlier generic version; Rolleston remains unchanged.
+
 # Rolleston and Auckland generic enquiries
 
 Saved and read back in **Contacts → Dans Folder**. No emails, routing activation or generic fallback changes. The legacy Lot 49 and Arbor Green marketing templates in other folders are unchanged.

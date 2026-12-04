@@ -1,3 +1,7 @@
+# Latest design request — equal prominence for generic properties
+
+Karan asked that generic enquiries give their suggested properties equal weight while keeping TPF branding. Try ONE template, discuss/refine the design until Karan is happy, then replicate only after approval. Auckland generic 3992739000252046032 is the selected pilot. Other generic templates remain unchanged. This design request does not approve investor rollout, new sync ownership, email sending, routing activation or generic fallback changes.
+
 # Added generic templates — Karan, 4 December 2026
 
 Create two neutral generic enquiry templates in Contacts/Dans Folder using STANDARD.md: (1) Campaign `Lot 49, Arbor Green | Christchurch` gets a generic Rolleston House and Land Packages email comparing Lot476, Coe Street in Halswell and Lot955; do not advertise Lot49 as the primary. (2) `Auckland New Builds` is generic and includes all four requested developments: Mangahoe, Coronation, William/Cole and BeachHaven. Four comparison rows are explicitly requested for Auckland. No investor variants or new routing activation are authorized by this addition.

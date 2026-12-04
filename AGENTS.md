@@ -1,3 +1,7 @@
+# Generic equal-property pilot gate
+
+Auckland 3992739000252046032 now uses four equal property cards and is awaiting Karan design feedback. Read generic-design-review.json and the latest STANDARD.md. Do not replicate this pilot to any other generic template until Karan approves it. Auckland remains sync_enabled=false; existing 17-ID schedule continues normal price maintenance of its own current layouts. Current pilot HTML/price locators are in design-manifests.json and runs/generic-equal-weight-pilot/manifest.json. Never reapply the earlier single-hero Auckland layout from a historical builder.
+
 # New generic additions held outside sync
 
 Rolleston generic 3992739000252019012 and Auckland generic 3992739000252046032 are saved and verified. Karan explicitly confirmed the other ChatGPT price job has not excluded them yet: keep sync_enabled=false and do not read/edit/alert on them during scheduled runs until ownership is confirmed. Register includes both for review/history, not as enabled sync targets. Auckland has FOUR comparison rows by explicit request. Rolleston has two Rolleston packages plus the named Halswell alternative; Coe must not set the Rolleston header price. Additional route mappings are inactive in additional-routing-drafts.json; do not alter the approved nine-rule union or generic fallback from this addition.

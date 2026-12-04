@@ -3694,8 +3694,8 @@
       "category": "static",
       "content_type": "html",
       "folder_id": "3992739000110561098",
-      "snapshot": "runs/generic-additions-2026-12-04/saved/auckland-new-builds.html",
-      "current_snapshot": "runs/generic-additions-2026-12-04/saved/auckland-new-builds.html",
+      "snapshot": "runs/generic-equal-weight-pilot/saved.html",
+      "current_snapshot": "runs/generic-equal-weight-pilot/saved.html",
       "primary_url": null,
       "primary_match": "generic campaign / collection",
       "related_urls": [
@@ -3709,7 +3709,7 @@
       "sync_enabled": false,
       "identity_exception": false,
       "exclusion_reason": "Explicit Karan hold: other ChatGPT price job not yet excluding this new ID. Do not read/edit/alert from scheduled cloud sync until ownership confirmation.",
-      "design_status": "reference_verified_neutral_generic",
+      "design_status": "equal_weight_generic_pilot_awaiting_karan_review",
       "design_manifest": "design-manifests.json",
       "design_manifest_id": "3992739000252046032",
       "price_locations": [
@@ -3717,46 +3717,35 @@
           "kind": "header",
           "price": 539000,
           "xpath": "//h1/following-sibling::p[1]/span",
-          "scope": "minimum of explicit Available stock prices across all four featured Auckland developments",
-          "source_slugs": [
-            "1-mangahoe-road-mount-wellington-auckland",
-            "114-coronation-road-mangere-bridge-auckland",
-            "2-william-avenue-cole-place-manurewa-auckland",
-            "82-beach-haven-road-beach-haven-auckland"
-          ],
-          "price_source": "Available stock minimum"
+          "scope": "minimum across four Available stock groups"
         },
         {
-          "kind": "comparison",
+          "kind": "property_card",
           "url": "https://www.thepropertyfactory.co.nz/property/1-mangahoe-road-mount-wellington-auckland",
           "price": "$795,000–$925,000",
-          "xpath": "//a[contains(@href,\"utm_content=compare-mangahoe&\")]/following-sibling::p[2]",
-          "scope": "minimum and maximum of explicit Available stock rows",
-          "price_source": "Available stock min/max"
+          "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-mangahoe&\")]]//p[@class=\"home-price\"]",
+          "scope": "minimum and maximum of explicit Available stock rows"
         },
         {
-          "kind": "comparison",
+          "kind": "property_card",
           "url": "https://www.thepropertyfactory.co.nz/property/114-coronation-road-mangere-bridge-auckland",
           "price": "$589,000",
-          "xpath": "//a[contains(@href,\"utm_content=compare-coronation&\")]/following-sibling::p[2]",
-          "scope": "minimum and maximum of explicit Available stock rows",
-          "price_source": "Available stock min/max"
+          "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-coronation&\")]]//p[@class=\"home-price\"]",
+          "scope": "minimum and maximum of explicit Available stock rows"
         },
         {
-          "kind": "comparison",
+          "kind": "property_card",
           "url": "https://www.thepropertyfactory.co.nz/property/2-william-avenue-cole-place-manurewa-auckland",
           "price": "$539,000–$579,000",
-          "xpath": "//a[contains(@href,\"utm_content=compare-william&\")]/following-sibling::p[2]",
-          "scope": "minimum and maximum of explicit Available stock rows",
-          "price_source": "Available stock min/max"
+          "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-william&\")]]//p[@class=\"home-price\"]",
+          "scope": "minimum and maximum of explicit Available stock rows"
         },
         {
-          "kind": "comparison",
+          "kind": "property_card",
           "url": "https://www.thepropertyfactory.co.nz/property/82-beach-haven-road-beach-haven-auckland",
           "price": "$699,000–$849,000",
-          "xpath": "//a[contains(@href,\"utm_content=compare-beachhaven&\")]/following-sibling::p[2]",
-          "scope": "minimum and maximum of explicit Available stock rows",
-          "price_source": "Available stock min/max"
+          "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-beachhaven&\")]]//p[@class=\"home-price\"]",
+          "scope": "minimum and maximum of explicit Available stock rows"
         }
       ],
       "primary_cta_url": "https://www.thepropertyfactory.co.nz/properties/auckland",

@@ -1,3 +1,5 @@
+GENERIC DESIGN PILOT: Auckland 3992739000252046032 has a four-equal-card pilot awaiting Karan design feedback; use its current design manifest/card price locators if working on it manually. It remains excluded from scheduled sync under the ownership hold. Do not roll the design onto other generics or restore its old single-hero layout without instruction. Existing enabled-template price maintenance continues in the current approved layouts.
+
 # TPF enquiry sync — approved cloud runbook
 
 ADDITIONS HOLD: Rolleston 3992739000252019012 and Auckland 3992739000252046032 are saved but explicitly sync_disabled until Karan confirms the other job excludes them. Keep the existing 17 enabled targets. Once that later ownership approval arrives, preserve their per-card Available-stock price scopes, Auckland’s four rows, and Rolleston’s separate headline minimum (two Rolleston lots only; Coe is a Halswell alternative). A sold Rolleston comparison must be replaced in Rolleston; Coe’s alternative remains in the Christchurch area. Never silently extend the already approved nine-route deployment from these inactive mappings.

@@ -1165,27 +1165,8 @@
         "2-william-avenue-cole-place-manurewa-auckland",
         "82-beach-haven-road-beach-haven-auckland"
       ],
-      "hero_slug": "1-mangahoe-road-mount-wellington-auckland",
-      "layouts": [
-        {
-          "beds": 2.0,
-          "baths": "1.5–2",
-          "parking": "no dedicated park / 1 off-street car park",
-          "description": "Compare Manurewa, Māngere Bridge and Beach Haven."
-        },
-        {
-          "beds": 3.0,
-          "baths": "3",
-          "parking": "1 off-street car park / 1 garage",
-          "description": "Options in Mount Wellington and Beach Haven."
-        },
-        {
-          "beds": 4.0,
-          "baths": "3",
-          "parking": "1 off-street car park",
-          "description": "A four-bedroom option at Mangahoe Road."
-        }
-      ],
+      "hero_slug": null,
+      "layouts": [],
       "comparisons": [
         {
           "slug": "1-mangahoe-road-mount-wellington-auckland",
@@ -1350,7 +1331,8 @@
           "specs": "3–4 beds · 3 baths · 1 off-street car park / 1 garage",
           "text_placement": "compare-mangahoe",
           "image_placement": "compare-mangahoe-image",
-          "price_xpath": "//a[contains(@href,\"utm_content=compare-mangahoe&\")]/following-sibling::p[2]"
+          "price_xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-mangahoe&\")]]//p[@class=\"home-price\"]",
+          "button_placement": "compare-mangahoe-cta"
         },
         {
           "slug": "114-coronation-road-mangere-bridge-auckland",
@@ -1405,7 +1387,8 @@
           "specs": "2 beds · 1.5 baths · no dedicated park",
           "text_placement": "compare-coronation",
           "image_placement": "compare-coronation-image",
-          "price_xpath": "//a[contains(@href,\"utm_content=compare-coronation&\")]/following-sibling::p[2]"
+          "price_xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-coronation&\")]]//p[@class=\"home-price\"]",
+          "button_placement": "compare-coronation-cta"
         },
         {
           "slug": "2-william-avenue-cole-place-manurewa-auckland",
@@ -1416,7 +1399,7 @@
           "price_scope": "minimum and maximum of explicit Available stock rows",
           "stock_rows": [
             {
-              "Car Park": "1 Car",
+              "Car Park": "1 Carpark",
               "Beds": "2 BR",
               "Unit/Lot": "6",
               "Internal": 70,
@@ -1426,7 +1409,7 @@
               "Land": 218
             },
             {
-              "Car Park": "1 Car",
+              "Car Park": "1 Carpark",
               "Beds": "2 BR",
               "Unit/Lot": "2",
               "Internal": 80,
@@ -1440,7 +1423,8 @@
           "specs": "2 beds · 1.5 baths · 1 off-street car park",
           "text_placement": "compare-william",
           "image_placement": "compare-william-image",
-          "price_xpath": "//a[contains(@href,\"utm_content=compare-william&\")]/following-sibling::p[2]"
+          "price_xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-william&\")]]//p[@class=\"home-price\"]",
+          "button_placement": "compare-william-cta"
         },
         {
           "slug": "82-beach-haven-road-beach-haven-auckland",
@@ -1451,7 +1435,7 @@
           "price_scope": "minimum and maximum of explicit Available stock rows",
           "stock_rows": [
             {
-              "Car Park": "1 Car",
+              "Car Park": "1 Carpark",
               "Baths": "3 BA",
               "Lot": 101,
               "Unit/Lot": "2",
@@ -1461,7 +1445,7 @@
               "Beds": "3 BR"
             },
             {
-              "Car Park": "1 Car",
+              "Car Park": "1 Carpark",
               "Baths": "3 BA",
               "Lot": 55,
               "Unit/Lot": "3",
@@ -1471,7 +1455,7 @@
               "Beds": "3 BR"
             },
             {
-              "Car Park": "1 Car",
+              "Car Park": "1 Carpark",
               "Baths": "2 BA",
               "Lot": 57,
               "Unit/Lot": "11",
@@ -1481,7 +1465,7 @@
               "Beds": "2 BR"
             },
             {
-              "Car Park": "1 Car",
+              "Car Park": "1 Carpark",
               "Baths": "3 BA",
               "Lot": 56,
               "Unit/Lot": "5",
@@ -1491,7 +1475,7 @@
               "Beds": "3 BR"
             },
             {
-              "Car Park": "1 Car",
+              "Car Park": "1 Carpark",
               "Baths": "3 BA",
               "Lot": 56,
               "Unit/Lot": "6",
@@ -1501,7 +1485,7 @@
               "Beds": "3 BR"
             },
             {
-              "Car Park": "1 Car",
+              "Car Park": "1 Carpark",
               "Baths": "3 BA",
               "Lot": 62,
               "Unit/Lot": "7",
@@ -1511,7 +1495,7 @@
               "Beds": "3 BR"
             },
             {
-              "Car Park": "1 Car",
+              "Car Park": "1 Carpark",
               "Baths": "2 BA",
               "Lot": 91,
               "Unit/Lot": "14",
@@ -1521,7 +1505,7 @@
               "Beds": "2 BR"
             },
             {
-              "Car Park": "1 Car",
+              "Car Park": "1 Carpark",
               "Baths": "2 BA",
               "Lot": 57,
               "Unit/Lot": "10",
@@ -1531,7 +1515,7 @@
               "Beds": "2 BR"
             },
             {
-              "Car Park": "1 Car",
+              "Car Park": "1 Carpark",
               "Baths": "2 BA",
               "Lot": 57,
               "Unit/Lot": "9",
@@ -1541,7 +1525,7 @@
               "Beds": "2 BR"
             },
             {
-              "Car Park": "1 Car",
+              "Car Park": "1 Carpark",
               "Baths": "3 BA",
               "Lot": 55,
               "Unit/Lot": "4",
@@ -1551,7 +1535,7 @@
               "Beds": "3 BR"
             },
             {
-              "Car Park": "1 Car",
+              "Car Park": "1 Carpark",
               "Baths": "2 BA",
               "Lot": 57,
               "Unit/Lot": "13",
@@ -1565,7 +1549,8 @@
           "specs": "2–3 beds · 2–3 baths · 1 off-street car park",
           "text_placement": "compare-beachhaven",
           "image_placement": "compare-beachhaven-image",
-          "price_xpath": "//a[contains(@href,\"utm_content=compare-beachhaven&\")]/following-sibling::p[2]"
+          "price_xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-beachhaven&\")]]//p[@class=\"home-price\"]",
+          "button_placement": "compare-beachhaven-cta"
         }
       ],
       "campaign": "enquiry-auckland-new-builds-generic",
@@ -1590,11 +1575,14 @@
       "saved": true,
       "id": "3992739000252046032",
       "saved_at": "2026-12-03T20:57:42.283314+00:00",
-      "saved_html": "runs/generic-additions-2026-12-04/saved/auckland-new-builds.html",
-      "saved_sha256": "ce2577fcdee405f1b684227773dfb24530466b543455fc683dae867500df78cb",
+      "saved_html": "runs/generic-equal-weight-pilot/saved.html",
+      "saved_sha256": "0983be98524f28b8077a7c6d55490b9f2df09f7974ffa34e58fbd3c0dd32e82f",
       "sync_enabled": false,
       "sync_pending_reason": "Karan confirmed the other ChatGPT job has NOT excluded these IDs yet; keep this cloud sync pending until ownership is confirmed.",
-      "browser_ui_verified": false
+      "browser_ui_verified": false,
+      "design_status": "equal_weight_generic_pilot_awaiting_karan_review",
+      "design": "four equal property cards; no single-property hero; properties before quiz",
+      "pilot_manifest": "runs/generic-equal-weight-pilot/manifest.json"
     }
   ],
   "remaining_investor_ids": [

@@ -1,3 +1,9 @@
+# Equal-property generic pilot — awaiting Karan review
+
+Karan requested equal visual prominence for properties in generic enquiries, keeping TPF branding, with ONE trial before replication. Auckland generic 3992739000252046032 is the only edited pilot. Its current saved HTML is deliverables/generic-equal-weight-pilot/auckland.html; desktop/mobile screenshots and verification are in the same folder. Four matching property cards replace the singled-out hero, combined-layout cards and single-property CTA; the cards precede the budget quiz. Two columns on desktop, stacked on mobile; each has the same 180px image frame (original proportions preserved), address/suburb, current Available-stock price/specs and identical navy button. Mobile text wraps naturally without fixed-height blank space. Existing navy/blue/Arial/logo/footer/merge-field styling remains.
+
+This is a pilot awaiting design feedback, NOT approval to modify Spreydon, Rolleston or other generic templates. See generic-design-review.json. Keep Auckland sync disabled per the earlier ownership hold. The single-listing standard and investor approval gate are unchanged.
+
 # Generic additions — 4 December 2026
 
 The two new neutral generic enquiries use the same canonical structure. Explicit user exceptions: Auckland includes all FOUR supplied comparison developments; Rolleston includes two Rolleston house-and-land lots plus Coe Street, labelled as a Halswell alternative. Generic header prices describe the collection rather than the pictured hero. Rolleston header minimum uses only the two Rolleston lots; Auckland uses all four featured developments. New cards and prices use exact explicit Available stock groups, excluding sold/unavailable configurations. Their scope/locators are in design-manifests.json. Do not invent a completion date for a mixed collection. Each hero is named in the intro and linked to its exact listing. Sync of these two IDs remains pending other-job exclusion per Karan.

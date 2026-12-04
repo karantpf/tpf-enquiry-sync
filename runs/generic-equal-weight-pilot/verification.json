@@ -1,0 +1,31 @@
+{
+  "run_id": "generic-equal-weight-pilot",
+  "operation": "single Auckland generic design pilot",
+  "template_id": "3992739000252046032",
+  "name": "Enquiry - Auckland New Builds - Generic",
+  "status": "saved_verified_awaiting_design_feedback",
+  "four_equal_property_cards": true,
+  "single_property_hero_removed": true,
+  "properties_before_quiz": true,
+  "metadata_and_merge_fields": "preserved",
+  "static_hrefs_passed": 15,
+  "images_passed": 5,
+  "saved_html_renders": [
+    800,
+    375,
+    320,
+    414
+  ],
+  "desktop_cards_equal_dimensions": true,
+  "mobile_cards": "same photo frame and button styles; text wraps naturally",
+  "other_templates_changed": 0,
+  "sync_ownership": "still pending for Auckland/Rolleston per prior Karan instruction",
+  "existing_schedule_changed": false,
+  "routing_changes": 0,
+  "generic_rule_changes": 0,
+  "emails_sent": 0,
+  "source": "runs/generic-equal-weight-pilot/live.json",
+  "snapshots": "snapshots/generic-equal-weight-pilot",
+  "review": "generic-design-review.json",
+  "completed_at": "2026-12-04T01:04:03.333974+00:00"
+}

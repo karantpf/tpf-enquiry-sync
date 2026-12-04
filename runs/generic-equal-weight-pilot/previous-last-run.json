@@ -1,0 +1,66 @@
+{
+  "run_id": "generic-additions-2026-12-04",
+  "completed_at": "2026-12-03T20:57:42.283314+00:00",
+  "operation": "create two neutral generic enquiry templates",
+  "created_templates": [
+    {
+      "id": "3992739000252019012",
+      "name": "Enquiry - Rolleston House and Land Packages - Generic",
+      "subject": "Your Rolleston house & land enquiry | Homes to compare",
+      "campaign_value": "Lot 49, Arbor Green | Christchurch",
+      "header_price": 699000,
+      "comparison_count": 3,
+      "saved_html": "runs/generic-additions-2026-12-04/saved/rolleston-house-land.html",
+      "sync_enabled": false
+    },
+    {
+      "id": "3992739000252046032",
+      "name": "Enquiry - Auckland New Builds - Generic",
+      "subject": "Your Auckland new-build enquiry | Homes to compare",
+      "campaign_value": "Auckland New Builds",
+      "header_price": 539000,
+      "comparison_count": 4,
+      "saved_html": "runs/generic-additions-2026-12-04/saved/auckland-new-builds.html",
+      "sync_enabled": false
+    }
+  ],
+  "other_templates_edited": 0,
+  "emails_sent": 0,
+  "routing_changes": 0,
+  "generic_rule_changes": 0,
+  "scheduled_enabled_templates": 17,
+  "new_template_sync_status": "pending other-job exclusion, per explicit Karan reply",
+  "link_checks": {
+    "static_href_occurrences": 24,
+    "image_occurrences": 11,
+    "all_passed": true,
+    "native_unsubscribe_merge_destinations": 2
+  },
+  "saved_html_renders": {
+    "count": 8,
+    "widths": [
+      800,
+      375,
+      320,
+      414
+    ],
+    "overflow": false,
+    "broken_images": false
+  },
+  "factual_review": "Passed for generic portfolio scope using exact Available stock rows. No invented completion, rents, yields, travel times or investment classifications.",
+  "editorial_review": "Reviewed prepared and saved reading order, generic buyer purpose, matched price/configuration, named hero and area distinctions.",
+  "source_evidence": "runs/generic-additions-2026-12-04/live.json",
+  "claim_ledger": "runs/generic-additions-2026-12-04/claim-ledger.json",
+  "browser_problem": {
+    "tool_error": "the gaas-browser node_repl sandbox cannot be disabled",
+    "desktop_enabled": true,
+    "runtime_files_present": true,
+    "template_list_url_observed": "https://crm.zoho.com/crm/org689609262/settings/templates?type=email",
+    "individual_Zoho_preview_tabs_verified": false,
+    "other_tabs_closed": false,
+    "fallback": "Saved read-back HTML and all viewport screenshots available; Zoho list tab queued in app.",
+    "reset_and_retry": "js kernel reset succeeded; first cua.getState after reset failed with the same initialization error"
+  },
+  "merged_preview": "Not performed; no recipient chosen and no email sent",
+  "branch": "main"
+}
