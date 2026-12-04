@@ -13,7 +13,7 @@ async function cachePriceTemplateBodies(items) {
    // Updating a local cache is not a Zoho edit. Never overwrite the remote body here.
    const old=await tools.exec_command({cmd:"test -f price-cache/"+m.id+".json",workdir:repo,max_output_tokens:30});
    if(old.exit_code===0)await tools.apply_patch("*** Begin Patch\n*** Delete File: "+path+"\n*** End Patch");
-   await tools.apply_patch("*** Begin Patch\n*** Add File: "+path+"\n+"+JSON.stringify(body,null,2).split("\n").join("\n+")+"\n*** End Patch");results.push({id:m.id,status:"cached",modified_time:d.modified_time});
+   await tools.apply_patch("*** Begin Patch\n*** Add File: "+path+"\n+"+JSON.stringify(body,null,2).replace(/pat[A-Za-z0-9]{10,}\.[A-Za-z0-9]{20,}/g,"[REDACTED_AIRTABLE_TOKEN]").split("\n").join("\n+")+"\n*** End Patch");results.push({id:m.id,status:"cached",modified_time:d.modified_time});
   }catch(e){results.push({id:m.id,status:"exception",error:String(e)});}
  }}
  await Promise.allSettled(Array.from({length:Math.min(4,items.length)},()=>worker()));
