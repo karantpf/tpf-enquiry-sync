@@ -1,0 +1,18 @@
+{
+  "id": "3992739000238591514",
+  "name": "2. Re-Engage - First Home Buyer - Call 2 - Follow Up Sequence",
+  "subject": "What two years of renting actually costs",
+  "modified_time": "2026-09-17T05:57:46.376Z",
+  "folder": {
+    "name": "Re-Engage - Follow Up Sequence",
+    "id": "3992739000238587078",
+    "rid": "df2c71be-2da7-4780-9c31-05703fef36e6"
+  },
+  "category": "static",
+  "content_type": "html",
+  "primary_module": {
+    "api_name": "Contacts",
+    "id": "3992739000000002179"
+  },
+  "content": "<html><head/><body><div style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4\"><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">Hi ${!Contacts.First_Name},</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">Tried you again but didn't connect.</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">Here's the thing most people never sit down and work out.</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">You pay rent at $550 a week. That's $28,600 a year, and two years of it is $57,200. On a new build at $570,000, a 10% deposit is $57,000.</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">Two years of rent is the whole deposit, handed to someone else.</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">The other one nobody saw coming: the First Home Grant closed in May 2024. Anyone who enquired in 2023 and decided to wait a bit lost $10,000 they would have had. The rules move whether or not you're ready.</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">Meanwhile your KiwiSaver keeps building, and the deposit you'd need on a new build is 10%, or 5% on a First Home Loan if you're eligible, not the 20% most people are still saving towards.</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">I'm not going to tell you prices only go up, because they don't. But the rent, the loan term and the rules are real either way, and they're the part nobody counts.</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">If you tell me what you pay in rent and roughly what you have between savings and KiwiSaver, I'll tell you what that actually adds up to for you.</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 14px 0\">Kind regards,</p><p style=\"font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: rgb(0, 0, 0); line-height: 1.4; margin: 0 0 0 0\">${!userSignature}</p></div></body></html>"
+}

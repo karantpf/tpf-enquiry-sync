@@ -3166,10 +3166,30 @@
       "modified_time": "2024-05-29T16:25:52+12:00",
       "content_type": "html",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [
+          {
+            "value": "$565,000",
+            "context": "lue for money new build in Lower Hutt. 16 Sladden Street, Lower Hutt, consists of 10x 2-bedroom homes with a study priced between $565,000 - $599,000. These homes are priced up to $60,000 below valuation making for an excellent opportunity for gaining equity before set"
+          },
+          {
+            "value": "$599,000",
+            "context": "ey new build in Lower Hutt. 16 Sladden Street, Lower Hutt, consists of 10x 2-bedroom homes with a study priced between $565,000 - $599,000. These homes are priced up to $60,000 below valuation making for an excellent opportunity for gaining equity before settlement. A"
+          },
+          {
+            "value": "$60,000",
+            "context": "Street, Lower Hutt, consists of 10x 2-bedroom homes with a study priced between $565,000 - $599,000. These homes are priced up to $60,000 below valuation making for an excellent opportunity for gaining equity before settlement. Another great aspect about these homes i"
+          }
+        ],
+        "subject_amounts": [
+          "$60,000"
+        ],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000125418022.json"
     },
     {
       "id": "3992739000127474481",
@@ -3187,10 +3207,66 @@
       "modified_time": "2024-06-25T11:11:48+12:00",
       "content_type": "html",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [
+          {
+            "value": "$565,000",
+            "context": "lue for money new build in Lower Hutt. 16 Sladden Street, Lower Hutt, consists of 10x 2-bedroom homes with a study priced between $565,000 - $599,000. Naenae Train Station 500mHutt Hospital 3.5kmPak’nSave Lower Hutt 4.4kmQueensgate Shopping Centre 4.7kmWellington CBD 2"
+          },
+          {
+            "value": "$599,000",
+            "context": "ey new build in Lower Hutt. 16 Sladden Street, Lower Hutt, consists of 10x 2-bedroom homes with a study priced between $565,000 - $599,000. Naenae Train Station 500mHutt Hospital 3.5kmPak’nSave Lower Hutt 4.4kmQueensgate Shopping Centre 4.7kmWellington CBD 21.4kmLocat"
+          },
+          {
+            "value": "$599,000",
+            "context": "ur highest gross yield development across all of our developments in New Zealand sitting at 6.07%! unitInternal External Corner 1 $599,000 75 70 Yes Available 4 $565,000 73 65 No Available 5 $565,000 72 66 No Available 6 $565,000 73 67 No Available 9 $599,000 67 82 Yes"
+          },
+          {
+            "value": "$565,000",
+            "context": "ent across all of our developments in New Zealand sitting at 6.07%! unitInternal External Corner 1 $599,000 75 70 Yes Available 4 $565,000 73 65 No Available 5 $565,000 72 66 No Available 6 $565,000 73 67 No Available 9 $599,000 67 82 Yes Available 10 $599,000 67 88 Ye"
+          },
+          {
+            "value": "$565,000",
+            "context": "ents in New Zealand sitting at 6.07%! unitInternal External Corner 1 $599,000 75 70 Yes Available 4 $565,000 73 65 No Available 5 $565,000 72 66 No Available 6 $565,000 73 67 No Available 9 $599,000 67 82 Yes Available 10 $599,000 67 88 Yes Available 7 $565,000 72 68 N"
+          },
+          {
+            "value": "$565,000",
+            "context": " 6.07%! unitInternal External Corner 1 $599,000 75 70 Yes Available 4 $565,000 73 65 No Available 5 $565,000 72 66 No Available 6 $565,000 73 67 No Available 9 $599,000 67 82 Yes Available 10 $599,000 67 88 Yes Available 7 $565,000 72 68 No Under contract 8 $565,000 74"
+          },
+          {
+            "value": "$599,000",
+            "context": "Corner 1 $599,000 75 70 Yes Available 4 $565,000 73 65 No Available 5 $565,000 72 66 No Available 6 $565,000 73 67 No Available 9 $599,000 67 82 Yes Available 10 $599,000 67 88 Yes Available 7 $565,000 72 68 No Under contract 8 $565,000 74 87 Yes Under contract 2 $599,"
+          },
+          {
+            "value": "$599,000",
+            "context": "lable 4 $565,000 73 65 No Available 5 $565,000 72 66 No Available 6 $565,000 73 67 No Available 9 $599,000 67 82 Yes Available 10 $599,000 67 88 Yes Available 7 $565,000 72 68 No Under contract 8 $565,000 74 87 Yes Under contract 2 $599,000 74 98 Yes Reserved 3 $565,00"
+          },
+          {
+            "value": "$565,000",
+            "context": "able 5 $565,000 72 66 No Available 6 $565,000 73 67 No Available 9 $599,000 67 82 Yes Available 10 $599,000 67 88 Yes Available 7 $565,000 72 68 No Under contract 8 $565,000 74 87 Yes Under contract 2 $599,000 74 98 Yes Reserved 3 $565,000 73 80 Yes ReservedClick heret"
+          },
+          {
+            "value": "$565,000",
+            "context": "6 $565,000 73 67 No Available 9 $599,000 67 82 Yes Available 10 $599,000 67 88 Yes Available 7 $565,000 72 68 No Under contract 8 $565,000 74 87 Yes Under contract 2 $599,000 74 98 Yes Reserved 3 $565,000 73 80 Yes ReservedClick hereto view the websiteClick here to vie"
+          },
+          {
+            "value": "$599,000",
+            "context": ",000 67 82 Yes Available 10 $599,000 67 88 Yes Available 7 $565,000 72 68 No Under contract 8 $565,000 74 87 Yes Under contract 2 $599,000 74 98 Yes Reserved 3 $565,000 73 80 Yes ReservedClick hereto view the websiteClick here to view the cash flowsClick here to view t"
+          },
+          {
+            "value": "$565,000",
+            "context": "99,000 67 88 Yes Available 7 $565,000 72 68 No Under contract 8 $565,000 74 87 Yes Under contract 2 $599,000 74 98 Yes Reserved 3 $565,000 73 80 Yes ReservedClick hereto view the websiteClick here to view the cash flowsClick here to view the floor plansClick here to re"
+          }
+        ],
+        "subject_amounts": [
+          "$60,000"
+        ],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000127474481.json"
     },
     {
       "id": "3992739000175589954",
@@ -3208,10 +3284,26 @@
       "modified_time": "2025-07-28T11:43:28+12:00",
       "content_type": "html",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [
+          {
+            "value": "$499,000",
+            "context": "et, Lower Hutt, consists of 10x 2-bedroom homes with a study. Completed brand new homes!The available middle units are now priced $499,000! Get a a bargain and grab a deal before it gone.Only Lot 4 & 5 priced at $499,000.Located only a 5 minute walk to Naenae train st"
+          },
+          {
+            "value": "$499,000",
+            "context": "homes!The available middle units are now priced $499,000! Get a a bargain and grab a deal before it gone.Only Lot 4 & 5 priced at $499,000.Located only a 5 minute walk to Naenae train station and built by one of the highest quality developers we work with, these homes"
+          }
+        ],
+        "subject_amounts": [
+          "$499,000"
+        ],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000175589954.json"
     },
     {
       "id": "3992739000090391531",
@@ -3229,10 +3321,36 @@
       "modified_time": "2023-05-04T15:00:41+12:00",
       "content_type": "drag_and_drop_json",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [
+          {
+            "value": "$735,000",
+            "context": "a short time only.Get in quick to secure this turnkey 4 bed, 2 bath, double garage house and land package in Ravenswood priced at $735,000. This property has been discounted heavily and is priced $60,000-$90,000 below similar properties on the market.16 Stackwood Aven"
+          },
+          {
+            "value": "$60,000",
+            "context": "h, double garage house and land package in Ravenswood priced at $735,000. This property has been discounted heavily and is priced $60,000-$90,000 below similar properties on the market.16 Stackwood Avenue, is located in the sought-after location of Ravenswood. The ho"
+          },
+          {
+            "value": "$90,000",
+            "context": "e garage house and land package in Ravenswood priced at $735,000. This property has been discounted heavily and is priced $60,000-$90,000 below similar properties on the market.16 Stackwood Avenue, is located in the sought-after location of Ravenswood. The home has fo"
+          },
+          {
+            "value": "$735,000",
+            "context": "swood. The home has four double bedrooms, master bedroom with ensuite, and an internal access double garage at a reduced price of $735,000 Building is underway with construction due to complete in the next few weeks.The home features:Large open plan kitchen/dining/livi"
+          },
+          {
+            "value": "$650",
+            "context": "cludes fencing, driveway, paths, patios, lawn, clothesline, letterbox and low maintenance planting. Rental appraisal available at $650/week.Ravenswood is located 25kms north of Christchurch, commuting to Christchurch is a breeze with easy access to the Northern Mo"
+          }
+        ],
+        "subject_amounts": [],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000090391531.json"
     },
     {
       "id": "3992739000227839012",
@@ -3251,10 +3369,28 @@
       "content_type": "drag_and_drop_json",
       "rid": "864375e7-8a1c-454f-a20f-f4841ee6c072",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [
+          "https://www.thepropertyfactory.co.nz/property/160-clarence-street-riccarton-christchurch"
+        ],
+        "body_amount_contexts": [
+          {
+            "value": "$439,000",
+            "context": "160 Clarence Street, Riccarton, Christchurch1 Bedrooms | 1 Bathroom | Freehold & Completed | $439,000 Hi ${!Contacts.First_Name},We've just got a few completed, freehold townhouses left at 160 Clarence Street, some of the best-value"
+          },
+          {
+            "value": "$439,000",
+            "context": "'ve had in Riccarton for a while.Plus some units are consented for short-term accommodation. One-bedroom, one-bathroom homes from $439,000. These are built and finished, not off-the-plan, so what you see is what you get. Designed over two levels: open-plan kitchen and"
+          }
+        ],
+        "subject_amounts": [
+          "$439,000"
+        ],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000227839012.json"
     },
     {
       "id": "3992739000248517066",
@@ -3364,10 +3500,38 @@
       "modified_time": "2022-06-23T11:56:50+12:00",
       "content_type": "drag_and_drop_json",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [
+          {
+            "value": "$589,000",
+            "context": "development to be completed by next month! Great affordable First Home! Four architecturally designed townhouses priced from just $589,000. The front three homes have internal access garaging, while unit four comes equipped with its very own off-street carpark.Spread "
+          },
+          {
+            "value": "$629,000",
+            "context": " perfect for both first-home buyers and first-time investors looking to get their foot on the New Zealand property ladder. Unit 1 $629,000 Single Garage 2 BR 1 BA 93.2sqm floor areaUnit 2 $619,000 Single Garage 2 BR 1 BA 88.9sqm floor areaUnit 3 $619,000 Single Garage "
+          },
+          {
+            "value": "$619,000",
+            "context": "rs looking to get their foot on the New Zealand property ladder. Unit 1 $629,000 Single Garage 2 BR 1 BA 93.2sqm floor areaUnit 2 $619,000 Single Garage 2 BR 1 BA 88.9sqm floor areaUnit 3 $619,000 Single Garage 2 BR 1 BA 88.9sqm floor areaUnit 4 $589,000 1 Car Park 2 B"
+          },
+          {
+            "value": "$619,000",
+            "context": "adder. Unit 1 $629,000 Single Garage 2 BR 1 BA 93.2sqm floor areaUnit 2 $619,000 Single Garage 2 BR 1 BA 88.9sqm floor areaUnit 3 $619,000 Single Garage 2 BR 1 BA 88.9sqm floor areaUnit 4 $589,000 1 Car Park 2 BR 1 BA 68.9sqm floor areaONLY 10% deposit and the rest on "
+          },
+          {
+            "value": "$589,000",
+            "context": "or areaUnit 2 $619,000 Single Garage 2 BR 1 BA 88.9sqm floor areaUnit 3 $619,000 Single Garage 2 BR 1 BA 88.9sqm floor areaUnit 4 $589,000 1 Car Park 2 BR 1 BA 68.9sqm floor areaONLY 10% deposit and the rest on Completion! View Project Here Call me today to discuss sec"
+          }
+        ],
+        "subject_amounts": [
+          "$589,000"
+        ],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000065629602.json"
     },
     {
       "id": "3992739000065629616",
@@ -3385,10 +3549,50 @@
       "modified_time": "2022-06-23T12:06:56+12:00",
       "content_type": "drag_and_drop_json",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [
+          {
+            "value": "$470",
+            "context": "ordable Investment Property for an existing investor to add to their portfolio or a first time investor to get started!Rents from $470 - $520/week3.9 - 4.2% Rental Yields5 years these are expected to be valued around $800,000NO Body corp or Residents Association fe"
+          },
+          {
+            "value": "$520",
+            "context": " Investment Property for an existing investor to add to their portfolio or a first time investor to get started!Rents from $470 - $520/week3.9 - 4.2% Rental Yields5 years these are expected to be valued around $800,000NO Body corp or Residents Association feesComp"
+          },
+          {
+            "value": "$800,000",
+            "context": "st time investor to get started!Rents from $470 - $520/week3.9 - 4.2% Rental Yields5 years these are expected to be valued around $800,000NO Body corp or Residents Association feesCompleted next month! Four architecturally designed townhouses priced from just $589,000"
+          },
+          {
+            "value": "$589,000",
+            "context": "$800,000NO Body corp or Residents Association feesCompleted next month! Four architecturally designed townhouses priced from just $589,000. The front three homes have internal access garaging, while unit four comes equipped with its very own off-street carpark.Spread "
+          },
+          {
+            "value": "$629,000",
+            "context": " perfect for both first-home buyers and first-time investors looking to get their foot on the New Zealand property ladder. Unit 1 $629,000 Single Garage 2 BR 1 BA 93.2sqm floor areaUnit 2 $619,000 Single Garage 2 BR 1 BA 88.9sqm floor areaUnit 3 $619,000 Single Garage "
+          },
+          {
+            "value": "$619,000",
+            "context": "rs looking to get their foot on the New Zealand property ladder. Unit 1 $629,000 Single Garage 2 BR 1 BA 93.2sqm floor areaUnit 2 $619,000 Single Garage 2 BR 1 BA 88.9sqm floor areaUnit 3 $619,000 Single Garage 2 BR 1 BA 88.9sqm floor areaUnit 4 $589,000 1 Car Park 2 B"
+          },
+          {
+            "value": "$619,000",
+            "context": "adder. Unit 1 $629,000 Single Garage 2 BR 1 BA 93.2sqm floor areaUnit 2 $619,000 Single Garage 2 BR 1 BA 88.9sqm floor areaUnit 3 $619,000 Single Garage 2 BR 1 BA 88.9sqm floor areaUnit 4 $589,000 1 Car Park 2 BR 1 BA 68.9sqm floor areaONLY 10% deposit and the rest on "
+          },
+          {
+            "value": "$589,000",
+            "context": "or areaUnit 2 $619,000 Single Garage 2 BR 1 BA 88.9sqm floor areaUnit 3 $619,000 Single Garage 2 BR 1 BA 88.9sqm floor areaUnit 4 $589,000 1 Car Park 2 BR 1 BA 68.9sqm floor areaONLY 10% deposit and the rest on Completion! View Project Here Call me today to discuss sec"
+          }
+        ],
+        "subject_amounts": [
+          "$589,000"
+        ],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000065629616.json"
     },
     {
       "id": "3992739000219269060",
@@ -3407,10 +3611,26 @@
       "content_type": "drag_and_drop_json",
       "rid": "e9629d37-be30-4958-8358-4e3f07a117d8",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [
+          {
+            "value": "$460k",
+            "context": "Unit 4, 165 Cranford Street, St AlbansPrice expectation is $460k Hi ${!Contacts.First_Name},This ground level, 1 bedroom, 1 bathroom home comes with one off-street parking and a designated bicyc"
+          },
+          {
+            "value": "$3,016",
+            "context": " bicycle parking.This ground floor unit has a private outdoor patio space and is aStratum in Freehold title. Body corporate levy: $3,016 per annum.Built in 2021 by Mike Greer The remainder of the 10-Year Master Build Guarantee is transferable by the new owner and the"
+          }
+        ],
+        "subject_amounts": [
+          "$460,000"
+        ],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000219269060.json"
     },
     {
       "id": "3992739000111739001",
@@ -3428,10 +3648,30 @@
       "modified_time": "2024-01-13T14:18:23+13:00",
       "content_type": "drag_and_drop_json",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [
+          {
+            "value": "$599,000",
+            "context": "17 HIGHSTED ROAD, BISHOPDALE, CHRISTCHURCHASKING PRICE $599,000LAST ONE LEFT! Hi ${!Contacts.First_Name}Welcome home to 17 Highsted Road.17 Highsted Road presents seven modern design townhouses"
+          },
+          {
+            "value": "$520",
+            "context": "ighsted Road neighbours established amenities including the Bishopdale Village Mall and Bishopdale Park.*COMPLETED*EXPECTED RENT: $520 p/wASKING PRICE: $599,000 Lot 4*Last townhouse available* If you would like to reserve a unit and consider making an offer, please"
+          },
+          {
+            "value": "$599,000",
+            "context": "s established amenities including the Bishopdale Village Mall and Bishopdale Park.*COMPLETED*EXPECTED RENT: $520 p/wASKING PRICE: $599,000 Lot 4*Last townhouse available* If you would like to reserve a unit and consider making an offer, please click the button below an"
+          }
+        ],
+        "subject_amounts": [
+          "$599,000"
+        ],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000111739001.json"
     },
     {
       "id": "3992739000048813113",
@@ -3449,10 +3689,20 @@
       "modified_time": "2021-12-22T15:44:52+13:00",
       "content_type": "drag_and_drop_json",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [
+          {
+            "value": "$649,000",
+            "context": "WALTHAM CHRISTCHURCH TOWNHOUSES|FROM $649,000 Hi ${!Contacts.First_Name} I wanted to keep you updated on a brand new development just released on 176 HASTINGS STREET, WALTHAM, "
+          }
+        ],
+        "subject_amounts": [],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000048813113.json"
     },
     {
       "id": "3992739000191026200",
@@ -3470,10 +3720,24 @@
       "modified_time": "2025-11-06T16:40:18+13:00",
       "content_type": "drag_and_drop_json",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [
+          {
+            "value": "$639,000",
+            "context": "332 Oxford Terrace, Central Christchurch2 Bedrooms, 1 / 2 Bathroom, Car Park or GaragePriced from $639,000 Hi ${!Contacts.First_Name},You enquired about 187 Fitzgerald a little while back, the 2 bedroom homes here sold very quickly. The "
+          },
+          {
+            "value": "$316 m",
+            "context": "y is also on your doorstep, providing a new 11km network of walkways and cycleways connecting the central city to the coast. With $316 million invested, this transformative project will further enhance the area’s appeal, making these homes a smart choice for both li"
+          }
+        ],
+        "subject_amounts": [],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000191026200.json"
     },
     {
       "id": "3992739000142817077",
@@ -3491,10 +3755,22 @@
       "modified_time": "2025-07-23T19:07:14+12:00",
       "content_type": "drag_and_drop_json",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [
+          {
+            "value": "$599,000",
+            "context": "187 Fitzgerald Avenue, Christchurch Central 2 Bedrooms, 2 Bathroom $599,000 Hi ${!Contacts.First_Name},Welcome to 187 Fitzgerald Avenue, this contemporary collection of 2 and 3 bedroom homes are located in "
+          }
+        ],
+        "subject_amounts": [
+          "$599,000"
+        ],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000142817077.json"
     },
     {
       "id": "3992739000092352839",
@@ -3512,10 +3788,28 @@
       "modified_time": "2023-05-31T14:59:49+12:00",
       "content_type": "drag_and_drop_json",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [
+          {
+            "value": "$559,0007",
+            "context": "{!Contacts.First_Name} Just Listed: Amazing Price and Yield192 Hills Road - Edgeware Christchurch - TownhousesPurchase Price only $559,0007x2 bedroom 1.5 bathroomsAllocated CarparkKeyless EntryEstablished City Fringe NeighbourhoodClose to Amenities - The Palms 1.1 kms "
+          },
+          {
+            "value": "$520",
+            "context": "parkKeyless EntryEstablished City Fringe NeighbourhoodClose to Amenities - The Palms 1.1 kms 4 Kms to City CentreRental Appraisal $520-$530 per weekGross Yield 4.84%Completion Q1 2024Introducing 192 Hills Road in Edgeware. Nestled within a vibrant and sought-after"
+          },
+          {
+            "value": "$530",
+            "context": "eyless EntryEstablished City Fringe NeighbourhoodClose to Amenities - The Palms 1.1 kms 4 Kms to City CentreRental Appraisal $520-$530 per weekGross Yield 4.84%Completion Q1 2024Introducing 192 Hills Road in Edgeware. Nestled within a vibrant and sought-after neigh"
+          }
+        ],
+        "subject_amounts": [],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000092352839.json"
     },
     {
       "id": "3992739000069762659",
@@ -3533,10 +3827,22 @@
       "modified_time": "2022-08-05T11:14:44+12:00",
       "content_type": "drag_and_drop_json",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [
+          {
+            "value": "$789,000",
+            "context": "e sure to impress, are easy to maintain and will be in hot demand.The estimated completion is July 2023 with prices starting from $789,000.Samsung stainless steel appliancesFully tiled shower in a stylish bathroomEV car chargersEasy care and private outdoor areaKeyles"
+          }
+        ],
+        "subject_amounts": [
+          "$789,000"
+        ],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000069762659.json"
     },
     {
       "id": "3992739000238552129",
@@ -3555,10 +3861,36 @@
       "content_type": "drag_and_drop_json",
       "rid": "8a0cdd43-b313-4224-bb5c-d20014acbf55",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [
+          "https://www.thepropertyfactory.co.nz/property/2-allright-place-mount-wellington-auckland"
+        ],
+        "body_amount_contexts": [
+          {
+            "value": "$499,000",
+            "context": "2 Allright Place, Mount Wellington, Auckland 1-2 Bedrooms | 1-1.5 Bathroom | $499,000 - $749,000 Hi ${!Contacts.First_Name},If you're looking for a modern, low-maintenance property in a well-connected Auckland locati"
+          },
+          {
+            "value": "$749,000",
+            "context": "2 Allright Place, Mount Wellington, Auckland 1-2 Bedrooms | 1-1.5 Bathroom | $499,000 - $749,000 Hi ${!Contacts.First_Name},If you're looking for a modern, low-maintenance property in a well-connected Auckland location, 2 Allri"
+          },
+          {
+            "value": "$499,000",
+            "context": "uckland Airport🏠 Off-street parking available for most homes✨ Contemporary kitchens, quality finishes and practical layouts💰 From $499,000 – $749,000Completion Date - Q3 2027For investors, the combination of affordable entry pricing, modern construction and a convenien"
+          },
+          {
+            "value": "$749,000",
+            "context": "port🏠 Off-street parking available for most homes✨ Contemporary kitchens, quality finishes and practical layouts💰 From $499,000 – $749,000Completion Date - Q3 2027For investors, the combination of affordable entry pricing, modern construction and a convenient Auckland"
+          }
+        ],
+        "subject_amounts": [
+          "$499,000"
+        ],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000238552129.json"
     },
     {
       "id": "3992739000226104018",
@@ -3577,10 +3909,40 @@
       "content_type": "drag_and_drop_json",
       "rid": "cf1950cd-a80c-41da-82e9-d1adce798f38",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [
+          "https://www.thepropertyfactory.co.nz/property/2-eversley-street-waimataitai-timaru"
+        ],
+        "body_amount_contexts": [
+          {
+            "value": "$575,000",
+            "context": "2 Eversley Street, Waimataitai, Timaru3 Bedrooms | 2 Bathroom | 1 Car Park | $575,000 Hi ${!Contacts.First_Name},We've just released something I thought was worth putting in front of you - 2 Eversley Street, a small "
+          },
+          {
+            "value": "$575,000",
+            "context": "suburbs.These are freehold homes with 3 bedrooms, 2 bathrooms, a single garage, and a well-laid-out 106m² floor plan, priced from $575,000.One of the bedrooms sits on the ground floor, which makes a real difference if you're thinking ahead. That kind of flexibility te"
+          },
+          {
+            "value": "$1.1",
+            "context": "abour market that underpins rental demand and resale. The economy runs on a substantial export base, with PrimePort moving around $1.1 billion a year and major employers including Fonterra's Clandeboye dairy factory and McCain. The 2024/25 dairy payout alone rose r"
+          },
+          {
+            "value": "$150 m",
+            "context": " a year and major employers including Fonterra's Clandeboye dairy factory and McCain. The 2024/25 dairy payout alone rose roughly $150 million, to about $595 million, straight into the local economy. Click for the view the listing If you'd like more information or a"
+          },
+          {
+            "value": "$595 m",
+            "context": "yers including Fonterra's Clandeboye dairy factory and McCain. The 2024/25 dairy payout alone rose roughly $150 million, to about $595 million, straight into the local economy. Click for the view the listing If you'd like more information or a detailed property pack"
+          }
+        ],
+        "subject_amounts": [
+          "$575k"
+        ],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000226104018.json"
     },
     {
       "id": "3992739000053917645",
@@ -3598,10 +3960,15 @@
       "modified_time": "2022-02-18T15:14:14+13:00",
       "content_type": "drag_and_drop_json",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [],
+        "subject_amounts": [],
+        "requires_price_mapping": false,
+        "classification": "no_static_currency_amounts"
+      },
+      "body_cache": "price-cache/3992739000053917645.json"
     },
     {
       "id": "3992739000236667036",
@@ -3621,10 +3988,15 @@
       "content_type": "html",
       "rid": "e5a4661b-9b08-47dc-9a86-6af2ff842645",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [],
+        "subject_amounts": [],
+        "requires_price_mapping": false,
+        "classification": "no_static_currency_amounts"
+      },
+      "body_cache": "price-cache/3992739000236667036.json"
     },
     {
       "id": "3992739000248049563",
@@ -3644,10 +4016,15 @@
       "content_type": "html",
       "rid": "96d0fa73-b1e7-4947-8e97-03288fb1cf57",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [],
+        "subject_amounts": [],
+        "requires_price_mapping": false,
+        "classification": "no_static_currency_amounts"
+      },
+      "body_cache": "price-cache/3992739000248049563.json"
     },
     {
       "id": "3992739000220818035",
@@ -3667,10 +4044,15 @@
       "content_type": "html",
       "rid": "13fbbe26-8441-4112-8b09-439a2c0c8e51",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [],
+        "subject_amounts": [],
+        "requires_price_mapping": false,
+        "classification": "no_static_currency_amounts"
+      },
+      "body_cache": "price-cache/3992739000220818035.json"
     },
     {
       "id": "3992739000088263239",
@@ -3688,10 +4070,15 @@
       "modified_time": "2023-04-06T11:42:00+12:00",
       "content_type": "html",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [],
+        "subject_amounts": [],
+        "requires_price_mapping": false,
+        "classification": "no_static_currency_amounts"
+      },
+      "body_cache": "price-cache/3992739000088263239.json"
     },
     {
       "id": "3992739000087800177",
@@ -3709,10 +4096,15 @@
       "modified_time": "2023-03-31T14:37:28+13:00",
       "content_type": "html",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [],
+        "subject_amounts": [],
+        "requires_price_mapping": false,
+        "classification": "no_static_currency_amounts"
+      },
+      "body_cache": "price-cache/3992739000087800177.json"
     },
     {
       "id": "3992739000087800184",
@@ -3730,10 +4122,15 @@
       "modified_time": "2023-04-04T17:06:38+12:00",
       "content_type": "html",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [],
+        "subject_amounts": [],
+        "requires_price_mapping": false,
+        "classification": "no_static_currency_amounts"
+      },
+      "body_cache": "price-cache/3992739000087800184.json"
     },
     {
       "id": "3992739000238591485",
@@ -3753,10 +4150,24 @@
       "content_type": "html",
       "rid": "52ab9611-9656-48a3-a1b8-eb2d9b49a73f",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [
+          {
+            "value": "$600,000",
+            "context": "t time do the work. So a two-year delay isn't one property later, it's every property after it pushed back two years as well.On a $600,000 new build with 20% from equity and 4.5% interest, the tenant's rent takes close to $16,000 off the principal in the first two year"
+          },
+          {
+            "value": "$16,000",
+            "context": "it pushed back two years as well.On a $600,000 new build with 20% from equity and 4.5% interest, the tenant's rent takes close to $16,000 off the principal in the first two years, and more every year after.Waiting is that, plus the compounding you don't get at the far"
+          }
+        ],
+        "subject_amounts": [],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000238591485.json"
     },
     {
       "id": "3992739000238591514",
@@ -3776,10 +4187,40 @@
       "content_type": "html",
       "rid": "67702e8c-e2c8-4b37-b7ae-86bf9902b75b",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [
+          {
+            "value": "$550",
+            "context": "!Contacts.First_Name},Tried you again but didn't connect.Here's the thing most people never sit down and work out.You pay rent at $550 a week. That's $28,600 a year, and two years of it is $57,200. On a new build at $570,000, a 10% deposit is $57,000.Two years of r"
+          },
+          {
+            "value": "$28,600",
+            "context": "},Tried you again but didn't connect.Here's the thing most people never sit down and work out.You pay rent at $550 a week. That's $28,600 a year, and two years of it is $57,200. On a new build at $570,000, a 10% deposit is $57,000.Two years of rent is the whole deposi"
+          },
+          {
+            "value": "$57,200",
+            "context": "re's the thing most people never sit down and work out.You pay rent at $550 a week. That's $28,600 a year, and two years of it is $57,200. On a new build at $570,000, a 10% deposit is $57,000.Two years of rent is the whole deposit, handed to someone else.The other on"
+          },
+          {
+            "value": "$570,000,",
+            "context": "never sit down and work out.You pay rent at $550 a week. That's $28,600 a year, and two years of it is $57,200. On a new build at $570,000, a 10% deposit is $57,000.Two years of rent is the whole deposit, handed to someone else.The other one nobody saw coming: the First"
+          },
+          {
+            "value": "$57,000",
+            "context": ".You pay rent at $550 a week. That's $28,600 a year, and two years of it is $57,200. On a new build at $570,000, a 10% deposit is $57,000.Two years of rent is the whole deposit, handed to someone else.The other one nobody saw coming: the First Home Grant closed in Ma"
+          },
+          {
+            "value": "$10,000",
+            "context": " other one nobody saw coming: the First Home Grant closed in May 2024. Anyone who enquired in 2023 and decided to wait a bit lost $10,000 they would have had. The rules move whether or not you're ready.Meanwhile your KiwiSaver keeps building, and the deposit you'd nee"
+          }
+        ],
+        "subject_amounts": [],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000238591514.json"
     },
     {
       "id": "3992739000238591476",
@@ -3799,10 +4240,28 @@
       "content_type": "html",
       "rid": "aa99b4af-53cc-4f8f-9efa-2f0b04cf2dcb",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [
+          {
+            "value": "$600,000",
+            "context": "i ${!Contacts.First_Name},Tried you again but didn't connect.Rather than another check-in, here's something to think about.Take a $600,000 new build rental, 20% deposit, and you're paying 4.5% interest. In the first year alone, about $7,700 of the tenant's rent comes o"
+          },
+          {
+            "value": "$7,700",
+            "context": "ing to think about.Take a $600,000 new build rental, 20% deposit, and you're paying 4.5% interest. In the first year alone, about $7,700 of the tenant's rent comes off your principal, and that number grows every year after it.That's before any change in the property'"
+          },
+          {
+            "value": "$16,000",
+            "context": "al, and that number grows every year after it.That's before any change in the property's value.Wait two years and that's close to $16,000.I'm not going to tell you prices only go up, because they don't. But the rent, the loan term and the rules are real either way, a"
+          }
+        ],
+        "subject_amounts": [],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000238591476.json"
     },
     {
       "id": "3992739000238591496",
@@ -3822,10 +4281,28 @@
       "content_type": "html",
       "rid": "ce732e59-4375-4e3b-b7f9-8599b677be25",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [
+          {
+            "value": "$550",
+            "context": "gain but didn't connect.Here's the part nobody works out before they decide to leave it for now.Rent or interest keeps going out. $550 a week is $28,600 a year, and at the end of it you own no more than you did at the start.The deposit is a percentage, not a number"
+          },
+          {
+            "value": "$28,600",
+            "context": " connect.Here's the part nobody works out before they decide to leave it for now.Rent or interest keeps going out. $550 a week is $28,600 a year, and at the end of it you own no more than you did at the start.The deposit is a percentage, not a number. If the price mov"
+          },
+          {
+            "value": "$10,000",
+            "context": " can save hard and still lose ground.The rules move whether or not you're ready. The First Home Grant closed in May 2024 and took $10,000 off the table for anyone still saving towards it. Nobody got a warning.I'm not going to tell you prices only go up, because they d"
+          }
+        ],
+        "subject_amounts": [],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000238591496.json"
     },
     {
       "id": "3992739000238591493",
@@ -3845,10 +4322,40 @@
       "content_type": "html",
       "rid": "c013b31b-8808-4bfb-b365-67bd8a4bb4f7",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [
+          {
+            "value": "$700,000",
+            "context": "ut didn't connect.Here's the maths on holding off, because it works differently to how most people assume.Say your place is worth $700,000 and the one you want is $900,000. The gap is $200,000.If the market moves 5%, your place is worth $735,000 and theirs is $945,000."
+          },
+          {
+            "value": "$900,000",
+            "context": "s on holding off, because it works differently to how most people assume.Say your place is worth $700,000 and the one you want is $900,000. The gap is $200,000.If the market moves 5%, your place is worth $735,000 and theirs is $945,000. The gap is now $210,000. Waitin"
+          },
+          {
+            "value": "$200,000",
+            "context": "ause it works differently to how most people assume.Say your place is worth $700,000 and the one you want is $900,000. The gap is $200,000.If the market moves 5%, your place is worth $735,000 and theirs is $945,000. The gap is now $210,000. Waiting for your equity to "
+          },
+          {
+            "value": "$735,000",
+            "context": "ay your place is worth $700,000 and the one you want is $900,000. The gap is $200,000.If the market moves 5%, your place is worth $735,000 and theirs is $945,000. The gap is now $210,000. Waiting for your equity to catch up doesn't work, because the target moves faster"
+          },
+          {
+            "value": "$945,000",
+            "context": "$700,000 and the one you want is $900,000. The gap is $200,000.If the market moves 5%, your place is worth $735,000 and theirs is $945,000. The gap is now $210,000. Waiting for your equity to catch up doesn't work, because the target moves faster than you do. The gap "
+          },
+          {
+            "value": "$210,000",
+            "context": "want is $900,000. The gap is $200,000.If the market moves 5%, your place is worth $735,000 and theirs is $945,000. The gap is now $210,000. Waiting for your equity to catch up doesn't work, because the target moves faster than you do. The gap only closes by selling an"
+          }
+        ],
+        "subject_amounts": [],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000238591493.json"
     },
     {
       "id": "3992739000128591356",
@@ -3866,10 +4373,15 @@
       "modified_time": "2024-07-02T16:14:33+12:00",
       "content_type": "html",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [],
+        "subject_amounts": [],
+        "requires_price_mapping": false,
+        "classification": "no_static_currency_amounts"
+      },
+      "body_cache": "price-cache/3992739000128591356.json"
     },
     {
       "id": "3992739000115300001",
@@ -3887,10 +4399,22 @@
       "modified_time": "2024-02-20T13:13:09+13:00",
       "content_type": "drag_and_drop_json",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [
+          {
+            "value": "$620,000",
+            "context": "2/500 Te Atatu Road, Te Atatu Peninsula, AucklandASKING PRICE: $620,000 Hi ${!Contacts.First_Name},Welcome to this charming 2-bedroom apartment located at 500 Te Atatu Road, where comfort and convenienc"
+          }
+        ],
+        "subject_amounts": [
+          "$620,000"
+        ],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000115300001.json"
     },
     {
       "id": "3992739000208341729",
@@ -3908,10 +4432,40 @@
       "modified_time": "2026-02-18T12:45:02+13:00",
       "content_type": "html",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [
+          "https://www.thepropertyfactory.co.nz/property/20-brake-street-upper-riccarton-christchurch"
+        ],
+        "body_amount_contexts": [
+          {
+            "value": "$829,000",
+            "context": " here to view the property page on our website - Click here to download brochure - 4 bedroom 4 bathroom with a car park priced at $829,000 - Only TWO left Lot 3 & 5 - Completion is Q1 2027 - 2 years rental Guarantee!! at the appraised $870/week - Click here to download"
+          },
+          {
+            "value": "$870",
+            "context": "ith a car park priced at $829,000 - Only TWO left Lot 3 & 5 - Completion is Q1 2027 - 2 years rental Guarantee!! at the appraised $870/week - Click here to download rental appraisal. $870/week - Click here to download room by room rent appraisal. $270 per room per"
+          },
+          {
+            "value": "$870",
+            "context": " 3 & 5 - Completion is Q1 2027 - 2 years rental Guarantee!! at the appraised $870/week - Click here to download rental appraisal. $870/week - Click here to download room by room rent appraisal. $270 per room per week that makes it $1080/week!Don't miss out reserve"
+          },
+          {
+            "value": "$270",
+            "context": "he appraised $870/week - Click here to download rental appraisal. $870/week - Click here to download room by room rent appraisal. $270 per room per week that makes it $1080/week!Don't miss out reserve one of the last two now!Kind regards${!userSignature}"
+          },
+          {
+            "value": "$1080",
+            "context": "o download rental appraisal. $870/week - Click here to download room by room rent appraisal. $270 per room per week that makes it $1080/week!Don't miss out reserve one of the last two now!Kind regards${!userSignature}"
+          }
+        ],
+        "subject_amounts": [
+          "$829,000"
+        ],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000208341729.json"
     },
     {
       "id": "3992739000205544103",
@@ -3929,10 +4483,22 @@
       "modified_time": "2026-01-30T16:15:34+13:00",
       "content_type": "drag_and_drop_json",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [
+          "https://www.thepropertyfactory.co.nz/property/20-brake-street-upper-riccarton-christchurch"
+        ],
+        "body_amount_contexts": [
+          {
+            "value": "$809,000",
+            "context": " quality appliances, appealing to long-term tenants while keeping upkeep simple. 4 bedrooms, 4 bathrooms 1 parking, starting from $809,000 Completion is expected in Q1 2027Please click below to view the full plans and pricing Click Here for more details Warm regards,${"
+          }
+        ],
+        "subject_amounts": [],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000205544103.json"
     },
     {
       "id": "3992739000112805009",
@@ -3950,10 +4516,26 @@
       "modified_time": "2024-01-25T13:13:00+13:00",
       "content_type": "drag_and_drop_json",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [
+          {
+            "value": "$585,000",
+            "context": "20 FITZHERBERT ROAD, WAINUIOMATA, LOWER HUTT, TOWNHOUSESSTARTING FROM $585,000 With Zero Deposit! Hi ${!Contacts.First_Name}The developer has given clear instructions again, they want these properties sold bef"
+          },
+          {
+            "value": "$585,000",
+            "context": "ct for someone who is in their 90 day preapproval period*COMPLETION DUE: Q1 2024 (SOON!)ASKING PRICE FROM:2 Bedroom, 1.5 Bathroom $585,000 *5 townhouse available* If you would like to reserve a unit and consider making an offer, please click the button below and comple"
+          }
+        ],
+        "subject_amounts": [
+          "$585,000"
+        ],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000112805009.json"
     },
     {
       "id": "3992739000239932914",
@@ -3973,10 +4555,15 @@
       "content_type": "html",
       "rid": "ccc4a5b5-d267-497d-9f91-de14eb657a2f",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [],
+        "subject_amounts": [],
+        "requires_price_mapping": false,
+        "classification": "no_static_currency_amounts"
+      },
+      "body_cache": "price-cache/3992739000239932914.json"
     },
     {
       "id": "3992739000239932926",
@@ -3996,10 +4583,20 @@
       "content_type": "html",
       "rid": "262cb95e-83a9-4c55-a821-7f100d53c54c",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [
+          {
+            "value": "$20,000",
+            "context": "o.nz Mobile - 029 982 1591 👉 Book a time with Lachie3. The homes and offers we talked about Some of the properties we covered had $20,000+ cashbacks, 0% deposit and furniture packages on offer. These are there to make getting into your first home a bit easier.Reply t"
+          }
+        ],
+        "subject_amounts": [],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000239932926.json"
     },
     {
       "id": "3992739000236454196",
@@ -4019,10 +4616,15 @@
       "content_type": "html",
       "rid": "c825a12b-cb0e-4dee-a626-8866fa5411ae",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [],
+        "subject_amounts": [],
+        "requires_price_mapping": false,
+        "classification": "no_static_currency_amounts"
+      },
+      "body_cache": "price-cache/3992739000236454196.json"
     },
     {
       "id": "3992739000236454199",
@@ -4042,10 +4644,15 @@
       "content_type": "html",
       "rid": "49221f7e-12ed-428b-8277-d67bdf359729",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [],
+        "subject_amounts": [],
+        "requires_price_mapping": false,
+        "classification": "no_static_currency_amounts"
+      },
+      "body_cache": "price-cache/3992739000236454199.json"
     },
     {
       "id": "3992739000232559038",
@@ -4065,10 +4672,15 @@
       "content_type": "html",
       "rid": "ca42eafc-f2e8-410a-934d-c4b61ae99a14",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [],
+        "subject_amounts": [],
+        "requires_price_mapping": false,
+        "classification": "no_static_currency_amounts"
+      },
+      "body_cache": "price-cache/3992739000232559038.json"
     },
     {
       "id": "3992739000232559043",
@@ -4088,10 +4700,15 @@
       "content_type": "html",
       "rid": "b3db169d-6b1e-4c7c-a3fb-fb7bccab3ec9",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [],
+        "subject_amounts": [],
+        "requires_price_mapping": false,
+        "classification": "no_static_currency_amounts"
+      },
+      "body_cache": "price-cache/3992739000232559043.json"
     },
     {
       "id": "3992739000232559046",
@@ -4111,10 +4728,15 @@
       "content_type": "html",
       "rid": "7ac68294-bd36-4d15-a3f6-c30f4afb0d87",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [],
+        "subject_amounts": [],
+        "requires_price_mapping": false,
+        "classification": "no_static_currency_amounts"
+      },
+      "body_cache": "price-cache/3992739000232559046.json"
     },
     {
       "id": "3992739000218637227",
@@ -4133,10 +4755,32 @@
       "content_type": "drag_and_drop_json",
       "rid": "b589708a-c9ac-4061-ba97-d393bfc094a4",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [
+          "https://www.thepropertyfactory.co.nz/property/204-high-street-dunedin-central-dunedin"
+        ],
+        "body_amount_contexts": [
+          {
+            "value": "$384,000",
+            "context": "meowners and tenants.Completion Due Q1 2027 Click Here to view this development Available Options:• 1 Bedroom (no carpark) – from $384,000• 1 Bedroom (with carpark) – from $434,000• 2 Bedroom (with carpark) – from $570,000A number of these have already been secured, s"
+          },
+          {
+            "value": "$434,000",
+            "context": "7 Click Here to view this development Available Options:• 1 Bedroom (no carpark) – from $384,000• 1 Bedroom (with carpark) – from $434,000• 2 Bedroom (with carpark) – from $570,000A number of these have already been secured, so availability is becoming limited. If thi"
+          },
+          {
+            "value": "$570,000",
+            "context": "lable Options:• 1 Bedroom (no carpark) – from $384,000• 1 Bedroom (with carpark) – from $434,000• 2 Bedroom (with carpark) – from $570,000A number of these have already been secured, so availability is becoming limited. If this is of interest, I’d recommend moving soo"
+          }
+        ],
+        "subject_amounts": [
+          "$10,000"
+        ],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000218637227.json"
     },
     {
       "id": "3992739000219772302",
@@ -4155,10 +4799,84 @@
       "content_type": "html",
       "rid": "fe193bee-734c-43e2-896f-16842fcfcc88",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [
+          "https://www.thepropertyfactory.co.nz/property/204-high-street-dunedin-central-dunedin"
+        ],
+        "body_amount_contexts": [
+          {
+            "value": "$384,000",
+            "context": "n in Dunedin Central. See details below:→ View 204 High Street, Dunedin Central, Dunedin on our websiteKey details:• Price range: $384,000 – $580,000• Estimated completion: Q1 2027• Turn-Key• Dunedin CentralNearby: The Octagon - 700 m, New World Centre City - 1.5 km · "
+          },
+          {
+            "value": "$580,000",
+            "context": "n Central. See details below:→ View 204 High Street, Dunedin Central, Dunedin on our websiteKey details:• Price range: $384,000 – $580,000• Estimated completion: Q1 2027• Turn-Key• Dunedin CentralNearby: The Octagon - 700 m, New World Centre City - 1.5 km · Otago Girl"
+          },
+          {
+            "value": "$570,0002",
+            "context": "thedral School - 600 m · Dunedin Railway Station - 1.2 kmCurrently available:UnitPriceBedBathParkingInternalStatus3/2 Clark Street$570,0002 BR1 BA1 Car66m²Available4/204 High Street$410,0001 BR1 BA0 Car41m²Available6/2 Clark Street$570,0002 BR1 BA1 Car66m²Available5/2 C"
+          },
+          {
+            "value": "$410,0001",
+            "context": "1.2 kmCurrently available:UnitPriceBedBathParkingInternalStatus3/2 Clark Street$570,0002 BR1 BA1 Car66m²Available4/204 High Street$410,0001 BR1 BA0 Car41m²Available6/2 Clark Street$570,0002 BR1 BA1 Car66m²Available5/2 Clark Street$410,0001 BR1 BA0 Car41m²Available8/204 "
+          },
+          {
+            "value": "$570,0002",
+            "context": "nternalStatus3/2 Clark Street$570,0002 BR1 BA1 Car66m²Available4/204 High Street$410,0001 BR1 BA0 Car41m²Available6/2 Clark Street$570,0002 BR1 BA1 Car66m²Available5/2 Clark Street$410,0001 BR1 BA0 Car41m²Available8/204 High Street$410,0001 BR1 BA0 Car40m²Available11/20"
+          },
+          {
+            "value": "$410,0001",
+            "context": "66m²Available4/204 High Street$410,0001 BR1 BA0 Car41m²Available6/2 Clark Street$570,0002 BR1 BA1 Car66m²Available5/2 Clark Street$410,0001 BR1 BA0 Car41m²Available8/204 High Street$410,0001 BR1 BA0 Car40m²Available11/204 High Street$434,0001 BR1 BA1 Car42m²Available2/2"
+          },
+          {
+            "value": "$410,0001",
+            "context": "41m²Available6/2 Clark Street$570,0002 BR1 BA1 Car66m²Available5/2 Clark Street$410,0001 BR1 BA0 Car41m²Available8/204 High Street$410,0001 BR1 BA0 Car40m²Available11/204 High Street$434,0001 BR1 BA1 Car42m²Available2/204 High Street$570,0002 BR1 BA1 Car64m²Available5/2"
+          },
+          {
+            "value": "$434,0001",
+            "context": "m²Available5/2 Clark Street$410,0001 BR1 BA0 Car41m²Available8/204 High Street$410,0001 BR1 BA0 Car40m²Available11/204 High Street$434,0001 BR1 BA1 Car42m²Available2/204 High Street$570,0002 BR1 BA1 Car64m²Available5/204 High Street$410,0001 BR1 BA0 Car41m²Available3/4 "
+          },
+          {
+            "value": "$570,0002",
+            "context": "²Available8/204 High Street$410,0001 BR1 BA0 Car40m²Available11/204 High Street$434,0001 BR1 BA1 Car42m²Available2/204 High Street$570,0002 BR1 BA1 Car64m²Available5/204 High Street$410,0001 BR1 BA0 Car41m²Available3/4 Clark Street$580,0002 BR1 BA1 Car67m²Reserved3/204 "
+          },
+          {
+            "value": "$410,0001",
+            "context": "²Available11/204 High Street$434,0001 BR1 BA1 Car42m²Available2/204 High Street$570,0002 BR1 BA1 Car64m²Available5/204 High Street$410,0001 BR1 BA0 Car41m²Available3/4 Clark Street$580,0002 BR1 BA1 Car67m²Reserved3/204 High Street$570,0002 BR1 BA1 Car65m²Available7/204 "
+          },
+          {
+            "value": "$580,0002",
+            "context": "2m²Available2/204 High Street$570,0002 BR1 BA1 Car64m²Available5/204 High Street$410,0001 BR1 BA0 Car41m²Available3/4 Clark Street$580,0002 BR1 BA1 Car67m²Reserved3/204 High Street$570,0002 BR1 BA1 Car65m²Available7/204 High Street$570,0002 BR1 BA1 Car64m²Available12/2 "
+          },
+          {
+            "value": "$570,0002",
+            "context": "64m²Available5/204 High Street$410,0001 BR1 BA0 Car41m²Available3/4 Clark Street$580,0002 BR1 BA1 Car67m²Reserved3/204 High Street$570,0002 BR1 BA1 Car65m²Available7/204 High Street$570,0002 BR1 BA1 Car64m²Available12/2 Clark Street$384,0001 BR1 BA0 Car42m²Available6/4 "
+          },
+          {
+            "value": "$570,0002",
+            "context": "41m²Available3/4 Clark Street$580,0002 BR1 BA1 Car67m²Reserved3/204 High Street$570,0002 BR1 BA1 Car65m²Available7/204 High Street$570,0002 BR1 BA1 Car64m²Available12/2 Clark Street$384,0001 BR1 BA0 Car42m²Available6/4 Clark Street$580,0002 BR1 BA1 Car67m²Available6/204"
+          },
+          {
+            "value": "$384,0001",
+            "context": "7m²Reserved3/204 High Street$570,0002 BR1 BA1 Car65m²Available7/204 High Street$570,0002 BR1 BA1 Car64m²Available12/2 Clark Street$384,0001 BR1 BA0 Car42m²Available6/4 Clark Street$580,0002 BR1 BA1 Car67m²Available6/204 High Street$570,0002 BR1 BA1 Car65m²Available▶ Dow"
+          },
+          {
+            "value": "$580,0002",
+            "context": "5m²Available7/204 High Street$570,0002 BR1 BA1 Car64m²Available12/2 Clark Street$384,0001 BR1 BA0 Car42m²Available6/4 Clark Street$580,0002 BR1 BA1 Car67m²Available6/204 High Street$570,0002 BR1 BA1 Car65m²Available▶ Download the info pack - includes site plan, floor pl"
+          },
+          {
+            "value": "$570,0002",
+            "context": "4m²Available12/2 Clark Street$384,0001 BR1 BA0 Car42m²Available6/4 Clark Street$580,0002 BR1 BA1 Car67m²Available6/204 High Street$570,0002 BR1 BA1 Car65m²Available▶ Download the info pack - includes site plan, floor plans, specifications and pricing.What happens nextHa"
+          }
+        ],
+        "subject_amounts": [
+          "$384,000"
+        ],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000219772302.json"
     },
     {
       "id": "3992739000228111436",
@@ -4177,10 +4895,24 @@
       "content_type": "drag_and_drop_json",
       "rid": "c1d42075-aa0c-4794-ab52-679e430bf5b8",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [
+          "https://www.thepropertyfactory.co.nz/property/204-high-street-dunedin-central-dunedin"
+        ],
+        "body_amount_contexts": [
+          {
+            "value": "$384,000",
+            "context": "204 High Street, Dunedin CentralOne and Two bedroom apartments Priced from $384,000 This boutique development comprises 36 heritage-styled one and two-bedroom apartments, offering a rare blend of character, conveni"
+          }
+        ],
+        "subject_amounts": [
+          "$384,000"
+        ],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000228111436.json"
     },
     {
       "id": "3992739000240074002",
@@ -4200,10 +4932,15 @@
       "content_type": "drag_and_drop_json",
       "rid": "c3dfc41b-4afa-4e9b-8404-497cafc693cc",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [],
+        "subject_amounts": [],
+        "requires_price_mapping": false,
+        "classification": "no_static_currency_amounts"
+      },
+      "body_cache": "price-cache/3992739000240074002.json"
     },
     {
       "id": "3992739000174141134",
@@ -4221,10 +4958,24 @@
       "modified_time": "2025-07-17T13:31:49+12:00",
       "content_type": "drag_and_drop_json",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [
+          {
+            "value": "$599,000",
+            "context": "nd limited new build supply.Key information8 units in this development2 bedroom, 2 bathroom homesOff-street parkingPriced between $599,000 - $605,000Gross yields are expected at 5.38% Each residence includes a dedicated off-street carpark, an open-plan living space, an"
+          },
+          {
+            "value": "$605,000",
+            "context": "new build supply.Key information8 units in this development2 bedroom, 2 bathroom homesOff-street parkingPriced between $599,000 - $605,000Gross yields are expected at 5.38% Each residence includes a dedicated off-street carpark, an open-plan living space, and a high-s"
+          }
+        ],
+        "subject_amounts": [],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000174141134.json"
     },
     {
       "id": "3992739000174518269",
@@ -4242,10 +4993,24 @@
       "modified_time": "2025-07-21T10:01:14+12:00",
       "content_type": "drag_and_drop_json",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [
+          {
+            "value": "$599,000",
+            "context": "ave 4 units out for signing!Key information8 units in this development2 bedroom, 2 bathroom homesOff-street parkingPriced between $599,000 - $605,000Gross yields are expected at 5.38% Each residence includes a dedicated off-street carpark, an open-plan living space, an"
+          },
+          {
+            "value": "$605,000",
+            "context": " out for signing!Key information8 units in this development2 bedroom, 2 bathroom homesOff-street parkingPriced between $599,000 - $605,000Gross yields are expected at 5.38% Each residence includes a dedicated off-street carpark, an open-plan living space, and a high-s"
+          }
+        ],
+        "subject_amounts": [],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000174518269.json"
     },
     {
       "id": "3992739000181463040",
@@ -4263,10 +5028,24 @@
       "modified_time": "2025-09-04T09:36:43+12:00",
       "content_type": "drag_and_drop_json",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [
+          {
+            "value": "$599,000",
+            "context": "nd limited new build supply.Key information8 units in this development2 bedroom, 2 bathroom homesOff-street parkingPriced between $599,000 - $605,000Gross yields are expected at 5.38% Each residence includes a dedicated off-street carpark, an open-plan living space, an"
+          },
+          {
+            "value": "$605,000",
+            "context": "new build supply.Key information8 units in this development2 bedroom, 2 bathroom homesOff-street parkingPriced between $599,000 - $605,000Gross yields are expected at 5.38% Each residence includes a dedicated off-street carpark, an open-plan living space, and a high-s"
+          }
+        ],
+        "subject_amounts": [],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000181463040.json"
     },
     {
       "id": "3992739000248491514",
@@ -4285,10 +5064,27 @@
       "content_type": "html",
       "rid": "65c2a57e-61da-43e9-a801-a9d04f43b9e1",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [
+          "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch",
+          "https://www.thepropertyfactory.co.nz/property/138-simeon-street-spreydon-christchurch"
+        ],
+        "body_amount_contexts": [
+          {
+            "value": "$539,000",
+            "context": "et 2:30 – 3:15 pm138 Simeon Street 9 Forsyth Street Spreydon, Christchurch Saturday 21 November · 1 – 2 pm 5 homes available From $539,000 · 2–3 bedrooms · 1–2 bathrooms 1 off-street car park or 1 internal-access garage Completed home shown in the main photo. Inset is "
+          },
+          {
+            "value": "$699,000",
+            "context": "Outlook.com · Microsoft 365 138 Simeon Street Spreydon, Christchurch Saturday 21 November · 2:30 – 3:15 pm 3 homes available From $699,000 · 3 bedrooms · 2 bathrooms 1 internal-access garage per home Completed home shown in the main photo. Inset is a street-front artis"
+          }
+        ],
+        "subject_amounts": [],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000248491514.json"
     },
     {
       "id": "3992739000245432679",
@@ -4307,10 +5103,28 @@
       "content_type": "html",
       "rid": "a85cf3d6-7917-48b0-b8df-861abaac8d5a",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [
+          "https://www.thepropertyfactory.co.nz/property/22-colchester-avenue-glendowie-auckland"
+        ],
+        "body_amount_contexts": [
+          {
+            "value": "$899,000",
+            "context": "y imagery supplied by The Property Factory. Refer to the listing for image details. 22 Colchester Avenue Glendowie, Auckland FROM $899,000 2–3 bedrooms 2 bathrooms 1 car park Two- and three-bedroom homes with private outdoor spacesEstimated completion: Q2 2027 View the"
+          },
+          {
+            "value": "$899,000,",
+            "context": "you’re looking for a low-maintenance home in Glendowie, 22 Colchester Avenue is worth a look. The published price range starts at $899,000, with two- and three-bedroom layouts to explore. Space for everyday living Each home has two bathrooms and dedicated off-street par"
+          }
+        ],
+        "subject_amounts": [
+          "$899k"
+        ],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000245432679.json"
     },
     {
       "id": "3992739000224434050",
@@ -4329,10 +5143,22 @@
       "content_type": "drag_and_drop_json",
       "rid": "09acc641-4552-4bcd-b779-e0f30b0fc0d7",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [
+          "https://www.thepropertyfactory.co.nz/property/22-mardon-road-enderley-hamilton"
+        ],
+        "body_amount_contexts": [
+          {
+            "value": "$589,000",
+            "context": "22 Mardon Road, Enderley,Hamilton2, 3, 4 Bedrooms, 1.5-2 Bathrooms, 1 ParkPriced from $589,000 Hi ${!Contacts.First_Name}, I wanted to bring an exciting Hamilton investment opportunity to your attention.22 Mardon Road, Enderl"
+          }
+        ],
+        "subject_amounts": [],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000224434050.json"
     },
     {
       "id": "3992739000170581263",
@@ -4350,10 +5176,15 @@
       "modified_time": "2025-06-26T10:55:23+12:00",
       "content_type": "drag_and_drop_json",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [],
+        "subject_amounts": [],
+        "requires_price_mapping": false,
+        "classification": "no_static_currency_amounts"
+      },
+      "body_cache": "price-cache/3992739000170581263.json"
     },
     {
       "id": "3992739000114524407",
@@ -4371,10 +5202,17 @@
       "modified_time": "2024-02-12T16:09:00+13:00",
       "content_type": "drag_and_drop_json",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [],
+        "subject_amounts": [
+          "$639,000"
+        ],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000114524407.json"
     },
     {
       "id": "3992739000103156026",
@@ -4392,10 +5230,24 @@
       "modified_time": "2023-11-15T14:04:36+13:00",
       "content_type": "html",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [
+          {
+            "value": "$669,000",
+            "context": "n.This is our top development for capital growth and yield combined with 2X 3 bedroom units and 2X 2 bedroom units priced between $669,000 - $724,000. Nestled in the heart of Caversham, this development is within walking distance of essential amenities such as a superm"
+          },
+          {
+            "value": "$724,000",
+            "context": "ur top development for capital growth and yield combined with 2X 3 bedroom units and 2X 2 bedroom units priced between $669,000 - $724,000. Nestled in the heart of Caversham, this development is within walking distance of essential amenities such as a supermarket, sho"
+          }
+        ],
+        "subject_amounts": [],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000103156026.json"
     },
     {
       "id": "3992739000077796140",
@@ -4413,10 +5265,22 @@
       "modified_time": "2023-02-27T12:22:44+13:00",
       "content_type": "html",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [
+          {
+            "value": "$599,000",
+            "context": "Hi ${!Contacts.First_Name},I wanted to remind you of a Great Opportunity in a Blue Chip Location !!The developers will accept $599,000 at the moment , But there are only 4 Units remaining.24 Devonport Lane presents eighteen architecturally designed townhouses ideal"
+          }
+        ],
+        "subject_amounts": [
+          "$599,000"
+        ],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000077796140.json"
     },
     {
       "id": "3992739000151314055",
@@ -4434,10 +5298,34 @@
       "modified_time": "2025-04-09T14:29:00+12:00",
       "content_type": "drag_and_drop_json",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [
+          {
+            "value": "$499,000",
+            "context": "Priced from $499,000 - $539,0001-2 beds, 1-2 baths with parking Hi ${!Contacts.First_Name},The 2 bedroom, 2 bathroom homes are spread over 74m2 of livi"
+          },
+          {
+            "value": "$539,0001",
+            "context": "Priced from $499,000 - $539,0001-2 beds, 1-2 baths with parking Hi ${!Contacts.First_Name},The 2 bedroom, 2 bathroom homes are spread over 74m2 of living space. T"
+          },
+          {
+            "value": "$499,000",
+            "context": "ion visit our sales page here, or give me a call! Features14x homes1-2 bedrooms and 1-2 bathroomsOff street parkingPriced between $499,000 - $539,000Estimated completion Q4 2025 Investment OverviewWith interest rates and the cost of ownership being the biggest downside"
+          },
+          {
+            "value": "$539,000",
+            "context": "ur sales page here, or give me a call! Features14x homes1-2 bedrooms and 1-2 bathroomsOff street parkingPriced between $499,000 - $539,000Estimated completion Q4 2025 Investment OverviewWith interest rates and the cost of ownership being the biggest downsides to prope"
+          }
+        ],
+        "subject_amounts": [
+          "$539,000"
+        ],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000151314055.json"
     },
     {
       "id": "3992739000122139703",
@@ -4455,10 +5343,15 @@
       "modified_time": "2024-04-25T09:46:09+12:00",
       "content_type": "html",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [],
+        "subject_amounts": [],
+        "requires_price_mapping": false,
+        "classification": "no_static_currency_amounts"
+      },
+      "body_cache": "price-cache/3992739000122139703.json"
     },
     {
       "id": "3992739000122139729",
@@ -4476,10 +5369,15 @@
       "modified_time": "2024-04-25T09:58:26+12:00",
       "content_type": "html",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [],
+        "subject_amounts": [],
+        "requires_price_mapping": false,
+        "classification": "no_static_currency_amounts"
+      },
+      "body_cache": "price-cache/3992739000122139729.json"
     },
     {
       "id": "3992739000223439061",
@@ -4498,10 +5396,30 @@
       "content_type": "drag_and_drop_json",
       "rid": "b8311c5e-dedd-48c6-9abc-d0451f4ed684",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [
+          "https://www.thepropertyfactory.co.nz/property/75-randolph-street-woolston-christchurch"
+        ],
+        "body_amount_contexts": [
+          {
+            "value": "$1,150,000",
+            "context": "240 Worcester Street, Central Christchurch3 Bedrooms, 3 Bathrooms, 1 garagePriced from $1,150,000Approx. 163sqm internal floor area Hi ${!Contacts.First_Name},Finally — a completed, spacious 3-bedroom property with internal-acc"
+          },
+          {
+            "value": "$4,707.77",
+            "context": "during the 5pm rush hour, which speaks to the quality of both the build and positioning.Proposed Christchurch City Council rates: $4,707.77 per annum. The developer also verbally advised that the annual insurance cost is approximately $2,000 per annum.Chattels:Bathroom "
+          },
+          {
+            "value": "$2,000",
+            "context": "urch City Council rates: $4,707.77 per annum. The developer also verbally advised that the annual insurance cost is approximately $2,000 per annum.Chattels:Bathroom extractor fanBlindsCooktop and RangehoodWall ovenDishwasherHeat pumpHeated towel railsFridgeWashing Ma"
+          }
+        ],
+        "subject_amounts": [],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000223439061.json"
     },
     {
       "id": "3992739000227839017",
@@ -4520,10 +5438,32 @@
       "content_type": "drag_and_drop_json",
       "rid": "4044d468-17a0-4ea5-8ea3-13229d4c2d56",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [
+          {
+            "value": "$829k",
+            "context": "242 Blenheim Road, Riccarton, Christchurch4 Bedrooms | 4 Bathroom | 1 Car Park | $829k - $849k Hi ${!Contacts.First_Name},We've just lined up a new development in Riccarton: 242 Blenheim Road. 5x brand-new townhouses"
+          },
+          {
+            "value": "$849k",
+            "context": "242 Blenheim Road, Riccarton, Christchurch4 Bedrooms | 4 Bathroom | 1 Car Park | $829k - $849k Hi ${!Contacts.First_Name},We've just lined up a new development in Riccarton: 242 Blenheim Road. 5x brand-new townhouses - and i"
+          },
+          {
+            "value": "$920",
+            "context": "hold, no body corpA short walk to the University of Canterbury, and minutes to Westfield Riccarton and the CBDRental appraisal is $920 and $950 a week, and around 5.8% gross yieldAnd because every bedroom has its own bathroom, some investors near the university let"
+          },
+          {
+            "value": "$950",
+            "context": "body corpA short walk to the University of Canterbury, and minutes to Westfield Riccarton and the CBDRental appraisal is $920 and $950 a week, and around 5.8% gross yieldAnd because every bedroom has its own bathroom, some investors near the university let these by"
+          }
+        ],
+        "subject_amounts": [],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000227839017.json"
     },
     {
       "id": "3992739000235622283",
@@ -4542,10 +5482,43 @@
       "content_type": "drag_and_drop_json",
       "rid": "5ffe1485-a857-412b-974e-e1d46e0ef237",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [
+          "https://www.thepropertyfactory.co.nz/property/243-lichfield-street-christchurch-central-christchurch",
+          "https://www.thepropertyfactory.co.nz/property/60-division-street-riccarton-christchurch"
+        ],
+        "body_amount_contexts": [
+          {
+            "value": "$999,000",
+            "context": "243 Lichfield Street, Central Christchurch4 Bedrooms | 4 Bathroom | $999,000 Hi ${!Contacts.First_Name},This exclusive development of 10 architecturally designed, four-bedroom, four-bathroom homes, with a pr"
+          },
+          {
+            "value": "$523",
+            "context": "and highly sought after - specifically for rentals in the short stay market. The year round average nightly rates is appraised at $523 with an expected occupancy rate of 68%. This means a projected gross income of over $129,000 per annum.Why we think this developme"
+          },
+          {
+            "value": "$129,000",
+            "context": "nd average nightly rates is appraised at $523 with an expected occupancy rate of 68%. This means a projected gross income of over $129,000 per annum.Why we think this development stands outOnly 10 homes in the development4 bedrooms + 4 bathroomsPrivate off-street car p"
+          },
+          {
+            "value": "$875",
+            "context": " for every home300m from Te Kaha StadiumApproved for 365-day short-term visitor accommodationStrong long-term rental appraisal of $875–$900/weekBrand-new, low-maintenance constructionSharp price of $999,000 2-year rental guarantee available for long term rentals -"
+          },
+          {
+            "value": "$900",
+            "context": "every home300m from Te Kaha StadiumApproved for 365-day short-term visitor accommodationStrong long-term rental appraisal of $875–$900/weekBrand-new, low-maintenance constructionSharp price of $999,000 2-year rental guarantee available for long term rentals - subj"
+          },
+          {
+            "value": "$999,000",
+            "context": "erm visitor accommodationStrong long-term rental appraisal of $875–$900/weekBrand-new, low-maintenance constructionSharp price of $999,000 2-year rental guarantee available for long term rentals - subject to terms and conditions View Online Estimated Completion: Januar"
+          }
+        ],
+        "subject_amounts": [],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000235622283.json"
     },
     {
       "id": "3992739000235867020",
@@ -4564,10 +5537,43 @@
       "content_type": "drag_and_drop_json",
       "rid": "80496a2a-49f6-4155-a731-22fbc4181b0c",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [
+          "https://www.thepropertyfactory.co.nz/property/243-lichfield-street-christchurch-central-christchurch",
+          "https://www.thepropertyfactory.co.nz/property/60-division-street-riccarton-christchurch"
+        ],
+        "body_amount_contexts": [
+          {
+            "value": "$999,000",
+            "context": "243 Lichfield Street, Central Christchurch4 Bedrooms | 4 Bathroom | $999,000 Hi ${!Contacts.First_Name},This exclusive development of 10 architecturally designed, four-bedroom, four-bathroom homes, with a pr"
+          },
+          {
+            "value": "$523",
+            "context": "and highly sought after - specifically for rentals in the short stay market. The year round average nightly rates is appraised at $523 with an expected occupancy rate of 68%. This means a projected gross income of over $129,000 per annum.Why we think this developme"
+          },
+          {
+            "value": "$129,000",
+            "context": "nd average nightly rates is appraised at $523 with an expected occupancy rate of 68%. This means a projected gross income of over $129,000 per annum.Why we think this development stands outOnly 10 homes in the development4 bedrooms + 4 bathroomsPrivate off-street car p"
+          },
+          {
+            "value": "$875",
+            "context": " for every home300m from Te Kaha StadiumApproved for 365-day short-term visitor accommodationStrong long-term rental appraisal of $875–$900/weekBrand-new, low-maintenance constructionSharp price of $999,000 2-year rental guarantee available for long term rentals -"
+          },
+          {
+            "value": "$900",
+            "context": "every home300m from Te Kaha StadiumApproved for 365-day short-term visitor accommodationStrong long-term rental appraisal of $875–$900/weekBrand-new, low-maintenance constructionSharp price of $999,000 2-year rental guarantee available for long term rentals - subj"
+          },
+          {
+            "value": "$999,000",
+            "context": "erm visitor accommodationStrong long-term rental appraisal of $875–$900/weekBrand-new, low-maintenance constructionSharp price of $999,000 2-year rental guarantee available for long term rentals - subject to terms and conditions View Online Estimated Completion: Januar"
+          }
+        ],
+        "subject_amounts": [],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000235867020.json"
     },
     {
       "id": "3992739000248319002",
@@ -4638,10 +5644,28 @@
       "content_type": "html",
       "rid": "6ba7efda-801b-4aac-83d2-1c55a47a2ae1",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [
+          "https://www.thepropertyfactory.co.nz/property/245-grange-road-otumoetai-tauranga"
+        ],
+        "body_amount_contexts": [
+          {
+            "value": "$759,000",
+            "context": "Different home layouts are shown; refer to the selected home’s plans and specifications. 245 Grange Road Otūmoetai, Tauranga FROM $759,000 2 bedrooms 2 bathrooms 1 car park Featuring Homes 1–3.Estimated completion: Q1 2028 View homes & floor plans → Hi ${!Contacts.Firs"
+          },
+          {
+            "value": "$759,000",
+            "context": "he two-bedroom balcony homes offer upstairs open-plan living, bedrooms downstairs, two bathrooms and an off-street car park, from $759,000. Unit 1 artist’s impression of the balcony layout. Views, furnishings and finishes are indicative; refer to the selected home’s p"
+          }
+        ],
+        "subject_amounts": [
+          "$759,000"
+        ],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000248248002.json"
     },
     {
       "id": "3992739000100665672",
@@ -4659,10 +5683,15 @@
       "modified_time": "2024-02-08T13:48:48+13:00",
       "content_type": "html",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [],
+        "subject_amounts": [],
+        "requires_price_mapping": false,
+        "classification": "no_static_currency_amounts"
+      },
+      "body_cache": "price-cache/3992739000100665672.json"
     },
     {
       "id": "3992739000228627024",
@@ -4681,10 +5710,26 @@
       "content_type": "drag_and_drop_json",
       "rid": "5218e99a-f241-4e69-b9a4-718daeadaeeb",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [
+          "https://www.thepropertyfactory.co.nz/property/25-cornwall-street-st-albans-christchurch"
+        ],
+        "body_amount_contexts": [
+          {
+            "value": "$649k",
+            "context": "25 Cornwall Street, St Albans, Christchurch2 - 3 Bedrooms | 2 Bathroom | 1 Garage | $649k - $899k Hi ${!Contacts.First_Name},We've had a lot of demand of 3 bedrooms w/ garages in St Albans zoned for Christchurch Boys' &"
+          },
+          {
+            "value": "$899k",
+            "context": "25 Cornwall Street, St Albans, Christchurch2 - 3 Bedrooms | 2 Bathroom | 1 Garage | $649k - $899k Hi ${!Contacts.First_Name},We've had a lot of demand of 3 bedrooms w/ garages in St Albans zoned for Christchurch Boys' & Girls' "
+          }
+        ],
+        "subject_amounts": [],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000228627024.json"
     },
     {
       "id": "3992739000103911071",
@@ -4702,10 +5747,20 @@
       "modified_time": "2023-10-25T14:54:12+13:00",
       "content_type": "drag_and_drop_json",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [
+          {
+            "value": "$440,000",
+            "context": "offers an unparalleled freehold opportunity with Studios, 1 Bedroom, 1 Bedroom + Study, and 2 Bedroom apartments priced from just $440,000. 25 The Strand, Parnell, Auckland Augustus Park offers a select few investors a rare opportunity in one of Auckland’s most in dem"
+          }
+        ],
+        "subject_amounts": [],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000103911071.json"
     },
     {
       "id": "3992739000114639001",
@@ -4723,10 +5778,30 @@
       "modified_time": "2024-03-11T16:08:28+13:00",
       "content_type": "drag_and_drop_json",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [
+          {
+            "value": "$699,000",
+            "context": "25 Tranent Road, Mangere, Auckland$699,000 Hi ${!Contacts.First_Name}2 bedroom, 1.5 bathroom with parking only $699,000!Only 1 completed unit remaining at 25 Tranent Road, M"
+          },
+          {
+            "value": "$699,000",
+            "context": "25 Tranent Road, Mangere, Auckland$699,000 Hi ${!Contacts.First_Name}2 bedroom, 1.5 bathroom with parking only $699,000!Only 1 completed unit remaining at 25 Tranent Road, Mangere, Auckland. The development comprises of 18 architecturally designed 2"
+          },
+          {
+            "value": "$699,000",
+            "context": "untdown Mangere 1.7kmMiddlemore Hospital 4.1kmTureki Healthcare 1.3kmCOMPLETEDASKING PRICE FROM:2 Bedroom, 1.5 Bathroom 1 Carpark $699,000*LAST townhouse available* ${!userSignature} Copyright © 2020 The Property Factory, All rights reserved.You are receiving this ema"
+          }
+        ],
+        "subject_amounts": [
+          "$699,000"
+        ],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000114639001.json"
     },
     {
       "id": "3992739000112508121",
@@ -4744,10 +5819,30 @@
       "modified_time": "2024-02-12T13:56:14+13:00",
       "content_type": "drag_and_drop_json",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [
+          {
+            "value": "$649,000",
+            "context": "25 Tranent Road, Mangere, AucklandSTARTING FROM $649,000 Now $619,000 Hi ${!Contacts.First_Name}25 Tranent Road, Mangere, Auckland offers 18 architecturally designed 2 and 3-bedroom townh"
+          },
+          {
+            "value": "$619,000",
+            "context": "25 Tranent Road, Mangere, AucklandSTARTING FROM $649,000 Now $619,000 Hi ${!Contacts.First_Name}25 Tranent Road, Mangere, Auckland offers 18 architecturally designed 2 and 3-bedroom townhouses with se"
+          },
+          {
+            "value": "$619,000",
+            "context": "untdown Mangere 1.7kmMiddlemore Hospital 4.1kmTureki Healthcare 1.3kmCOMPLETEDASKING PRICE FROM:2 Bedroom, 1.5 Bathroom 0 Carpark $619,000*LAST townhouse available* If you would like to reserve a unit and consider making an offer, please click the button below and com"
+          }
+        ],
+        "subject_amounts": [
+          "$619,000"
+        ],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000112508121.json"
     },
     {
       "id": "3992739000103911101",
@@ -4765,10 +5860,20 @@
       "modified_time": "2023-10-25T16:31:19+13:00",
       "content_type": "drag_and_drop_json",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [
+          {
+            "value": "$629,000,",
+            "context": " Great North Road Green presents an unmissable opportunity for investors and first-time home buyers. With prices starting at just $629,000, a range of typologies are available, spanning from 68 to 126 square meters. COMPLETION DUE Q4 2023 Copyright © 2020 The Property F"
+          }
+        ],
+        "subject_amounts": [],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000103911101.json"
     },
     {
       "id": "3992739000044533300",
@@ -4786,10 +5891,24 @@
       "modified_time": "2021-11-04T12:54:25+13:00",
       "content_type": "drag_and_drop_json",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [
+          {
+            "value": "$799,000",
+            "context": " exclusive pre market release needing just a 5% deposit now.With 2 bedrooms, 1.5 bathrooms with a single carpark priced from just $799,000. We also have 3 bedrooms, 1.5 bathrooms with a single carpark priced at $899,000 and various units with a garage.For your chance "
+          },
+          {
+            "value": "$899,000",
+            "context": "bathrooms with a single carpark priced from just $799,000. We also have 3 bedrooms, 1.5 bathrooms with a single carpark priced at $899,000 and various units with a garage.For your chance to have exclusive information on this development, please call/email me for furthe"
+          }
+        ],
+        "subject_amounts": [],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000044533300.json"
     },
     {
       "id": "3992739000096528150",
@@ -4807,10 +5926,22 @@
       "modified_time": "2023-07-27T13:57:20+12:00",
       "content_type": "drag_and_drop_json",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [
+          {
+            "value": "$629,000",
+            "context": "ber to December, now is the perfect time to secure your new home or investment property in this sought-after location.Priced from $629,000!The development offers a range of appealing typologies to suit various lifestyles:2 Bed, 1.5 Bath, 1 Car2 Double Bed, 1 Single Be"
+          }
+        ],
+        "subject_amounts": [
+          "$629,000"
+        ],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000096528150.json"
     },
     {
       "id": "3992739000208254140",
@@ -4828,10 +5959,15 @@
       "modified_time": "2026-02-17T22:18:08+13:00",
       "content_type": "drag_and_drop_json",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [],
+        "subject_amounts": [],
+        "requires_price_mapping": false,
+        "classification": "no_static_currency_amounts"
+      },
+      "body_cache": "price-cache/3992739000208254140.json"
     },
     {
       "id": "3992739000209605095",
@@ -4849,10 +5985,15 @@
       "modified_time": "2026-02-26T11:31:32+13:00",
       "content_type": "html",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [],
+        "subject_amounts": [],
+        "requires_price_mapping": false,
+        "classification": "no_static_currency_amounts"
+      },
+      "body_cache": "price-cache/3992739000209605095.json"
     },
     {
       "id": "3992739000209605106",
@@ -4870,10 +6011,15 @@
       "modified_time": "2026-02-26T11:34:12+13:00",
       "content_type": "html",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [],
+        "subject_amounts": [],
+        "requires_price_mapping": false,
+        "classification": "no_static_currency_amounts"
+      },
+      "body_cache": "price-cache/3992739000209605106.json"
     },
     {
       "id": "3992739000155328115",
@@ -4891,10 +6037,15 @@
       "modified_time": "2025-04-01T12:12:39+13:00",
       "content_type": "html",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [],
+        "subject_amounts": [],
+        "requires_price_mapping": false,
+        "classification": "no_static_currency_amounts"
+      },
+      "body_cache": "price-cache/3992739000155328115.json"
     },
     {
       "id": "3992739000155328007",
@@ -4912,10 +6063,15 @@
       "modified_time": "2025-03-27T11:58:40+13:00",
       "content_type": "html",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [],
+        "subject_amounts": [],
+        "requires_price_mapping": false,
+        "classification": "no_static_currency_amounts"
+      },
+      "body_cache": "price-cache/3992739000155328007.json"
     },
     {
       "id": "3992739000128148073",
@@ -4933,10 +6089,15 @@
       "modified_time": "2024-06-27T11:44:44+12:00",
       "content_type": "html",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [],
+        "subject_amounts": [],
+        "requires_price_mapping": false,
+        "classification": "no_static_currency_amounts"
+      },
+      "body_cache": "price-cache/3992739000128148073.json"
     },
     {
       "id": "3992739000128148084",
@@ -4954,10 +6115,15 @@
       "modified_time": "2024-06-27T11:49:24+12:00",
       "content_type": "html",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [],
+        "subject_amounts": [],
+        "requires_price_mapping": false,
+        "classification": "no_static_currency_amounts"
+      },
+      "body_cache": "price-cache/3992739000128148084.json"
     },
     {
       "id": "3992739000194957054",
@@ -4975,10 +6141,15 @@
       "modified_time": "2025-11-27T12:35:10+13:00",
       "content_type": "html",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [],
+        "subject_amounts": [],
+        "requires_price_mapping": false,
+        "classification": "no_static_currency_amounts"
+      },
+      "body_cache": "price-cache/3992739000194957054.json"
     },
     {
       "id": "3992739000194957063",
@@ -4996,10 +6167,15 @@
       "modified_time": "2025-11-27T12:35:43+13:00",
       "content_type": "html",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [],
+        "subject_amounts": [],
+        "requires_price_mapping": false,
+        "classification": "no_static_currency_amounts"
+      },
+      "body_cache": "price-cache/3992739000194957063.json"
     },
     {
       "id": "3992739000122574097",
@@ -5070,10 +6246,34 @@
       "modified_time": "2024-08-05T14:16:08+12:00",
       "content_type": "drag_and_drop_json",
       "price_check_enabled": true,
-      "body_state": "needs_full_read",
+      "body_state": "current_body_cached",
       "price_scan": {
-        "classification": "not_yet_body_checked"
-      }
+        "property_urls": [],
+        "body_amount_contexts": [
+          {
+            "value": "$799,000,",
+            "context": "t redefines colonial-style living. This remarkable collection are eight enchanting colonial-style homes is gracefully priced from $799,000, offering great value for a 3 bedroom, 2.5 bathroom and parking.Here is why this makes a great investment1: According to a recent T"
+          },
+          {
+            "value": "$799",
+            "context": "ha Stadium completing in 2026.4: These homes are beautiful, unique and high quality5: RENTAL Guarantee well above market value at $799 per week for 18 months!6: Solar Panels included as standard Features8x homes available3 bedrooms and 2.5 bathroomsOff street parki"
+          },
+          {
+            "value": "$799,000",
+            "context": "onths!6: Solar Panels included as standard Features8x homes available3 bedrooms and 2.5 bathroomsOff street parkingPriced between $799,000 - $825,000Yields of up to 5.2%Estimated completion Q3 2025Christchurch CBD 1kmTe Kaha Stadium 1.3km Investment OverviewWith intere"
+          },
+          {
+            "value": "$825,000",
+            "context": "lar Panels included as standard Features8x homes available3 bedrooms and 2.5 bathroomsOff street parkingPriced between $799,000 - $825,000Yields of up to 5.2%Estimated completion Q3 2025Christchurch CBD 1kmTe Kaha Stadium 1.3km Investment OverviewWith interest rates a"
+          }
+        ],
+        "subject_amounts": [
+          "$799,000"
+        ],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000122590062.json"
     },
     {
       "id": "3992739000127780072",
@@ -40050,10 +41250,10 @@
     "Developers": 2
   },
   "folder_count": 78,
-  "unindexed_body_count": 1629,
+  "unindexed_body_count": 1549,
   "status": "full_body_baseline_pending",
   "old_job_paused": true,
-  "body_indexed_count": 134,
+  "body_indexed_count": 214,
   "price_policy": "all templates regardless of folder/module/design/approval; cache only if same current modified_time at list API precision",
-  "indexed_at": "2026-12-04T01:37:16.921664+00:00"
+  "indexed_at": "2026-12-04T01:44:05.058481+00:00"
 }

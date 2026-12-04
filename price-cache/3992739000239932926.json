@@ -1,0 +1,18 @@
+{
+  "id": "3992739000239932926",
+  "name": "2026 Event - No Attendance - First Home Buyer",
+  "subject": "We missed you last night",
+  "modified_time": "2026-09-24T01:34:26.212Z",
+  "folder": {
+    "name": "Christchurch First Home Buyer Event 2026",
+    "id": "3992739000236454214",
+    "rid": "e9402b26-0fe8-4a71-ad63-63bf3de4a7a5"
+  },
+  "category": "static",
+  "content_type": "html",
+  "primary_module": {
+    "api_name": "Contacts",
+    "id": "3992739000000002179"
+  },
+  "content": "<html><head>\n<meta http-equiv=\"Content-Type\" content=\"text/html;charset=UTF-8\"/>\n<meta content=\"width=device-width\" name=\"viewport\"/>\n<style>@media only screen and (max-width: 480px) {}</style>\n</head><body><div style=\"\"><div style=\"\"><p dir=\"ltr\"><font face=\"Arial, Helvetica, sans-serif\">Hey ${!Contacts.First_Name},</font></p>\n<p dir=\"ltr\"><font face=\"Arial, Helvetica, sans-serif\">Sorry we missed you at the first home buyer event last night. 80-odd people came through the office and it was a cracker.</font></p><p dir=\"ltr\"><font face=\"Arial, Helvetica, sans-serif\">The good news is you haven't missed the content. We ran a webinar in August that covers a lot of the same information — the deposit you actually need, what auctions really cost you, and how your KiwiSaver fits in.</font></p><p dir=\"ltr\"><font face=\"Arial, Helvetica, sans-serif\">▶ <a href=\"https://www.thepropertyfactory.co.nz/learn-hub/buying-your-first-home-what-no-one-actually-tells-you\">Watch the recording</a></font></p><p dir=\"ltr\"><font face=\"Arial, Helvetica, sans-serif\">And here are the 3 things we pointed people to on the night, in the order we'd do them.</font></p><p dir=\"ltr\"><font face=\"Arial, Helvetica, sans-serif\"><strong>1. Work out what you can actually borrow</strong><br/>\nThis is the most useful thing you can do this week. It takes 2 minutes and you'll know your budget instead of guessing.<br/>\n👉 <a href=\"https://www.thepropertyfactory.co.nz/calculator#quiz\">Use the calculator</a></font></p><p dir=\"ltr\"><font face=\"Arial, Helvetica, sans-serif\"><strong>2. Get your finance sorted with Lachie</strong><br/>\nLachie was flat out on the night. He'll tell you what you can borrow, and what to change if you want to borrow more.</font></p><p dir=\"ltr\"><font face=\"Arial, Helvetica, sans-serif\">Lachie Marshall - The Finance Factory</font></p><ul dir=\"ltr\">\n<li><font face=\"Arial, Helvetica, sans-serif\">Email - <a href=\"mailto:lachie@thefinancefactory.co.nz\">lachie@thefinancefactory.co.nz</a></font></li>\n<li><font face=\"Arial, Helvetica, sans-serif\">Mobile - 029 982 1591</font></li>\n</ul><p dir=\"ltr\"><font face=\"Arial, Helvetica, sans-serif\">👉 <a href=\"https://www.thefinancefactory.co.nz/book-a-chat\">Book a time with Lachie</a></font></p><p dir=\"ltr\"><font face=\"Arial, Helvetica, sans-serif\"><strong>3. The homes and offers we talked about</strong><br/>\nSome of the properties we covered had $20,000+ cashbacks, 0% deposit and furniture packages on offer. These are there to make getting into your first home a bit easier.</font></p><p dir=\"ltr\"><font face=\"Arial, Helvetica, sans-serif\">Reply to this email and we'll narrow down some options for you as they are only valid for the next 7 days.</font></p><p dir=\"ltr\">\n\n\n\n\n\n\n\n\n\n\n</p><p dir=\"ltr\"><font face=\"Arial, Helvetica, sans-serif\">Hope to see you at the next one.<br/><br/></font></p><p dir=\"ltr\"><font face=\"Arial, Helvetica, sans-serif\">Kind regards,&nbsp;<br/>${!userSignature}</font></p></div></div></body></html>"
+}
