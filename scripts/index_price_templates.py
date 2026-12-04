@@ -33,6 +33,12 @@ def main():
  covered=0
  for m in index['templates']:
   m['price_check_enabled']=True
+  freshcache=ROOT/'price-cache'/f"{m['id']}.json"
+  if freshcache.exists():
+   current=json.loads(freshcache.read_text())
+   if isinstance(stamp(current.get('modified_time')),int) and isinstance(stamp(m.get('modified_time')),int) and stamp(current.get('modified_time'))>stamp(m.get('modified_time')):
+    for key in ['name','subject','modified_time','folder','category','content_type','primary_module']:m[key]=current.get(key)
+    m['metadata_reconciled_from_newer_full_read']=True
   cached=existing.get((m['id'],stamp(m.get('modified_time'))))
   if cached:
    d,path=cached;m.update(body_state='current_body_cached',body_cache=path,price_scan=inspect(d.get('mail_content') or d.get('content') or '',d.get('subject','')));covered+=1

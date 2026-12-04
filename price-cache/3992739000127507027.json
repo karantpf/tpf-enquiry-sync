@@ -1,0 +1,17 @@
+{
+  "id": "3992739000127507027",
+  "name": "14 Roland Hill - Personal Email_Alfred",
+  "subject": "4 bedroom completed new build for $799,000 in Glen Eden, Auckland",
+  "modified_time": "2024-06-20T23:33:10.030Z",
+  "folder": {
+    "name": "Alfred",
+    "id": "3992739000127507021"
+  },
+  "category": "static",
+  "content_type": "html",
+  "primary_module": {
+    "api_name": "Contacts",
+    "id": "3992739000000002179"
+  },
+  "content": "<html><head>\n<meta http-equiv=\"Content-Type\" content=\"text/html;charset=UTF-8\" />\n<meta content=\"width=device-width\" name=\"viewport\" />\n<style>@media only screen and (max-width: 480px) {}</style>\n</head><body><div style=\"word-wrap: break-word; word-break: break-word; font-size: 14px; color: rgb(49, 57, 73)\"><div style=\"word-wrap: break-word; word-break: break-word; font-size: 14px; color: rgb(49, 57, 73)\"><div style=\"word-wrap: break-word; word-break: break-word; font-size: 14px; color: rgb(49, 57, 73)\"><div style=\"word-wrap: break-word; word-break: break-word; font-size: 14px; color: rgb(49, 57, 73)\"><div style=\"\"><font style=\"\" face=\"Arial, Helvetica, sans-serif\" size=\"2\">Hi ${!Contacts.First_Name},&nbsp;<br /><br />Excellent deal in Glen Eden, Auckland.&nbsp;<br /><br />Just this morning we&#39;ve listed&nbsp;5x completed 4 bedroom homes with a garage all priced at only $799,000. Located at&nbsp;14 Roland Hill, Glen Eden, Auckland these homes are situated on a quiet cul-de-sac and are ready to move in.&nbsp;</font></div><div style=\"\"><font style=\"\" face=\"Arial, Helvetica, sans-serif\" size=\"2\"><br /></font></div><div style=\"\"><font style=\"\" face=\"Arial, Helvetica, sans-serif\" size=\"2\">Whether you are an investor or owner occupier, this deal has value for you!<br /><br />Here is the link to the listing on our website -&nbsp;<a href=\"https://thepropertyfactory.direct/14-roland-hill-glen-eden-auckland\" title=\"https://thepropertyfactory.direct/14-roland-hill-glen-eden-auckland\" target=\"_blank\" rel=\"noopener noreferrer\" data_issistrackenabled=\"false\" data_siqtrackparam=\"siq_name=${!Contacts.Full_Name}&amp;siq_email=${!Contacts.Email}\">click here to view</a><br /><br />I apologise for the slightly late notice but we are doing an exclusive viewing for Property Factory clients this <b style=\"\">Sunday, 23rd June at 2pm - 3pm.<br /></b><br />Let me know if you would like to come along and I will see you at open home!</font></div><div style=\"\"><font style=\"\" face=\"Arial, Helvetica, sans-serif\" size=\"2\"><br /></font></div><div style=\"\"><font style=\"\" face=\"Arial, Helvetica, sans-serif\" size=\"2\">Speak soon.&nbsp;<br /><br /><br />Kind regards,<br /><br />${!userSignature}<br /><br /></font><br /></div></div></div></div></div></body></html>"
+}

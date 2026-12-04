@@ -1,0 +1,17 @@
+{
+  "id": "3992739000127333071",
+  "name": "1.1 EI Cashflow - Nurture Cold Emails 2024",
+  "subject": "Cashflow spreadsheet attached",
+  "modified_time": "2024-06-20T00:19:38.998Z",
+  "folder": {
+    "name": "Contact Re-Engaging",
+    "id": "3992739000033198227"
+  },
+  "category": "static",
+  "content_type": "html",
+  "primary_module": {
+    "api_name": "Contacts",
+    "id": "3992739000000002179"
+  },
+  "content": "<html><head>\n<meta http-equiv=\"Content-Type\" content=\"text/html;charset=UTF-8\" />\n<meta content=\"width=device-width\" name=\"viewport\" />\n<style>@media only screen and (max-width: 480px) {}</style>\n</head><body><div style=\"word-wrap: break-word; word-break: break-word; font-size: 14px; color: rgb(49, 57, 73)\"><div style=\"\"><div style=\"\"><font face=\"Arial, Helvetica, sans-serif\" size=\"2\">Hi ${!Contacts.First_Name},&nbsp;</font></div><div style=\"\"><font face=\"Arial, Helvetica, sans-serif\" size=\"2\"><br /></font></div><div style=\"\"><font face=\"Arial, Helvetica, sans-serif\" size=\"2\">The last time we spoke, you already had some investment properties and were interested in growing your portfolio. I wanted to check up on how things are going.&nbsp;</font></div><div style=\"\"><font face=\"Arial, Helvetica, sans-serif\" size=\"2\"><br /></font></div><div style=\"\"><font face=\"Arial, Helvetica, sans-serif\" size=\"2\">What&#39;s your strategy at the moment?</font></div><div style=\"\"><font face=\"Arial, Helvetica, sans-serif\" size=\"2\"><br /></font></div><div style=\"\"><font face=\"Arial, Helvetica, sans-serif\" size=\"2\">I recently did a webinar on running the numbers on an investment property, and we created a 10-year cash flow spreadsheet, which I thought you would find super helpful.&nbsp;You can also change the interest rates year by year.&nbsp;</font></div><div><font face=\"Arial, Helvetica, sans-serif\" size=\"2\"><br /></font></div><div style=\"\"><font face=\"Arial, Helvetica, sans-serif\" size=\"2\">Please find the Excel spreadsheet attached.&nbsp;</font></div><div style=\"\"><font face=\"Arial, Helvetica, sans-serif\" size=\"2\"><br /></font></div><div style=\"\"><font face=\"Arial, Helvetica, sans-serif\" size=\"2\">Linked is also a recording of the webinar if you&#39;re interested - <a href=\"https://www.youtube.com/watch?v=wGk-hkX7ZaE\" target=\"_blank\" rel=\"noopener noreferrer\" data_issistrackenabled=\"false\" data_siqtrackparam=\"siq_name=${!Contacts.Full_Name}&amp;siq_email=${!Contacts.Email}\">click here to watch</a></font></div><div style=\"\"><font face=\"Arial, Helvetica, sans-serif\" size=\"2\"><br /></font></div><div style=\"\"><font face=\"Arial, Helvetica, sans-serif\" size=\"2\">I hope you find the spreadsheet helpful.&nbsp;</font></div><div style=\"\"><font face=\"Arial, Helvetica, sans-serif\" size=\"2\"><br /></font></div><div style=\"\"><font face=\"Arial, Helvetica, sans-serif\" size=\"2\"><br /></font></div><div style=\"\"><font face=\"Arial, Helvetica, sans-serif\"><font size=\"2\">Kind regards,&nbsp;</font><br /><br /><font size=\"2\">${!userSignature}</font><br /><br /><font size=\"1\">Don&#39;t want to hear from me? <a href=\"${!Unsubscribe.Default}\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"\">Unsubscribe</a></font></font></div></div></div></body></html>"
+}
