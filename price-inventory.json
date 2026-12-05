@@ -746,7 +746,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-05T13:20:01+13:00",
+      "last_used_time": "2026-12-05T18:47:52+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -4577,10 +4577,11 @@
         "price_scope_review": "current Oxford offer: development-wide From price;187Fitzgerald is historical referral copy and316million is preserved"
       },
       "price_audit": {
-        "run_id": "20261205T012714Z",
-        "checked_at": "2026-12-05T01:33:58.212509+00:00",
+        "run_id": "20261205T133244Z",
+        "checked_at": "2026-12-05T13:43:09.558545+00:00",
         "state": "source_verified_price_edit_blocked_by_api",
-        "body_cache_reused_at_matching_server_precision": true
+        "body_cache_reused_at_current_server_version": true,
+        "source_evidence": "runs/20261205T133244Z/live.json"
       },
       "discovered_in_current_run": true
     },
@@ -5108,11 +5109,13 @@
         "unmarked_asking_price_contexts": [],
         "subject_amounts": [],
         "subject_unmarked_asking_prices": [],
-        "requires_price_mapping": true,
-        "classification": "price_contexts_need_asking_price_scope_review"
+        "requires_price_mapping": false,
+        "classification": "no_current_asking_price_financial_or_historical_currency",
+        "currency_role_review": "currency-role-register.json",
+        "reviewed_at": "2026-12-05T13:36:50.643191+00:00"
       },
       "body_cache": "price-cache/3992739000238591485.json",
-      "price_scope_state": "needs_live_and_use_reconciliation",
+      "price_scope_state": "reviewed_no_current_asking_price",
       "active": true,
       "associated": true,
       "last_used_time": "2026-12-04T15:29:36+13:00",
@@ -5169,11 +5172,13 @@
         "unmarked_asking_price_contexts": [],
         "subject_amounts": [],
         "subject_unmarked_asking_prices": [],
-        "requires_price_mapping": true,
-        "classification": "price_contexts_need_asking_price_scope_review"
+        "requires_price_mapping": false,
+        "classification": "no_current_asking_price_financial_or_historical_currency",
+        "currency_role_review": "currency-role-register.json",
+        "reviewed_at": "2026-12-05T13:36:50.643191+00:00"
       },
       "body_cache": "price-cache/3992739000238591514.json",
-      "price_scope_state": "needs_live_and_use_reconciliation",
+      "price_scope_state": "reviewed_no_current_asking_price",
       "active": true,
       "associated": true,
       "last_used_time": "2026-12-04T14:59:24+13:00",
@@ -5218,11 +5223,13 @@
         "unmarked_asking_price_contexts": [],
         "subject_amounts": [],
         "subject_unmarked_asking_prices": [],
-        "requires_price_mapping": true,
-        "classification": "price_contexts_need_asking_price_scope_review"
+        "requires_price_mapping": false,
+        "classification": "no_current_asking_price_financial_or_historical_currency",
+        "currency_role_review": "currency-role-register.json",
+        "reviewed_at": "2026-12-05T13:36:50.643191+00:00"
       },
       "body_cache": "price-cache/3992739000238591476.json",
-      "price_scope_state": "needs_live_and_use_reconciliation",
+      "price_scope_state": "reviewed_no_current_asking_price",
       "active": true,
       "associated": true,
       "last_used_time": "2026-12-04T15:02:19+13:00",
@@ -5267,11 +5274,13 @@
         "unmarked_asking_price_contexts": [],
         "subject_amounts": [],
         "subject_unmarked_asking_prices": [],
-        "requires_price_mapping": true,
-        "classification": "price_contexts_need_asking_price_scope_review"
+        "requires_price_mapping": false,
+        "classification": "no_current_asking_price_financial_or_historical_currency",
+        "currency_role_review": "currency-role-register.json",
+        "reviewed_at": "2026-12-05T13:36:50.643191+00:00"
       },
       "body_cache": "price-cache/3992739000238591496.json",
-      "price_scope_state": "needs_live_and_use_reconciliation",
+      "price_scope_state": "reviewed_no_current_asking_price",
       "active": true,
       "associated": true,
       "last_used_time": "2026-12-03T14:28:40+13:00",
@@ -5328,11 +5337,13 @@
         "unmarked_asking_price_contexts": [],
         "subject_amounts": [],
         "subject_unmarked_asking_prices": [],
-        "requires_price_mapping": true,
-        "classification": "price_contexts_need_asking_price_scope_review"
+        "requires_price_mapping": false,
+        "classification": "no_current_asking_price_financial_or_historical_currency",
+        "currency_role_review": "currency-role-register.json",
+        "reviewed_at": "2026-12-05T13:36:50.643191+00:00"
       },
       "body_cache": "price-cache/3992739000238591493.json",
-      "price_scope_state": "needs_live_and_use_reconciliation",
+      "price_scope_state": "reviewed_no_current_asking_price",
       "active": true,
       "associated": true,
       "last_used_time": "2026-12-04T14:56:17+13:00",
@@ -7936,10 +7947,11 @@
         "price_scope_review": "subject From price;659k struck-through historical body amount intentionally retained"
       },
       "price_audit": {
-        "run_id": "20261205T012714Z",
-        "checked_at": "2026-12-05T01:33:58.212509+00:00",
+        "run_id": "20261205T133244Z",
+        "checked_at": "2026-12-05T13:43:09.558545+00:00",
         "state": "source_verified_price_edit_blocked_by_api",
-        "body_cache_reused_at_matching_server_precision": true
+        "body_cache_reused_at_current_server_version": true,
+        "source_evidence": "runs/20261205T133244Z/live.json"
       },
       "discovered_in_current_run": true
     },
@@ -10848,11 +10860,13 @@
         "unmarked_asking_price_contexts": [],
         "subject_amounts": [],
         "subject_unmarked_asking_prices": [],
-        "requires_price_mapping": true,
-        "classification": "price_contexts_need_asking_price_scope_review"
+        "requires_price_mapping": false,
+        "classification": "no_current_asking_price_financial_or_historical_currency",
+        "currency_role_review": "currency-role-register.json",
+        "reviewed_at": "2026-12-05T13:36:50.643191+00:00"
       },
       "body_cache": "price-cache/3992739000238591601.json",
-      "price_scope_state": "needs_live_and_use_reconciliation",
+      "price_scope_state": "reviewed_no_current_asking_price",
       "active": true,
       "associated": true,
       "last_used_time": "2026-12-03T16:12:54+13:00",
@@ -10889,14 +10903,16 @@
         "unmarked_asking_price_contexts": [],
         "subject_amounts": [],
         "subject_unmarked_asking_prices": [],
-        "requires_price_mapping": true,
-        "classification": "price_contexts_need_asking_price_scope_review"
+        "requires_price_mapping": false,
+        "classification": "no_current_asking_price_financial_or_historical_currency",
+        "currency_role_review": "currency-role-register.json",
+        "reviewed_at": "2026-12-05T13:36:50.643191+00:00"
       },
       "body_cache": "price-cache/3992739000238591500.json",
-      "price_scope_state": "needs_live_and_use_reconciliation",
+      "price_scope_state": "reviewed_no_current_asking_price",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-03T17:53:56+13:00",
+      "last_used_time": "2026-12-05T17:33:08+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -10934,11 +10950,13 @@
         "unmarked_asking_price_contexts": [],
         "subject_amounts": [],
         "subject_unmarked_asking_prices": [],
-        "requires_price_mapping": true,
-        "classification": "price_contexts_need_asking_price_scope_review"
+        "requires_price_mapping": false,
+        "classification": "no_current_asking_price_financial_or_historical_currency",
+        "currency_role_review": "currency-role-register.json",
+        "reviewed_at": "2026-12-05T13:36:50.643191+00:00"
       },
       "body_cache": "price-cache/3992739000238591505.json",
-      "price_scope_state": "needs_live_and_use_reconciliation",
+      "price_scope_state": "reviewed_no_current_asking_price",
       "active": true,
       "associated": true,
       "last_used_time": "2026-12-04T10:21:22+13:00",
@@ -11426,10 +11444,11 @@
         "price_scope_review": "development-wide Available From asking price; no named unit restriction"
       },
       "price_audit": {
-        "run_id": "20261205T012714Z",
-        "checked_at": "2026-12-05T01:33:58.212509+00:00",
+        "run_id": "20261205T133244Z",
+        "checked_at": "2026-12-05T13:43:09.558545+00:00",
         "state": "source_verified_price_edit_blocked_by_api",
-        "body_cache_reused_at_matching_server_precision": true
+        "body_cache_reused_at_current_server_version": true,
+        "source_evidence": "runs/20261205T133244Z/live.json"
       },
       "discovered_in_current_run": true
     },
@@ -11576,7 +11595,7 @@
       "price_scope_state": "eligible",
       "active": true,
       "associated": false,
-      "last_used_time": "2026-12-03T13:15:35+13:00",
+      "last_used_time": "2026-12-05T19:20:05+13:00",
       "price_scope_evidence": {
         "use": "recent actual Zoho use; no active/unused inference solely from metadata flag",
         "last_used_time": "2026-12-03T13:15:35+13:00",
@@ -11585,10 +11604,11 @@
         "scope_review": "development-wide one-bedroom From price;440\u2013500weekly rental appraisal preserved"
       },
       "price_audit": {
-        "run_id": "20261205T012714Z",
-        "checked_at": "2026-12-05T01:33:58.212509+00:00",
+        "run_id": "20261205T133244Z",
+        "checked_at": "2026-12-05T13:43:09.558545+00:00",
         "state": "current_asking_prices_verified",
-        "body_cache_reused_at_matching_server_precision": true
+        "body_cache_reused_at_current_server_version": true,
+        "source_evidence": "runs/20261205T133244Z/live.json"
       },
       "discovered_in_current_run": true
     },
@@ -11833,7 +11853,7 @@
       "price_scope_state": "eligible",
       "active": true,
       "associated": false,
-      "last_used_time": "2026-11-23T17:19:06+13:00",
+      "last_used_time": "2026-12-05T17:28:27+13:00",
       "price_scope_evidence": {
         "use": "fresh Zoho active association or actual use within30days",
         "associated": false,
@@ -11845,10 +11865,11 @@
         "price_scope_review": "Available2/3-bedroom whole-development range; all599k/765k occurrences are current asking-price fields"
       },
       "price_audit": {
-        "run_id": "20261205T012714Z",
-        "checked_at": "2026-12-05T01:33:58.212509+00:00",
+        "run_id": "20261205T133244Z",
+        "checked_at": "2026-12-05T13:43:09.558545+00:00",
         "state": "source_verified_price_edit_blocked_by_api",
-        "body_cache_reused_at_matching_server_precision": true
+        "body_cache_reused_at_current_server_version": true,
+        "source_evidence": "runs/20261205T133244Z/live.json"
       },
       "discovered_in_current_run": true
     },
@@ -14055,7 +14076,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-04T17:54:13+13:00",
+      "last_used_time": "2026-12-05T17:23:20+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -14235,7 +14256,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-04T17:40:09+13:00",
+      "last_used_time": "2026-12-05T17:21:36+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -15673,10 +15694,11 @@
         "price_scope_review": "Available development-wide current asking price; single remaining price collapses old range;45k comparison/yield preserved"
       },
       "price_audit": {
-        "run_id": "20261205T012714Z",
-        "checked_at": "2026-12-05T01:33:58.212509+00:00",
+        "run_id": "20261205T133244Z",
+        "checked_at": "2026-12-05T13:43:09.558545+00:00",
         "state": "source_verified_price_edit_blocked_by_api",
-        "body_cache_reused_at_matching_server_precision": true
+        "body_cache_reused_at_current_server_version": true,
+        "source_evidence": "runs/20261205T133244Z/live.json"
       },
       "discovered_in_current_run": true
     },
@@ -15912,7 +15934,7 @@
       "price_scope_state": "eligible",
       "active": true,
       "associated": false,
-      "last_used_time": "2026-11-27T14:40:35+13:00",
+      "last_used_time": "2026-12-05T17:59:41+13:00",
       "price_scope_evidence": {
         "use": "fresh Zoho active association or actual use within30days",
         "associated": false,
@@ -15924,10 +15946,11 @@
         "price_scope_review": "Available2-bedroom/2-bathroom current From price;10k cashback claim preserved separately"
       },
       "price_audit": {
-        "run_id": "20261205T012714Z",
-        "checked_at": "2026-12-05T01:33:58.212509+00:00",
+        "run_id": "20261205T133244Z",
+        "checked_at": "2026-12-05T13:43:09.558545+00:00",
         "state": "source_verified_price_edit_blocked_by_api",
-        "body_cache_reused_at_matching_server_precision": true
+        "body_cache_reused_at_current_server_version": true,
+        "source_evidence": "runs/20261205T133244Z/live.json"
       },
       "discovered_in_current_run": true
     },
@@ -16081,10 +16104,11 @@
         "scope_review": "Available two/three-bedroom development range, plus two-bedroom From price"
       },
       "price_audit": {
-        "run_id": "20261205T012714Z",
-        "checked_at": "2026-12-05T01:33:58.212509+00:00",
+        "run_id": "20261205T133244Z",
+        "checked_at": "2026-12-05T13:43:09.558545+00:00",
         "state": "current_asking_prices_verified",
-        "body_cache_reused_at_matching_server_precision": true
+        "body_cache_reused_at_current_server_version": true,
+        "source_evidence": "runs/20261205T133244Z/live.json"
       },
       "discovered_in_current_run": true
     },
@@ -17024,11 +17048,13 @@
         "unmarked_asking_price_contexts": [],
         "subject_amounts": [],
         "subject_unmarked_asking_prices": [],
-        "requires_price_mapping": true,
-        "classification": "price_contexts_need_asking_price_scope_review"
+        "requires_price_mapping": false,
+        "classification": "no_current_asking_price_financial_or_historical_currency",
+        "currency_role_review": "currency-role-register.json",
+        "reviewed_at": "2026-12-05T13:36:50.643191+00:00"
       },
       "body_cache": "price-cache/3992739000238591589.json",
-      "price_scope_state": "needs_live_and_use_reconciliation",
+      "price_scope_state": "reviewed_no_current_asking_price",
       "active": true,
       "associated": true,
       "last_used_time": "2026-12-05T12:49:03+13:00",
@@ -17097,14 +17123,16 @@
         "unmarked_asking_price_contexts": [],
         "subject_amounts": [],
         "subject_unmarked_asking_prices": [],
-        "requires_price_mapping": true,
-        "classification": "price_contexts_need_asking_price_scope_review"
+        "requires_price_mapping": false,
+        "classification": "no_current_asking_price_financial_or_historical_currency",
+        "currency_role_review": "currency-role-register.json",
+        "reviewed_at": "2026-12-05T13:36:50.643191+00:00"
       },
       "body_cache": "price-cache/3992739000238591583.json",
-      "price_scope_state": "needs_live_and_use_reconciliation",
+      "price_scope_state": "reviewed_no_current_asking_price",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-05T12:51:01+13:00",
+      "last_used_time": "2026-12-05T17:48:09+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -17162,11 +17190,13 @@
         "unmarked_asking_price_contexts": [],
         "subject_amounts": [],
         "subject_unmarked_asking_prices": [],
-        "requires_price_mapping": true,
-        "classification": "price_contexts_need_asking_price_scope_review"
+        "requires_price_mapping": false,
+        "classification": "no_current_asking_price_financial_or_historical_currency",
+        "currency_role_review": "currency-role-register.json",
+        "reviewed_at": "2026-12-05T13:36:50.643191+00:00"
       },
       "body_cache": "price-cache/3992739000238591586.json",
-      "price_scope_state": "needs_live_and_use_reconciliation",
+      "price_scope_state": "reviewed_no_current_asking_price",
       "active": true,
       "associated": true,
       "last_used_time": "2026-12-04T14:31:43+13:00",
@@ -17219,11 +17249,13 @@
         "unmarked_asking_price_contexts": [],
         "subject_amounts": [],
         "subject_unmarked_asking_prices": [],
-        "requires_price_mapping": true,
-        "classification": "price_contexts_need_asking_price_scope_review"
+        "requires_price_mapping": false,
+        "classification": "no_current_asking_price_financial_or_historical_currency",
+        "currency_role_review": "currency-role-register.json",
+        "reviewed_at": "2026-12-05T13:36:50.643191+00:00"
       },
       "body_cache": "price-cache/3992739000238591595.json",
-      "price_scope_state": "needs_live_and_use_reconciliation",
+      "price_scope_state": "reviewed_no_current_asking_price",
       "active": true,
       "associated": true,
       "last_used_time": "2026-12-04T17:15:08+13:00",
@@ -17272,11 +17304,13 @@
         "unmarked_asking_price_contexts": [],
         "subject_amounts": [],
         "subject_unmarked_asking_prices": [],
-        "requires_price_mapping": true,
-        "classification": "price_contexts_need_asking_price_scope_review"
+        "requires_price_mapping": false,
+        "classification": "no_current_asking_price_financial_or_historical_currency",
+        "currency_role_review": "currency-role-register.json",
+        "reviewed_at": "2026-12-05T13:36:50.643191+00:00"
       },
       "body_cache": "price-cache/3992739000238591592.json",
-      "price_scope_state": "needs_live_and_use_reconciliation",
+      "price_scope_state": "reviewed_no_current_asking_price",
       "active": true,
       "associated": true,
       "last_used_time": "2026-12-04T16:04:42+13:00",
@@ -18865,7 +18899,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-05T13:30:31+13:00",
+      "last_used_time": "2026-12-05T17:44:30+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -20142,10 +20176,11 @@
         "price_scope_review": "Available2-bedroom single-level current asking price; single remaining price collapses old range"
       },
       "price_audit": {
-        "run_id": "20261205T012714Z",
-        "checked_at": "2026-12-05T01:33:58.212509+00:00",
+        "run_id": "20261205T133244Z",
+        "checked_at": "2026-12-05T13:43:09.558545+00:00",
         "state": "source_verified_price_edit_blocked_by_api",
-        "body_cache_reused_at_matching_server_precision": true
+        "body_cache_reused_at_current_server_version": true,
+        "source_evidence": "runs/20261205T133244Z/live.json"
       },
       "discovered_in_current_run": true
     },
@@ -22749,10 +22784,11 @@
         "scope_review": "Armagh Mews/328\u2013330Armagh: Available three-bedroom/two-bathroom/garage From price"
       },
       "price_audit": {
-        "run_id": "20261205T012714Z",
-        "checked_at": "2026-12-05T01:33:58.212509+00:00",
+        "run_id": "20261205T133244Z",
+        "checked_at": "2026-12-05T13:43:09.558545+00:00",
         "state": "current_asking_prices_verified",
-        "body_cache_reused_at_matching_server_precision": true
+        "body_cache_reused_at_current_server_version": true,
+        "source_evidence": "runs/20261205T133244Z/live.json"
       },
       "discovered_in_current_run": true
     },
@@ -22804,10 +22840,11 @@
         "scope_review": "Armagh Mews/328\u2013330Armagh: Available three-bedroom/two-bathroom/garage From price"
       },
       "price_audit": {
-        "run_id": "20261205T012714Z",
-        "checked_at": "2026-12-05T01:33:58.212509+00:00",
+        "run_id": "20261205T133244Z",
+        "checked_at": "2026-12-05T13:43:09.558545+00:00",
         "state": "current_asking_prices_verified",
-        "body_cache_reused_at_matching_server_precision": true
+        "body_cache_reused_at_current_server_version": true,
+        "source_evidence": "runs/20261205T133244Z/live.json"
       },
       "discovered_in_current_run": true
     },
@@ -24100,7 +24137,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-05T12:56:24+13:00",
+      "last_used_time": "2026-12-06T01:28:54+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -29537,7 +29574,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-05T14:08:47+13:00",
+      "last_used_time": "2026-12-05T15:42:20+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -29595,11 +29632,13 @@
         "unmarked_asking_price_contexts": [],
         "subject_amounts": [],
         "subject_unmarked_asking_prices": [],
-        "requires_price_mapping": true,
-        "classification": "price_contexts_need_asking_price_scope_review"
+        "requires_price_mapping": false,
+        "classification": "no_current_asking_price_financial_or_historical_currency",
+        "currency_role_review": "currency-role-register.json",
+        "reviewed_at": "2026-12-05T13:36:50.643191+00:00"
       },
       "body_cache": "price-cache/3992739000219592956.json",
-      "price_scope_state": "needs_live_and_use_reconciliation",
+      "price_scope_state": "reviewed_no_current_asking_price",
       "active": true,
       "associated": true,
       "last_used_time": null,
@@ -29672,11 +29711,13 @@
         "unmarked_asking_price_contexts": [],
         "subject_amounts": [],
         "subject_unmarked_asking_prices": [],
-        "requires_price_mapping": true,
-        "classification": "price_contexts_need_asking_price_scope_review"
+        "requires_price_mapping": false,
+        "classification": "no_current_asking_price_financial_or_historical_currency",
+        "currency_role_review": "currency-role-register.json",
+        "reviewed_at": "2026-12-05T13:36:50.643191+00:00"
       },
       "body_cache": "price-cache/3992739000219592963.json",
-      "price_scope_state": "needs_live_and_use_reconciliation",
+      "price_scope_state": "reviewed_no_current_asking_price",
       "active": true,
       "associated": true,
       "last_used_time": null,
@@ -29873,14 +29914,16 @@
         "unmarked_asking_price_contexts": [],
         "subject_amounts": [],
         "subject_unmarked_asking_prices": [],
-        "requires_price_mapping": true,
-        "classification": "price_contexts_need_asking_price_scope_review"
+        "requires_price_mapping": false,
+        "classification": "no_current_asking_price_financial_or_historical_currency",
+        "currency_role_review": "currency-role-register.json",
+        "reviewed_at": "2026-12-05T13:36:50.643191+00:00"
       },
       "body_cache": "price-cache/3992739000219592900.json",
-      "price_scope_state": "needs_live_and_use_reconciliation",
+      "price_scope_state": "reviewed_no_current_asking_price",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-05T14:25:04+13:00",
+      "last_used_time": "2026-12-05T15:34:11+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -29916,7 +29959,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-05T11:25:48+13:00",
+      "last_used_time": "2026-12-05T17:24:37+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -29952,7 +29995,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-04T18:13:10+13:00",
+      "last_used_time": "2026-12-05T17:35:50+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -30050,11 +30093,13 @@
         "unmarked_asking_price_contexts": [],
         "subject_amounts": [],
         "subject_unmarked_asking_prices": [],
-        "requires_price_mapping": true,
-        "classification": "price_contexts_need_asking_price_scope_review"
+        "requires_price_mapping": false,
+        "classification": "no_current_asking_price_financial_or_historical_currency",
+        "currency_role_review": "currency-role-register.json",
+        "reviewed_at": "2026-12-05T13:36:50.643191+00:00"
       },
       "body_cache": "price-cache/3992739000219592921.json",
-      "price_scope_state": "needs_live_and_use_reconciliation",
+      "price_scope_state": "reviewed_no_current_asking_price",
       "active": true,
       "associated": true,
       "last_used_time": "2026-12-05T14:01:40+13:00",
@@ -30099,11 +30144,13 @@
         "unmarked_asking_price_contexts": [],
         "subject_amounts": [],
         "subject_unmarked_asking_prices": [],
-        "requires_price_mapping": true,
-        "classification": "price_contexts_need_asking_price_scope_review"
+        "requires_price_mapping": false,
+        "classification": "no_current_asking_price_financial_or_historical_currency",
+        "currency_role_review": "currency-role-register.json",
+        "reviewed_at": "2026-12-05T13:36:50.643191+00:00"
       },
       "body_cache": "price-cache/3992739000219592928.json",
-      "price_scope_state": "needs_live_and_use_reconciliation",
+      "price_scope_state": "reviewed_no_current_asking_price",
       "active": true,
       "associated": true,
       "last_used_time": "2026-12-05T09:05:53+13:00",
@@ -30472,14 +30519,16 @@
         "unmarked_asking_price_contexts": [],
         "subject_amounts": [],
         "subject_unmarked_asking_prices": [],
-        "requires_price_mapping": true,
-        "classification": "price_contexts_need_asking_price_scope_review"
+        "requires_price_mapping": false,
+        "classification": "no_current_asking_price_financial_or_historical_currency",
+        "currency_role_review": "currency-role-register.json",
+        "reviewed_at": "2026-12-05T13:36:50.643191+00:00"
       },
       "body_cache": "price-cache/3992739000219948093.json",
-      "price_scope_state": "needs_live_and_use_reconciliation",
+      "price_scope_state": "reviewed_no_current_asking_price",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-05T12:26:04+13:00",
+      "last_used_time": "2026-12-05T16:18:56+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -30515,7 +30564,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-05T10:55:59+13:00",
+      "last_used_time": "2026-12-05T19:35:34+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -30551,7 +30600,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-04T16:11:02+13:00",
+      "last_used_time": "2026-12-05T17:16:30+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -30587,7 +30636,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-11-30T15:16:37+13:00",
+      "last_used_time": "2026-12-05T15:41:19+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -30623,7 +30672,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-03T13:08:02+13:00",
+      "last_used_time": "2026-12-05T16:45:25+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -30659,7 +30708,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-05T13:41:20+13:00",
+      "last_used_time": "2026-12-05T17:18:32+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -30709,11 +30758,13 @@
         "unmarked_asking_price_contexts": [],
         "subject_amounts": [],
         "subject_unmarked_asking_prices": [],
-        "requires_price_mapping": true,
-        "classification": "price_contexts_need_asking_price_scope_review"
+        "requires_price_mapping": false,
+        "classification": "no_current_asking_price_financial_or_historical_currency",
+        "currency_role_review": "currency-role-register.json",
+        "reviewed_at": "2026-12-05T13:36:50.643191+00:00"
       },
       "body_cache": "price-cache/3992739000219948135.json",
-      "price_scope_state": "needs_live_and_use_reconciliation",
+      "price_scope_state": "reviewed_no_current_asking_price",
       "active": true,
       "associated": true,
       "last_used_time": null,
@@ -30770,11 +30821,13 @@
         "unmarked_asking_price_contexts": [],
         "subject_amounts": [],
         "subject_unmarked_asking_prices": [],
-        "requires_price_mapping": true,
-        "classification": "price_contexts_need_asking_price_scope_review"
+        "requires_price_mapping": false,
+        "classification": "no_current_asking_price_financial_or_historical_currency",
+        "currency_role_review": "currency-role-register.json",
+        "reviewed_at": "2026-12-05T13:36:50.643191+00:00"
       },
       "body_cache": "price-cache/3992739000219948146.json",
-      "price_scope_state": "needs_live_and_use_reconciliation",
+      "price_scope_state": "reviewed_no_current_asking_price",
       "active": true,
       "associated": true,
       "last_used_time": null,
@@ -30815,14 +30868,16 @@
         "unmarked_asking_price_contexts": [],
         "subject_amounts": [],
         "subject_unmarked_asking_prices": [],
-        "requires_price_mapping": true,
-        "classification": "price_contexts_need_asking_price_scope_review"
+        "requires_price_mapping": false,
+        "classification": "no_current_asking_price_financial_or_historical_currency",
+        "currency_role_review": "currency-role-register.json",
+        "reviewed_at": "2026-12-05T13:36:50.643191+00:00"
       },
       "body_cache": "price-cache/3992739000219539957.json",
-      "price_scope_state": "needs_live_and_use_reconciliation",
+      "price_scope_state": "reviewed_no_current_asking_price",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-05T11:55:17+13:00",
+      "last_used_time": "2026-12-05T15:17:56+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -30864,11 +30919,13 @@
         "unmarked_asking_price_contexts": [],
         "subject_amounts": [],
         "subject_unmarked_asking_prices": [],
-        "requires_price_mapping": true,
-        "classification": "price_contexts_need_asking_price_scope_review"
+        "requires_price_mapping": false,
+        "classification": "no_current_asking_price_financial_or_historical_currency",
+        "currency_role_review": "currency-role-register.json",
+        "reviewed_at": "2026-12-05T13:36:50.643191+00:00"
       },
       "body_cache": "price-cache/3992739000219592034.json",
-      "price_scope_state": "needs_live_and_use_reconciliation",
+      "price_scope_state": "reviewed_no_current_asking_price",
       "active": true,
       "associated": true,
       "last_used_time": null,
@@ -30965,11 +31022,13 @@
         "unmarked_asking_price_contexts": [],
         "subject_amounts": [],
         "subject_unmarked_asking_prices": [],
-        "requires_price_mapping": true,
-        "classification": "price_contexts_need_asking_price_scope_review"
+        "requires_price_mapping": false,
+        "classification": "no_current_asking_price_financial_or_historical_currency",
+        "currency_role_review": "currency-role-register.json",
+        "reviewed_at": "2026-12-05T13:36:50.643191+00:00"
       },
       "body_cache": "price-cache/3992739000219592052.json",
-      "price_scope_state": "needs_live_and_use_reconciliation",
+      "price_scope_state": "reviewed_no_current_asking_price",
       "active": true,
       "associated": true,
       "last_used_time": null,
@@ -31152,7 +31211,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-05T09:55:43+13:00",
+      "last_used_time": "2026-12-05T18:21:46+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -31188,7 +31247,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-05T13:40:19+13:00",
+      "last_used_time": "2026-12-05T21:41:48+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -31262,11 +31321,13 @@
         "unmarked_asking_price_contexts": [],
         "subject_amounts": [],
         "subject_unmarked_asking_prices": [],
-        "requires_price_mapping": true,
-        "classification": "price_contexts_need_asking_price_scope_review"
+        "requires_price_mapping": false,
+        "classification": "no_current_asking_price_financial_or_historical_currency",
+        "currency_role_review": "currency-role-register.json",
+        "reviewed_at": "2026-12-05T13:36:50.643191+00:00"
       },
       "body_cache": "price-cache/3992739000219539993.json",
-      "price_scope_state": "needs_live_and_use_reconciliation",
+      "price_scope_state": "reviewed_no_current_asking_price",
       "active": true,
       "associated": true,
       "last_used_time": "2026-12-03T17:50:30+13:00",
@@ -31415,14 +31476,16 @@
         "unmarked_asking_price_contexts": [],
         "subject_amounts": [],
         "subject_unmarked_asking_prices": [],
-        "requires_price_mapping": true,
-        "classification": "price_contexts_need_asking_price_scope_review"
+        "requires_price_mapping": false,
+        "classification": "no_current_asking_price_financial_or_historical_currency",
+        "currency_role_review": "currency-role-register.json",
+        "reviewed_at": "2026-12-05T13:36:50.643191+00:00"
       },
       "body_cache": "price-cache/3992739000219592011.json",
-      "price_scope_state": "needs_live_and_use_reconciliation",
+      "price_scope_state": "reviewed_no_current_asking_price",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-04T17:50:29+13:00",
+      "last_used_time": "2026-12-05T17:28:43+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -31458,7 +31521,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-04T17:34:13+13:00",
+      "last_used_time": "2026-12-05T16:42:20+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -31508,11 +31571,13 @@
         "unmarked_asking_price_contexts": [],
         "subject_amounts": [],
         "subject_unmarked_asking_prices": [],
-        "requires_price_mapping": true,
-        "classification": "price_contexts_need_asking_price_scope_review"
+        "requires_price_mapping": false,
+        "classification": "no_current_asking_price_financial_or_historical_currency",
+        "currency_role_review": "currency-role-register.json",
+        "reviewed_at": "2026-12-05T13:36:50.643191+00:00"
       },
       "body_cache": "price-cache/3992739000219539017.json",
-      "price_scope_state": "needs_live_and_use_reconciliation",
+      "price_scope_state": "reviewed_no_current_asking_price",
       "active": true,
       "associated": true,
       "last_used_time": "2026-12-05T12:37:16+13:00",
@@ -31613,14 +31678,16 @@
         "unmarked_asking_price_contexts": [],
         "subject_amounts": [],
         "subject_unmarked_asking_prices": [],
-        "requires_price_mapping": true,
-        "classification": "price_contexts_need_asking_price_scope_review"
+        "requires_price_mapping": false,
+        "classification": "no_current_asking_price_financial_or_historical_currency",
+        "currency_role_review": "currency-role-register.json",
+        "reviewed_at": "2026-12-05T13:36:50.643191+00:00"
       },
       "body_cache": "price-cache/3992739000219539024.json",
-      "price_scope_state": "needs_live_and_use_reconciliation",
+      "price_scope_state": "reviewed_no_current_asking_price",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-05T13:54:33+13:00",
+      "last_used_time": "2026-12-05T18:27:53+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -31656,7 +31723,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-05T12:46:24+13:00",
+      "last_used_time": "2026-12-05T17:20:34+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -31692,7 +31759,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-05T14:20:00+13:00",
+      "last_used_time": "2026-12-05T15:53:31+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -31764,7 +31831,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-05T12:10:50+13:00",
+      "last_used_time": "2026-12-05T18:32:58+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -31800,7 +31867,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-05T11:49:11+13:00",
+      "last_used_time": "2026-12-05T14:49:28+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -31836,7 +31903,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-05T11:48:11+13:00",
+      "last_used_time": "2026-12-05T15:58:36+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -31872,7 +31939,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-04T15:15:19+13:00",
+      "last_used_time": "2026-12-05T18:35:00+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -31944,7 +32011,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-05T12:55:33+13:00",
+      "last_used_time": "2026-12-05T17:07:21+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -31980,7 +32047,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-05T09:37:23+13:00",
+      "last_used_time": "2026-12-05T15:03:42+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -32052,7 +32119,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-05T14:27:06+13:00",
+      "last_used_time": "2026-12-05T15:24:02+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -32124,7 +32191,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-02T16:10:37+13:00",
+      "last_used_time": "2026-12-05T16:27:05+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -32234,14 +32301,16 @@
         "unmarked_asking_price_contexts": [],
         "subject_amounts": [],
         "subject_unmarked_asking_prices": [],
-        "requires_price_mapping": true,
-        "classification": "price_contexts_need_asking_price_scope_review"
+        "requires_price_mapping": false,
+        "classification": "no_current_asking_price_financial_or_historical_currency",
+        "currency_role_review": "currency-role-register.json",
+        "reviewed_at": "2026-12-05T13:36:50.643191+00:00"
       },
       "body_cache": "price-cache/3992739000219466401.json",
-      "price_scope_state": "needs_live_and_use_reconciliation",
+      "price_scope_state": "reviewed_no_current_asking_price",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-05T14:02:44+13:00",
+      "last_used_time": "2026-12-05T15:02:45+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -32311,14 +32380,16 @@
         "unmarked_asking_price_contexts": [],
         "subject_amounts": [],
         "subject_unmarked_asking_prices": [],
-        "requires_price_mapping": true,
-        "classification": "price_contexts_need_asking_price_scope_review"
+        "requires_price_mapping": false,
+        "classification": "no_current_asking_price_financial_or_historical_currency",
+        "currency_role_review": "currency-role-register.json",
+        "reviewed_at": "2026-12-05T13:36:50.643191+00:00"
       },
       "body_cache": "price-cache/3992739000219466408.json",
-      "price_scope_state": "needs_live_and_use_reconciliation",
+      "price_scope_state": "reviewed_no_current_asking_price",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-05T14:17:57+13:00",
+      "last_used_time": "2026-12-05T20:27:45+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -32390,7 +32461,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-03T19:06:22+13:00",
+      "last_used_time": "2026-12-05T15:12:51+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -32436,14 +32507,16 @@
         "unmarked_asking_price_contexts": [],
         "subject_amounts": [],
         "subject_unmarked_asking_prices": [],
-        "requires_price_mapping": true,
-        "classification": "price_contexts_need_asking_price_scope_review"
+        "requires_price_mapping": false,
+        "classification": "no_current_asking_price_financial_or_historical_currency",
+        "currency_role_review": "currency-role-register.json",
+        "reviewed_at": "2026-12-05T13:36:50.643191+00:00"
       },
       "body_cache": "price-cache/3992739000219466429.json",
-      "price_scope_state": "needs_live_and_use_reconciliation",
+      "price_scope_state": "reviewed_no_current_asking_price",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-05T12:04:42+13:00",
+      "last_used_time": "2026-12-05T17:19:33+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -32479,7 +32552,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-05T11:26:49+13:00",
+      "last_used_time": "2026-12-05T18:32:59+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -32515,7 +32588,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-05T13:23:02+13:00",
+      "last_used_time": "2026-12-05T17:36:51+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -32551,7 +32624,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-05T11:06:29+13:00",
+      "last_used_time": "2026-12-05T18:18:45+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -32593,14 +32666,16 @@
         "unmarked_asking_price_contexts": [],
         "subject_amounts": [],
         "subject_unmarked_asking_prices": [],
-        "requires_price_mapping": true,
-        "classification": "price_contexts_need_asking_price_scope_review"
+        "requires_price_mapping": false,
+        "classification": "no_current_asking_price_financial_or_historical_currency",
+        "currency_role_review": "currency-role-register.json",
+        "reviewed_at": "2026-12-05T13:36:50.643191+00:00"
       },
       "body_cache": "price-cache/3992739000219539344.json",
-      "price_scope_state": "needs_live_and_use_reconciliation",
+      "price_scope_state": "reviewed_no_current_asking_price",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-04T16:18:11+13:00",
+      "last_used_time": "2026-12-05T18:23:49+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -32672,7 +32747,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-05T12:17:56+13:00",
+      "last_used_time": "2026-12-05T15:31:10+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -32744,7 +32819,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-03T12:28:23+13:00",
+      "last_used_time": "2026-12-05T14:57:36+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -32802,11 +32877,13 @@
         "unmarked_asking_price_contexts": [],
         "subject_amounts": [],
         "subject_unmarked_asking_prices": [],
-        "requires_price_mapping": true,
-        "classification": "price_contexts_need_asking_price_scope_review"
+        "requires_price_mapping": false,
+        "classification": "no_current_asking_price_financial_or_historical_currency",
+        "currency_role_review": "currency-role-register.json",
+        "reviewed_at": "2026-12-05T13:36:50.643191+00:00"
       },
       "body_cache": "price-cache/3992739000219539379.json",
-      "price_scope_state": "needs_live_and_use_reconciliation",
+      "price_scope_state": "reviewed_no_current_asking_price",
       "active": true,
       "associated": true,
       "last_used_time": "2026-12-03T17:53:33+13:00",
@@ -32917,7 +32994,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-03T15:44:35+13:00",
+      "last_used_time": "2026-12-05T19:06:04+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -33133,7 +33210,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-05T14:21:00+13:00",
+      "last_used_time": "2026-12-05T17:11:25+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -33169,7 +33246,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-05T14:25:04+13:00",
+      "last_used_time": "2026-12-05T17:23:37+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -33205,7 +33282,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-05T14:22:01+13:00",
+      "last_used_time": "2026-12-05T17:16:30+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -33241,7 +33318,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-05T13:38:17+13:00",
+      "last_used_time": "2026-12-05T17:30:47+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -33277,7 +33354,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-05T14:18:58+13:00",
+      "last_used_time": "2026-12-05T19:29:28+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -33313,7 +33390,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-05T14:27:06+13:00",
+      "last_used_time": "2026-12-05T18:06:29+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -33349,7 +33426,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-04T17:49:28+13:00",
+      "last_used_time": "2026-12-05T15:58:36+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -33385,7 +33462,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-05T14:21:00+13:00",
+      "last_used_time": "2026-12-05T20:57:14+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -34610,7 +34687,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": false,
-      "last_used_time": "2026-12-04T15:22:42+13:00",
+      "last_used_time": "2026-12-05T20:19:41+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -34645,7 +34722,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": false,
-      "last_used_time": "2026-12-03T14:36:34+13:00",
+      "last_used_time": "2026-12-05T20:32:07+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -34685,7 +34762,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": false,
-      "last_used_time": "2026-12-03T15:30:20+13:00",
+      "last_used_time": "2026-12-05T20:32:24+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -34720,7 +34797,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": false,
-      "last_used_time": "2026-12-02T12:10:04+13:00",
+      "last_used_time": "2026-12-05T20:27:08+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -34755,7 +34832,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": false,
-      "last_used_time": "2026-11-18T13:57:11+13:00",
+      "last_used_time": "2026-12-05T20:29:03+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -35368,7 +35445,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-05T13:10:51+13:00",
+      "last_used_time": "2026-12-05T15:40:18+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -35476,10 +35553,11 @@
         "price_scope_review": "current Available development-wide2/3-bedroom asking-price range; both939k quotes are current upper bounds"
       },
       "price_audit": {
-        "run_id": "20261205T012714Z",
-        "checked_at": "2026-12-05T01:33:58.212509+00:00",
+        "run_id": "20261205T133244Z",
+        "checked_at": "2026-12-05T13:43:09.558545+00:00",
         "state": "source_verified_price_edit_blocked_by_api",
-        "body_cache_reused_at_matching_server_precision": true
+        "body_cache_reused_at_current_server_version": true,
+        "source_evidence": "runs/20261205T133244Z/live.json"
       },
       "discovered_in_current_run": true
     },
@@ -36110,7 +36188,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-05T11:45:08+13:00",
+      "last_used_time": "2026-12-06T01:48:56+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -36246,7 +36324,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-04T17:39:38+13:00",
+      "last_used_time": "2026-12-05T18:15:09+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -36847,7 +36925,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-04T17:18:10+13:00",
+      "last_used_time": "2026-12-05T21:20:31+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -37187,7 +37265,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-04T16:53:25+13:00",
+      "last_used_time": "2026-12-05T21:12:43+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -37239,7 +37317,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-04T16:53:25+13:00",
+      "last_used_time": "2026-12-05T21:12:43+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -37421,7 +37499,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-05T09:58:27+13:00",
+      "last_used_time": "2026-12-06T01:03:17+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -37522,14 +37600,15 @@
         ]
       },
       "price_audit": {
-        "run_id": "20261205T012714Z",
-        "checked_at": "2026-12-05T01:33:58.212509+00:00",
+        "run_id": "20261205T133244Z",
+        "checked_at": "2026-12-05T13:43:09.558545+00:00",
         "state": "current_asking_prices_verified",
-        "body_cache_reused_at_matching_server_precision": true
+        "body_cache_reused_at_current_server_version": true,
+        "source_evidence": "runs/20261205T133244Z/live.json"
       },
       "active": true,
-      "associated": false,
-      "last_used_time": null,
+      "associated": true,
+      "last_used_time": "2026-12-06T01:28:54+13:00",
       "metadata_reconciled_from_newer_full_read": true,
       "discovered_in_current_run": true
     },
@@ -37605,10 +37684,11 @@
         ]
       },
       "price_audit": {
-        "run_id": "20261205T012714Z",
-        "checked_at": "2026-12-05T01:33:58.212509+00:00",
+        "run_id": "20261205T133244Z",
+        "checked_at": "2026-12-05T13:43:09.558545+00:00",
         "state": "current_asking_prices_verified",
-        "body_cache_reused_at_matching_server_precision": true
+        "body_cache_reused_at_current_server_version": true,
+        "source_evidence": "runs/20261205T133244Z/live.json"
       },
       "active": true,
       "associated": false,
@@ -37692,13 +37772,14 @@
         ]
       },
       "price_audit": {
-        "run_id": "20261205T012714Z",
-        "checked_at": "2026-12-05T01:33:58.212509+00:00",
+        "run_id": "20261205T133244Z",
+        "checked_at": "2026-12-05T13:43:09.558545+00:00",
         "state": "current_asking_prices_verified",
-        "body_cache_reused_at_matching_server_precision": true
+        "body_cache_reused_at_current_server_version": true,
+        "source_evidence": "runs/20261205T133244Z/live.json"
       },
       "active": true,
-      "associated": false,
+      "associated": true,
       "last_used_time": null,
       "discovered_in_current_run": true
     },
@@ -37749,10 +37830,11 @@
         ]
       },
       "price_audit": {
-        "run_id": "20261205T012714Z",
-        "checked_at": "2026-12-05T01:33:58.212509+00:00",
+        "run_id": "20261205T133244Z",
+        "checked_at": "2026-12-05T13:43:09.558545+00:00",
         "state": "checked_no_static_asking_price",
-        "body_cache_reused_at_matching_server_precision": true
+        "body_cache_reused_at_current_server_version": true,
+        "source_evidence": "runs/20261205T133244Z/live.json"
       },
       "active": true,
       "associated": false,
@@ -37827,14 +37909,15 @@
         ]
       },
       "price_audit": {
-        "run_id": "20261205T012714Z",
-        "checked_at": "2026-12-05T01:33:58.212509+00:00",
+        "run_id": "20261205T133244Z",
+        "checked_at": "2026-12-05T13:43:09.558545+00:00",
         "state": "current_asking_prices_verified",
-        "body_cache_reused_at_matching_server_precision": true
+        "body_cache_reused_at_current_server_version": true,
+        "source_evidence": "runs/20261205T133244Z/live.json"
       },
       "active": true,
-      "associated": false,
-      "last_used_time": null,
+      "associated": true,
+      "last_used_time": "2026-12-05T23:07:42+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -37884,10 +37967,11 @@
         ]
       },
       "price_audit": {
-        "run_id": "20261205T012714Z",
-        "checked_at": "2026-12-05T01:33:58.212509+00:00",
+        "run_id": "20261205T133244Z",
+        "checked_at": "2026-12-05T13:43:09.558545+00:00",
         "state": "checked_no_static_asking_price",
-        "body_cache_reused_at_matching_server_precision": true
+        "body_cache_reused_at_current_server_version": true,
+        "source_evidence": "runs/20261205T133244Z/live.json"
       },
       "active": true,
       "associated": false,
@@ -37970,13 +38054,14 @@
         ]
       },
       "price_audit": {
-        "run_id": "20261205T012714Z",
-        "checked_at": "2026-12-05T01:33:58.212509+00:00",
+        "run_id": "20261205T133244Z",
+        "checked_at": "2026-12-05T13:43:09.558545+00:00",
         "state": "current_asking_prices_verified",
-        "body_cache_reused_at_matching_server_precision": true
+        "body_cache_reused_at_current_server_version": true,
+        "source_evidence": "runs/20261205T133244Z/live.json"
       },
       "active": true,
-      "associated": false,
+      "associated": true,
       "last_used_time": null,
       "discovered_in_current_run": true
     },
@@ -38027,10 +38112,11 @@
         ]
       },
       "price_audit": {
-        "run_id": "20261205T012714Z",
-        "checked_at": "2026-12-05T01:33:58.212509+00:00",
+        "run_id": "20261205T133244Z",
+        "checked_at": "2026-12-05T13:43:09.558545+00:00",
         "state": "checked_no_static_asking_price",
-        "body_cache_reused_at_matching_server_precision": true
+        "body_cache_reused_at_current_server_version": true,
+        "source_evidence": "runs/20261205T133244Z/live.json"
       },
       "active": true,
       "associated": false,
@@ -38105,13 +38191,14 @@
         ]
       },
       "price_audit": {
-        "run_id": "20261205T012714Z",
-        "checked_at": "2026-12-05T01:33:58.212509+00:00",
+        "run_id": "20261205T133244Z",
+        "checked_at": "2026-12-05T13:43:09.558545+00:00",
         "state": "current_asking_prices_verified",
-        "body_cache_reused_at_matching_server_precision": true
+        "body_cache_reused_at_current_server_version": true,
+        "source_evidence": "runs/20261205T133244Z/live.json"
       },
       "active": true,
-      "associated": false,
+      "associated": true,
       "last_used_time": null,
       "discovered_in_current_run": true
     },
@@ -38161,10 +38248,11 @@
         ]
       },
       "price_audit": {
-        "run_id": "20261205T012714Z",
-        "checked_at": "2026-12-05T01:33:58.212509+00:00",
+        "run_id": "20261205T133244Z",
+        "checked_at": "2026-12-05T13:43:09.558545+00:00",
         "state": "checked_no_static_asking_price",
-        "body_cache_reused_at_matching_server_precision": true
+        "body_cache_reused_at_current_server_version": true,
+        "source_evidence": "runs/20261205T133244Z/live.json"
       },
       "active": true,
       "associated": false,
@@ -38248,13 +38336,14 @@
       },
       "metadata_reconciled_from_newer_full_read": true,
       "price_audit": {
-        "run_id": "20261205T012714Z",
-        "checked_at": "2026-12-05T01:33:58.212509+00:00",
+        "run_id": "20261205T133244Z",
+        "checked_at": "2026-12-05T13:43:09.558545+00:00",
         "state": "current_asking_prices_verified",
-        "body_cache_reused_at_matching_server_precision": true
+        "body_cache_reused_at_current_server_version": true,
+        "source_evidence": "runs/20261205T133244Z/live.json"
       },
       "active": true,
-      "associated": false,
+      "associated": true,
       "last_used_time": null,
       "discovered_in_current_run": true
     },
@@ -38305,10 +38394,11 @@
         ]
       },
       "price_audit": {
-        "run_id": "20261205T012714Z",
-        "checked_at": "2026-12-05T01:33:58.212509+00:00",
+        "run_id": "20261205T133244Z",
+        "checked_at": "2026-12-05T13:43:09.558545+00:00",
         "state": "checked_no_static_asking_price",
-        "body_cache_reused_at_matching_server_precision": true
+        "body_cache_reused_at_current_server_version": true,
+        "source_evidence": "runs/20261205T133244Z/live.json"
       },
       "active": true,
       "associated": false,
@@ -38388,10 +38478,11 @@
         ]
       },
       "price_audit": {
-        "run_id": "20261205T012714Z",
-        "checked_at": "2026-12-05T01:33:58.212509+00:00",
+        "run_id": "20261205T133244Z",
+        "checked_at": "2026-12-05T13:43:09.558545+00:00",
         "state": "current_asking_prices_verified",
-        "body_cache_reused_at_matching_server_precision": true
+        "body_cache_reused_at_current_server_version": true,
+        "source_evidence": "runs/20261205T133244Z/live.json"
       },
       "active": true,
       "associated": true,
@@ -38445,10 +38536,11 @@
         ]
       },
       "price_audit": {
-        "run_id": "20261205T012714Z",
-        "checked_at": "2026-12-05T01:33:58.212509+00:00",
+        "run_id": "20261205T133244Z",
+        "checked_at": "2026-12-05T13:43:09.558545+00:00",
         "state": "checked_no_static_asking_price",
-        "body_cache_reused_at_matching_server_precision": true
+        "body_cache_reused_at_current_server_version": true,
+        "source_evidence": "runs/20261205T133244Z/live.json"
       },
       "active": true,
       "associated": false,
@@ -38531,13 +38623,14 @@
         ]
       },
       "price_audit": {
-        "run_id": "20261205T012714Z",
-        "checked_at": "2026-12-05T01:33:58.212509+00:00",
+        "run_id": "20261205T133244Z",
+        "checked_at": "2026-12-05T13:43:09.558545+00:00",
         "state": "current_asking_prices_verified",
-        "body_cache_reused_at_matching_server_precision": true
+        "body_cache_reused_at_current_server_version": true,
+        "source_evidence": "runs/20261205T133244Z/live.json"
       },
       "active": true,
-      "associated": false,
+      "associated": true,
       "last_used_time": null,
       "discovered_in_current_run": true
     },
@@ -38588,10 +38681,11 @@
         ]
       },
       "price_audit": {
-        "run_id": "20261205T012714Z",
-        "checked_at": "2026-12-05T01:33:58.212509+00:00",
+        "run_id": "20261205T133244Z",
+        "checked_at": "2026-12-05T13:43:09.558545+00:00",
         "state": "checked_no_static_asking_price",
-        "body_cache_reused_at_matching_server_precision": true
+        "body_cache_reused_at_current_server_version": true,
+        "source_evidence": "runs/20261205T133244Z/live.json"
       },
       "active": true,
       "associated": false,
@@ -38696,14 +38790,15 @@
         ]
       },
       "price_audit": {
-        "run_id": "20261205T012714Z",
-        "checked_at": "2026-12-05T01:33:58.212509+00:00",
+        "run_id": "20261205T133244Z",
+        "checked_at": "2026-12-05T13:43:09.558545+00:00",
         "state": "current_asking_prices_verified",
-        "body_cache_reused_at_matching_server_precision": true
+        "body_cache_reused_at_current_server_version": true,
+        "source_evidence": "runs/20261205T133244Z/live.json"
       },
       "active": true,
-      "associated": false,
-      "last_used_time": null,
+      "associated": true,
+      "last_used_time": "2026-12-06T01:13:26+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -38785,13 +38880,14 @@
         ]
       },
       "price_audit": {
-        "run_id": "20261205T012714Z",
-        "checked_at": "2026-12-05T01:33:58.212509+00:00",
+        "run_id": "20261205T133244Z",
+        "checked_at": "2026-12-05T13:43:09.558545+00:00",
         "state": "current_asking_prices_verified",
-        "body_cache_reused_at_matching_server_precision": true
+        "body_cache_reused_at_current_server_version": true,
+        "source_evidence": "runs/20261205T133244Z/live.json"
       },
       "active": true,
-      "associated": false,
+      "associated": true,
       "last_used_time": null,
       "metadata_reconciled_from_newer_full_read": true,
       "discovered_in_current_run": true
@@ -38884,14 +38980,15 @@
         ]
       },
       "price_audit": {
-        "run_id": "20261205T012714Z",
-        "checked_at": "2026-12-05T01:33:58.212509+00:00",
+        "run_id": "20261205T133244Z",
+        "checked_at": "2026-12-05T13:43:09.558545+00:00",
         "state": "current_asking_prices_verified",
-        "body_cache_reused_at_matching_server_precision": true
+        "body_cache_reused_at_current_server_version": true,
+        "source_evidence": "runs/20261205T133244Z/live.json"
       },
       "active": true,
-      "associated": false,
-      "last_used_time": null,
+      "associated": true,
+      "last_used_time": "2026-12-05T22:56:22+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -39853,7 +39950,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-05T11:48:21+13:00",
+      "last_used_time": "2026-12-05T23:06:36+13:00",
       "body_cache": "price-cache/3992739000249035025.json",
       "discovered_in_current_run": true
     },
@@ -42346,7 +42443,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-05T13:19:53+13:00",
+      "last_used_time": "2026-12-06T00:55:18+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -53827,7 +53924,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": false,
-      "last_used_time": "2026-11-18T13:57:35+13:00",
+      "last_used_time": "2026-12-05T20:22:31+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -59998,7 +60095,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-05T13:10:27+13:00",
+      "last_used_time": "2026-12-06T00:07:50+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -60025,7 +60122,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-05T12:54:31+13:00",
+      "last_used_time": "2026-12-05T15:06:02+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -61402,7 +61499,7 @@
   "old_job_paused": true,
   "body_indexed_count": 890,
   "price_policy": "live active properties and in-use templates; current-use evidence required; historical cache coverage retained separately",
-  "indexed_at": "2026-12-05T01:28:45.280269+00:00",
+  "indexed_at": "2026-12-05T13:41:32.810617+00:00",
   "historical_unread_not_current_scope_blocker": true,
   "eligible_template_count": 19,
   "known_portfolio_count": 19,

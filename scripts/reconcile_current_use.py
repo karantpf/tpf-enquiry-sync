@@ -35,6 +35,10 @@ def key(u):
   if t in ends:return w[:i+1]
  return w[:4] if len(w)>3 and w[0]=='lot' and w[1].isdigit() else []
 known={t['id'] for t in json.loads((ROOT/'active-price-scope.json').read_text())['templates']};now=datetime.datetime.now(datetime.timezone.utc);candidates=[];decisions=[]
+role_path=ROOT/'currency-role-register.json';roles={r['id']:r for r in json.loads(role_path.read_text()).get('templates',[])} if role_path.exists() else {}
+def version(v):
+ try:return int(datetime.datetime.fromisoformat(v.replace('Z','+00:00')).timestamp())
+ except (ValueError,TypeError,AttributeError):return None
 for m in meta:
  if m['id'] in known:continue
  used=None
@@ -42,6 +46,11 @@ for m in meta:
  except ValueError:pass
  recent=used is not None and now-datetime.timedelta(days=30)<=used<=now+datetime.timedelta(minutes=5)
  if not m.get('active') or not (m.get('associated') or recent):continue
+ role=roles.get(m['id'])
+ if role and byid[m['id']].get('body_state')=='current_body_cached' and version(role.get('server_modified_time'))==version(m.get('modified_time')) and not byid[m['id']].get('price_scan',{}).get('dynamic_price_merge_fields') and not byid[m['id']].get('price_scan',{}).get('property_urls'):
+  decisions.append({'id':m['id'],'name':m['name'],'state':'verified_non_asking_currency','classification':role['classification'],'server_modified_time':m['modified_time'],'review_evidence':'currency-role-register.json','basis':'Complete current body reviewed; hypothetical/historical/loan/deposit/rent amounts are preserved, not live asking prices'});continue
+ if role and version(role.get('server_modified_time'))!=version(m.get('modified_time')):
+  decisions.append({'id':m['id'],'name':m['name'],'state':'changed_currency_role_reverification_required','server_modified_time':m['modified_time'],'fetch_full_current_body':True,'basis':'Known current-use template changed; invalidate earlier currency classification and review this body only, not the historical library'});continue
  if re.search(r'open.?home|webinar|\bevent\b|build update|settlement|construction update',m['name'],re.I):
   decisions.append({'id':m['id'],'name':m['name'],'state':'historical_event_or_non_asking_price_workflow','basis':'event/build/settlement name; not automatically maintained as a current property offer'});continue
  w=words(m['name']);matches=[]

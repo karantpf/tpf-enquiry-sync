@@ -31,6 +31,7 @@ def stamp(value):
  except (ValueError,TypeError):return str(value)
 def main():
  p=ROOT/'price-inventory.json';index=json.loads(p.read_text());existing={}
+ role_path=ROOT/'currency-role-register.json';roles={r['id']:r for r in json.loads(role_path.read_text()).get('templates',[])} if role_path.exists() else {}
  # Reuse only a full body with the same current server modification timestamp at list API precision.
  for f in [*ROOT.glob('price-cache/*.json'),*ROOT.glob('runs/**/*.json'),*ROOT.glob('snapshots/**/*.json'),*ROOT.glob('evidence/**/*.json')]:
   try:d=json.loads(f.read_text())
@@ -49,7 +50,13 @@ def main():
   cached=existing.get((m['id'],stamp(m.get('modified_time'))))
   if cached:
    d,path=cached;m.update(body_state='current_body_cached',body_cache=path,price_scan=inspect(d.get('mail_content') or d.get('content') or '',d.get('subject','')));covered+=1
+   role=roles.get(m['id'])
+   if role and stamp(role.get('server_modified_time'))==stamp(m.get('modified_time')) and not m['price_scan'].get('dynamic_price_merge_fields') and not m['price_scan'].get('property_urls'):
+    m['price_scan'].update(classification=role['classification'],requires_price_mapping=False,currency_role_review='currency-role-register.json',reviewed_at=role['reviewed_at'])
+    m.update(price_scope_state='reviewed_no_current_asking_price',price_check_enabled=False)
+   elif role and m.get('price_scope_state')=='reviewed_no_current_asking_price':m.update(price_scope_state='needs_currency_role_reverification',price_check_enabled=False)
   else:m.update(body_state='needs_full_read',price_scan={'classification':'not_yet_body_checked'})
+  if not cached and m['id'] in roles and m.get('price_scope_state')=='reviewed_no_current_asking_price':m.update(price_scope_state='needs_currency_role_reverification',price_check_enabled=False)
  scoped=json.loads((ROOT/'price-policy.json').read_text()).get('scope_mode')=='live_active_in_use'
  index.update(body_indexed_count=covered,unindexed_body_count=len(index['templates'])-covered,price_policy='live active properties and in-use templates; current-use evidence required; historical cache coverage retained separately' if scoped else 'all templates; cache only at matching server precision',indexed_at=datetime.datetime.now(datetime.timezone.utc).isoformat(),status='historical_sweep_stopped_current_use_scope_reconciliation_in_progress' if scoped else 'body_baseline_complete' if covered==len(index['templates']) else 'full_body_baseline_pending')
  temp=p.with_suffix('.next.json');temp.write_text(json.dumps(index,indent=2,ensure_ascii=False)+'\n');temp.replace(p);print(json.dumps({'discovered':len(index['templates']),'current_bodies_indexed':covered,'pending_full_bodies':len(index['templates'])-covered}))

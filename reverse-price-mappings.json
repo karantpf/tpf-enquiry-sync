@@ -1,27 +1,27 @@
 {
-  "run_id": "20261205T012714Z",
+  "run_id": "20261205T133244Z",
   "properties": {
     "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch": [
       {
         "template_id": "3992739000251792041",
         "scope": "all currently Available published stock rows",
         "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-hillier&\")]]//p[@class=\"home-price\"]",
-        "state": "verified_current",
-        "verified_price": "$559,000\u2013$659,000"
+        "verified_price": "$559,000\u2013$659,000",
+        "state": "verified_current"
       },
       {
         "template_id": "3992739000251792041",
         "scope": "Available-stock minimum; Rolleston lots only for Rolleston header",
         "xpath": "//h1/following-sibling::p[1]/span",
-        "state": "verified_current",
-        "verified_price": "$539,000"
+        "verified_price": "$539,000",
+        "state": "verified_current"
       },
       {
         "template_id": "3992739000251807006",
         "scope": "all currently Available published stock rows",
         "xpath": "//a[contains(@href,\"utm_content=compare-hillier&\")]/following-sibling::p[2]",
-        "state": "verified_current",
-        "verified_price": "$559,000\u2013$659,000"
+        "verified_price": "$559,000\u2013$659,000",
+        "state": "verified_current"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch": [
@@ -29,29 +29,29 @@
         "template_id": "3992739000251792041",
         "scope": "all currently Available published stock rows",
         "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-rosebery&\")]]//p[@class=\"home-price\"]",
-        "state": "verified_current",
-        "verified_price": "$539,000"
+        "verified_price": "$539,000",
+        "state": "verified_current"
       },
       {
         "template_id": "3992739000251792041",
         "scope": "Available-stock minimum; Rolleston lots only for Rolleston header",
         "xpath": "//h1/following-sibling::p[1]/span",
-        "state": "verified_current",
-        "verified_price": "$539,000"
+        "verified_price": "$539,000",
+        "state": "verified_current"
       },
       {
         "template_id": "3992739000251807006",
         "scope": "Available-stock minimum; Rolleston lots only for Rolleston header",
         "xpath": "//h1/following-sibling::p[1]/span",
-        "state": "verified_current",
-        "verified_price": "$539,000"
+        "verified_price": "$539,000",
+        "state": "verified_current"
       },
       {
         "template_id": "3992739000216248174",
         "scope": "Available2-bedroom/2-bathroom current From price;10k cashback claim preserved separately",
         "xpath": null,
-        "state": "source_verified_api_edit_blocked",
-        "verified_price": null
+        "verified_price": null,
+        "state": "source_verified_api_edit_blocked"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch": [
@@ -59,22 +59,22 @@
         "template_id": "3992739000251792041",
         "scope": "all currently Available published stock rows",
         "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-forsyth&\")]]//p[@class=\"home-price\"]",
-        "state": "verified_current",
-        "verified_price": "$539,000\u2013$555,000"
+        "verified_price": "$539,000\u2013$555,000",
+        "state": "verified_current"
       },
       {
         "template_id": "3992739000251792041",
         "scope": "Available-stock minimum; Rolleston lots only for Rolleston header",
         "xpath": "//h1/following-sibling::p[1]/span",
-        "state": "verified_current",
-        "verified_price": "$539,000"
+        "verified_price": "$539,000",
+        "state": "verified_current"
       },
       {
         "template_id": "3992739000251807006",
         "scope": "all currently Available published stock rows",
         "xpath": "//a[contains(@href,\"utm_content=compare-forsyth&\")]/following-sibling::p[2]",
-        "state": "verified_current",
-        "verified_price": "$539,000\u2013$555,000"
+        "verified_price": "$539,000\u2013$555,000",
+        "state": "verified_current"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/328-330-armagh-street-christchurch-central-christchurch": [
@@ -82,29 +82,29 @@
         "template_id": "3992739000251784049",
         "scope": "all currently Available published stock rows",
         "xpath": "//a[contains(@href,\"utm_content=compare-armagh&\")]/following-sibling::p[2]",
-        "state": "verified_current",
-        "verified_price": "$899,000\u2013$919,000"
+        "verified_price": "$899,000\u2013$919,000",
+        "state": "verified_current"
       },
       {
         "template_id": "3992739000251790036",
         "scope": "all currently Available published stock rows",
         "xpath": "//a[contains(@href,\"utm_content=compare-armagh&\")]/following-sibling::p[2]",
-        "state": "verified_current",
-        "verified_price": "$899,000\u2013$919,000"
+        "verified_price": "$899,000\u2013$919,000",
+        "state": "verified_current"
       },
       {
         "template_id": "3992739000246688277",
         "scope": "Armagh Mews/328\u2013330Armagh: Available three-bedroom/two-bathroom/garage From price",
         "xpath": null,
-        "state": "verified_current",
-        "verified_price": null
+        "verified_price": null,
+        "state": "verified_current"
       },
       {
         "template_id": "3992739000246455089",
         "scope": "Armagh Mews/328\u2013330Armagh: Available three-bedroom/two-bathroom/garage From price",
         "xpath": null,
-        "state": "verified_current",
-        "verified_price": null
+        "verified_price": null,
+        "state": "verified_current"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch": [
@@ -112,22 +112,22 @@
         "template_id": "3992739000251784049",
         "scope": "all currently Available published stock rows",
         "xpath": "//a[contains(@href,\"utm_content=compare-oxford&\")]/following-sibling::p[2]",
-        "state": "verified_current",
-        "verified_price": "$629,000\u2013$829,000"
+        "verified_price": "$629,000\u2013$829,000",
+        "state": "verified_current"
       },
       {
         "template_id": "3992739000251790036",
         "scope": "Available-stock minimum; Rolleston lots only for Rolleston header",
         "xpath": "//h1/following-sibling::p[1]/span",
-        "state": "verified_current",
-        "verified_price": "$629,000"
+        "verified_price": "$629,000",
+        "state": "verified_current"
       },
       {
         "template_id": "3992739000191026200",
         "scope": "current Oxford offer: development-wide From price;187Fitzgerald is historical referral copy and316million is preserved",
         "xpath": null,
-        "state": "source_verified_api_edit_blocked",
-        "verified_price": null
+        "verified_price": null,
+        "state": "source_verified_api_edit_blocked"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/287-barbadoes-street-christchurch-central-christchurch": [
@@ -135,8 +135,8 @@
         "template_id": "3992739000251784049",
         "scope": "all currently Available published stock rows",
         "xpath": "//a[contains(@href,\"utm_content=compare-barbadoes&\")]/following-sibling::p[2]",
-        "state": "verified_current",
-        "verified_price": "$679,000\u2013$719,000"
+        "verified_price": "$679,000\u2013$719,000",
+        "state": "verified_current"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/300-310-manchester-street-christchurch-central-christchurch": [
@@ -144,22 +144,22 @@
         "template_id": "3992739000251784049",
         "scope": "Available-stock minimum; Rolleston lots only for Rolleston header",
         "xpath": "//h1/following-sibling::p[1]/span",
-        "state": "verified_current",
-        "verified_price": "$599,000"
+        "verified_price": "$599,000",
+        "state": "verified_current"
       },
       {
         "template_id": "3992739000251790036",
         "scope": "all currently Available published stock rows",
         "xpath": "//a[contains(@href,\"utm_content=compare-manchester&\")]/following-sibling::p[2]",
-        "state": "verified_current",
-        "verified_price": "$599,000\u2013$1,199,000"
+        "verified_price": "$599,000\u2013$1,199,000",
+        "state": "verified_current"
       },
       {
         "template_id": "3992739000206234913",
         "scope": "development-wide Available From asking price; no named unit restriction",
         "xpath": null,
-        "state": "source_verified_api_edit_blocked",
-        "verified_price": null
+        "verified_price": null,
+        "state": "source_verified_api_edit_blocked"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/29-berry-street-st-albans-christchurch": [
@@ -167,8 +167,8 @@
         "template_id": "3992739000251807011",
         "scope": "all currently Available published stock rows",
         "xpath": "//a[contains(@href,\"utm_content=compare-berry&\")]/following-sibling::p[2]",
-        "state": "verified_current",
-        "verified_price": "$435,000\u2013$460,000"
+        "verified_price": "$435,000\u2013$460,000",
+        "state": "verified_current"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/2-138-fitzgerald-avenue-christchurch-central-christchurch": [
@@ -176,8 +176,8 @@
         "template_id": "3992739000251807011",
         "scope": "all currently Available published stock rows",
         "xpath": "//a[contains(@href,\"utm_content=compare-fitzgerald&\")]/following-sibling::p[2]",
-        "state": "verified_current",
-        "verified_price": "$560,000"
+        "verified_price": "$560,000",
+        "state": "verified_current"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/14-whiteleigh-avenue-addington-christchurch": [
@@ -185,8 +185,8 @@
         "template_id": "3992739000251807011",
         "scope": "all currently Available published stock rows",
         "xpath": "//a[contains(@href,\"utm_content=compare-whiteleigh&\")]/following-sibling::p[2]",
-        "state": "verified_current",
-        "verified_price": "$415,000"
+        "verified_price": "$415,000",
+        "state": "verified_current"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/300-hereford-street-christchurch-central-christchurch": [
@@ -194,22 +194,22 @@
         "template_id": "3992739000251807011",
         "scope": "Available-stock minimum; Rolleston lots only for Rolleston header",
         "xpath": "//h1/following-sibling::p[1]/span",
-        "state": "verified_current",
-        "verified_price": "$459,000"
+        "verified_price": "$459,000",
+        "state": "verified_current"
       },
       {
         "template_id": "3992739000251790036",
         "scope": "all currently Available published stock rows",
         "xpath": "//a[contains(@href,\"utm_content=compare-hereford&\")]/following-sibling::p[2]",
-        "state": "verified_current",
-        "verified_price": "$459,000\u2013$479,000"
+        "verified_price": "$459,000\u2013$479,000",
+        "state": "verified_current"
       },
       {
         "template_id": "3992739000236557083",
         "scope": "development-wide one-bedroom From price;440\u2013500weekly rental appraisal preserved",
         "xpath": null,
-        "state": "verified_current",
-        "verified_price": null
+        "verified_price": null,
+        "state": "verified_current"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/138-simeon-street-spreydon-christchurch": [
@@ -217,8 +217,8 @@
         "template_id": "3992739000251807006",
         "scope": "all currently Available published stock rows",
         "xpath": "//a[contains(@href,\"utm_content=compare-simeon&\")]/following-sibling::p[2]",
-        "state": "verified_current",
-        "verified_price": "$699,000"
+        "verified_price": "$699,000",
+        "state": "verified_current"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/27-29-kilmarnock-street-riccarton-christchurch": [
@@ -226,15 +226,15 @@
         "template_id": "3992739000251782039",
         "scope": "all currently Available published stock rows",
         "xpath": "//a[contains(@href,\"utm_content=compare-kilmarnock&\")]/following-sibling::p[2]",
-        "state": "verified_current",
-        "verified_price": "$599,000\u2013$999,000"
+        "verified_price": "$599,000\u2013$999,000",
+        "state": "verified_current"
       },
       {
         "template_id": "3992739000203336109",
         "scope": "subject From price;659k struck-through historical body amount intentionally retained",
         "xpath": null,
-        "state": "source_verified_api_edit_blocked",
-        "verified_price": null
+        "verified_price": null,
+        "state": "source_verified_api_edit_blocked"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/15-picton-avenue-riccarton-christchurch": [
@@ -242,8 +242,8 @@
         "template_id": "3992739000251782039",
         "scope": "all currently Available published stock rows",
         "xpath": "//a[contains(@href,\"utm_content=compare-picton&\")]/following-sibling::p[2]",
-        "state": "verified_current",
-        "verified_price": "$639,000\u2013$859,000"
+        "verified_price": "$639,000\u2013$859,000",
+        "state": "verified_current"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/canopy-55-deans-avenue-addington-christchurch": [
@@ -251,8 +251,8 @@
         "template_id": "3992739000251782039",
         "scope": "all currently Available published stock rows",
         "xpath": "//a[contains(@href,\"utm_content=compare-canopy&\")]/following-sibling::p[2]",
-        "state": "verified_current",
-        "verified_price": "$709,000\u2013$1,109,000"
+        "verified_price": "$709,000\u2013$1,109,000",
+        "state": "verified_current"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/60-division-street-riccarton-christchurch": [
@@ -260,8 +260,8 @@
         "template_id": "3992739000251782039",
         "scope": "Available-stock minimum; Rolleston lots only for Rolleston header",
         "xpath": "//h1/following-sibling::p[1]/span",
-        "state": "verified_current",
-        "verified_price": "$550,000"
+        "verified_price": "$550,000",
+        "state": "verified_current"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/54-rutherford-street-chedworth-hamilton": [
@@ -269,15 +269,15 @@
         "template_id": "3992739000251789033",
         "scope": "all currently Available published stock rows",
         "xpath": "//a[contains(@href,\"utm_content=compare-rutherford&\")]/following-sibling::p[2]",
-        "state": "verified_current",
-        "verified_price": "$599,000\u2013$619,000"
+        "verified_price": "$599,000\u2013$619,000",
+        "state": "verified_current"
       },
       {
         "template_id": "3992739000251776004",
         "scope": "all currently Available published stock rows",
         "xpath": "//a[contains(@href,\"utm_content=compare-rutherford&\")]/following-sibling::p[2]",
-        "state": "verified_current",
-        "verified_price": "$599,000\u2013$619,000"
+        "verified_price": "$599,000\u2013$619,000",
+        "state": "verified_current"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/68-storey-avenue-forest-lake-hamilton": [
@@ -285,15 +285,15 @@
         "template_id": "3992739000251789033",
         "scope": "all currently Available published stock rows",
         "xpath": "//a[contains(@href,\"utm_content=compare-storey&\")]/following-sibling::p[2]",
-        "state": "verified_current",
-        "verified_price": "$599,000\u2013$699,000"
+        "verified_price": "$599,000\u2013$699,000",
+        "state": "verified_current"
       },
       {
         "template_id": "3992739000251776004",
         "scope": "all currently Available published stock rows",
         "xpath": "//a[contains(@href,\"utm_content=compare-storey&\")]/following-sibling::p[2]",
-        "state": "verified_current",
-        "verified_price": "$599,000\u2013$699,000"
+        "verified_price": "$599,000\u2013$699,000",
+        "state": "verified_current"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/43-raymond-street-fairview-downs-hamilton": [
@@ -301,15 +301,15 @@
         "template_id": "3992739000251789033",
         "scope": "all currently Available published stock rows",
         "xpath": "//a[contains(@href,\"utm_content=compare-raymond&\")]/following-sibling::p[2]",
-        "state": "verified_current",
-        "verified_price": "$599,000"
+        "verified_price": "$599,000",
+        "state": "verified_current"
       },
       {
         "template_id": "3992739000251776004",
         "scope": "all currently Available published stock rows",
         "xpath": "//a[contains(@href,\"utm_content=compare-raymond&\")]/following-sibling::p[2]",
-        "state": "verified_current",
-        "verified_price": "$599,000"
+        "verified_price": "$599,000",
+        "state": "verified_current"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/11-hobson-street-maeroa-hamilton": [
@@ -317,15 +317,15 @@
         "template_id": "3992739000251789033",
         "scope": "Available-stock minimum; Rolleston lots only for Rolleston header",
         "xpath": "//h1/following-sibling::p[1]/span",
-        "state": "verified_current",
-        "verified_price": "$599,000"
+        "verified_price": "$599,000",
+        "state": "verified_current"
       },
       {
         "template_id": "3992739000251776004",
         "scope": "Available-stock minimum; Rolleston lots only for Rolleston header",
         "xpath": "//h1/following-sibling::p[1]/span",
-        "state": "verified_current",
-        "verified_price": "$599,000"
+        "verified_price": "$599,000",
+        "state": "verified_current"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/coe-street-halswell-christchurch": [
@@ -333,22 +333,22 @@
         "template_id": "3992739000251809014",
         "scope": "all currently Available published stock rows",
         "xpath": "//a[contains(@href,\"utm_content=compare-coe&\")]/following-sibling::p[2]",
-        "state": "verified_current",
-        "verified_price": "$679,000\u2013$929,000"
+        "verified_price": "$679,000\u2013$929,000",
+        "state": "verified_current"
       },
       {
         "template_id": "3992739000252019012",
         "scope": "all currently Available published stock rows",
         "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-coe&\")]]//p[@class=\"home-price\"]",
-        "state": "verified_current",
-        "verified_price": "$679,000\u2013$929,000"
+        "verified_price": "$679,000\u2013$929,000",
+        "state": "verified_current"
       },
       {
         "template_id": "3992739000237759036",
         "scope": "current Available development-wide2/3-bedroom asking-price range; both939k quotes are current upper bounds",
         "xpath": null,
-        "state": "source_verified_api_edit_blocked",
-        "verified_price": null
+        "verified_price": null,
+        "state": "source_verified_api_edit_blocked"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/52-creekside-drive-halswell-christchurch": [
@@ -356,8 +356,8 @@
         "template_id": "3992739000251809014",
         "scope": "all currently Available published stock rows",
         "xpath": "//a[contains(@href,\"utm_content=compare-creekside&\")]/following-sibling::p[2]",
-        "state": "verified_current",
-        "verified_price": "$735,000\u2013$765,000"
+        "verified_price": "$735,000\u2013$765,000",
+        "state": "verified_current"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/4-oakridge-street-halswell-christchurch": [
@@ -365,8 +365,8 @@
         "template_id": "3992739000251809014",
         "scope": "Available-stock minimum; Rolleston lots only for Rolleston header",
         "xpath": "//h1/following-sibling::p[1]/span",
-        "state": "verified_current",
-        "verified_price": "$579,000"
+        "verified_price": "$579,000",
+        "state": "verified_current"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/103-warden-street-richmond-christchurch": [
@@ -374,8 +374,8 @@
         "template_id": "3992739000251769056",
         "scope": "all currently Available published stock rows",
         "xpath": "//a[contains(@href,\"utm_content=compare-warden&\")]/following-sibling::p[2]",
-        "state": "verified_current",
-        "verified_price": "$509,000\u2013$639,000"
+        "verified_price": "$509,000\u2013$639,000",
+        "state": "verified_current"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/104-north-parade-richmond-christchurch": [
@@ -383,8 +383,8 @@
         "template_id": "3992739000251769056",
         "scope": "all currently Available published stock rows",
         "xpath": "//a[contains(@href,\"utm_content=compare-north&\")]/following-sibling::p[2]",
-        "state": "verified_current",
-        "verified_price": "$599,000\u2013$659,000"
+        "verified_price": "$599,000\u2013$659,000",
+        "state": "verified_current"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch": [
@@ -392,8 +392,8 @@
         "template_id": "3992739000251769056",
         "scope": "all currently Available published stock rows",
         "xpath": "//a[contains(@href,\"utm_content=compare-warrington&\")]/following-sibling::p[2]",
-        "state": "verified_current",
-        "verified_price": "$569,000\u2013$589,000"
+        "verified_price": "$569,000\u2013$589,000",
+        "state": "verified_current"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/44-golf-links-road-shirley-christchurch": [
@@ -401,15 +401,15 @@
         "template_id": "3992739000251769056",
         "scope": "Available-stock minimum; Rolleston lots only for Rolleston header",
         "xpath": "//h1/following-sibling::p[1]/span",
-        "state": "verified_current",
-        "verified_price": "$539,000"
+        "verified_price": "$539,000",
+        "state": "verified_current"
       },
       {
         "template_id": "3992739000211098161",
         "scope": "Available development-wide current asking price; single remaining price collapses old range;45k comparison/yield preserved",
         "xpath": null,
-        "state": "source_verified_api_edit_blocked",
-        "verified_price": null
+        "verified_price": null,
+        "state": "source_verified_api_edit_blocked"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/lot-476-arbor-green-rolleston": [
@@ -417,15 +417,15 @@
         "template_id": "3992739000252019012",
         "scope": "all currently Available published stock rows",
         "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-lot476&\")]]//p[@class=\"home-price\"]",
-        "state": "verified_current",
-        "verified_price": "$809,000"
+        "verified_price": "$809,000",
+        "state": "verified_current"
       },
       {
         "template_id": "3992739000252019012",
         "scope": "Available-stock minimum; Rolleston lots only for Rolleston header",
         "xpath": "//h1/following-sibling::p[1]/span",
-        "state": "verified_current",
-        "verified_price": "$699,000"
+        "verified_price": "$699,000",
+        "state": "verified_current"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/lot-955-arbor-green-rolleston": [
@@ -433,15 +433,15 @@
         "template_id": "3992739000252019012",
         "scope": "all currently Available published stock rows",
         "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-lot955&\")]]//p[@class=\"home-price\"]",
-        "state": "verified_current",
-        "verified_price": "$699,000"
+        "verified_price": "$699,000",
+        "state": "verified_current"
       },
       {
         "template_id": "3992739000252019012",
         "scope": "Available-stock minimum; Rolleston lots only for Rolleston header",
         "xpath": "//h1/following-sibling::p[1]/span",
-        "state": "verified_current",
-        "verified_price": "$699,000"
+        "verified_price": "$699,000",
+        "state": "verified_current"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/1-mangahoe-road-mount-wellington-auckland": [
@@ -449,15 +449,15 @@
         "template_id": "3992739000252046032",
         "scope": "all currently Available published stock rows",
         "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-mangahoe&\")]]//p[@class=\"home-price\"]",
-        "state": "verified_current",
-        "verified_price": "$795,000\u2013$925,000"
+        "verified_price": "$795,000\u2013$925,000",
+        "state": "verified_current"
       },
       {
         "template_id": "3992739000252046032",
         "scope": "Available-stock minimum; Rolleston lots only for Rolleston header",
         "xpath": "//h1/following-sibling::p[1]/span",
-        "state": "verified_current",
-        "verified_price": "$539,000"
+        "verified_price": "$539,000",
+        "state": "verified_current"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/114-coronation-road-mangere-bridge-auckland": [
@@ -465,15 +465,15 @@
         "template_id": "3992739000252046032",
         "scope": "all currently Available published stock rows",
         "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-coronation&\")]]//p[@class=\"home-price\"]",
-        "state": "verified_current",
-        "verified_price": "$589,000"
+        "verified_price": "$589,000",
+        "state": "verified_current"
       },
       {
         "template_id": "3992739000252046032",
         "scope": "Available-stock minimum; Rolleston lots only for Rolleston header",
         "xpath": "//h1/following-sibling::p[1]/span",
-        "state": "verified_current",
-        "verified_price": "$539,000"
+        "verified_price": "$539,000",
+        "state": "verified_current"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/2-william-avenue-cole-place-manurewa-auckland": [
@@ -481,15 +481,15 @@
         "template_id": "3992739000252046032",
         "scope": "all currently Available published stock rows",
         "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-william&\")]]//p[@class=\"home-price\"]",
-        "state": "verified_current",
-        "verified_price": "$539,000\u2013$579,000"
+        "verified_price": "$539,000\u2013$579,000",
+        "state": "verified_current"
       },
       {
         "template_id": "3992739000252046032",
         "scope": "Available-stock minimum; Rolleston lots only for Rolleston header",
         "xpath": "//h1/following-sibling::p[1]/span",
-        "state": "verified_current",
-        "verified_price": "$539,000"
+        "verified_price": "$539,000",
+        "state": "verified_current"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/82-beach-haven-road-beach-haven-auckland": [
@@ -497,15 +497,15 @@
         "template_id": "3992739000252046032",
         "scope": "all currently Available published stock rows",
         "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-beachhaven&\")]]//p[@class=\"home-price\"]",
-        "state": "verified_current",
-        "verified_price": "$699,000\u2013$849,000"
+        "verified_price": "$699,000\u2013$849,000",
+        "state": "verified_current"
       },
       {
         "template_id": "3992739000252046032",
         "scope": "Available-stock minimum; Rolleston lots only for Rolleston header",
         "xpath": "//h1/following-sibling::p[1]/span",
-        "state": "verified_current",
-        "verified_price": "$539,000"
+        "verified_price": "$539,000",
+        "state": "verified_current"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/31-bayfield-road-andersons-bay-dunedin": [
@@ -513,8 +513,8 @@
         "template_id": "3992739000188322344",
         "scope": "Available2/3-bedroom whole-development range; all599k/765k occurrences are current asking-price fields",
         "xpath": null,
-        "state": "source_verified_api_edit_blocked",
-        "verified_price": null
+        "verified_price": null,
+        "state": "source_verified_api_edit_blocked"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/75-randolph-street-woolston-christchurch": [
@@ -522,8 +522,8 @@
         "template_id": "3992739000219959636",
         "scope": "Available2-bedroom single-level current asking price; single remaining price collapses old range",
         "xpath": null,
-        "state": "source_verified_api_edit_blocked",
-        "verified_price": null
+        "verified_price": null,
+        "state": "source_verified_api_edit_blocked"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/47-49-wychbury-street-spreydon-christchurch": [
@@ -531,8 +531,8 @@
         "template_id": "3992739000231825154",
         "scope": "Available two/three-bedroom development range, plus two-bedroom From price",
         "xpath": null,
-        "state": "verified_current",
-        "verified_price": null
+        "verified_price": null,
+        "state": "verified_current"
       }
     ]
   }
