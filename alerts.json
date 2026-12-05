@@ -59,7 +59,9 @@
       "first_reported_at": "2026-12-04T13:54:58.642083+00:00",
       "evidence": "runs/20261204T132622Z/api-edit-blockers.json",
       "delivery": "canonical task Description updated/read back",
-      "fingerprint": "876e54cf0108233b236d55db380b2d4a7574d5d0522b933e123516a51b342b8a"
+      "fingerprint": "876e54cf0108233b236d55db380b2d4a7574d5d0522b933e123516a51b342b8a",
+      "last_rechecked_at": "2026-12-05T01:33:58.212509+00:00",
+      "recheck_run": "20261205T012714Z"
     },
     "asking-price-scope:3992739000245699007": {
       "status": "decision_needed",
@@ -72,7 +74,9 @@
       "reason": "Quoted759k\u20131.05m range does not label stage scope; current Stage One is759k\u20131.05m and Stage Two769k\u20131.099m. Confirm whether the header is Stage One only or all currently offered stages.",
       "first_reported_at": "2026-12-04T13:54:58.642083+00:00",
       "evidence": "runs/20261204T132622Z/scope-holds.json",
-      "delivery": "canonical task Description updated/read back"
+      "delivery": "canonical task Description updated/read back",
+      "last_rechecked_at": "2026-12-05T01:33:58.212509+00:00",
+      "recheck_run": "20261205T012714Z"
     },
     "asking-price-scope:3992739000246512026": {
       "status": "decision_needed",
@@ -85,7 +89,9 @@
       "reason": "Header mixes769k\u20131.05m while copy discusses remaining Stage One and next Stage Two homes; Stage Two three-bedroom asking price is1.099m. Confirm intended header offer scope before changing it.",
       "first_reported_at": "2026-12-04T13:54:58.642083+00:00",
       "evidence": "runs/20261204T132622Z/scope-holds.json",
-      "delivery": "canonical task Description updated/read back"
+      "delivery": "canonical task Description updated/read back",
+      "last_rechecked_at": "2026-12-05T01:33:58.212509+00:00",
+      "recheck_run": "20261205T012714Z"
     },
     "asking-price-scope:3992739000219556378": {
       "status": "decision_needed",
@@ -98,7 +104,9 @@
       "reason": "Existing offer says2/3bedrooms and advertises3-bedroom garaging; only2-bedroom/1-bathroom stock is currently Available. Old579k\u2013679k range cannot be represented as the same advertised group without an availability-copy correction.",
       "first_reported_at": "2026-12-04T13:54:58.642083+00:00",
       "evidence": "runs/20261204T132622Z/scope-holds.json",
-      "delivery": "canonical task Description updated/read back"
+      "delivery": "canonical task Description updated/read back",
+      "last_rechecked_at": "2026-12-05T01:33:58.212509+00:00",
+      "recheck_run": "20261205T012714Z"
     }
   },
   "last_successful_update_at": "2026-12-04T13:54:58.642083+00:00",

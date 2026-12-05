@@ -1,0 +1,4 @@
+{
+  "success": false,
+  "error": "Error: Save failed 3992739000237759036 {\"email_templates\":[{\"code\":\"NOT_SUPPORTED\",\"details\":{\"api_name\":\"content_type\",\"json_path\":\"$.email_templates[0].content_type\"},\"message\":\"api not supported in this version\",\"status\":\"error\"}]}"
+}

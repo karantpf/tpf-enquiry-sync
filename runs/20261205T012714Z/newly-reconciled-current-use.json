@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3992739000236557083",
+    "name": "300 Hereford - Christchurch",
+    "source_url": "https://www.thepropertyfactory.co.nz/property/300-hereford-street-christchurch-central-christchurch",
+    "body_version": "2026-08-27T09:35:04+12:00",
+    "verified_fields": [
+      {
+        "field": "content",
+        "before": "$459,000",
+        "current_quote": "$459,000",
+        "count": 1,
+        "source_aggregation": "min"
+      },
+      {
+        "field": "subject",
+        "before": "$459,000",
+        "current_quote": "$459,000",
+        "count": 1,
+        "source_aggregation": "min"
+      }
+    ],
+    "state": "verified_no_change"
+  },
+  {
+    "id": "3992739000231825154",
+    "name": "47 - 49 Wychbury - Spreydon, Christchurch",
+    "source_url": "https://www.thepropertyfactory.co.nz/property/47-49-wychbury-street-spreydon-christchurch",
+    "body_version": "2026-07-24T11:06:55+12:00",
+    "verified_fields": [
+      {
+        "field": "content",
+        "before": "$659,000",
+        "current_quote": "$659,000",
+        "count": 2,
+        "source_aggregation": "min"
+      },
+      {
+        "field": "content",
+        "before": "$759,000",
+        "current_quote": "$759,000",
+        "count": 1,
+        "source_aggregation": "max"
+      }
+    ],
+    "state": "verified_no_change"
+  },
+  {
+    "id": "3992739000246688277",
+    "name": "Armagh Mews 328 Armagh Street - Owner Occupier",
+    "source_url": "https://www.thepropertyfactory.co.nz/property/328-330-armagh-street-christchurch-central-christchurch",
+    "body_version": "2026-11-05T14:44:31+13:00",
+    "verified_fields": [
+      {
+        "field": "content",
+        "before": "$899,000",
+        "current_quote": "$899,000",
+        "count": 1,
+        "source_aggregation": "min"
+      }
+    ],
+    "state": "verified_no_change"
+  },
+  {
+    "id": "3992739000246455089",
+    "name": "Armagh Mews 328 Armagh Street - Owner Occupier and FHB",
+    "source_url": "https://www.thepropertyfactory.co.nz/property/328-330-armagh-street-christchurch-central-christchurch",
+    "body_version": "2026-11-05T11:27:01+13:00",
+    "verified_fields": [
+      {
+        "field": "content",
+        "before": "$899,000",
+        "current_quote": "$899,000",
+        "count": 1,
+        "source_aggregation": "min"
+      }
+    ],
+    "state": "verified_no_change"
+  }
+]

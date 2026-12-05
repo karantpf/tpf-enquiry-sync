@@ -9,7 +9,21 @@ for m in meta:
  t=byid.get(m['id'])
  if t is None:t={'id':m['id'],'price_scope_state':'needs_live_and_current_use_reconciliation','price_check_enabled':False};idx['templates'].append(t);byid[m['id']]=t
  for k in ['name','subject','modified_time','folder','category','content_type','primary_module','active','associated','last_used_time']:t[k]=m.get(k)
-idx['count']=len(meta);p.write_text(json.dumps(idx,indent=2)+'\n')
+current_ids={m['id'] for m in meta};scope_path=ROOT/'active-price-scope.json';active_scope=json.loads(scope_path.read_text());now=datetime.datetime.now(datetime.timezone.utc)
+for t in idx['templates']:
+ t['discovered_in_current_run']=t['id'] in current_ids
+ if t['id'] not in current_ids and t.get('price_scope_state')=='eligible':t.update(price_scope_state='not_currently_accessible',price_check_enabled=False)
+for entry in active_scope['templates']:
+ t=byid.get(entry['id']);ev=entry.get('use_evidence');selected=isinstance(ev,str) and 'explicit current enquiry portfolio' in ev
+ if not t or entry['id'] not in current_ids:entry['state']='not_currently_accessible';continue
+ if t.get('active') is False:t.update(price_scope_state='explicitly_inactive',price_check_enabled=False);entry['state']='explicitly_inactive';continue
+ used=None
+ try:used=datetime.datetime.fromisoformat(t.get('last_used_time') or '')
+ except ValueError:pass
+ if not selected and not t.get('associated') and (used is None or used<now-datetime.timedelta(days=30)):
+  # This is a hold for fresh evidence, never proof of retirement or deletion.
+  t.update(price_scope_state='needs_current_use_reconfirmation',price_check_enabled=False);entry['state']='needs_current_use_reconfirmation'
+idx['count']=len(meta);p.write_text(json.dumps(idx,indent=2)+'\n');scope_path.write_text(json.dumps(active_scope,indent=2)+'\n')
 sitemap=RUN/'public-sitemap.xml'
 if not sitemap.exists():sitemap.write_text(get('https://www.thepropertyfactory.co.nz/sitemap.xml')[0])
 urls=etree.fromstring(sitemap.read_bytes()).xpath('//*[local-name()="loc"]/text()');urls=[u for u in urls if '/property/' in u]

@@ -187,6 +187,96 @@
       "source_filter": {
         "Status": "Available"
       }
+    },
+    {
+      "id": "3992739000236557083",
+      "scope": "development-wide one-bedroom From price;440\u2013500weekly rental appraisal preserved",
+      "source": "https://www.thepropertyfactory.co.nz/property/300-hereford-street-christchurch-central-christchurch",
+      "source_filter": {
+        "Status": "Available"
+      },
+      "reviewed_replacements": [
+        {
+          "field": "content",
+          "before": "$459,000",
+          "current_quote": "$459,000",
+          "count": 1,
+          "source_aggregation": "min"
+        },
+        {
+          "field": "subject",
+          "before": "$459,000",
+          "current_quote": "$459,000",
+          "count": 1,
+          "source_aggregation": "min"
+        }
+      ],
+      "quotes_are_current_asking_not_rent_or_history": true,
+      "editor_capability": "blocked NOT_SUPPORTED in current connector"
+    },
+    {
+      "id": "3992739000231825154",
+      "scope": "Available two/three-bedroom development range, plus two-bedroom From price",
+      "source": "https://www.thepropertyfactory.co.nz/property/47-49-wychbury-street-spreydon-christchurch",
+      "source_filter": {
+        "Status": "Available"
+      },
+      "reviewed_replacements": [
+        {
+          "field": "content",
+          "before": "$659,000",
+          "current_quote": "$659,000",
+          "count": 2,
+          "source_aggregation": "min"
+        },
+        {
+          "field": "content",
+          "before": "$759,000",
+          "current_quote": "$759,000",
+          "count": 1,
+          "source_aggregation": "max"
+        }
+      ],
+      "quotes_are_current_asking_not_rent_or_history": true,
+      "editor_capability": "blocked NOT_SUPPORTED in current connector"
+    },
+    {
+      "id": "3992739000246688277",
+      "scope": "Armagh Mews/328\u2013330Armagh: Available three-bedroom/two-bathroom/garage From price",
+      "source": "https://www.thepropertyfactory.co.nz/property/328-330-armagh-street-christchurch-central-christchurch",
+      "source_filter": {
+        "Status": "Available"
+      },
+      "reviewed_replacements": [
+        {
+          "field": "content",
+          "before": "$899,000",
+          "current_quote": "$899,000",
+          "count": 1,
+          "source_aggregation": "min"
+        }
+      ],
+      "quotes_are_current_asking_not_rent_or_history": true,
+      "editor_capability": "HTML update supported"
+    },
+    {
+      "id": "3992739000246455089",
+      "scope": "Armagh Mews/328\u2013330Armagh: Available three-bedroom/two-bathroom/garage From price",
+      "source": "https://www.thepropertyfactory.co.nz/property/328-330-armagh-street-christchurch-central-christchurch",
+      "source_filter": {
+        "Status": "Available"
+      },
+      "reviewed_replacements": [
+        {
+          "field": "content",
+          "before": "$899,000",
+          "current_quote": "$899,000",
+          "count": 1,
+          "source_aggregation": "min"
+        }
+      ],
+      "quotes_are_current_asking_not_rent_or_history": true,
+      "editor_capability": "HTML update supported"
     }
   ]
 }

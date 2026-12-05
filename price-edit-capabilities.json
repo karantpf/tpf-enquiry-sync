@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T13:49:52.524225+00:00",
+  "checked_at": "2026-12-05T01:33:58.212509+00:00",
   "scope": "live and in-use templates remain eligible regardless of editor; unsupported edits are blocked, not excluded",
   "legacy_editor_update": "NOT_SUPPORTED",
   "direct_probe_ids": [
@@ -16,7 +16,8 @@
     "3992739000211098161",
     "3992739000219959636"
   ],
-  "browser_fallback": "runtime fails before connection",
+  "browser_fallback": "same runtime failure confirmed this run",
   "native_inline_image_qa": "saved-template generate preview without record_id yields verified HTTP200 images; compare fresh read-time CID aliases by persisted file_name/file_size; never change image bindings",
-  "remediation": "working Zoho UI/editor or compatible API required; preserve existing design/type/attachments, never clone/convert to get around limitation"
+  "remediation": "working Zoho UI/editor or compatible API required; preserve existing design/type/attachments, never clone/convert to get around limitation",
+  "last_probe_run": "20261205T012714Z"
 }
