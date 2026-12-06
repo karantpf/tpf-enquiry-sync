@@ -5,6 +5,15 @@ description: Create The Property Factory property HTML emails from a theproperty
 
 # TPF Property Email Builder
 
+## Subject formula — Karan,7December2026
+
+For a specific listing, use the exact street/development address plus the sourced city (omit the suburb):
+- Investor: `{Address}, {City} | Investment Inquiry.`
+- FHB & owner-occupier: `{Address}, {City} — Brochure & Availability.`
+
+Examples: `11 Hobson Street, Hamilton | Investment Inquiry.` and `11 Hobson Street, Hamilton — Brochure & Availability.` Preserve the exact spelling Inquiry, pipe/em dash, spacing and final full stop from Karan's formula. Do not rename Zoho templates. Use the same subject in rendered HTML metadata, subject/preheader files, reports and Zoho; this overrides an older authored subject for listing emails. Generic campaign subjects are separately approved and must not receive the property formula; keep their approved campaign-specific wording. Generic approval does not authorize sends, activation, new rules or generic fallback edits.
+
+
 ## Availability button position — Karan,7December2026
 
 For both owner-occupier/first-home-buyer and investor outputs, including generic/collection emails, put the primary info-pack/availability button immediately after the greeting and introductory paragraph, matching the approved Hobson/Raymond cash-flow pattern. It must precede the investment overview, layout/editorial content and comparison cards. Investor figures follow this button; owner versions omit those figures. Preserve the existing button label/styling, destination, UTM/pf_ tracking, merge fields and the rest of the approved layout. Do not duplicate the primary availability button or move the distinct cash-flow/quiz actions. When a generic email has several equally featured homes, retain each card's own availability button and equal prominence; this positioning rule concerns the overall primary button when one exists. Apply this consistently in the shared renderer, not only in an individual HTML patch.
@@ -105,4 +114,5 @@ Do not invent reviews, ratings, rents, yields, cashflows, price reductions, lend
 ## Karan's final handoff
 
 Deliver the final ZIP, subjects/preheaders and the verified Zoho draft name, ID and location: Setup → Customization → Templates → Email → Dans Folder, primary module Contacts. For explicitly requested system drafts, check Draft Templates; All Templates may exclude those drafts. Follow the quality and upload procedure in `references/quality-and-zoho.md`. Do not ask Karan to import manually when connected tools can complete the upload. Explain any concrete blocker honestly. A merged preview and actual delivered-email testing are distinct; never send a test or campaign without explicit authorization. When sharing is requested, include the completed full-template screenshots and follow `references/sales-team-sharing.md`; the saved channel is C0CGFTEG8LF (Daniel, Jessica and Karan are the expected members).
+
 

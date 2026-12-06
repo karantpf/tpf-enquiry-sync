@@ -329,11 +329,24 @@ def supporting_image(data: dict, key: object, source_url: str, campaign: str,
             f'<p style="margin:8px 0 18px;color:#5b6a81;font-size:11px;line-height:16px;">{escape(caption)}</p>')
 
 
+def approved_subject(data: dict, copy: dict, audience: str) -> str:
+    """Karan7Dec2026: exact listing subject formula; generic subjects unchanged."""
+    if data.get("generic") is True or data.get("scope") in {"generic", "collection", "generic_campaign"}:
+        return text(copy.get("subject"), "generic subject", required=True)
+    title = text(data.get("title"), "title", required=True)
+    address = text(data.get("subject_address"), "subject_address") or title.split(",", 1)[0].strip()
+    city = text(data.get("city"), "city", required=True)
+    suffix = " | Investment Inquiry." if audience == "investor" else " — Brochure & Availability."
+    return address + ", " + city + suffix
+
+
 def render(data: dict, copy: dict, audience: str, source_url: str, slug: str,
            metrics: list[dict], warnings: list[str]) -> tuple[str, dict]:
     data = selected_group(data, copy)
     if copy and copy.get("unit_group"):
         metrics = sourced_metrics(data, warnings)
+    copy = dict(copy or {})
+    copy["subject"] = approved_subject(data, copy, audience)
     validate_copy(copy, data, metrics, audience)
     document = (ROOT / "assets/master-email.html").read_text(encoding="utf-8")
     campaign = f"release-{slug}-{'home' if audience == 'owner' else 'investor'}"
@@ -428,6 +441,7 @@ def render(data: dict, copy: dict, audience: str, source_url: str, slug: str,
     document = document.replace("<!--TPF:HERO_START-->\n", "").replace("<!--TPF:HERO_END-->\n", "")
     document = inline_arial(document)
     checks = validate_html(document, slug, campaign)
+    checks["subject"] = copy["subject"]
     return document, {"campaign": campaign, **checks}
 
 
@@ -472,7 +486,7 @@ def main() -> int:
             if missing_financials:
                 own_warnings.append("Investor draft requires the current rental appraisal/investment figures before campaign approval.")
             generated.append({"audience": suffix, "filename": filename, "document": document,
-                              "copy": copies[audience], "checks": checks, "warnings": own_warnings,
+                              "copy": {**copies[audience], "subject": checks["subject"]}, "checks": checks, "warnings": own_warnings,
                               "review_status": "needs_investment_data" if missing_financials else "needs_merged_zoho_test"})
         args.output_dir.mkdir(parents=True, exist_ok=True)
         planned = [args.output_dir / "qa-report.json"]
