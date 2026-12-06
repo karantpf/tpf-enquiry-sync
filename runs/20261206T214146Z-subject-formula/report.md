@@ -1,0 +1,3 @@
+Approved subject formula implemented in installed TPF skill0.1.12 and verified by source read-back/tests. Exact Inquiry spelling,pipe/em dash and final full stop preserved. Generic subject proposals treated as separately approved; no property formula on generic campaigns.
+
+9existing template subjects updated and re-read. Full fresh before snapshot committed before EACH remote edit. Body/native-image fingerprints and metadata/file bindings unchanged; no design,copy,link,image,price,merge-token or attachment changes. Existing render/link evidence retained because HTML did not change. Names and folders preserved. No sends,activation,workflow routes or fallback edits. Future queued property templates use approved formula after exact address/city check.

@@ -1,3 +1,5 @@
+Subject formula — Karan,7December2026: investor `{Address}, {City} | Investment Inquiry.`; FHB/O&O `{Address}, {City} — Brochure & Availability.` (including the displayed final full stop). Use address and sourced city,omit suburb. Generic campaign subject proposals separately approved; no property formula applied to them. Existing template names unchanged. Nine existing subjects updated/read back (Hobson/Raymond/Rutherford both audiences and three existing owner/generic campaigns). This does not authorize sends,activation,routes or generic fallback edits. Installed skill0.1.12 implements the formula in rendering and subject/preheader exports.
+
 Availability CTA placement — Karan,7Dec2026: primary availability/info-pack button immediately after greeting/intro, before the investment overview/layout/cards. Applies to owner-occupier and investor generic outputs too. Preserve equal-weight generic property cards and each card CTA. Installed TPF skill v0.1.11 implements this in the shared renderer.
 
 ## Latest scope clarification — 4 December 2026

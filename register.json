@@ -157,7 +157,7 @@
     {
       "id": "3992739000251792041",
       "name": "Enquiry - Spreydon New Builds - Generic",
-      "subject": "Your enquiry about new builds in Spreydon",
+      "subject": "Your Spreydon new-build shortlist",
       "category": "static",
       "associated": false,
       "content_type": "html",
@@ -254,7 +254,8 @@
       "price_check_enabled": true,
       "exclusion_reason": null,
       "design_changes_authorized": true,
-      "price_scope_state": "eligible"
+      "price_scope_state": "eligible",
+      "subject_verified_at": "2026-12-06T21:47:10.291435+00:00"
     },
     {
       "id": "3992739000251784049",
@@ -862,7 +863,7 @@
     {
       "id": "3992739000251789033",
       "name": "Enquiry - 11 Hobson Street - FHB and Owner-Occupier",
-      "subject": "Your 11 Hobson Street enquiry | Maeroa homes",
+      "subject": "11 Hobson Street, Hamilton — Brochure & Availability.",
       "category": "static",
       "associated": false,
       "content_type": "html",
@@ -955,12 +956,13 @@
       "price_check_enabled": true,
       "exclusion_reason": null,
       "design_changes_authorized": true,
-      "price_scope_state": "eligible"
+      "price_scope_state": "eligible",
+      "subject_verified_at": "2026-12-06T21:47:10.291435+00:00"
     },
     {
       "id": "3992739000251776004",
       "name": "Enquiry - 11 Hobson Street - Investor",
-      "subject": "11 Hobson Street | Hamilton investment enquiry",
+      "subject": "11 Hobson Street, Hamilton | Investment Inquiry.",
       "category": "static",
       "associated": false,
       "content_type": "html",
@@ -1050,7 +1052,8 @@
       "last_verified_at": "2026-12-06T19:46:14.176429+00:00",
       "saved_html": "runs/20261206T194353Z-hobson-investor-save/saved.html",
       "updated_from_user_attachment": "runs/20261206T192206Z-hobson-investor/user-supplied.html",
-      "financial_source": "live listing webpage by explicit Karan instruction"
+      "financial_source": "live listing webpage by explicit Karan instruction",
+      "subject_verified_at": "2026-12-06T21:47:10.291435+00:00"
     },
     {
       "id": "3992739000251809019",
@@ -3804,7 +3807,7 @@
     {
       "id": "3992739000252019012",
       "name": "Enquiry - Rolleston House and Land Packages - Generic",
-      "subject": "Your Rolleston house & land enquiry | Homes to compare",
+      "subject": "Your Rolleston house-and-land shortlist",
       "category": "static",
       "content_type": "html",
       "folder_id": "3992739000110561098",
@@ -3857,12 +3860,13 @@
       "campaign_value": "Lot 49, Arbor Green | Christchurch",
       "price_check_enabled": true,
       "design_changes_authorized": true,
-      "price_scope_state": "eligible"
+      "price_scope_state": "eligible",
+      "subject_verified_at": "2026-12-06T21:47:10.291435+00:00"
     },
     {
       "id": "3992739000252046032",
       "name": "Enquiry - Auckland New Builds - Generic",
-      "subject": "Your Auckland new-build enquiry | Homes to compare",
+      "subject": "Your Auckland new-build shortlist",
       "category": "static",
       "content_type": "html",
       "folder_id": "3992739000110561098",
@@ -3924,12 +3928,13 @@
       "campaign_value": "Auckland New Builds",
       "price_check_enabled": true,
       "design_changes_authorized": false,
-      "price_scope_state": "eligible"
+      "price_scope_state": "eligible",
+      "subject_verified_at": "2026-12-06T21:47:10.291435+00:00"
     },
     {
       "id": "3992739000241225035",
       "name": "43 Raymond Street, Fairview Downs, Hamilton - Investor",
-      "subject": "Single Level Homes - Hamilton",
+      "subject": "43 Raymond Street, Hamilton | Investment Inquiry.",
       "folder_id": "3992739000099673465",
       "category": "static",
       "content_type": "html",
@@ -3951,12 +3956,13 @@
       "current_sha256": "472f94d59a36aece6c0614d69c6be6e4e702faa2b8d2adcb314cc5989a294776",
       "last_verified_at": "2026-12-06T21:03:38.772205+00:00",
       "design_status": "approved_batch_saved_verified",
-      "price_scope": "Published live headline and exact unsold unit/group, retaining Under Contract until Sold"
+      "price_scope": "Published live headline and exact unsold unit/group, retaining Under Contract until Sold",
+      "subject_verified_at": "2026-12-06T21:47:10.291435+00:00"
     },
     {
       "id": "3992739000245432759",
       "name": "54 Rutherford Street, Chedworth, Hamilton - Investor",
-      "subject": "Hamilton homes from $599,000, close to Chartwell Mall",
+      "subject": "54 Rutherford Street, Hamilton | Investment Inquiry.",
       "folder_id": "3992739000099673465",
       "category": "static",
       "content_type": "html",
@@ -3978,7 +3984,8 @@
       "current_sha256": "cf9bb432cdc1405fb4c3f5db2c560b9cf5d70bab48cd382443e106e130e7e6eb",
       "last_verified_at": "2026-12-06T21:03:38.772205+00:00",
       "design_status": "approved_batch_saved_verified",
-      "price_scope": "Published live headline and exact unsold unit/group, retaining Under Contract until Sold"
+      "price_scope": "Published live headline and exact unsold unit/group, retaining Under Contract until Sold",
+      "subject_verified_at": "2026-12-06T21:47:10.291435+00:00"
     }
   ],
   "properties": [

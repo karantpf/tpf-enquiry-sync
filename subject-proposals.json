@@ -1,300 +1,556 @@
 {
   "proposed_at": "2026-12-06T20:59:41.735103+00:00",
-  "existing_zoho_subjects": "unchanged pending approval",
+  "existing_zoho_subjects": "9existing templates updated/read back; queued listing formula applies as templates are worked",
   "proposals": [
     {
       "queue_order": 0,
       "url": "https://www.thepropertyfactory.co.nz/property/11-hobson-street-maeroa-hamilton",
       "audience": "investor",
-      "proposed_subject": "11 Hobson Street: your investment overview",
-      "status": "awaiting_karan_revision_or_approval"
+      "subject": "11 Hobson Street, Hamilton | Investment Inquiry.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
+    },
+    {
+      "queue_order": 0,
+      "url": "https://www.thepropertyfactory.co.nz/property/11-hobson-street-maeroa-hamilton",
+      "audience": "owner",
+      "subject": "11 Hobson Street, Hamilton — Brochure & Availability.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
     },
     {
       "queue_order": 1,
       "url": "https://www.thepropertyfactory.co.nz/property/43-raymond-street-fairview-downs-hamilton",
       "audience": "investor",
-      "proposed_subject": "43 Raymond Street: your investment overview",
-      "status": "awaiting_karan_revision_or_approval"
+      "subject": "43 Raymond Street, Hamilton | Investment Inquiry.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
+    },
+    {
+      "queue_order": 1,
+      "url": "https://www.thepropertyfactory.co.nz/property/43-raymond-street-fairview-downs-hamilton",
+      "audience": "owner",
+      "subject": "43 Raymond Street, Hamilton — Brochure & Availability.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
     },
     {
       "queue_order": 2,
       "url": "https://www.thepropertyfactory.co.nz/property/54-rutherford-street-chedworth-hamilton",
       "audience": "investor",
-      "proposed_subject": "54 Rutherford Street: your investment overview",
-      "status": "awaiting_karan_revision_or_approval"
+      "subject": "54 Rutherford Street, Hamilton | Investment Inquiry.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
+    },
+    {
+      "queue_order": 2,
+      "url": "https://www.thepropertyfactory.co.nz/property/54-rutherford-street-chedworth-hamilton",
+      "audience": "owner",
+      "subject": "54 Rutherford Street, Hamilton — Brochure & Availability.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
     },
     {
       "queue_order": 3,
       "url": "https://www.thepropertyfactory.co.nz/property/lot-16-aarts-estate-tuakau-auckland",
       "audience": "investor",
-      "proposed_subject": "Lot 16, Aarts Estate: your investment overview",
-      "status": "awaiting_karan_revision_or_approval"
+      "subject": "Lot 16, Aarts Estate, Auckland | Investment Inquiry.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
+    },
+    {
+      "queue_order": 3,
+      "url": "https://www.thepropertyfactory.co.nz/property/lot-16-aarts-estate-tuakau-auckland",
+      "audience": "owner",
+      "subject": "Lot 16, Aarts Estate, Auckland — Brochure & Availability.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
     },
     {
       "queue_order": 4,
       "url": "https://www.thepropertyfactory.co.nz/property/lot-18-aarts-estate-tuakau-auckland",
       "audience": "investor",
-      "proposed_subject": "Lot 18, Aarts Estate: your investment overview",
-      "status": "awaiting_karan_revision_or_approval"
+      "subject": "Lot 18, Aarts Estate, Auckland | Investment Inquiry.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
+    },
+    {
+      "queue_order": 4,
+      "url": "https://www.thepropertyfactory.co.nz/property/lot-18-aarts-estate-tuakau-auckland",
+      "audience": "owner",
+      "subject": "Lot 18, Aarts Estate, Auckland — Brochure & Availability.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
     },
     {
       "queue_order": 5,
       "url": "https://www.thepropertyfactory.co.nz/property/lot-17-aarts-estate-tuakau-auckland",
       "audience": "investor",
-      "proposed_subject": "Lot 17, Aarts Estate: your investment overview",
-      "status": "awaiting_karan_revision_or_approval"
+      "subject": "Lot 17, Aarts Estate, Auckland | Investment Inquiry.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
+    },
+    {
+      "queue_order": 5,
+      "url": "https://www.thepropertyfactory.co.nz/property/lot-17-aarts-estate-tuakau-auckland",
+      "audience": "owner",
+      "subject": "Lot 17, Aarts Estate, Auckland — Brochure & Availability.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
     },
     {
       "queue_order": 6,
       "url": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
       "audience": "investor",
-      "proposed_subject": "Mountain View Drive, Wānaka: your investment overview",
-      "status": "awaiting_karan_revision_or_approval"
+      "subject": "3 Mountain View Drive, Wānaka | Investment Inquiry.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
+    },
+    {
+      "queue_order": 6,
+      "url": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+      "audience": "owner",
+      "subject": "3 Mountain View Drive, Wānaka — Brochure & Availability.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
     },
     {
       "queue_order": 7,
       "url": "https://www.thepropertyfactory.co.nz/property/14-whiteleigh-avenue-addington-christchurch",
       "audience": "investor",
-      "proposed_subject": "14 Whiteleigh Avenue: your investment overview",
-      "status": "awaiting_karan_revision_or_approval"
+      "subject": "14 Whiteleigh Avenue, Christchurch | Investment Inquiry.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
+    },
+    {
+      "queue_order": 7,
+      "url": "https://www.thepropertyfactory.co.nz/property/14-whiteleigh-avenue-addington-christchurch",
+      "audience": "owner",
+      "subject": "14 Whiteleigh Avenue, Christchurch — Brochure & Availability.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
     },
     {
       "queue_order": 8,
       "url": "https://www.thepropertyfactory.co.nz/property/11-kain-avenue-fenton-park-rotorua",
       "audience": "investor",
-      "proposed_subject": "11 Kain Avenue: your investment overview",
-      "status": "awaiting_karan_revision_or_approval"
+      "subject": "11 Kain Avenue, Rotorua | Investment Inquiry.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
+    },
+    {
+      "queue_order": 8,
+      "url": "https://www.thepropertyfactory.co.nz/property/11-kain-avenue-fenton-park-rotorua",
+      "audience": "owner",
+      "subject": "11 Kain Avenue, Rotorua — Brochure & Availability.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
     },
     {
       "queue_order": 9,
       "url": "https://www.thepropertyfactory.co.nz/property/296-shakespeare-street-leamington-cambridge",
       "audience": "investor",
-      "proposed_subject": "296 Shakespeare Street: your investment overview",
-      "status": "awaiting_karan_revision_or_approval"
+      "subject": "296 Shakespeare Street, Cambridge | Investment Inquiry.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
+    },
+    {
+      "queue_order": 9,
+      "url": "https://www.thepropertyfactory.co.nz/property/296-shakespeare-street-leamington-cambridge",
+      "audience": "owner",
+      "subject": "296 Shakespeare Street, Cambridge — Brochure & Availability.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
     },
     {
       "queue_order": 10,
       "url": "https://www.thepropertyfactory.co.nz/property/114-coronation-road-mangere-bridge-auckland",
       "audience": "investor",
-      "proposed_subject": "114 Coronation Road: your investment overview",
-      "status": "awaiting_karan_revision_or_approval"
+      "subject": "114 Coronation Road, Auckland | Investment Inquiry.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
+    },
+    {
+      "queue_order": 10,
+      "url": "https://www.thepropertyfactory.co.nz/property/114-coronation-road-mangere-bridge-auckland",
+      "audience": "owner",
+      "subject": "114 Coronation Road, Auckland — Brochure & Availability.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
     },
     {
       "queue_order": 11,
       "url": "https://www.thepropertyfactory.co.nz/property/300-hereford-street-christchurch-central-christchurch",
       "audience": "investor",
-      "proposed_subject": "300 Hereford Street: your investment overview",
-      "status": "awaiting_karan_revision_or_approval"
+      "subject": "300 Hereford Street, Christchurch | Investment Inquiry.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
+    },
+    {
+      "queue_order": 11,
+      "url": "https://www.thepropertyfactory.co.nz/property/300-hereford-street-christchurch-central-christchurch",
+      "audience": "owner",
+      "subject": "300 Hereford Street, Christchurch — Brochure & Availability.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
     },
     {
       "queue_order": 12,
       "url": "https://www.thepropertyfactory.co.nz/property/60-division-street-riccarton-christchurch",
       "audience": "investor",
-      "proposed_subject": "60 Division Street: your investment overview",
-      "status": "awaiting_karan_revision_or_approval"
+      "subject": "60 Division Street, Christchurch | Investment Inquiry.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
+    },
+    {
+      "queue_order": 12,
+      "url": "https://www.thepropertyfactory.co.nz/property/60-division-street-riccarton-christchurch",
+      "audience": "owner",
+      "subject": "60 Division Street, Christchurch — Brochure & Availability.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
     },
     {
       "queue_order": 13,
       "url": "https://www.thepropertyfactory.co.nz/property/138-simeon-street-spreydon-christchurch",
       "audience": "investor",
-      "proposed_subject": "138 Simeon Street: your investment overview",
-      "status": "awaiting_karan_revision_or_approval"
+      "subject": "138 Simeon Street, Christchurch | Investment Inquiry.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
+    },
+    {
+      "queue_order": 13,
+      "url": "https://www.thepropertyfactory.co.nz/property/138-simeon-street-spreydon-christchurch",
+      "audience": "owner",
+      "subject": "138 Simeon Street, Christchurch — Brochure & Availability.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
     },
     {
       "queue_order": 14,
       "url": "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
       "audience": "investor",
-      "proposed_subject": "34 Hillier Place: your investment overview",
-      "status": "awaiting_karan_revision_or_approval"
+      "subject": "34 Hillier Place, Christchurch | Investment Inquiry.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
+    },
+    {
+      "queue_order": 14,
+      "url": "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
+      "audience": "owner",
+      "subject": "34 Hillier Place, Christchurch — Brochure & Availability.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
     },
     {
       "queue_order": 15,
       "url": "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch",
       "audience": "investor",
-      "proposed_subject": "9 Forsyth Street: your investment overview",
-      "status": "awaiting_karan_revision_or_approval"
+      "subject": "9 Forsyth Street, Christchurch | Investment Inquiry.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
+    },
+    {
+      "queue_order": 15,
+      "url": "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch",
+      "audience": "owner",
+      "subject": "9 Forsyth Street, Christchurch — Brochure & Availability.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
     },
     {
       "queue_order": 16,
       "url": "https://www.thepropertyfactory.co.nz/property/362-st-asaph-street-christchurch-central-christchurch",
       "audience": "investor",
-      "proposed_subject": "362 St Asaph Street: your investment overview",
-      "status": "awaiting_karan_revision_or_approval"
+      "subject": "362 St Asaph Street, Christchurch | Investment Inquiry.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
+    },
+    {
+      "queue_order": 16,
+      "url": "https://www.thepropertyfactory.co.nz/property/362-st-asaph-street-christchurch-central-christchurch",
+      "audience": "owner",
+      "subject": "362 St Asaph Street, Christchurch — Brochure & Availability.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
     },
     {
       "queue_order": 17,
       "url": "https://www.thepropertyfactory.co.nz/property/47-49-wychbury-street-spreydon-christchurch",
       "audience": "investor",
-      "proposed_subject": "47–49 Wychbury Street: your investment overview",
-      "status": "awaiting_karan_revision_or_approval"
+      "subject": "47–49 Wychbury Street, Christchurch | Investment Inquiry.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
+    },
+    {
+      "queue_order": 17,
+      "url": "https://www.thepropertyfactory.co.nz/property/47-49-wychbury-street-spreydon-christchurch",
+      "audience": "owner",
+      "subject": "47–49 Wychbury Street, Christchurch — Brochure & Availability.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
     },
     {
       "queue_order": 18,
       "url": "https://www.thepropertyfactory.co.nz/property/29-berry-street-st-albans-christchurch",
       "audience": "investor",
-      "proposed_subject": "29 Berry Street: your investment overview",
-      "status": "awaiting_karan_revision_or_approval"
+      "subject": "29 Berry Street, Christchurch | Investment Inquiry.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
+    },
+    {
+      "queue_order": 18,
+      "url": "https://www.thepropertyfactory.co.nz/property/29-berry-street-st-albans-christchurch",
+      "audience": "owner",
+      "subject": "29 Berry Street, Christchurch — Brochure & Availability.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
     },
     {
       "queue_order": 19,
       "url": "https://www.thepropertyfactory.co.nz/property/2-eversley-street-waimataitai-timaru",
       "audience": "investor",
-      "proposed_subject": "2 Eversley Street: your investment overview",
-      "status": "awaiting_karan_revision_or_approval"
+      "subject": "2 Eversley Street, Timaru | Investment Inquiry.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
+    },
+    {
+      "queue_order": 19,
+      "url": "https://www.thepropertyfactory.co.nz/property/2-eversley-street-waimataitai-timaru",
+      "audience": "owner",
+      "subject": "2 Eversley Street, Timaru — Brochure & Availability.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
     },
     {
       "queue_order": 20,
       "url": "https://www.thepropertyfactory.co.nz/property/111-haverstock-road-sandringham-auckland",
       "audience": "investor",
-      "proposed_subject": "111 Haverstock Road: your investment overview",
-      "status": "awaiting_karan_revision_or_approval"
+      "subject": "111 Haverstock Road, Auckland | Investment Inquiry.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
+    },
+    {
+      "queue_order": 20,
+      "url": "https://www.thepropertyfactory.co.nz/property/111-haverstock-road-sandringham-auckland",
+      "audience": "owner",
+      "subject": "111 Haverstock Road, Auckland — Brochure & Availability.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
     },
     {
       "queue_order": 21,
       "url": "https://www.thepropertyfactory.co.nz/property/4-oakridge-street-halswell-christchurch",
       "audience": "investor",
-      "proposed_subject": "4 Oakridge Street: your investment overview",
-      "status": "awaiting_karan_revision_or_approval"
+      "subject": "4 Oakridge Street, Christchurch | Investment Inquiry.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
+    },
+    {
+      "queue_order": 21,
+      "url": "https://www.thepropertyfactory.co.nz/property/4-oakridge-street-halswell-christchurch",
+      "audience": "owner",
+      "subject": "4 Oakridge Street, Christchurch — Brochure & Availability.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
     },
     {
       "queue_order": 22,
       "url": "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
       "audience": "investor",
-      "proposed_subject": "28 Warrington Street: your investment overview",
-      "status": "awaiting_karan_revision_or_approval"
+      "subject": "28 Warrington Street, Christchurch | Investment Inquiry.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
+    },
+    {
+      "queue_order": 22,
+      "url": "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
+      "audience": "owner",
+      "subject": "28 Warrington Street, Christchurch — Brochure & Availability.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
     },
     {
       "queue_order": 23,
       "url": "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch",
       "audience": "investor",
-      "proposed_subject": "46–48 Rosebery Street: your investment overview",
-      "status": "awaiting_karan_revision_or_approval"
+      "subject": "46–48 Rosebery Street, Christchurch | Investment Inquiry.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
+    },
+    {
+      "queue_order": 23,
+      "url": "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch",
+      "audience": "owner",
+      "subject": "46–48 Rosebery Street, Christchurch — Brochure & Availability.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
     },
     {
       "queue_order": 24,
       "url": "https://www.thepropertyfactory.co.nz/property/44-golf-links-road-shirley-christchurch",
       "audience": "investor",
-      "proposed_subject": "44 Golf Links Road: your investment overview",
-      "status": "awaiting_karan_revision_or_approval"
+      "subject": "44 Golf Links Road, Christchurch | Investment Inquiry.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
+    },
+    {
+      "queue_order": 24,
+      "url": "https://www.thepropertyfactory.co.nz/property/44-golf-links-road-shirley-christchurch",
+      "audience": "owner",
+      "subject": "44 Golf Links Road, Christchurch — Brochure & Availability.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
     },
     {
       "queue_order": 25,
       "url": "https://www.thepropertyfactory.co.nz/property/6-8-lyndon-place-manurewa-auckland",
       "audience": "investor",
-      "proposed_subject": "6–8 Lyndon Place: your investment overview",
-      "status": "awaiting_karan_revision_or_approval"
+      "subject": "6–8 Lyndon Place, Auckland | Investment Inquiry.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
+    },
+    {
+      "queue_order": 25,
+      "url": "https://www.thepropertyfactory.co.nz/property/6-8-lyndon-place-manurewa-auckland",
+      "audience": "owner",
+      "subject": "6–8 Lyndon Place, Auckland — Brochure & Availability.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
     },
     {
       "queue_order": 26,
       "url": "https://www.thepropertyfactory.co.nz/property/300-310-manchester-street-christchurch-central-christchurch",
       "audience": "investor",
-      "proposed_subject": "Manchester Street: your investment overview",
-      "status": "awaiting_karan_revision_or_approval"
+      "subject": "300–310 Manchester Street, Christchurch | Investment Inquiry.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
+    },
+    {
+      "queue_order": 26,
+      "url": "https://www.thepropertyfactory.co.nz/property/300-310-manchester-street-christchurch-central-christchurch",
+      "audience": "owner",
+      "subject": "300–310 Manchester Street, Christchurch — Brochure & Availability.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
     },
     {
       "queue_order": 27,
       "url": "https://www.thepropertyfactory.co.nz/property/fitzgerald-lane-lincoln",
       "audience": "investor",
-      "proposed_subject": "Fitzgerald Lane, Lincoln: your investment overview",
-      "status": "awaiting_karan_revision_or_approval"
+      "subject": "Fitzgerald Lane, Lincoln | Investment Inquiry.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
+    },
+    {
+      "queue_order": 27,
+      "url": "https://www.thepropertyfactory.co.nz/property/fitzgerald-lane-lincoln",
+      "audience": "owner",
+      "subject": "Fitzgerald Lane, Lincoln — Brochure & Availability.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
     },
     {
       "queue_order": 28,
       "url": "https://www.thepropertyfactory.co.nz/property/27-29-kilmarnock-street-riccarton-christchurch",
       "audience": "investor",
-      "proposed_subject": "27–29 Kilmarnock Street: your investment overview",
-      "status": "awaiting_karan_revision_or_approval"
+      "subject": "27–29 Kilmarnock Street, Christchurch | Investment Inquiry.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
+    },
+    {
+      "queue_order": 28,
+      "url": "https://www.thepropertyfactory.co.nz/property/27-29-kilmarnock-street-riccarton-christchurch",
+      "audience": "owner",
+      "subject": "27–29 Kilmarnock Street, Christchurch — Brochure & Availability.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
     },
     {
       "queue_order": 29,
       "url": "https://www.thepropertyfactory.co.nz/property/118-mcfaddens-road-st-albans-christchurch",
       "audience": "investor",
-      "proposed_subject": "118 McFaddens Road: your investment overview",
-      "status": "awaiting_karan_revision_or_approval"
+      "subject": "118 McFaddens Road, Christchurch | Investment Inquiry.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
+    },
+    {
+      "queue_order": 29,
+      "url": "https://www.thepropertyfactory.co.nz/property/118-mcfaddens-road-st-albans-christchurch",
+      "audience": "owner",
+      "subject": "118 McFaddens Road, Christchurch — Brochure & Availability.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
     },
     {
       "queue_order": 30,
       "url": "https://www.thepropertyfactory.co.nz/property/30-seon-place-birkdale-auckland",
       "audience": "investor",
-      "proposed_subject": "30 Seon Place: your investment overview",
-      "status": "awaiting_karan_revision_or_approval"
+      "subject": "30 Seon Place, Auckland | Investment Inquiry.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
+    },
+    {
+      "queue_order": 30,
+      "url": "https://www.thepropertyfactory.co.nz/property/30-seon-place-birkdale-auckland",
+      "audience": "owner",
+      "subject": "30 Seon Place, Auckland — Brochure & Availability.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
     },
     {
       "queue_order": 31,
       "url": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
       "audience": "investor",
-      "proposed_subject": "332 Oxford Terrace: your investment overview",
-      "status": "awaiting_karan_revision_or_approval"
+      "subject": "332 Oxford Terrace, Christchurch | Investment Inquiry.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
+    },
+    {
+      "queue_order": 31,
+      "url": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
+      "audience": "owner",
+      "subject": "332 Oxford Terrace, Christchurch — Brochure & Availability.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
     },
     {
       "queue_order": 32,
       "url": "https://www.thepropertyfactory.co.nz/property/31-bayfield-road-andersons-bay-dunedin",
       "audience": "investor",
-      "proposed_subject": "31 Bayfield Road: your investment overview",
-      "status": "awaiting_karan_revision_or_approval"
+      "subject": "31 Bayfield Road, Dunedin | Investment Inquiry.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
+    },
+    {
+      "queue_order": 32,
+      "url": "https://www.thepropertyfactory.co.nz/property/31-bayfield-road-andersons-bay-dunedin",
+      "audience": "owner",
+      "subject": "31 Bayfield Road, Dunedin — Brochure & Availability.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
     },
     {
       "queue_order": 33,
       "url": "https://www.thepropertyfactory.co.nz/property/canopy-55-deans-avenue-addington-christchurch",
       "audience": "investor",
-      "proposed_subject": "Canopy, Deans Avenue: your investment overview",
-      "status": "awaiting_karan_revision_or_approval"
+      "subject": "Canopy, 55 Deans Avenue, Christchurch | Investment Inquiry.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
+    },
+    {
+      "queue_order": 33,
+      "url": "https://www.thepropertyfactory.co.nz/property/canopy-55-deans-avenue-addington-christchurch",
+      "audience": "owner",
+      "subject": "Canopy, 55 Deans Avenue, Christchurch — Brochure & Availability.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
     },
     {
       "queue_order": 34,
       "url": "https://www.thepropertyfactory.co.nz/property/22-lancaster-road-beach-haven-auckland",
       "audience": "investor",
-      "proposed_subject": "22 Lancaster Road: your investment overview",
-      "status": "awaiting_karan_revision_or_approval"
+      "subject": "22 Lancaster Road, Auckland | Investment Inquiry.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
+    },
+    {
+      "queue_order": 34,
+      "url": "https://www.thepropertyfactory.co.nz/property/22-lancaster-road-beach-haven-auckland",
+      "audience": "owner",
+      "subject": "22 Lancaster Road, Auckland — Brochure & Availability.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
     },
     {
       "queue_order": 35,
       "url": "https://www.thepropertyfactory.co.nz/property/36-marlow-street-st-kilda-dunedin",
       "audience": "investor",
-      "proposed_subject": "36 Marlow Street: your investment overview",
-      "status": "awaiting_karan_revision_or_approval"
+      "subject": "36 Marlow Street, Dunedin | Investment Inquiry.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
+    },
+    {
+      "queue_order": 35,
+      "url": "https://www.thepropertyfactory.co.nz/property/36-marlow-street-st-kilda-dunedin",
+      "audience": "owner",
+      "subject": "36 Marlow Street, Dunedin — Brochure & Availability.",
+      "status": "formula_approved_verify_exact_address_city_when_building"
     },
     {
       "campaign": "Auckland",
       "audience": "owner",
       "proposed_subject": "Your Auckland new-build shortlist",
-      "status": "awaiting_karan_revision_or_approval",
+      "status": "approved_by_karan",
       "creation_authorized": false
     },
     {
       "campaign": "Auckland",
       "audience": "investor",
       "proposed_subject": "Auckland new builds: your investment options",
-      "status": "awaiting_karan_revision_or_approval",
+      "status": "approved_by_karan",
       "creation_authorized": false
     },
     {
       "campaign": "Spreydon",
       "audience": "owner",
       "proposed_subject": "Your Spreydon new-build shortlist",
-      "status": "awaiting_karan_revision_or_approval",
+      "status": "approved_by_karan",
       "creation_authorized": false
     },
     {
       "campaign": "Spreydon",
       "audience": "investor",
       "proposed_subject": "Spreydon new builds: your investment options",
-      "status": "awaiting_karan_revision_or_approval",
+      "status": "approved_by_karan",
       "creation_authorized": false
     },
     {
       "campaign": "Rolleston",
       "audience": "owner",
       "proposed_subject": "Your Rolleston house-and-land shortlist",
-      "status": "awaiting_karan_revision_or_approval",
+      "status": "approved_by_karan",
       "creation_authorized": false
     },
     {
       "campaign": "Rolleston",
       "audience": "investor",
       "proposed_subject": "Rolleston house-and-land investment options",
-      "status": "awaiting_karan_revision_or_approval",
+      "status": "approved_by_karan",
       "creation_authorized": false
     }
-  ]
+  ],
+  "approved_at": "2026-12-06T21:47:10.291435+00:00",
+  "formula_investor": "{Address}, {City} | Investment Inquiry.",
+  "formula_owner": "{Address}, {City} — Brochure & Availability.",
+  "generic_campaigns": "Approved campaign-specific subjects; do not apply property formula; no send/activation approval"
 }

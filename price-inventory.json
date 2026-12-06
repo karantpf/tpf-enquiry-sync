@@ -15372,7 +15372,7 @@
     {
       "id": "3992739000241225038",
       "name": "43 Raymond Street, Fairview Downs, Hamilton - FHB / Owner Occupier",
-      "subject": "Single Level Homes - Hamilton",
+      "subject": "43 Raymond Street, Hamilton — Brochure & Availability.",
       "folder": {
         "name": "Sales Team Templates",
         "id": "3992739000099673465"
@@ -15382,7 +15382,7 @@
         "id": "3992739000000002179"
       },
       "category": "static",
-      "modified_time": "2026-10-01T19:47:32+13:00",
+      "modified_time": "2026-12-06T21:44:39.346Z",
       "content_type": "html",
       "rid": "7fab5fd4-8ee2-4ebf-ad0f-2cd1668b7d66",
       "price_check_enabled": false,
@@ -15413,12 +15413,17 @@
       "active": true,
       "associated": false,
       "last_used_time": "2026-10-15T14:57:48+13:00",
-      "discovered_in_current_run": true
+      "discovered_in_current_run": true,
+      "last_subject_update": {
+        "run": "20261206T214146Z-subject-formula",
+        "verified_at": "2026-12-06T21:47:10.291435+00:00",
+        "body_unchanged": true
+      }
     },
     {
       "id": "3992739000241225035",
       "name": "43 Raymond Street, Fairview Downs, Hamilton - Investor",
-      "subject": "Single Level Homes - Hamilton",
+      "subject": "43 Raymond Street, Hamilton | Investment Inquiry.",
       "folder": {
         "name": "Sales Team Templates",
         "id": "3992739000099673465"
@@ -15428,7 +15433,7 @@
         "id": "3992739000000002179"
       },
       "category": "static",
-      "modified_time": "2026-12-06T21:00:27.814Z",
+      "modified_time": "2026-12-06T21:44:18.789Z",
       "content_type": "html",
       "rid": "10f62d1d-d760-4473-9d17-2e936340975d",
       "price_check_enabled": true,
@@ -15504,6 +15509,11 @@
         "checked_at": "2026-12-06T21:03:38.772205+00:00",
         "state": "verified_after_approved_investor_batch",
         "source_evidence": "runs/20261206T205534Z-investor-batch-01/live.json"
+      },
+      "last_subject_update": {
+        "run": "20261206T214146Z-subject-formula",
+        "verified_at": "2026-12-06T21:47:10.291435+00:00",
+        "body_unchanged": true
       }
     },
     {
@@ -18041,7 +18051,7 @@
     {
       "id": "3992739000245432759",
       "name": "54 Rutherford Street, Chedworth, Hamilton - Investor",
-      "subject": "Hamilton homes from $599,000, close to Chartwell Mall",
+      "subject": "54 Rutherford Street, Hamilton | Investment Inquiry.",
       "folder": {
         "name": "Sales Team Templates",
         "id": "3992739000099673465"
@@ -18051,7 +18061,7 @@
         "id": "3992739000000002179"
       },
       "category": "static",
-      "modified_time": "2026-12-06T21:02:07.304Z",
+      "modified_time": "2026-12-06T21:45:00.393Z",
       "content_type": "html",
       "rid": "4045a3fc-22ec-4bb8-ac81-41351f441a9a",
       "price_check_enabled": true,
@@ -18111,9 +18121,7 @@
           }
         ],
         "unmarked_asking_price_contexts": [],
-        "subject_amounts": [
-          "$599,000"
-        ],
+        "subject_amounts": [],
         "subject_unmarked_asking_prices": [],
         "requires_price_mapping": true,
         "classification": "price_contexts_need_asking_price_scope_review"
@@ -18129,12 +18137,17 @@
         "checked_at": "2026-12-06T21:03:38.772205+00:00",
         "state": "verified_after_approved_investor_batch",
         "source_evidence": "runs/20261206T205534Z-investor-batch-01/live.json"
+      },
+      "last_subject_update": {
+        "run": "20261206T214146Z-subject-formula",
+        "verified_at": "2026-12-06T21:47:10.291435+00:00",
+        "body_unchanged": true
       }
     },
     {
       "id": "3992739000245432756",
       "name": "54 Rutherford Street, Chedworth, Hamilton - O/O and FHB",
-      "subject": "Hamilton homes from $599,000, close to Chartwell Mall",
+      "subject": "54 Rutherford Street, Hamilton — Brochure & Availability.",
       "folder": {
         "name": "Sales Team Templates",
         "id": "3992739000099673465"
@@ -18144,7 +18157,7 @@
         "id": "3992739000000002179"
       },
       "category": "static",
-      "modified_time": "2026-11-14T16:26:35+13:00",
+      "modified_time": "2026-12-06T21:45:19.578Z",
       "content_type": "html",
       "rid": "999504ec-4ffa-4837-98cc-308650dedcef",
       "price_check_enabled": false,
@@ -18165,9 +18178,7 @@
           }
         ],
         "unmarked_asking_price_contexts": [],
-        "subject_amounts": [
-          "$599,000"
-        ],
+        "subject_amounts": [],
         "subject_unmarked_asking_prices": [],
         "requires_price_mapping": true,
         "classification": "price_contexts_need_asking_price_scope_review"
@@ -18177,7 +18188,12 @@
       "active": true,
       "associated": false,
       "last_used_time": "2026-12-03T11:27:36+13:00",
-      "discovered_in_current_run": true
+      "discovered_in_current_run": true,
+      "last_subject_update": {
+        "run": "20261206T214146Z-subject-formula",
+        "verified_at": "2026-12-06T21:47:10.291435+00:00",
+        "body_unchanged": true
+      }
     },
     {
       "id": "3992739000144435118",
@@ -37592,7 +37608,7 @@
     {
       "id": "3992739000251789033",
       "name": "Enquiry - 11 Hobson Street - FHB and Owner-Occupier",
-      "subject": "Your 11 Hobson Street enquiry | Maeroa homes",
+      "subject": "11 Hobson Street, Hamilton — Brochure & Availability.",
       "folder": {
         "name": "Dans Folder",
         "id": "3992739000110561098"
@@ -37602,7 +37618,7 @@
         "id": "3992739000000002179"
       },
       "category": "static",
-      "modified_time": "2026-12-05T02:40:47+13:00",
+      "modified_time": "2026-12-06T21:43:58.762Z",
       "content_type": "html",
       "rid": "f2a8fc64-b091-4b0d-be91-a309384f5916",
       "price_check_enabled": true,
@@ -37647,7 +37663,7 @@
         "requires_price_mapping": true,
         "classification": "price_contexts_need_asking_price_scope_review"
       },
-      "body_cache": "runs/20261204T132622Z/price-edits/3992739000251789033-saved.json",
+      "body_cache": "price-cache/3992739000251789033.json",
       "price_scope_state": "eligible",
       "price_scope_evidence": {
         "use": "explicit current enquiry portfolio selected/approved by Karan in this task; route activation is separately gated",
@@ -37671,12 +37687,17 @@
       "associated": true,
       "last_used_time": "2026-12-06T20:36:32+13:00",
       "metadata_reconciled_from_newer_full_read": true,
-      "discovered_in_current_run": true
+      "discovered_in_current_run": true,
+      "last_subject_update": {
+        "run": "20261206T214146Z-subject-formula",
+        "verified_at": "2026-12-06T21:47:10.291435+00:00",
+        "body_unchanged": true
+      }
     },
     {
       "id": "3992739000251776004",
       "name": "Enquiry - 11 Hobson Street - Investor",
-      "subject": "11 Hobson Street | Hamilton investment enquiry",
+      "subject": "11 Hobson Street, Hamilton | Investment Inquiry.",
       "folder": {
         "name": "Dans Folder",
         "id": "3992739000110561098"
@@ -37686,7 +37707,7 @@
         "id": "3992739000000002179"
       },
       "category": "static",
-      "modified_time": "2026-12-06T19:44:51.267Z",
+      "modified_time": "2026-12-06T21:43:39.176Z",
       "content_type": "html",
       "rid": "5ed98e5b-66e2-4cb5-8df0-f00e747be598",
       "price_check_enabled": true,
@@ -37770,7 +37791,12 @@
       "associated": false,
       "last_used_time": null,
       "metadata_reconciled_from_newer_full_read": true,
-      "discovered_in_current_run": true
+      "discovered_in_current_run": true,
+      "last_subject_update": {
+        "run": "20261206T214146Z-subject-formula",
+        "verified_at": "2026-12-06T21:47:10.291435+00:00",
+        "body_unchanged": true
+      }
     },
     {
       "id": "3992739000251784049",
@@ -38771,7 +38797,7 @@
     {
       "id": "3992739000252046032",
       "name": "Enquiry - Auckland New Builds - Generic",
-      "subject": "Your Auckland new-build enquiry | Homes to compare",
+      "subject": "Your Auckland new-build shortlist",
       "folder": {
         "name": "Dans Folder",
         "id": "3992739000110561098"
@@ -38781,7 +38807,7 @@
         "id": "3992739000000002179"
       },
       "category": "static",
-      "modified_time": "2026-12-04T21:54:55+13:00",
+      "modified_time": "2026-12-06T21:45:38.580Z",
       "content_type": "html",
       "rid": "34b1b9fe-707a-4de6-8def-7f5b58b7399c",
       "price_check_enabled": true,
@@ -38875,12 +38901,17 @@
       "active": true,
       "associated": true,
       "last_used_time": "2026-12-06T20:30:22+13:00",
-      "discovered_in_current_run": true
+      "discovered_in_current_run": true,
+      "last_subject_update": {
+        "run": "20261206T214146Z-subject-formula",
+        "verified_at": "2026-12-06T21:47:10.291435+00:00",
+        "body_unchanged": true
+      }
     },
     {
       "id": "3992739000252019012",
       "name": "Enquiry - Rolleston House and Land Packages - Generic",
-      "subject": "Your Rolleston house & land enquiry | Homes to compare",
+      "subject": "Your Rolleston house-and-land shortlist",
       "folder": {
         "name": "Dans Folder",
         "id": "3992739000110561098"
@@ -38890,7 +38921,7 @@
         "id": "3992739000000002179"
       },
       "category": "static",
-      "modified_time": "2026-12-05T02:38:52+13:00",
+      "modified_time": "2026-12-06T21:46:17.554Z",
       "content_type": "html",
       "rid": "cd615171-bb48-4afe-96da-940776527363",
       "price_check_enabled": true,
@@ -38930,7 +38961,7 @@
         "requires_price_mapping": true,
         "classification": "price_contexts_need_asking_price_scope_review"
       },
-      "body_cache": "runs/20261204T132622Z/price-edits/3992739000252019012-saved.json",
+      "body_cache": "price-cache/3992739000252019012.json",
       "price_scope_state": "eligible",
       "price_scope_evidence": {
         "use": "explicit current enquiry portfolio selected/approved by Karan in this task; route activation is separately gated",
@@ -38966,12 +38997,17 @@
       "associated": true,
       "last_used_time": null,
       "metadata_reconciled_from_newer_full_read": true,
-      "discovered_in_current_run": true
+      "discovered_in_current_run": true,
+      "last_subject_update": {
+        "run": "20261206T214146Z-subject-formula",
+        "verified_at": "2026-12-06T21:47:10.291435+00:00",
+        "body_unchanged": true
+      }
     },
     {
       "id": "3992739000251792041",
       "name": "Enquiry - Spreydon New Builds - Generic",
-      "subject": "Your enquiry about new builds in Spreydon",
+      "subject": "Your Spreydon new-build shortlist",
       "folder": {
         "name": "Dans Folder",
         "id": "3992739000110561098"
@@ -38981,7 +39017,7 @@
         "id": "3992739000000002179"
       },
       "category": "static",
-      "modified_time": "2026-12-04T22:00:43+13:00",
+      "modified_time": "2026-12-06T21:45:58.261Z",
       "content_type": "html",
       "rid": "2f7587b0-57f4-455e-9872-af1c3db04fa9",
       "price_check_enabled": true,
@@ -39065,7 +39101,12 @@
       "active": true,
       "associated": true,
       "last_used_time": "2026-12-06T17:30:56+13:00",
-      "discovered_in_current_run": true
+      "discovered_in_current_run": true,
+      "last_subject_update": {
+        "run": "20261206T214146Z-subject-formula",
+        "verified_at": "2026-12-06T21:47:10.291435+00:00",
+        "body_unchanged": true
+      }
     },
     {
       "id": "3992739000165143406",
