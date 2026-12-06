@@ -1,0 +1,83 @@
+{
+  "templates": [
+    {
+      "id": "3992739000236088292",
+      "name": "All Spreydon Properties - Christchurch",
+      "reviewed_server_modified_time": "2026-08-24T12:04:44+12:00",
+      "fields": [
+        {
+          "xpath": "/html/body/div/table/tbody/tr/td/table/tbody/tr/td/div/table/tbody/tr[6]/td/div/table/tbody/tr/td/div[2]/b[2]/font",
+          "expected_text": "rom $549,000",
+          "source_urls": [
+            "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch",
+            "https://www.thepropertyfactory.co.nz/property/10-12-meadowville-avenue-spreydon-christchurch",
+            "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch",
+            "https://www.thepropertyfactory.co.nz/property/138-simeon-street-spreydon-christchurch",
+            "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
+            "https://www.thepropertyfactory.co.nz/property/47-49-wychbury-street-spreydon-christchurch"
+          ],
+          "aggregation": "min",
+          "role": "generic header"
+        },
+        {
+          "xpath": "/html/body/div/table/tbody/tr/td/table/tbody/tr/td/div/table/tbody/tr[9]/td/div/div/table/tbody/tr/td/table[1]/tbody/tr/td/div/div/table/tbody/tr/td/div/font[1]/b",
+          "expected_text": "$550,000\u00a0\u00a0-\u00a0\u00a0$730,000",
+          "source_urls": [
+            "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch"
+          ],
+          "aggregation": "range",
+          "role": "comparison asking price"
+        },
+        {
+          "xpath": "/html/body/div/table/tbody/tr/td/table/tbody/tr/td/div/table/tbody/tr[12]/td/div/div/table/tbody/tr/td/table[2]/tbody/tr/td/div/div/table/tbody/tr/td/p[7]/span/b",
+          "expected_text": "$699,000\u00a0",
+          "source_urls": [
+            "https://www.thepropertyfactory.co.nz/property/10-12-meadowville-avenue-spreydon-christchurch"
+          ],
+          "aggregation": "range",
+          "role": "comparison asking price"
+        },
+        {
+          "xpath": "/html/body/div/table/tbody/tr/td/table/tbody/tr/td/div/table/tbody/tr[15]/td/div/div/table/tbody/tr/td/table[1]/tbody/tr/td/div/div/table/tbody/tr/td/p[8]/span/b",
+          "expected_text": "$549,000 - $559,000",
+          "source_urls": [
+            "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch"
+          ],
+          "aggregation": "range",
+          "role": "comparison asking price"
+        },
+        {
+          "xpath": "/html/body/div/table/tbody/tr/td/table/tbody/tr/td/div/table/tbody/tr[18]/td/div/div/table/tbody/tr/td/table[2]/tbody/tr/td/div/div/table/tbody/tr/td/p[8]/span/b",
+          "expected_text": "$649,000 - $735,000",
+          "source_urls": [
+            "https://www.thepropertyfactory.co.nz/property/138-simeon-street-spreydon-christchurch"
+          ],
+          "aggregation": "range",
+          "role": "comparison asking price"
+        },
+        {
+          "xpath": "/html/body/div/table/tbody/tr/td/table/tbody/tr/td/div/table/tbody/tr[21]/td/div/div/table/tbody/tr/td/table[1]/tbody/tr/td/div/div/table/tbody/tr/td/p[9]/span/b",
+          "expected_text": "$659,000 - $759,000\u00a0",
+          "source_urls": [
+            "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch"
+          ],
+          "aggregation": "range",
+          "role": "comparison asking price"
+        },
+        {
+          "xpath": "/html/body/div/table/tbody/tr/td/table/tbody/tr/td/div/table/tbody/tr[24]/td/div/div/table/tbody/tr/td/table[2]/tbody/tr/td/div/div/table/tbody/tr/td/p[9]/span/b",
+          "expected_text": "$659,000 - $759,000\u00a0",
+          "source_urls": [
+            "https://www.thepropertyfactory.co.nz/property/47-49-wychbury-street-spreydon-christchurch"
+          ],
+          "aggregation": "range",
+          "role": "comparison asking price"
+        }
+      ],
+      "editor_capability": "blocked older editor NOT_SUPPORTED; no conversion/cloning",
+      "availability_hold": "Meadowville is explicitly in sold-properties; legacy card removal/replacement must preserve existing structure; do not treat empty stock as sale proof",
+      "price_scope": "Currently Available published stock in each named development; generic minimum excludes confirmed sold cards",
+      "body_review_evidence": "price-cache/3992739000236088292.json"
+    }
+  ]
+}

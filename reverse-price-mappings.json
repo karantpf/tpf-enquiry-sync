@@ -1,5 +1,5 @@
 {
-  "run_id": "20261206T013526Z",
+  "run_id": "20261206T133441Z",
   "properties": {
     "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch": [
       {
@@ -22,6 +22,20 @@
         "xpath": "//a[contains(@href,\"utm_content=compare-hillier&\")]/following-sibling::p[2]",
         "verified_price": "$559,000\u2013$659,000",
         "state": "verified_current"
+      },
+      {
+        "template_id": "3992739000236088292",
+        "scope": "Currently Available published stock in each named development; generic minimum excludes confirmed sold cards",
+        "xpath": "/html/body/div/table/tbody/tr/td/table/tbody/tr/td/div/table/tbody/tr[6]/td/div/table/tbody/tr/td/div[2]/b[2]/font",
+        "verified_price": "$539,000",
+        "state": "source_verified_legacy_edit_blocked"
+      },
+      {
+        "template_id": "3992739000236088292",
+        "scope": "Currently Available published stock in each named development; generic minimum excludes confirmed sold cards",
+        "xpath": "/html/body/div/table/tbody/tr/td/table/tbody/tr/td/div/table/tbody/tr[21]/td/div/div/table/tbody/tr/td/table[1]/tbody/tr/td/div/div/table/tbody/tr/td/p[9]/span/b",
+        "verified_price": "$559,000\u2013$659,000",
+        "state": "source_verified_legacy_edit_blocked"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch": [
@@ -51,7 +65,21 @@
         "scope": "Available2-bedroom/2-bathroom current From price;10k cashback claim preserved separately",
         "xpath": null,
         "verified_price": null,
-        "state": "source_verified_api_edit_blocked"
+        "state": "source_verified_legacy_edit_blocked"
+      },
+      {
+        "template_id": "3992739000236088292",
+        "scope": "Currently Available published stock in each named development; generic minimum excludes confirmed sold cards",
+        "xpath": "/html/body/div/table/tbody/tr/td/table/tbody/tr/td/div/table/tbody/tr[6]/td/div/table/tbody/tr/td/div[2]/b[2]/font",
+        "verified_price": "$539,000",
+        "state": "source_verified_legacy_edit_blocked"
+      },
+      {
+        "template_id": "3992739000236088292",
+        "scope": "Currently Available published stock in each named development; generic minimum excludes confirmed sold cards",
+        "xpath": "/html/body/div/table/tbody/tr/td/table/tbody/tr/td/div/table/tbody/tr[15]/td/div/div/table/tbody/tr/td/table[1]/tbody/tr/td/div/div/table/tbody/tr/td/p[8]/span/b",
+        "verified_price": "$539,000",
+        "state": "source_verified_legacy_edit_blocked"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch": [
@@ -75,6 +103,20 @@
         "xpath": "//a[contains(@href,\"utm_content=compare-forsyth&\")]/following-sibling::p[2]",
         "verified_price": "$539,000\u2013$555,000",
         "state": "verified_current"
+      },
+      {
+        "template_id": "3992739000236088292",
+        "scope": "Currently Available published stock in each named development; generic minimum excludes confirmed sold cards",
+        "xpath": "/html/body/div/table/tbody/tr/td/table/tbody/tr/td/div/table/tbody/tr[6]/td/div/table/tbody/tr/td/div[2]/b[2]/font",
+        "verified_price": "$539,000",
+        "state": "source_verified_legacy_edit_blocked"
+      },
+      {
+        "template_id": "3992739000236088292",
+        "scope": "Currently Available published stock in each named development; generic minimum excludes confirmed sold cards",
+        "xpath": "/html/body/div/table/tbody/tr/td/table/tbody/tr/td/div/table/tbody/tr[9]/td/div/div/table/tbody/tr/td/table[1]/tbody/tr/td/div/div/table/tbody/tr/td/div/font[1]/b",
+        "verified_price": "$539,000\u2013$555,000",
+        "state": "source_verified_legacy_edit_blocked"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/328-330-armagh-street-christchurch-central-christchurch": [
@@ -127,7 +169,7 @@
         "scope": "current Oxford offer: development-wide From price;187Fitzgerald is historical referral copy and316million is preserved",
         "xpath": null,
         "verified_price": null,
-        "state": "source_verified_api_edit_blocked"
+        "state": "source_verified_legacy_edit_blocked"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/287-barbadoes-street-christchurch-central-christchurch": [
@@ -159,7 +201,7 @@
         "scope": "development-wide Available From asking price; no named unit restriction",
         "xpath": null,
         "verified_price": null,
-        "state": "source_verified_api_edit_blocked"
+        "state": "source_verified_legacy_edit_blocked"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/29-berry-street-st-albans-christchurch": [
@@ -219,6 +261,20 @@
         "xpath": "//a[contains(@href,\"utm_content=compare-simeon&\")]/following-sibling::p[2]",
         "verified_price": "$699,000",
         "state": "verified_current"
+      },
+      {
+        "template_id": "3992739000236088292",
+        "scope": "Currently Available published stock in each named development; generic minimum excludes confirmed sold cards",
+        "xpath": "/html/body/div/table/tbody/tr/td/table/tbody/tr/td/div/table/tbody/tr[6]/td/div/table/tbody/tr/td/div[2]/b[2]/font",
+        "verified_price": "$539,000",
+        "state": "source_verified_legacy_edit_blocked"
+      },
+      {
+        "template_id": "3992739000236088292",
+        "scope": "Currently Available published stock in each named development; generic minimum excludes confirmed sold cards",
+        "xpath": "/html/body/div/table/tbody/tr/td/table/tbody/tr/td/div/table/tbody/tr[18]/td/div/div/table/tbody/tr/td/table[2]/tbody/tr/td/div/div/table/tbody/tr/td/p[8]/span/b",
+        "verified_price": "$699,000",
+        "state": "source_verified_legacy_edit_blocked"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/27-29-kilmarnock-street-riccarton-christchurch": [
@@ -234,7 +290,7 @@
         "scope": "subject From price;659k struck-through historical body amount intentionally retained",
         "xpath": null,
         "verified_price": null,
-        "state": "source_verified_api_edit_blocked"
+        "state": "source_verified_legacy_edit_blocked"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/15-picton-avenue-riccarton-christchurch": [
@@ -348,7 +404,7 @@
         "scope": "current Available development-wide2/3-bedroom asking-price range; both939k quotes are current upper bounds",
         "xpath": null,
         "verified_price": null,
-        "state": "source_verified_api_edit_blocked"
+        "state": "source_verified_legacy_edit_blocked"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/52-creekside-drive-halswell-christchurch": [
@@ -409,7 +465,7 @@
         "scope": "Available development-wide current asking price; single remaining price collapses old range;45k comparison/yield preserved",
         "xpath": null,
         "verified_price": null,
-        "state": "source_verified_api_edit_blocked"
+        "state": "source_verified_legacy_edit_blocked"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/lot-476-arbor-green-rolleston": [
@@ -514,7 +570,7 @@
         "scope": "Available2/3-bedroom whole-development range; all599k/765k occurrences are current asking-price fields",
         "xpath": null,
         "verified_price": null,
-        "state": "source_verified_api_edit_blocked"
+        "state": "source_verified_legacy_edit_blocked"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/75-randolph-street-woolston-christchurch": [
@@ -523,7 +579,7 @@
         "scope": "Available2-bedroom single-level current asking price; single remaining price collapses old range",
         "xpath": null,
         "verified_price": null,
-        "state": "source_verified_api_edit_blocked"
+        "state": "source_verified_legacy_edit_blocked"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/47-49-wychbury-street-spreydon-christchurch": [
@@ -533,6 +589,36 @@
         "xpath": null,
         "verified_price": null,
         "state": "verified_current"
+      },
+      {
+        "template_id": "3992739000236088292",
+        "scope": "Currently Available published stock in each named development; generic minimum excludes confirmed sold cards",
+        "xpath": "/html/body/div/table/tbody/tr/td/table/tbody/tr/td/div/table/tbody/tr[6]/td/div/table/tbody/tr/td/div[2]/b[2]/font",
+        "verified_price": "$539,000",
+        "state": "source_verified_legacy_edit_blocked"
+      },
+      {
+        "template_id": "3992739000236088292",
+        "scope": "Currently Available published stock in each named development; generic minimum excludes confirmed sold cards",
+        "xpath": "/html/body/div/table/tbody/tr/td/table/tbody/tr/td/div/table/tbody/tr[24]/td/div/div/table/tbody/tr/td/table[2]/tbody/tr/td/div/div/table/tbody/tr/td/p[9]/span/b",
+        "verified_price": "$659,000\u2013$759,000",
+        "state": "source_verified_legacy_edit_blocked"
+      }
+    ],
+    "https://www.thepropertyfactory.co.nz/property/10-12-meadowville-avenue-spreydon-christchurch": [
+      {
+        "template_id": "3992739000236088292",
+        "scope": "Currently Available published stock in each named development; generic minimum excludes confirmed sold cards",
+        "xpath": "/html/body/div/table/tbody/tr/td/table/tbody/tr/td/div/table/tbody/tr[6]/td/div/table/tbody/tr/td/div[2]/b[2]/font",
+        "verified_price": "$539,000",
+        "state": "source_verified_legacy_edit_blocked"
+      },
+      {
+        "template_id": "3992739000236088292",
+        "scope": "Currently Available published stock in each named development; generic minimum excludes confirmed sold cards",
+        "xpath": "/html/body/div/table/tbody/tr/td/table/tbody/tr/td/div/table/tbody/tr[12]/td/div/div/table/tbody/tr/td/table[2]/tbody/tr/td/div/div/table/tbody/tr/td/p[7]/span/b",
+        "verified_price": null,
+        "state": "source_verified_legacy_edit_blocked"
       }
     ]
   }

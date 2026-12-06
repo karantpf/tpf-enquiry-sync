@@ -97,6 +97,35 @@ for id,(slug,old,new,scope,beds) in legacy.items():
   assert replacements,'Old quote drifted; re-review required'
   add(t,replacements,[{'url':p['url'],'scope':scope,'stock_rows':rows,'source_checked_at':p['checked_at'],'preserved':'All rents, yields, historical comparisons and unrelated amounts'}])
  except AssertionError as e:issues.append({'id':id,'property':p.get('url',slug),'issue':str(e)})
-plan={'created_at':datetime.datetime.now(datetime.timezone.utc).isoformat(),'scope':'live active and confirmed in-use templates; only exact reviewed locations are executable; unresolved scope/capability stays visible','planned_template_updates':plans,'mapped_templates':mapped,'mapping_exceptions':issues}
+held=[]
+# Exact reviewed legacy multi-property locations remain maintained, but not guessed
+# into whole-string replacements when the same quote occurs in different cards.
+multi_path=ROOT/'reviewed-multi-property-prices.json'
+for rule in (json.loads(multi_path.read_text())['templates'] if multi_path.exists() else []):
+ t=byid.get(rule['id'])
+ if not t or not eligible(t):continue
+ try:
+  assert t['body_state']=='current_body_cached','Current complete body required'
+  stamp=lambda v:int(datetime.datetime.fromisoformat(v.replace('Z','+00:00')).timestamp())
+  assert stamp(t['modified_time'])==stamp(rule['reviewed_server_modified_time']),'Body changed; re-review legacy card locators'
+  tree=html.fromstring(body(t));evidence=[];changed=[];sold=[]
+  for f in rule['fields']:
+   ns=tree.xpath(f['xpath']);assert len(ns)==1 and ns[0].text_content()==f['expected_text'],'Legacy price locator/text drift'
+   sources=[live[u] for u in f['source_urls']]
+   sold_sources=[p for p in sources if p['status']=='sold_out']
+   sold.extend(p['url'] for p in sold_sources)
+   active_sources=[p for p in sources if p['status']!='sold_out']
+   assert all(p['status']=='active' and not p.get('stock_error') for p in active_sources),'Live source unavailable; never infer sale'
+   vals=[r['Price'] for p in active_sources for r in available(p)]
+   new=None if not vals else money(min(vals))+('–'+money(max(vals)) if f['aggregation']=='range' and min(vals)!=max(vals) else '')
+   ev={'urls':f['source_urls'],'xpath':f['xpath'],'old':f['expected_text'],'current':new,'scope':rule['price_scope'],'role':f['role'],'confirmed_sold_urls':[p['url'] for p in sold_sources]}
+   evidence.append(ev)
+   old_numbers=[int(s.replace(',','')) for s in re.findall(r'\$\s*([\d,]+)',f['expected_text'])]
+   new_numbers=[int(s.replace(',','')) for s in re.findall(r'\$([\d,]+)',new or '')]
+   if new is not None and old_numbers!=new_numbers:changed.append(ev)
+  item={'id':t['id'],'name':t['name'],'state':'reviewed_legacy_price_and_availability_edit_blocked','price_changes':changed,'confirmed_sold_comparisons':sorted(set(sold)),'reason':rule['editor_capability'],'availability_hold':rule['availability_hold'],'evidence':evidence}
+  held.append(item);mapped.append({'id':t['id'],'name':t['name'],'evidence':evidence,'state':item['state'],'static_asking_price_locations':len(rule['fields'])})
+ except (KeyError,ValueError,AssertionError) as e:issues.append({'id':rule['id'],'issue':str(e),'state':'legacy_multi_property_mapping_hold'})
+plan={'created_at':datetime.datetime.now(datetime.timezone.utc).isoformat(),'scope':'live active and confirmed in-use templates; only exact reviewed locations are executable; unresolved scope/capability stays visible','planned_template_updates':plans,'held_template_updates':held,'mapped_templates':mapped,'mapping_exceptions':issues}
 (RUN/'dry-run.json').write_text(json.dumps(plan,indent=2,ensure_ascii=False)+'\n')
 print(json.dumps({'planned':len(plans),'mapped':len(mapped),'exceptions':issues,'changes':[{'id':p['id'],'name':p['name'],'replacements':p['replacements']} for p in plans]},ensure_ascii=False))

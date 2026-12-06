@@ -1,0 +1,8 @@
+{
+  "checked_at": "2026-12-06T13:39:13.455Z",
+  "api": {
+    "success": false,
+    "error": "Error: Save failed 3992739000237759036 {\"email_templates\":[{\"code\":\"NOT_SUPPORTED\",\"details\":{\"api_name\":\"content_type\",\"json_path\":\"$.email_templates[0].content_type\"},\"message\":\"api not supported in this version\",\"status\":\"error\"}]}"
+  },
+  "browser": "the gaas-browser node_repl sandbox cannot be disabled; failed before connection"
+}
