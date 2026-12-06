@@ -1,0 +1,26 @@
+[
+  {
+    "case": "under_contract_retained",
+    "passed": true
+  },
+  {
+    "case": "sold_excluded",
+    "passed": true
+  },
+  {
+    "case": "reserved_retained",
+    "passed": true
+  },
+  {
+    "case": "missing_status_held",
+    "passed": true
+  },
+  {
+    "case": "empty_not_sale",
+    "passed": true
+  },
+  {
+    "case": "live_coe_lot47_under_contract_939000_matches_template",
+    "passed": true
+  }
+]

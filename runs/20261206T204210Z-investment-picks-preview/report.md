@@ -1,0 +1,3 @@
+Rule updated in policy/executable selector/scheduled prompt and read back; Under Contract retained until Sold. Coe939k discrepancy closed locally and canonical Slack task updated. No Zoho template edited in this run.
+
+36InvestmentPick collection members across3pages queued. Raymond existing investor found; local Hobson-style preview fact-reviewed against exact live page/stock. Rent570–590,yield5.04%,weeklyshortfall177,asking599k,2bed/1bath/1car,single-level57m²,Q3 2027. Growth5.71% has contradictory10/20-year labels on the page; preview does not assert a period. Cashflow link verified. All links/images pass;desktop/mobile previews inspected. Review gate is the user's explicit instruction,not an extra skill permission gate. No sends/activation/newroutes/generic edits.

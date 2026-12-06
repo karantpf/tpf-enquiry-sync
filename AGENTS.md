@@ -1,3 +1,5 @@
+Latest price authority — Karan,7December2026: retain published asking prices for Under Contract and other explicit non-Sold lots until Sold. The exact live website is authoritative for the matching advertised property/unit/group. This supersedes every earlier Available-only scope. Do not describe Under Contract lots as available. Missing status/page/price stays an exception.
+
 # Current authority: two separate tasks (4 December 2026)
 
 Read price-policy.json, sync.md and creation.md. Karan clarified that Jess’s tags in Upcoming Listings column K request new templates; price maintenance applies to existing templates for live active TPF properties that are still in use. This supersedes the older blanket historical-library audit. Exclude deleted, retired, unused and historical templates. Do not resume the 1763-body sweep. Metadata and caches are retained as discovery/history, not an edit allowlist or coverage target.

@@ -3,7 +3,7 @@
   "templates": [
     {
       "id": "3992739000237759036",
-      "scope": "current Available development-wide2/3-bedroom asking-price range; both939k quotes are current upper bounds",
+      "scope": "current unsold (including Under Contract until Sold) development-wide2/3-bedroom asking-price range; both939k quotes are current upper bounds",
       "reviewed_replacements": [
         {
           "field": "content",
@@ -17,12 +17,12 @@
       "editor_capability": "blocked NOT_SUPPORTED in current connector; remain eligible, never an exclusion",
       "quotes_are_current_asking_not_rent_or_history": true,
       "source_filter": {
-        "Status": "Available"
+        "Status": "unsold (including Under Contract until Sold)"
       }
     },
     {
       "id": "3992739000206234913",
-      "scope": "development-wide Available From asking price; no named unit restriction",
+      "scope": "development-wide unsold (including Under Contract until Sold) From asking price; no named unit restriction",
       "reviewed_replacements": [
         {
           "field": "content",
@@ -36,7 +36,7 @@
       "editor_capability": "blocked NOT_SUPPORTED in current connector; remain eligible, never an exclusion",
       "quotes_are_current_asking_not_rent_or_history": true,
       "source_filter": {
-        "Status": "Available"
+        "Status": "unsold (including Under Contract until Sold)"
       }
     },
     {
@@ -55,12 +55,12 @@
       "editor_capability": "blocked NOT_SUPPORTED in current connector; remain eligible, never an exclusion",
       "quotes_are_current_asking_not_rent_or_history": true,
       "source_filter": {
-        "Status": "Available"
+        "Status": "unsold (including Under Contract until Sold)"
       }
     },
     {
       "id": "3992739000188322344",
-      "scope": "Available2/3-bedroom whole-development range; all599k/765k occurrences are current asking-price fields",
+      "scope": "unsold (including Under Contract until Sold)2/3-bedroom whole-development range; all599k/765k occurrences are current asking-price fields",
       "reviewed_replacements": [
         {
           "field": "content",
@@ -88,12 +88,12 @@
       "editor_capability": "blocked NOT_SUPPORTED in current connector; remain eligible, never an exclusion",
       "quotes_are_current_asking_not_rent_or_history": true,
       "source_filter": {
-        "Status": "Available"
+        "Status": "unsold (including Under Contract until Sold)"
       }
     },
     {
       "id": "3992739000216248174",
-      "scope": "Available2-bedroom/2-bathroom current From price;10k cashback claim preserved separately",
+      "scope": "unsold (including Under Contract until Sold)2-bedroom/2-bathroom current From price;10k cashback claim preserved separately",
       "reviewed_replacements": [
         {
           "field": "content",
@@ -107,7 +107,7 @@
       "editor_capability": "blocked NOT_SUPPORTED in current connector; remain eligible, never an exclusion",
       "quotes_are_current_asking_not_rent_or_history": true,
       "source_filter": {
-        "Status": "Available"
+        "Status": "unsold (including Under Contract until Sold)"
       }
     },
     {
@@ -126,12 +126,12 @@
       "editor_capability": "blocked NOT_SUPPORTED in current connector; remain eligible, never an exclusion",
       "quotes_are_current_asking_not_rent_or_history": true,
       "source_filter": {
-        "Status": "Available"
+        "Status": "unsold (including Under Contract until Sold)"
       }
     },
     {
       "id": "3992739000211098161",
-      "scope": "Available development-wide current asking price; single remaining price collapses old range;45k comparison/yield preserved",
+      "scope": "unsold (including Under Contract until Sold) development-wide current asking price; single remaining price collapses old range;45k comparison/yield preserved",
       "reviewed_replacements": [
         {
           "field": "content",
@@ -152,12 +152,12 @@
       "editor_capability": "blocked NOT_SUPPORTED in current connector; remain eligible, never an exclusion",
       "quotes_are_current_asking_not_rent_or_history": true,
       "source_filter": {
-        "Status": "Available"
+        "Status": "unsold (including Under Contract until Sold)"
       }
     },
     {
       "id": "3992739000219959636",
-      "scope": "Available2-bedroom single-level current asking price; single remaining price collapses old range",
+      "scope": "unsold (including Under Contract until Sold)2-bedroom single-level current asking price; single remaining price collapses old range",
       "reviewed_replacements": [
         {
           "field": "content",
@@ -185,7 +185,7 @@
       "editor_capability": "blocked NOT_SUPPORTED in current connector; remain eligible, never an exclusion",
       "quotes_are_current_asking_not_rent_or_history": true,
       "source_filter": {
-        "Status": "Available"
+        "Status": "unsold (including Under Contract until Sold)"
       }
     },
     {
@@ -193,7 +193,7 @@
       "scope": "development-wide one-bedroom From price;440\u2013500weekly rental appraisal preserved",
       "source": "https://www.thepropertyfactory.co.nz/property/300-hereford-street-christchurch-central-christchurch",
       "source_filter": {
-        "Status": "Available"
+        "Status": "unsold (including Under Contract until Sold)"
       },
       "reviewed_replacements": [
         {
@@ -216,10 +216,10 @@
     },
     {
       "id": "3992739000231825154",
-      "scope": "Available two/three-bedroom development range, plus two-bedroom From price",
+      "scope": "unsold (including Under Contract until Sold) two/three-bedroom development range, plus two-bedroom From price",
       "source": "https://www.thepropertyfactory.co.nz/property/47-49-wychbury-street-spreydon-christchurch",
       "source_filter": {
-        "Status": "Available"
+        "Status": "unsold (including Under Contract until Sold)"
       },
       "reviewed_replacements": [
         {
@@ -242,10 +242,10 @@
     },
     {
       "id": "3992739000246688277",
-      "scope": "Armagh Mews/328\u2013330Armagh: Available three-bedroom/two-bathroom/garage From price",
+      "scope": "Armagh Mews/328\u2013330Armagh: unsold (including Under Contract until Sold) three-bedroom/two-bathroom/garage From price",
       "source": "https://www.thepropertyfactory.co.nz/property/328-330-armagh-street-christchurch-central-christchurch",
       "source_filter": {
-        "Status": "Available"
+        "Status": "unsold (including Under Contract until Sold)"
       },
       "reviewed_replacements": [
         {
@@ -261,10 +261,10 @@
     },
     {
       "id": "3992739000246455089",
-      "scope": "Armagh Mews/328\u2013330Armagh: Available three-bedroom/two-bathroom/garage From price",
+      "scope": "Armagh Mews/328\u2013330Armagh: unsold (including Under Contract until Sold) three-bedroom/two-bathroom/garage From price",
       "source": "https://www.thepropertyfactory.co.nz/property/328-330-armagh-street-christchurch-central-christchurch",
       "source_filter": {
-        "Status": "Available"
+        "Status": "unsold (including Under Contract until Sold)"
       },
       "reviewed_replacements": [
         {

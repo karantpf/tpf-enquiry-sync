@@ -3,16 +3,19 @@ from pathlib import Path
 from lxml import html
 import collections,datetime,hashlib,json,re,os
 from template_native_content import body_fingerprint
+from price_stock_scope import unsold_priced_rows
 ROOT=Path(__file__).resolve().parents[1];RUN=ROOT/'runs'/os.environ.get('TPF_SYNC_RUN_ID','all-template-price-scope')
 idx=json.loads((ROOT/'price-inventory.json').read_text());byid={x['id']:x for x in idx['templates']}
 policy=json.loads((ROOT/'price-policy.json').read_text())
 def eligible(t):return policy.get('scope_mode')!='live_active_in_use' or t.get('price_scope_state')=='eligible'
 live={p['url']:p for p in json.loads((RUN/'live.json').read_text())};plans=[];mapped=[];issues=[]
 def money(n):return '$'+f'{int(n):,}'
-def available(p):return [r for r in p.get('stock_rows',[]) if str(r.get('Status','')).lower()=='available' and isinstance(r.get('Price'),(int,float))]
+def available(p):return unsold_priced_rows(p) # Historical function name; includes Under Contract until Sold.
 def rangeprice(p):
  rows=available(p)
- if p['status']!='active' or p.get('stock_error') or not rows:raise ValueError('No verified Available stock price')
+ if p['status']!='active' or p.get('stock_error') or not rows:raise ValueError('No verified unsold stock price')
+ headline=p.get('headline_price',{});low=headline.get('low');high=headline.get('high')
+ if isinstance(low,(int,float)) and low>0:return money(low)+('–'+money(high) if isinstance(high,(int,float)) and high>low else '')
  vals=[r['Price'] for r in rows];return money(min(vals))+('–'+money(max(vals)) if min(vals)!=max(vals) else '')
 def body(t):
  d=json.loads((ROOT/t['body_cache']).read_text());return d.get('mail_content') or d['content']
@@ -37,7 +40,7 @@ for m in json.loads((ROOT/'design-manifests.json').read_text())['templates']:
   try:
    p=live[c['url']];new=rangeprice(p);nodes=tree.xpath(c['price_xpath']);assert len(nodes)==1,'Price locator missing/ambiguous'
    old=nodes[0].text_content().strip();assert re.fullmatch(r'\$[\d,]+(?:–\$[\d,]+)?',old),'Unexpected price text'
-   evidence.append({'url':c['url'],'scope':'all currently Available published stock rows','old':old,'current':new,'xpath':c['price_xpath'],'source_checked_at':p['checked_at']})
+   evidence.append({'url':c['url'],'scope':'all currently unsold published stock rows (Under Contract retained until Sold)','old':old,'current':new,'xpath':c['price_xpath'],'source_checked_at':p['checked_at']})
    if old!=new:
     assert content.count(old)==1,'Repeated price requires per-location mapping'
     replacements.append({'field':'content','before':old,'after':new,'count':1})
@@ -46,9 +49,9 @@ for m in json.loads((ROOT/'design-manifests.json').read_text())['templates']:
  try:
   sources=[live[m['primary_url']]] if m.get('primary_url') else [live[c['url']] for c in m.get('cards',m.get('comparisons',[])) if 'Rolleston' not in m['name'] or c['slug'].startswith('lot-')]
   if any(p['status']!='active' or p.get('stock_error') for p in sources):raise ValueError('Header source unavailable')
-  prices=[r['Price'] for p in sources for r in available(p)];assert prices,'No Available header price'
+  prices=[p.get('headline_price',{}).get('low') or min(r['Price'] for r in available(p)) for p in sources];assert prices,'No unsold header price'
   nodes=tree.xpath(m.get('header_price_xpath','//h1/following-sibling::p[1]/span'));assert len(nodes)==1,'Header locator missing/ambiguous'
-  old=nodes[0].text_content().strip();new=money(min(prices));evidence.append({'urls':[p['url'] for p in sources],'scope':'Available-stock minimum; Rolleston lots only for Rolleston header','old':old,'current':new,'xpath':m.get('header_price_xpath')})
+  old=nodes[0].text_content().strip();new=money(min(prices));evidence.append({'urls':[p['url'] for p in sources],'scope':'Unsold-stock minimum; Rolleston lots only for Rolleston header','old':old,'current':new,'xpath':m.get('header_price_xpath')})
   if old!=new:
    assert content.count(old)==1,'Repeated header price requires per-location mapping'
    replacements.append({'field':'content','before':old,'after':new,'count':1})
@@ -60,7 +63,7 @@ for rule in review_rules:
  if not t or not eligible(t) or t.get('body_state')!='current_body_cached':continue
  try:
   p=live[rule['source']];rows=available(p);assert p['status']=='active' and not p.get('stock_error') and rows,'Source not verified'
-  vals=[r['Price'] for r in rows];quotes={'min':money(min(vals)),'max':money(max(vals)),'range':rangeprice(p)};working={'content':body(t),'subject':t['subject']};edits=[]
+  vals=[r['Price'] for r in rows];headline=p.get('headline_price',{});quotes={'min':money(headline.get('low') or min(vals)),'max':money(headline.get('high') or max(vals)),'range':rangeprice(p)};working={'content':body(t),'subject':t['subject']};edits=[]
   for field in rule['reviewed_replacements']:
    old=field['current_quote'];new=quotes[field['source_aggregation']];value=working[field['field']]
    if old==new:assert value.count(old)==field['count'],'Quote count changed; re-review'

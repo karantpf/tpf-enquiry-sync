@@ -1,3 +1,5 @@
+Latest price correction — Karan,7December2026: retain published prices until the unit/lot is explicitly Sold, including Under Contract. Coe Lot47 is Under Contract at$939,000 and the website headline remains$679,000–$939,000; the earlier$939,000→$929,000 alert was an Available-only false positive and is closed. Website is authoritative for matching property/unit/group prices; earlier Available-only discrepancy calculations are historical and must be recomputed.
+
 # Latest run:5December2026
 
 Eight confirmed live/current-use templates have source-verified stale prices but the API rejects their older editor (NOT_SUPPORTED, including subject-only); browser fallback also fails before connection. They remain eligible but blocked, never excluded for design. Three other in-use templates require asking-price group/stage clarification. Exact names, IDs, old/new prices, source evidence and decisions are in runs/20261204T132622Z/report.md and the canonical Slack task.

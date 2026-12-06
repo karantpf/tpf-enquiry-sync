@@ -1,3 +1,7 @@
+Investment Picks request — Karan,7December2026: prepare investor templates for all live Investment Picks using the Hobson content/design pattern and live website/cashflow information. Build exactly one local preview now,show it before any Zoho update,then iterate with Karan. Raymond chosen first,Rutherford next. This authorizes preview work,not bulk Zoho investor rollout.
+
+Latest price correction — Karan,7December2026: retain published prices until the unit/lot is explicitly Sold, including Under Contract. Coe Lot47 is Under Contract at$939,000 and the website headline remains$679,000–$939,000; the earlier$939,000→$929,000 alert was an Available-only false positive and is closed. Website is authoritative for matching property/unit/group prices; earlier Available-only discrepancy calculations are historical and must be recomputed.
+
 ## Latest scope clarification — 4 December 2026
 
 Karan clarified two separate tasks: Jess’s tags in Upcoming Listings column K drive new-template creation after duplicate/live-listing checks; the cloud price job maintains existing templates for live active properties that are still in use. Deleted, retired, unused and historical templates are excluded. This supersedes the earlier blanket all-template baseline. Existing design/deployment approvals and no-send/no-activation gates still apply.

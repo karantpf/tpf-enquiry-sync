@@ -6,6 +6,7 @@ from urllib.request import Request,urlopen
 from urllib.parse import quote,urlsplit,urlencode
 from lxml import html
 from build_register import ROOT,now,dump
+from price_stock_scope import unsold_priced_rows
 RUN_DIR=ROOT/'runs'/os.environ.get('TPF_SYNC_RUN_ID',datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%SZ'))
 TOKEN=re.compile(r'pat[A-Za-z0-9]{10,}\.[A-Za-z0-9]{20,}')
 def get(url,headers=None):
@@ -65,7 +66,7 @@ def read_live(url):
   elif not rows and not stock_error:stock_error='Published stock table empty; not evidence of sale'
   statuses=[str(x.get('Status','')).lower() for x in rows]
   sold=category=='sold-properties' or bool(rows) and all(s=='sold' for s in statuses)
-  status='sold_out' if sold else ('active' if any(s=='available' for s in statuses) else 'accessible')
+  status='sold_out' if sold else ('active' if unsold_priced_rows({'stock_rows':rows}) else 'accessible')
   return {'url':url,'final_url':final,'checked_at':checked,'title':title,'status':status,'category':category,'headline_price':{'low':price('price'),'high':price('price-high')},'price_locator':'exact primary sidebar / published stock rows','stock_table':table_name,'stock_rows':rows,'stock_error':stock_error,'sale_status_evidence':'primary category sold-properties or every nonempty published stock row explicitly Sold' if sold else 'No explicit sold-out evidence; never inferred from absence','source_sha256':hashlib.sha256(raw.encode()).hexdigest(),'snapshot_sha256':hashlib.sha256(redacted.encode()).hexdigest(),'snapshot_redacted':redacted!=raw,'snapshot':str(path.relative_to(ROOT))}
  except Exception as e:return {'url':url,'checked_at':checked,'status':'exception','error':TOKEN.sub('[REDACTED_AIRTABLE_TOKEN]',str(e))}
 def main():

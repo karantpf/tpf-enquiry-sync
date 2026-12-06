@@ -36,5 +36,13 @@
   },
   "price_job_creates_templates": false,
   "eligibility": "Verify exact live primary/advertised offer plus current template use from explicit current register approval, active association/usage, or sheet request reconciled with Zoho; unknown use is held for review. A FALSE checkbox alone is not a creation instruction or proof that no template exists.",
-  "historical_baseline": "Stopped by latest user instruction. Existing caches retained as history; unread historical bodies are not current coverage blockers."
+  "historical_baseline": "Stopped by latest user instruction. Existing caches retained as history; unread historical bodies are not current coverage blockers.",
+  "stock_price_status_rule": {
+    "authority": "Karan7Dec2026",
+    "include": "Every explicit non-Sold published unit/lot status, including Under Contract and Reserved; same unit/group as advertised",
+    "exclude": "Explicit Sold rows; unknown/missing status or missing numeric price held for reconciliation",
+    "headline": "Exact live website headline is authoritative for a matching development-wide offer; do not label Under Contract as available",
+    "source": "Live webpage and its published stock table; no standalone PDF override",
+    "supersedes": "All earlier Available-only price scopes, including generic cards"
+  }
 }

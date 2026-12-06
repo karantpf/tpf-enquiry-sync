@@ -22,10 +22,6 @@
       "status": "blocked",
       "templates": [
         {
-          "id": "3992739000237759036",
-          "name": "Coe Street - Christchurch"
-        },
-        {
           "id": "3992739000206234913",
           "name": "300 - 310 Manchester Street - Marketing Email"
         },
@@ -267,5 +263,11 @@
   "historical_global_baseline_alert_retired": true,
   "current_scope_evidence": "active-price-scope.json",
   "creation_reconciliation": "runs/active-scope-2026-12-04/creation-requests.json",
-  "last_scope_run_id": "20261204T132622Z"
+  "last_scope_run_id": "20261204T132622Z",
+  "resolved": {
+    "false-price-discrepancy:coe-available-only": {
+      "reason": "Karan clarified retain Under Contract until Sold; Lot47 is Under Contract at939000; website upper price939000 matches existing template",
+      "evidence": "runs/20261206T204210Z-investment-picks-preview/live.json"
+    }
+  }
 }
