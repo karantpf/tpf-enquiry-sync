@@ -1,0 +1,13 @@
+{
+  "updated_at": "2026-12-06T19:25:12.266856+00:00",
+  "templates": [
+    {
+      "id": "3992739000251776004",
+      "request": "Update Hobson investor with supplied HTML",
+      "run": "runs/20261206T192206Z-hobson-investor",
+      "state": "awaiting_financial_source_choice",
+      "question": "Keep supplied/live-page figures despite linked-PDF discrepancy, or omit numeric panel?",
+      "remote_unchanged": true
+    }
+  ]
+}

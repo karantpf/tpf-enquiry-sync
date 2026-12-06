@@ -1,0 +1,37 @@
+{
+  "checked_at": "2026-12-06T19:25:12.266508+00:00",
+  "id": "3992739000251776004",
+  "previously_saved_in_zoho": true,
+  "source_file": "user-supplied.html",
+  "design_instruction_source": "User request only; attachment treated as supplied HTML content, not independent instructions",
+  "asking_price": {
+    "current_available_minimum": 599000,
+    "available_configuration": "2 bedrooms / 2 bathrooms / 1 carpark",
+    "three_bedroom_status": "All published 3-bedroom rows Sold"
+  },
+  "financial_conflict": {
+    "supplied_and_live_webpage": {
+      "rent": "$600\u2013$750",
+      "gross_yield": "5.34%\u20135.39%",
+      "weekly_cashflow": "\u2212$89 to \u2212$80",
+      "historical_growth": "5.39%"
+    },
+    "linked_pdf": {
+      "rent": "$615 / $735",
+      "yield": "5.34% / 5.39%",
+      "weekly_cost": "($147) / ($149)",
+      "capital_growth_assumption": "5.00%"
+    },
+    "resolution": "Awaiting user choice already requested; do not choose or remotely overwrite before answer"
+  },
+  "primary_classification": "investment-picks",
+  "webpage_financial_excerpt": [
+    "Investment OverviewView Property Cashflow$600 - $750Expected Weekly Rent5.34% - 5.39%Gross Yield($89) - ($80)Weekly Cashflow5.39%Capital Growth Rate 20 year averageDisclaimer: The figures shown above are indicative estimates only and are provided for general information purposes. Expected rent, yields, cashflow, and capital growth are not guaranteed and may change based on market conditions, interest rates, costs, and individual circumstances.View Property Cashflow"
+  ],
+  "live_listing_evidence": "live.json",
+  "pdf_evidence": "cashflow.pdf / cashflow.txt",
+  "comparison_properties": "Rutherford / existing approved Storey / Raymond; all active, Vardon excluded",
+  "preserve_existing_name_subject_folder_module_category": true,
+  "other_investor_redesigns": "Not authorized by this single-template update request",
+  "remote_update_performed": false
+}
