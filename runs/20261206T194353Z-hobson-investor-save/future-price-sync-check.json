@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "template_id": "3992739000251776004",
+  "mapped_asking_price_locations": 4,
+  "unintended_financial_metric_edits": 0,
+  "evidence": [
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/54-rutherford-street-chedworth-hamilton",
+      "scope": "all currently Available published stock rows",
+      "old": "$599,000\u2013$619,000",
+      "current": "$599,000\u2013$619,000",
+      "xpath": "//a[contains(@href,\"utm_content=compare-rutherford&\")]/following-sibling::p[2]",
+      "source_checked_at": "2026-12-06T19:44:14.495781+00:00"
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/68-storey-avenue-forest-lake-hamilton",
+      "scope": "all currently Available published stock rows",
+      "old": "$599,000\u2013$699,000",
+      "current": "$599,000\u2013$699,000",
+      "xpath": "//a[contains(@href,\"utm_content=compare-storey&\")]/following-sibling::p[2]",
+      "source_checked_at": "2026-12-06T19:44:14.496042+00:00"
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/43-raymond-street-fairview-downs-hamilton",
+      "scope": "all currently Available published stock rows",
+      "old": "$599,000",
+      "current": "$599,000",
+      "xpath": "//a[contains(@href,\"utm_content=compare-raymond&\")]/following-sibling::p[2]",
+      "source_checked_at": "2026-12-06T19:44:15.036823+00:00"
+    },
+    {
+      "urls": [
+        "https://www.thepropertyfactory.co.nz/property/11-hobson-street-maeroa-hamilton"
+      ],
+      "scope": "Available-stock minimum; Rolleston lots only for Rolleston header",
+      "old": "$599,000",
+      "current": "$599,000",
+      "xpath": "//h1/following-sibling::p[2]/span"
+    }
+  ]
+}

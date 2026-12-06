@@ -37636,7 +37636,7 @@
         "id": "3992739000000002179"
       },
       "category": "static",
-      "modified_time": "2026-12-05T02:41:18+13:00",
+      "modified_time": "2026-12-06T19:44:51.267Z",
       "content_type": "html",
       "rid": "5ed98e5b-66e2-4cb5-8df0-f00e747be598",
       "price_check_enabled": true,
@@ -37652,15 +37652,31 @@
         "body_amount_contexts": [
           {
             "value": "$599,000",
-            "context": "Your 11 Hobson Street details and more Hamilton homes to compare. PROPERTY INVESTMENT 11 Hobson Street Maeroa, Hamilton \u00b7 From $599,000 Hi ${!Contacts.First_Name}, Thanks for enquiring about 11 Hobson Street . This Maeroa development currently has two-bedroom layou"
+            "context": "ties with me.\u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c 11 Hobson Street Investment Pick Maeroa, Hamilton \u00b7 From $599,000 Hi ${!Contacts.First_Name}, Thanks for your enquiry about 11 Hobson Street, Maeroa. Here\u2019s the property information, investment o"
+          },
+          {
+            "value": "$600",
+            "context": "are currently available; three-bedroom homes are sold out. View Info Pack & Availability Investment overview Expected weekly rent $600\u2013$750 Rental appraisal range Gross yield 5.34%\u20135.39% Before ownership costs Weekly cash flow \u2212$89 to \u2212$80 Estimated weekly shortfa"
+          },
+          {
+            "value": "$750",
+            "context": "urrently available; three-bedroom homes are sold out. View Info Pack & Availability Investment overview Expected weekly rent $600\u2013$750 Rental appraisal range Gross yield 5.34%\u20135.39% Before ownership costs Weekly cash flow \u2212$89 to \u2212$80 Estimated weekly shortfall Ca"
+          },
+          {
+            "value": "$89",
+            "context": "t overview Expected weekly rent $600\u2013$750 Rental appraisal range Gross yield 5.34%\u20135.39% Before ownership costs Weekly cash flow \u2212$89 to \u2212$80 Estimated weekly shortfall Capital growth rate 5.39% Historical 20-year average Rent, yield and cash flow are indicative "
+          },
+          {
+            "value": "$80",
+            "context": "ew Expected weekly rent $600\u2013$750 Rental appraisal range Gross yield 5.34%\u20135.39% Before ownership costs Weekly cash flow \u2212$89 to \u2212$80 Estimated weekly shortfall Capital growth rate 5.39% Historical 20-year average Rent, yield and cash flow are indicative and vary"
           },
           {
             "value": "$599,000",
-            "context": "d your preferred area, home size and budget. Click any photo or address to see the full details. 54 Rutherford Street \u2192 Chedworth $599,000\u2013$619,000 2 beds \u00b7 1.5\u20132 baths 1 off-street car park 68 Storey Avenue \u2192 Forest Lake $599,000\u2013$699,000 2\u20133 beds \u00b7 2 baths 1 off-str"
+            "context": " your budget, preferred area and priorities. Click any photo or address to see the full details. 54 Rutherford Street \u2192 Chedworth $599,000\u2013$619,000 2 beds \u00b7 1.5\u20132 baths 1 off-street car park 68 Storey Avenue \u2192 Forest Lake $599,000\u2013$699,000 2\u20133 beds \u00b7 2 baths 1 off-str"
           },
           {
             "value": "$619,000",
-            "context": "eferred area, home size and budget. Click any photo or address to see the full details. 54 Rutherford Street \u2192 Chedworth $599,000\u2013$619,000 2 beds \u00b7 1.5\u20132 baths 1 off-street car park 68 Storey Avenue \u2192 Forest Lake $599,000\u2013$699,000 2\u20133 beds \u00b7 2 baths 1 off-street car p"
+            "context": "get, preferred area and priorities. Click any photo or address to see the full details. 54 Rutherford Street \u2192 Chedworth $599,000\u2013$619,000 2 beds \u00b7 1.5\u20132 baths 1 off-street car park 68 Storey Avenue \u2192 Forest Lake $599,000\u2013$699,000 2\u20133 beds \u00b7 2 baths 1 off-street car p"
           },
           {
             "value": "$599,000",
@@ -37672,7 +37688,7 @@
           },
           {
             "value": "$599,000",
-            "context": "park 68 Storey Avenue \u2192 Forest Lake $599,000\u2013$699,000 2\u20133 beds \u00b7 2 baths 1 off-street car park 43 Raymond Street \u2192 Fairview Downs $599,000 2 beds \u00b7 1 bath 1 off-street car park Explore more Hamilton homes \u2192 Tell me what would suit you. Tell me your preferred layout an"
+            "context": "park 68 Storey Avenue \u2192 Forest Lake $599,000\u2013$699,000 2\u20133 beds \u00b7 2 baths 1 off-street car park 43 Raymond Street \u2192 Fairview Downs $599,000 2 beds \u00b7 1 bath 1 off-street car park Explore more Hamilton homes \u2192 Want to talk through the numbers? What would you like to unde"
           }
         ],
         "unmarked_asking_price_contexts": [],
@@ -37681,7 +37697,7 @@
         "requires_price_mapping": true,
         "classification": "price_contexts_need_asking_price_scope_review"
       },
-      "body_cache": "runs/20261204T132622Z/price-edits/3992739000251776004-saved.json",
+      "body_cache": "price-cache/3992739000251776004.json",
       "price_scope_state": "eligible",
       "price_scope_evidence": {
         "use": "explicit current enquiry portfolio selected/approved by Karan in this task; route activation is separately gated",
@@ -37695,11 +37711,10 @@
         ]
       },
       "price_audit": {
-        "run_id": "20261206T133441Z",
-        "checked_at": "2026-12-06T13:40:42.417501+00:00",
-        "state": "verified_current",
-        "body_cache_reused_at_current_server_version": true,
-        "source_evidence": "runs/20261206T133441Z/live.json"
+        "run_id": "20261206T194353Z-hobson-investor-save",
+        "checked_at": "2026-12-06T19:46:14.176429+00:00",
+        "state": "verified_after_user_requested_content_update",
+        "source_evidence": "runs/20261206T194353Z-hobson-investor-save/live.json"
       },
       "active": true,
       "associated": false,

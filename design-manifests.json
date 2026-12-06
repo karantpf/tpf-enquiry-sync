@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T20:57:42.283314+00:00",
+  "updated_at": "2026-12-06T19:46:14.176429+00:00",
   "templates": [
     {
       "id": "3992739000251792041",
@@ -2766,13 +2766,20 @@
       "primary_slug": "11-hobson-street-maeroa-hamilton",
       "city": "Hamilton",
       "header_price": 599000,
-      "header_price_xpath": "//h1/following-sibling::p[1]/span",
+      "header_price_xpath": "//h1/following-sibling::p[2]/span",
       "layouts": [
         {
-          "beds": 2.0,
+          "beds": 2,
           "bathrooms": "2",
           "parking": "1 off-street car park",
-          "description": "Open-plan living and private outdoor space. Review the plan for the exact home."
+          "availability": "Available"
+        },
+        {
+          "beds": 3,
+          "bathrooms": "3",
+          "parking": "1 off-street car park",
+          "availability": "Sold out",
+          "displayed_for_layout_comparison_only": true
         }
       ],
       "hero": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08d454dca8643b64e97aa3_6b08d3a985746393c2344bff_11-hobson-street-maeroa-hamilton-hero.jpeg",
@@ -2985,19 +2992,27 @@
           ]
         }
       ],
-      "campaign": "enquiry-11-hobson-street-maeroa-hamilton-investor",
+      "campaign": "hobson-meta-investor-enquiry",
       "generic_price_scope": null,
       "saved": true,
-      "verified_at": "2026-12-03T20:03:56.228950+00:00",
-      "saved_html": "runs/20261204T132622Z/price-edits/3992739000251776004-saved.html",
-      "sha256": "35b46a084dc4817134927b19914f1202e702e3430872be3d53cf70d52436f0f9",
-      "link_check": "runs/20261204T132622Z/price-edits/3992739000251776004-links.json",
+      "verified_at": "2026-12-06T19:46:14.176429+00:00",
+      "saved_html": "runs/20261206T194353Z-hobson-investor-save/saved.html",
+      "sha256": "ada03004c3d7f5838b16196af2a4bbe0cca6733af8d0455cf481260de7d6144c",
+      "link_check": "runs/20261206T194353Z-hobson-investor-save/saved-links.json",
       "renders": [
-        "runs/20261204T132622Z/price-edits/3992739000251776004-800.png",
-        "runs/20261204T132622Z/price-edits/3992739000251776004-375.png"
+        "runs/20261206T194353Z-hobson-investor-save/saved-800.png",
+        "runs/20261206T194353Z-hobson-investor-save/saved-375.png"
       ],
       "mso_wrapper_retained": false,
-      "mso_properties_retained": false
+      "mso_properties_retained": false,
+      "financial_source_preference": "Exact live TPF webpage per Karan7Dec2026; linked PDF discrepancy no longer a source-choice blocker",
+      "financial_overview": {
+        "expected_weekly_rent": "$600\u2013$750",
+        "gross_yield": "5.34%\u20135.39%",
+        "weekly_cashflow": "\u2212$89 to \u2212$80",
+        "historical_twenty_year_capital_growth": "5.39%",
+        "indicative_development_overview": true
+      }
     },
     {
       "id": "3992739000251790036",
