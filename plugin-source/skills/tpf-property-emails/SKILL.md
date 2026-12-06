@@ -5,6 +5,11 @@ description: Create The Property Factory property HTML emails from a theproperty
 
 # TPF Property Email Builder
 
+## Mobile property photos — Karan,7December2026
+
+On screens620px and narrower, comparison/related-property rows must stack vertically: full-width proportional photo first, then the linked property name,suburb,price and specs underneath with14px top spacing. Do not shrink them into104px/128px side thumbnails. Desktop remains side-by-side. Apply to both owner-occupier/FHB and investor variants and to every generic campaign. Generic equal-property cards already stack; make their photos full width with height:auto and remove fixed-height mobile frames. Keep photo proportions and existing destinations/tracking; never stretch,crop or substitute a different property. Add a dedicated compare-stack class to the comparison inner table and display its table/tbody/row and cells as width100% blocks on mobile to prevent narrow collapsed columns. Verify saved800px/375px layouts,not only source.
+
+
 ## Subject formula — Karan,7December2026
 
 For a specific listing, use the exact street/development address plus the sourced city (omit the suburb):
@@ -114,5 +119,6 @@ Do not invent reviews, ratings, rents, yields, cashflows, price reductions, lend
 ## Karan's final handoff
 
 Deliver the final ZIP, subjects/preheaders and the verified Zoho draft name, ID and location: Setup → Customization → Templates → Email → Dans Folder, primary module Contacts. For explicitly requested system drafts, check Draft Templates; All Templates may exclude those drafts. Follow the quality and upload procedure in `references/quality-and-zoho.md`. Do not ask Karan to import manually when connected tools can complete the upload. Explain any concrete blocker honestly. A merged preview and actual delivered-email testing are distinct; never send a test or campaign without explicit authorization. When sharing is requested, include the completed full-template screenshots and follow `references/sales-team-sharing.md`; the saved channel is C0CGFTEG8LF (Daniel, Jessica and Karan are the expected members).
+
 
 
