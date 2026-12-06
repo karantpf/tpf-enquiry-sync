@@ -1,3 +1,5 @@
+Availability CTA placement — Karan,7Dec2026: primary availability/info-pack button immediately after greeting/intro, before the investment overview/layout/cards. Applies to owner-occupier and investor generic outputs too. Preserve equal-weight generic property cards and each card CTA. Installed TPF skill v0.1.11 implements this in the shared renderer.
+
 ## Latest scope clarification — 4 December 2026
 
 Karan clarified two separate tasks: Jess’s tags in Upcoming Listings column K drive new-template creation after duplicate/live-listing checks; the cloud price job maintains existing templates for live active properties that are still in use. Deleted, retired, unused and historical templates are excluded. This supersedes the earlier blanket all-template baseline. Existing design/deployment approvals and no-send/no-activation gates still apply.

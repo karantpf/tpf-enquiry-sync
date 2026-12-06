@@ -1,3 +1,5 @@
+Latest batch approval — Karan,7Dec2026: Raymond design approved; start batching. A conservative two-template cap (Raymond/Rutherford) is used because exact five-hour usage telemetry is unavailable. Existing Zoho subjects stay unchanged pending the subject table revisions. Other design preview gates below are history superseded by this batch authorization.
+
 Investment Picks production — Karan,7December2026
 
 Goal: investor templates for every active Investment Pick, using live-site content/financial figures and the approved Hobson pattern.36collection members discovered across3pages; each still gets exact live status/stock/facts validation when worked.

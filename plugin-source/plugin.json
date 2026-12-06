@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "email": "karan@thepropertyfactory.co.nz",
+    "name": "Karan Kumar"
+  },
+  "description": "Create branded The Property Factory HTML property emails from listing URLs.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [],
+        "developerName": "Karan Kumar",
+        "displayName": "TPF Property Email Builder",
+        "shortDescription": "Branded property emails"
+      }
+    }
+  },
+  "name": "tpf-property-emails",
+  "version": "0.1.11"
+}

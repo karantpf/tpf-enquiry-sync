@@ -1,0 +1,20 @@
+{
+  "interface": {
+    "capabilities": [],
+    "developerName": "Karan Kumar",
+    "displayName": "TPF Property Email Builder",
+    "shortDescription": "Branded property emails",
+    "longDescription": "Create branded The Property Factory HTML property emails from listing URLs.",
+    "category": "Other",
+    "defaultPrompt": null
+  },
+  "name": "tpf-property-emails",
+  "version": "0.1.11",
+  "description": "Create branded The Property Factory HTML property emails from listing URLs.",
+  "author": {
+    "name": "Karan Kumar",
+    "email": "karan@thepropertyfactory.co.nz"
+  },
+  "keywords": [],
+  "skills": "./skills"
+}
