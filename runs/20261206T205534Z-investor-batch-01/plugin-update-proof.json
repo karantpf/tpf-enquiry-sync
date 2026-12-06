@@ -1,0 +1,16 @@
+{
+  "plugin": {
+    "plugin_id": "plugins_6aea569f15b4819194816735ee0defc9",
+    "name": "tpf-property-emails",
+    "description": "Create branded The Property Factory HTML property emails from listing URLs.",
+    "version": "0.1.11",
+    "current_release_id": "pluginrel_6b15cc2d61108191bb44ba7846e4fa2b",
+    "scope": "USER",
+    "discoverability": "PRIVATE"
+  },
+  "readback_verified": true,
+  "plugin_url": "https://chatgpt.com/plugins/plugins_6aea569f15b4819194816735ee0defc9",
+  "archive": "tpf-skill-0.1.11.zip",
+  "audience_owner_investor_render_tests": "skill-renderer-checks.json",
+  "sharing_scope_unchanged": true
+}

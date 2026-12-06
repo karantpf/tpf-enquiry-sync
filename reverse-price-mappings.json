@@ -334,6 +334,22 @@
         "xpath": "//a[contains(@href,\"utm_content=compare-rutherford&\")]/following-sibling::p[2]",
         "verified_price": "$599,000\u2013$619,000",
         "state": "verified_current"
+      },
+      {
+        "template_id": "3992739000241225035",
+        "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+        "xpath": "//a[contains(@href,\"utm_content=compare-rutherford&\")]/following-sibling::p[2]",
+        "verified_price": "$599,000\u2013$619,000",
+        "state": "verified_current",
+        "verified_run": "20261206T205534Z-investor-batch-01"
+      },
+      {
+        "template_id": "3992739000245432759",
+        "scope": "Unsold-stock minimum; Rolleston lots only for Rolleston header",
+        "xpath": "//h1/following-sibling::p[2]/span",
+        "verified_price": "$599,000",
+        "state": "verified_current",
+        "verified_run": "20261206T205534Z-investor-batch-01"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/68-storey-avenue-forest-lake-hamilton": [
@@ -350,6 +366,22 @@
         "xpath": "//a[contains(@href,\"utm_content=compare-storey&\")]/following-sibling::p[2]",
         "verified_price": "$599,000\u2013$699,000",
         "state": "verified_current"
+      },
+      {
+        "template_id": "3992739000241225035",
+        "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+        "xpath": "//a[contains(@href,\"utm_content=compare-storey&\")]/following-sibling::p[2]",
+        "verified_price": "$599,000\u2013$699,000",
+        "state": "verified_current",
+        "verified_run": "20261206T205534Z-investor-batch-01"
+      },
+      {
+        "template_id": "3992739000245432759",
+        "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+        "xpath": "//a[contains(@href,\"utm_content=compare-storey&\")]/following-sibling::p[2]",
+        "verified_price": "$599,000\u2013$699,000",
+        "state": "verified_current",
+        "verified_run": "20261206T205534Z-investor-batch-01"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/43-raymond-street-fairview-downs-hamilton": [
@@ -366,6 +398,22 @@
         "xpath": "//a[contains(@href,\"utm_content=compare-raymond&\")]/following-sibling::p[2]",
         "verified_price": "$599,000",
         "state": "verified_current"
+      },
+      {
+        "template_id": "3992739000241225035",
+        "scope": "Unsold-stock minimum; Rolleston lots only for Rolleston header",
+        "xpath": "//h1/following-sibling::p[2]/span",
+        "verified_price": "$599,000",
+        "state": "verified_current",
+        "verified_run": "20261206T205534Z-investor-batch-01"
+      },
+      {
+        "template_id": "3992739000245432759",
+        "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+        "xpath": "//a[contains(@href,\"utm_content=compare-raymond&\")]/following-sibling::p[2]",
+        "verified_price": "$599,000",
+        "state": "verified_current",
+        "verified_run": "20261206T205534Z-investor-batch-01"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/11-hobson-street-maeroa-hamilton": [
@@ -382,6 +430,22 @@
         "xpath": "//h1/following-sibling::p[1]/span",
         "verified_price": "$599,000",
         "state": "verified_current"
+      },
+      {
+        "template_id": "3992739000241225035",
+        "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+        "xpath": "//a[contains(@href,\"utm_content=compare-hobson&\")]/following-sibling::p[2]",
+        "verified_price": "$599,000\u2013$629,000",
+        "state": "verified_current",
+        "verified_run": "20261206T205534Z-investor-batch-01"
+      },
+      {
+        "template_id": "3992739000245432759",
+        "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+        "xpath": "//a[contains(@href,\"utm_content=compare-hobson&\")]/following-sibling::p[2]",
+        "verified_price": "$599,000\u2013$629,000",
+        "state": "verified_current",
+        "verified_run": "20261206T205534Z-investor-batch-01"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/coe-street-halswell-christchurch": [

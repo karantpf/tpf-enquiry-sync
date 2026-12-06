@@ -1,6 +1,6 @@
 {
   "scope": "live active properties and existing templates still in use; no historical library sweep",
-  "updated_at": "2026-12-06T13:40:42.417501+00:00",
+  "updated_at": "2026-12-06T21:03:38.772205+00:00",
   "templates": [
     {
       "id": "3992739000251766044",
@@ -246,7 +246,7 @@
     },
     {
       "id": "3992739000251769061",
-      "name": "Enquiry - 46\u201348 Rosebery Street - Investor",
+      "name": "Enquiry - 46–48 Rosebery Street - Investor",
       "state": "eligible",
       "primary_url": "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch",
       "related_urls": [
@@ -340,7 +340,7 @@
     },
     {
       "id": "3992739000251807006",
-      "name": "Enquiry - 46\u201348 Rosebery Street - FHB and Owner-Occupier",
+      "name": "Enquiry - 46–48 Rosebery Street - FHB and Owner-Occupier",
       "state": "eligible",
       "primary_url": "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch",
       "related_urls": [
@@ -1212,7 +1212,7 @@
         "last_used_time": "2026-12-03T13:15:35+13:00",
         "source_url": "https://www.thepropertyfactory.co.nz/property/300-hereford-street-christchurch-central-christchurch",
         "source_checked_at": "2026-12-05T01:28:56.367173+00:00",
-        "scope_review": "development-wide one-bedroom From price;440\u2013500weekly rental appraisal preserved"
+        "scope_review": "development-wide one-bedroom From price;440–500weekly rental appraisal preserved"
       },
       "last_live_evidence": [
         {
@@ -1283,7 +1283,7 @@
         "last_used_time": "2026-11-25T15:26:55+13:00",
         "source_url": "https://www.thepropertyfactory.co.nz/property/328-330-armagh-street-christchurch-central-christchurch",
         "source_checked_at": "2026-12-05T01:28:58.414025+00:00",
-        "scope_review": "Armagh Mews/328\u2013330Armagh: Available three-bedroom/two-bathroom/garage From price"
+        "scope_review": "Armagh Mews/328–330Armagh: Available three-bedroom/two-bathroom/garage From price"
       },
       "last_live_evidence": [
         {
@@ -1316,7 +1316,7 @@
         "last_used_time": "2026-11-20T16:55:17+13:00",
         "source_url": "https://www.thepropertyfactory.co.nz/property/328-330-armagh-street-christchurch-central-christchurch",
         "source_checked_at": "2026-12-05T01:28:58.414025+00:00",
-        "scope_review": "Armagh Mews/328\u2013330Armagh: Available three-bedroom/two-bathroom/garage From price"
+        "scope_review": "Armagh Mews/328–330Armagh: Available three-bedroom/two-bathroom/garage From price"
       },
       "last_live_evidence": [
         {
@@ -1387,6 +1387,88 @@
           "url": "https://www.thepropertyfactory.co.nz/property/47-49-wychbury-street-spreydon-christchurch",
           "status": "active",
           "checked_at": "2026-12-06T13:36:36.402922+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3992739000241225035",
+      "name": "43 Raymond Street, Fairview Downs, Hamilton - Investor",
+      "state": "eligible",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/43-raymond-street-fairview-downs-hamilton",
+      "related_urls": [
+        "https://www.thepropertyfactory.co.nz/property/54-rutherford-street-chedworth-hamilton",
+        "https://www.thepropertyfactory.co.nz/property/68-storey-avenue-forest-lake-hamilton",
+        "https://www.thepropertyfactory.co.nz/property/11-hobson-street-maeroa-hamilton"
+      ],
+      "use_evidence": "explicit current enquiry portfolio selected/approved by Karan;7Dec2026 investor batch",
+      "zoho_usage": {
+        "active": null,
+        "associated": null,
+        "last_used_time": "2026-10-28T03:15:27.097Z"
+      },
+      "current_server_modified_time": "2026-12-06T21:00:27.814Z",
+      "saved_html": "runs/20261206T205534Z-investor-batch-01/3992739000241225035-saved.html",
+      "last_live_evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/43-raymond-street-fairview-downs-hamilton",
+          "status": "active",
+          "checked_at": "2026-12-06T20:56:24.253854+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/54-rutherford-street-chedworth-hamilton",
+          "status": "active",
+          "checked_at": "2026-12-06T20:56:24.255419+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/68-storey-avenue-forest-lake-hamilton",
+          "status": "active",
+          "checked_at": "2026-12-06T20:56:25.046303+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/11-hobson-street-maeroa-hamilton",
+          "status": "active",
+          "checked_at": "2026-12-06T20:56:24.255194+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3992739000245432759",
+      "name": "54 Rutherford Street, Chedworth, Hamilton - Investor",
+      "state": "eligible",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/54-rutherford-street-chedworth-hamilton",
+      "related_urls": [
+        "https://www.thepropertyfactory.co.nz/property/43-raymond-street-fairview-downs-hamilton",
+        "https://www.thepropertyfactory.co.nz/property/68-storey-avenue-forest-lake-hamilton",
+        "https://www.thepropertyfactory.co.nz/property/11-hobson-street-maeroa-hamilton"
+      ],
+      "use_evidence": "explicit current enquiry portfolio selected/approved by Karan;7Dec2026 investor batch",
+      "zoho_usage": {
+        "active": null,
+        "associated": null,
+        "last_used_time": "2026-12-02T23:44:36.545Z"
+      },
+      "current_server_modified_time": "2026-12-06T21:02:07.304Z",
+      "saved_html": "runs/20261206T205534Z-investor-batch-01/3992739000245432759-saved.html",
+      "last_live_evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/54-rutherford-street-chedworth-hamilton",
+          "status": "active",
+          "checked_at": "2026-12-06T20:56:24.255419+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/43-raymond-street-fairview-downs-hamilton",
+          "status": "active",
+          "checked_at": "2026-12-06T20:56:24.253854+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/68-storey-avenue-forest-lake-hamilton",
+          "status": "active",
+          "checked_at": "2026-12-06T20:56:25.046303+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/11-hobson-street-maeroa-hamilton",
+          "status": "active",
+          "checked_at": "2026-12-06T20:56:24.255194+00:00"
         }
       ]
     }
@@ -3867,21 +3949,21 @@
       "id": "3992739000245699007",
       "name": "3 Mountain View Drive - Wanaka Standard Template",
       "state": "asking_price_scope_hold",
-      "reason": "Quoted759k\u20131.05m range does not label stage scope; current Stage One is759k\u20131.05m and Stage Two769k\u20131.099m. Confirm whether the header is Stage One only or all currently offered stages.",
+      "reason": "Quoted759k–1.05m range does not label stage scope; current Stage One is759k–1.05m and Stage Two769k–1.099m. Confirm whether the header is Stage One only or all currently offered stages.",
       "body_version": "2026-11-02T12:58:44+13:00"
     },
     {
       "id": "3992739000246512026",
       "name": "3 Mountain View Drive - Wanaka Standard Template-SamBrooksStage2",
       "state": "asking_price_scope_hold",
-      "reason": "Header mixes769k\u20131.05m while copy discusses remaining Stage One and next Stage Two homes; Stage Two three-bedroom asking price is1.099m. Confirm intended header offer scope before changing it.",
+      "reason": "Header mixes769k–1.05m while copy discusses remaining Stage One and next Stage Two homes; Stage Two three-bedroom asking price is1.099m. Confirm intended header offer scope before changing it.",
       "body_version": "2026-11-04T11:12:47+13:00"
     },
     {
       "id": "3992739000219556378",
       "name": "4 Oakridge Street, Halswell_ Marketing",
       "state": "asking_price_scope_hold",
-      "reason": "Existing offer says2/3bedrooms and advertises3-bedroom garaging; only2-bedroom/1-bathroom stock is currently Available. Old579k\u2013679k range cannot be represented as the same advertised group without an availability-copy correction.",
+      "reason": "Existing offer says2/3bedrooms and advertises3-bedroom garaging; only2-bedroom/1-bathroom stock is currently Available. Old579k–679k range cannot be represented as the same advertised group without an availability-copy correction.",
       "body_version": "2026-04-23T14:37:05+12:00"
     }
   ],

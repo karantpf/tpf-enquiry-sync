@@ -1,0 +1,42 @@
+{
+  "completed_at": "2026-12-06T21:03:38.772205+00:00",
+  "batch_cap": 2,
+  "completed": [
+    {
+      "id": "3992739000241225035",
+      "name": "43 Raymond Street, Fairview Downs, Hamilton - Investor",
+      "subject_preserved": "Single Level Homes - Hamilton",
+      "saved": true,
+      "readback_qa_passed": true,
+      "financial_review": "Exact live page checked; values copied without forecasts/calculations",
+      "screenshots": [
+        800,
+        375,
+        320,
+        414
+      ]
+    },
+    {
+      "id": "3992739000245432759",
+      "name": "54 Rutherford Street, Chedworth, Hamilton - Investor",
+      "subject_preserved": "Hamilton homes from $599,000, close to Chartwell Mall",
+      "saved": true,
+      "readback_qa_passed": true,
+      "financial_review": "Exact live page checked; values copied without forecasts/calculations",
+      "screenshots": [
+        800,
+        375,
+        320,
+        414
+      ]
+    }
+  ],
+  "total_saved_in_investment_pick_queue": 3,
+  "remaining": 33,
+  "usage_budget": "No remaining-quota telemetry; do not claim measured50%. Conservative2-template cap, then stop.",
+  "emails_sent": 0,
+  "activation_changes": 0,
+  "new_templates_created": 0,
+  "existing_templates_updated": 2,
+  "subjects_changed": 0
+}

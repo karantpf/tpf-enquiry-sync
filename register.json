@@ -192,7 +192,7 @@
           "kind": "property_card",
           "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-hillier&\")]]//p[@class=\"home-price\"]",
           "url": "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
-          "price": "$559,000\u2013$659,000",
+          "price": "$559,000–$659,000",
           "scope": "Available stock min/max"
         },
         {
@@ -206,7 +206,7 @@
           "kind": "property_card",
           "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-forsyth&\")]]//p[@class=\"home-price\"]",
           "url": "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch",
-          "price": "$539,000\u2013$555,000",
+          "price": "$539,000–$555,000",
           "scope": "Available stock min/max"
         }
       ],
@@ -292,21 +292,21 @@
         {
           "kind": "comparison",
           "url": "https://www.thepropertyfactory.co.nz/property/328-330-armagh-street-christchurch-central-christchurch",
-          "price": "$899,000\u2013$919,000",
+          "price": "$899,000–$919,000",
           "xpath": "//a[contains(@href,\"utm_content=compare-armagh&\")]/following-sibling::p[2]",
           "scope": "published development price/range"
         },
         {
           "kind": "comparison",
           "url": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
-          "price": "$629,000\u2013$829,000",
+          "price": "$629,000–$829,000",
           "xpath": "//a[contains(@href,\"utm_content=compare-oxford&\")]/following-sibling::p[2]",
           "scope": "published development price/range"
         },
         {
           "kind": "comparison",
           "url": "https://www.thepropertyfactory.co.nz/property/287-barbadoes-street-christchurch-central-christchurch",
-          "price": "$679,000\u2013$719,000",
+          "price": "$679,000–$719,000",
           "xpath": "//a[contains(@href,\"utm_content=compare-barbadoes&\")]/following-sibling::p[2]",
           "scope": "published development price/range"
         }
@@ -460,7 +460,7 @@
         {
           "kind": "comparison",
           "url": "https://www.thepropertyfactory.co.nz/property/29-berry-street-st-albans-christchurch",
-          "price": "$435,000\u2013$460,000",
+          "price": "$435,000–$460,000",
           "xpath": "//a[contains(@href,\"utm_content=compare-berry&\")]/following-sibling::p[2]",
           "scope": "published development price/range"
         },
@@ -525,8 +525,8 @@
     },
     {
       "id": "3992739000251769061",
-      "name": "Enquiry - 46\u201348 Rosebery Street - Investor",
-      "subject": "46\u201348 Rosebery Street | investment enquiry",
+      "name": "Enquiry - 46–48 Rosebery Street - Investor",
+      "subject": "46–48 Rosebery Street | investment enquiry",
       "category": "static",
       "associated": false,
       "content_type": "html",
@@ -542,7 +542,7 @@
         "https://www.thepropertyfactory.co.nz/property/138-simeon-street-spreydon-christchurch",
         "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch"
       ],
-      "route_key": "46\u201348 Rosebery Street",
+      "route_key": "46–48 Rosebery Street",
       "scope": "listing_enquiry",
       "price_mentions": [],
       "baseline_sha256": "b00df9e4fa27ef50f92503d3388474e8a4212d417c644cb0a44007dae46ab48b",
@@ -663,7 +663,7 @@
     },
     {
       "id": "3992739000251807006",
-      "name": "Enquiry - 46\u201348 Rosebery Street - FHB and Owner-Occupier",
+      "name": "Enquiry - 46–48 Rosebery Street - FHB and Owner-Occupier",
       "subject": "Your Rosebery Street enquiry | Spreydon homes",
       "category": "static",
       "associated": false,
@@ -680,7 +680,7 @@
         "https://www.thepropertyfactory.co.nz/property/138-simeon-street-spreydon-christchurch",
         "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch"
       ],
-      "route_key": "46\u201348 Rosebery Street",
+      "route_key": "46–48 Rosebery Street",
       "scope": "listing_enquiry",
       "price_mentions": [],
       "baseline_sha256": "665f33b4a99917f4dba923c4c9e61b44ae183f2631613b04c2d32b6ed8c00b05",
@@ -697,7 +697,7 @@
         {
           "kind": "comparison",
           "url": "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
-          "price": "$559,000\u2013$659,000",
+          "price": "$559,000–$659,000",
           "xpath": "//a[contains(@href,\"utm_content=compare-hillier&\")]/following-sibling::p[2]",
           "scope": "published development price/range"
         },
@@ -711,7 +711,7 @@
         {
           "kind": "comparison",
           "url": "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch",
-          "price": "$539,000\u2013$689,000",
+          "price": "$539,000–$689,000",
           "xpath": "//a[contains(@href,\"utm_content=compare-forsyth&\")]/following-sibling::p[2]",
           "scope": "published development price/range"
         }
@@ -796,21 +796,21 @@
         {
           "kind": "comparison",
           "url": "https://www.thepropertyfactory.co.nz/property/27-29-kilmarnock-street-riccarton-christchurch",
-          "price": "$599,000\u2013$999,000",
+          "price": "$599,000–$999,000",
           "xpath": "//a[contains(@href,\"utm_content=compare-kilmarnock&\")]/following-sibling::p[2]",
           "scope": "published development price/range"
         },
         {
           "kind": "comparison",
           "url": "https://www.thepropertyfactory.co.nz/property/15-picton-avenue-riccarton-christchurch",
-          "price": "$639,000\u2013$859,000",
+          "price": "$639,000–$859,000",
           "xpath": "//a[contains(@href,\"utm_content=compare-picton&\")]/following-sibling::p[2]",
           "scope": "published development price/range"
         },
         {
           "kind": "comparison",
           "url": "https://www.thepropertyfactory.co.nz/property/canopy-55-deans-avenue-addington-christchurch",
-          "price": "$709,000\u2013$1,109,000",
+          "price": "$709,000–$1,109,000",
           "xpath": "//a[contains(@href,\"utm_content=compare-canopy&\")]/following-sibling::p[2]",
           "scope": "published development price/range"
         }
@@ -882,8 +882,8 @@
       "scope": "listing_enquiry",
       "price_mentions": [
         "$599,000",
-        "$599,000\u2013$619,000",
-        "$599,000\u2013$699,000",
+        "$599,000–$619,000",
+        "$599,000–$699,000",
         "$599,000"
       ],
       "baseline_sha256": "cea49fb0b055b1b81710ea9be709a41eda8a2c97d0190d6471e65907682298bf",
@@ -900,14 +900,14 @@
         {
           "kind": "comparison",
           "url": "https://www.thepropertyfactory.co.nz/property/54-rutherford-street-chedworth-hamilton",
-          "price": "$599,000\u2013$619,000",
+          "price": "$599,000–$619,000",
           "xpath": "//a[contains(@href,\"utm_content=compare-rutherford&\")]/following-sibling::p[2]",
           "scope": "published development price/range"
         },
         {
           "kind": "comparison",
           "url": "https://www.thepropertyfactory.co.nz/property/68-storey-avenue-forest-lake-hamilton",
-          "price": "$599,000\u2013$699,000",
+          "price": "$599,000–$699,000",
           "xpath": "//a[contains(@href,\"utm_content=compare-storey&\")]/following-sibling::p[2]",
           "scope": "published development price/range"
         },
@@ -993,14 +993,14 @@
         {
           "kind": "comparison",
           "url": "https://www.thepropertyfactory.co.nz/property/54-rutherford-street-chedworth-hamilton",
-          "price": "$599,000\u2013$619,000",
+          "price": "$599,000–$619,000",
           "xpath": "//a[contains(@href,\"utm_content=compare-rutherford&\")]/following-sibling::p[2]",
           "scope": "published development price/range"
         },
         {
           "kind": "comparison",
           "url": "https://www.thepropertyfactory.co.nz/property/68-storey-avenue-forest-lake-hamilton",
-          "price": "$599,000\u2013$699,000",
+          "price": "$599,000–$699,000",
           "xpath": "//a[contains(@href,\"utm_content=compare-storey&\")]/following-sibling::p[2]",
           "scope": "published development price/range"
         },
@@ -1217,21 +1217,21 @@
         {
           "kind": "comparison",
           "url": "https://www.thepropertyfactory.co.nz/property/300-310-manchester-street-christchurch-central-christchurch",
-          "price": "$599,000\u2013$1,199,000",
+          "price": "$599,000–$1,199,000",
           "xpath": "//a[contains(@href,\"utm_content=compare-manchester&\")]/following-sibling::p[2]",
           "scope": "published development price/range"
         },
         {
           "kind": "comparison",
           "url": "https://www.thepropertyfactory.co.nz/property/328-330-armagh-street-christchurch-central-christchurch",
-          "price": "$899,000\u2013$919,000",
+          "price": "$899,000–$919,000",
           "xpath": "//a[contains(@href,\"utm_content=compare-armagh&\")]/following-sibling::p[2]",
           "scope": "published development price/range"
         },
         {
           "kind": "comparison",
           "url": "https://www.thepropertyfactory.co.nz/property/300-hereford-street-christchurch-central-christchurch",
-          "price": "$459,000\u2013$479,000",
+          "price": "$459,000–$479,000",
           "xpath": "//a[contains(@href,\"utm_content=compare-hereford&\")]/following-sibling::p[2]",
           "scope": "published development price/range"
         }
@@ -1316,21 +1316,21 @@
         {
           "kind": "comparison",
           "url": "https://www.thepropertyfactory.co.nz/property/coe-street-halswell-christchurch",
-          "price": "$679,000\u2013$939,000",
+          "price": "$679,000–$939,000",
           "xpath": "//a[contains(@href,\"utm_content=compare-coe&\")]/following-sibling::p[2]",
           "scope": "published development price/range"
         },
         {
           "kind": "comparison",
           "url": "https://www.thepropertyfactory.co.nz/property/52-creekside-drive-halswell-christchurch",
-          "price": "$735,000\u2013$765,000",
+          "price": "$735,000–$765,000",
           "xpath": "//a[contains(@href,\"utm_content=compare-creekside&\")]/following-sibling::p[2]",
           "scope": "published development price/range"
         },
         {
           "kind": "comparison",
           "url": "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
-          "price": "$559,000\u2013$659,000",
+          "price": "$559,000–$659,000",
           "xpath": "//a[contains(@href,\"utm_content=compare-hillier&\")]/following-sibling::p[2]",
           "scope": "published development price/range"
         }
@@ -1476,21 +1476,21 @@
         {
           "kind": "comparison",
           "url": "https://www.thepropertyfactory.co.nz/property/103-warden-street-richmond-christchurch",
-          "price": "$499,000\u2013$639,000",
+          "price": "$499,000–$639,000",
           "xpath": "//a[contains(@href,\"utm_content=compare-warden&\")]/following-sibling::p[2]",
           "scope": "published development price/range"
         },
         {
           "kind": "comparison",
           "url": "https://www.thepropertyfactory.co.nz/property/104-north-parade-richmond-christchurch",
-          "price": "$599,000\u2013$659,000",
+          "price": "$599,000–$659,000",
           "xpath": "//a[contains(@href,\"utm_content=compare-north&\")]/following-sibling::p[2]",
           "scope": "published development price/range"
         },
         {
           "kind": "comparison",
           "url": "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
-          "price": "$569,000\u2013$589,000",
+          "price": "$569,000–$589,000",
           "xpath": "//a[contains(@href,\"utm_content=compare-warrington&\")]/following-sibling::p[2]",
           "scope": "published development price/range"
         }
@@ -1568,7 +1568,7 @@
           "amounts": [
             "$2,395,000"
           ],
-          "text_excerpt": "Home 1: four bedrooms, a double internal-access garage and space to entertain. Asking $2,395,000.\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c",
+          "text_excerpt": "Home 1: four bedrooms, a double internal-access garage and space to entertain. Asking $2,395,000.͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌",
           "locator": "/html/body/div",
           "property_url": "https://www.thepropertyfactory.co.nz/property/163-deans-avenue-riccarton-christchurch",
           "mapping_status": "requires unit/context verification"
@@ -1630,7 +1630,7 @@
             "$950",
             "$2,195,000"
           ],
-          "text_excerpt": "Home 2: three bedrooms, double garaging and a dated $950-per-week rental appraisal. Asking $2,195,000.\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c",
+          "text_excerpt": "Home 2: three bedrooms, double garaging and a dated $950-per-week rental appraisal. Asking $2,195,000.͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌",
           "locator": "/html/body/div",
           "property_url": "https://www.thepropertyfactory.co.nz/property/163-deans-avenue-riccarton-christchurch",
           "mapping_status": "requires unit/context verification"
@@ -1728,7 +1728,7 @@
             "$719,000",
             "$1,079,000"
           ],
-          "text_excerpt": "$719,000 \u2013 $1,079,000",
+          "text_excerpt": "$719,000 – $1,079,000",
           "locator": "/html/body/div/table/tbody/tr/td/table/tbody/tr/td/div/table/tbody/tr[11]/td/div/table/tbody/tr/td/div[1]/font[1]/span/p[1]/span[3]",
           "property_url": null,
           "mapping_status": "requires unit/context verification"
@@ -1787,7 +1787,7 @@
             "$1,695,000,",
             "$790"
           ],
-          "text_excerpt": "Home 2: $1,695,000, internal-access garaging and a $790/week rental estimate dated 5 June 2026.\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c",
+          "text_excerpt": "Home 2: $1,695,000, internal-access garaging and a $790/week rental estimate dated 5 June 2026.͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌",
           "locator": "/html/body/div",
           "property_url": "https://www.thepropertyfactory.co.nz/property/88-office-road-merivale-christchurch",
           "mapping_status": "requires unit/context verification"
@@ -1814,7 +1814,7 @@
           "amounts": [
             "$1,695,000"
           ],
-          "text_excerpt": "Considering a new-build investment in Merivale? Home 2 at 88 Office Road pairs three bedrooms, two full bathrooms plus a separate WC, and an internal-access garage with a $1,695,000 asking price. Merivale Mall and St George\u2019s Hospital are nearby.",
+          "text_excerpt": "Considering a new-build investment in Merivale? Home 2 at 88 Office Road pairs three bedrooms, two full bathrooms plus a separate WC, and an internal-access garage with a $1,695,000 asking price. Merivale Mall and St George’s Hospital are nearby.",
           "locator": "/html/body/table/tbody/tr/td/table[1]/tbody/tr[8]/td/p[2]",
           "property_url": "https://www.thepropertyfactory.co.nz/property/88-office-road-merivale-christchurch",
           "mapping_status": "requires unit/context verification"
@@ -1823,7 +1823,7 @@
           "amounts": [
             "$790"
           ],
-          "text_excerpt": "Wolfbrook Property Management\u2019s appraisal dated 5 June 2026 estimates $790 per week for Home 2. It was prepared without a site visit, may change with the market and is not guaranteed.",
+          "text_excerpt": "Wolfbrook Property Management’s appraisal dated 5 June 2026 estimates $790 per week for Home 2. It was prepared without a site visit, may change with the market and is not guaranteed.",
           "locator": "/html/body/table/tbody/tr/td/table[1]/tbody/tr[10]/td/table/tbody/tr/td[2]/p[1]",
           "property_url": "https://www.thepropertyfactory.co.nz/property/88-office-road-merivale-christchurch",
           "mapping_status": "requires unit/context verification"
@@ -1872,7 +1872,7 @@
           "amounts": [
             "$1,695,000"
           ],
-          "text_excerpt": "Home 2 at 88 Office Road: open-plan living, private outdoor space and a freehold title. $1,695,000.\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c",
+          "text_excerpt": "Home 2 at 88 Office Road: open-plan living, private outdoor space and a freehold title. $1,695,000.͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌",
           "locator": "/html/body/div",
           "property_url": "https://www.thepropertyfactory.co.nz/property/88-office-road-merivale-christchurch",
           "mapping_status": "requires unit/context verification"
@@ -1912,7 +1912,7 @@
     {
       "id": "3992739000248319002",
       "name": "245 Grange Road Tauranga - Investor",
-      "subject": "Ot\u016bmoetai investment: two-bed homes from $719,000",
+      "subject": "Otūmoetai investment: two-bed homes from $719,000",
       "category": "static",
       "associated": false,
       "content_type": "html",
@@ -1941,7 +1941,7 @@
           "amounts": [
             "$680"
           ],
-          "text_excerpt": "Two bathrooms, an off-street car park and a $680-per-week rental appraisal dated 14 October 2026.\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c",
+          "text_excerpt": "Two bathrooms, an off-street car park and a $680-per-week rental appraisal dated 14 October 2026.͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌",
           "locator": "/html/body/div",
           "property_url": "https://www.thepropertyfactory.co.nz/property/245-grange-road-otumoetai-tauranga",
           "mapping_status": "requires unit/context verification"
@@ -2075,7 +2075,7 @@
           "amounts": [
             "$819,000,"
           ],
-          "text_excerpt": "New-build freehold homes from $819,000, with Riccarton amenities and practical tenant features.\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c",
+          "text_excerpt": "New-build freehold homes from $819,000, with Riccarton amenities and practical tenant features.͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌",
           "locator": "/html/body/div/div",
           "property_url": "https://www.thepropertyfactory.co.nz/property/15-picton-avenue-riccarton-christchurch",
           "mapping_status": "requires unit/context verification"
@@ -2142,7 +2142,7 @@
           "amounts": [
             "$819,000,"
           ],
-          "text_excerpt": "Three-bedroom homes from $819,000, with north-facing balconies and Hagley Park approximately 600m away.\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c",
+          "text_excerpt": "Three-bedroom homes from $819,000, with north-facing balconies and Hagley Park approximately 600m away.͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌",
           "locator": "/html/body/div",
           "property_url": "https://www.thepropertyfactory.co.nz/property/15-picton-avenue-riccarton-christchurch",
           "mapping_status": "requires unit/context verification"
@@ -2266,7 +2266,7 @@
           "amounts": [
             "$539,000"
           ],
-          "text_excerpt": "\u2022 Price range: $539,000",
+          "text_excerpt": "• Price range: $539,000",
           "locator": "/html/body/div[2]/div[2]/font/span[1]",
           "property_url": "https://www.thepropertyfactory.co.nz/property/11-cargill-place-richmond-christchurch",
           "mapping_status": "requires unit/context verification"
@@ -2476,7 +2476,7 @@
           "amounts": [
             "$549,000"
           ],
-          "text_excerpt": "\u2022 Price range: $549,000",
+          "text_excerpt": "• Price range: $549,000",
           "locator": "/html/body/div/div[1]/font[2]/span[1]",
           "property_url": "https://www.thepropertyfactory.co.nz/property/11-cargill-place-richmond-christchurch",
           "mapping_status": "requires unit/context verification"
@@ -2725,7 +2725,7 @@
     },
     {
       "id": "3992739000163998239",
-      "name": "48 Tennessee Avenue, M\u0101ngere East, Auckland - tease",
+      "name": "48 Tennessee Avenue, Māngere East, Auckland - tease",
       "subject": "VIP sneak peak - New Release at Tennessee Avenue, Mangere East, Auckland from $599,000",
       "category": "static",
       "associated": false,
@@ -3842,7 +3842,7 @@
           "kind": "property_card",
           "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-coe&\")]]//p[@class=\"home-price\"]",
           "url": "https://www.thepropertyfactory.co.nz/property/coe-street-halswell-christchurch",
-          "price": "$679,000\u2013$929,000",
+          "price": "$679,000–$929,000",
           "scope": "minimum and maximum of explicit Available stock rows"
         },
         {
@@ -3894,7 +3894,7 @@
         {
           "kind": "property_card",
           "url": "https://www.thepropertyfactory.co.nz/property/1-mangahoe-road-mount-wellington-auckland",
-          "price": "$795,000\u2013$925,000",
+          "price": "$795,000–$925,000",
           "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-mangahoe&\")]]//p[@class=\"home-price\"]",
           "scope": "minimum and maximum of explicit Available stock rows"
         },
@@ -3908,14 +3908,14 @@
         {
           "kind": "property_card",
           "url": "https://www.thepropertyfactory.co.nz/property/2-william-avenue-cole-place-manurewa-auckland",
-          "price": "$539,000\u2013$579,000",
+          "price": "$539,000–$579,000",
           "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-william&\")]]//p[@class=\"home-price\"]",
           "scope": "minimum and maximum of explicit Available stock rows"
         },
         {
           "kind": "property_card",
           "url": "https://www.thepropertyfactory.co.nz/property/82-beach-haven-road-beach-haven-auckland",
-          "price": "$699,000\u2013$849,000",
+          "price": "$699,000–$849,000",
           "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-beachhaven&\")]]//p[@class=\"home-price\"]",
           "scope": "minimum and maximum of explicit Available stock rows"
         }
@@ -3925,6 +3925,60 @@
       "price_check_enabled": true,
       "design_changes_authorized": false,
       "price_scope_state": "eligible"
+    },
+    {
+      "id": "3992739000241225035",
+      "name": "43 Raymond Street, Fairview Downs, Hamilton - Investor",
+      "subject": "Single Level Homes - Hamilton",
+      "folder_id": "3992739000099673465",
+      "category": "static",
+      "content_type": "html",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/43-raymond-street-fairview-downs-hamilton",
+      "related_urls": [
+        "https://www.thepropertyfactory.co.nz/property/54-rutherford-street-chedworth-hamilton",
+        "https://www.thepropertyfactory.co.nz/property/68-storey-avenue-forest-lake-hamilton",
+        "https://www.thepropertyfactory.co.nz/property/11-hobson-street-maeroa-hamilton"
+      ],
+      "scope": "listing_enquiry",
+      "audience": "investor",
+      "route_key": null,
+      "sync_enabled": true,
+      "price_check_enabled": true,
+      "price_scope_state": "eligible",
+      "design_manifest": "design-manifests.json",
+      "saved_html": "runs/20261206T205534Z-investor-batch-01/3992739000241225035-saved.html",
+      "current_snapshot": "runs/20261206T205534Z-investor-batch-01/3992739000241225035-saved.html",
+      "current_sha256": "472f94d59a36aece6c0614d69c6be6e4e702faa2b8d2adcb314cc5989a294776",
+      "last_verified_at": "2026-12-06T21:03:38.772205+00:00",
+      "design_status": "approved_batch_saved_verified",
+      "price_scope": "Published live headline and exact unsold unit/group, retaining Under Contract until Sold"
+    },
+    {
+      "id": "3992739000245432759",
+      "name": "54 Rutherford Street, Chedworth, Hamilton - Investor",
+      "subject": "Hamilton homes from $599,000, close to Chartwell Mall",
+      "folder_id": "3992739000099673465",
+      "category": "static",
+      "content_type": "html",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/54-rutherford-street-chedworth-hamilton",
+      "related_urls": [
+        "https://www.thepropertyfactory.co.nz/property/43-raymond-street-fairview-downs-hamilton",
+        "https://www.thepropertyfactory.co.nz/property/68-storey-avenue-forest-lake-hamilton",
+        "https://www.thepropertyfactory.co.nz/property/11-hobson-street-maeroa-hamilton"
+      ],
+      "scope": "listing_enquiry",
+      "audience": "investor",
+      "route_key": null,
+      "sync_enabled": true,
+      "price_check_enabled": true,
+      "price_scope_state": "eligible",
+      "design_manifest": "design-manifests.json",
+      "saved_html": "runs/20261206T205534Z-investor-batch-01/3992739000245432759-saved.html",
+      "current_snapshot": "runs/20261206T205534Z-investor-batch-01/3992739000245432759-saved.html",
+      "current_sha256": "cf9bb432cdc1405fb4c3f5db2c560b9cf5d70bab48cd382443e106e130e7e6eb",
+      "last_verified_at": "2026-12-06T21:03:38.772205+00:00",
+      "design_status": "approved_batch_saved_verified",
+      "price_scope": "Published live headline and exact unsold unit/group, retaining Under Contract until Sold"
     }
   ],
   "properties": [
@@ -7056,7 +7110,7 @@
       "url": "https://www.thepropertyfactory.co.nz/property/328-330-armagh-street-christchurch-central-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/328-330-armagh-street-christchurch-central-christchurch",
       "checked_at": "2026-12-06T13:36:35.724795+00:00",
-      "title": "328\u2013330 Armagh Street, Christchurch Central, Christchurch",
+      "title": "328–330 Armagh Street, Christchurch Central, Christchurch",
       "status": "active",
       "category": "current-properties",
       "headline_price": {
@@ -8346,9 +8400,9 @@
           "Baths": "1.5 BA",
           "Price": 550000,
           "Beds": "2 BR",
-          "External m\u00b2": 71,
+          "External m²": 71,
           "Unit/Lot": "2",
-          "Internal m\u00b2": 77.5,
+          "Internal m²": 77.5,
           "Status": "Available"
         },
         {
@@ -8356,9 +8410,9 @@
           "Baths": "1.5 BA",
           "Price": 575000,
           "Beds": "2 BR",
-          "External m\u00b2": 70,
+          "External m²": 70,
           "Unit/Lot": "6",
-          "Internal m\u00b2": 77.5,
+          "Internal m²": 77.5,
           "Status": "Sold"
         },
         {
@@ -8366,9 +8420,9 @@
           "Baths": "1.5 BA",
           "Price": 575000,
           "Beds": "2 BR",
-          "External m\u00b2": 71,
+          "External m²": 71,
           "Unit/Lot": "9",
-          "Internal m\u00b2": 77.5,
+          "Internal m²": 77.5,
           "Status": "Sold"
         },
         {
@@ -8376,9 +8430,9 @@
           "Baths": "1.5 BA",
           "Price": 575000,
           "Beds": "2 BR",
-          "External m\u00b2": 71,
+          "External m²": 71,
           "Unit/Lot": "10",
-          "Internal m\u00b2": 77.5,
+          "Internal m²": 77.5,
           "Status": "Sold"
         },
         {
@@ -8386,9 +8440,9 @@
           "Baths": "1.5 BA",
           "Price": 550000,
           "Beds": "2 BR",
-          "External m\u00b2": 88,
+          "External m²": 88,
           "Unit/Lot": "1",
-          "Internal m\u00b2": 77.5,
+          "Internal m²": 77.5,
           "Status": "Available"
         },
         {
@@ -8396,9 +8450,9 @@
           "Baths": "1.5 BA",
           "Price": 575000,
           "Beds": "2 BR",
-          "External m\u00b2": 70,
+          "External m²": 70,
           "Unit/Lot": "5",
-          "Internal m\u00b2": 77.5,
+          "Internal m²": 77.5,
           "Status": "Available"
         },
         {
@@ -8406,9 +8460,9 @@
           "Baths": "1.5 BA",
           "Price": 595000,
           "Beds": "2 BR",
-          "External m\u00b2": 97,
+          "External m²": 97,
           "Unit/Lot": "11",
-          "Internal m\u00b2": 77.5,
+          "Internal m²": 77.5,
           "Status": "Sold"
         },
         {
@@ -8416,9 +8470,9 @@
           "Baths": "1.5 BA",
           "Price": 575000,
           "Beds": "2 BR",
-          "External m\u00b2": 113,
+          "External m²": 113,
           "Unit/Lot": "8",
-          "Internal m\u00b2": 77.5,
+          "Internal m²": 77.5,
           "Status": "Sold"
         },
         {
@@ -8426,9 +8480,9 @@
           "Baths": "1.5 BA",
           "Price": 550000,
           "Beds": "2 BR",
-          "External m\u00b2": 113,
+          "External m²": 113,
           "Unit/Lot": "3",
-          "Internal m\u00b2": 77.5,
+          "Internal m²": 77.5,
           "Status": "Available"
         },
         {
@@ -8436,9 +8490,9 @@
           "Baths": "1.5 BA",
           "Price": 575000,
           "Beds": "2 BR",
-          "External m\u00b2": 79,
+          "External m²": 79,
           "Unit/Lot": "7",
-          "Internal m\u00b2": 77.5,
+          "Internal m²": 77.5,
           "Status": "Sold"
         },
         {
@@ -8446,9 +8500,9 @@
           "Baths": "1.5 BA",
           "Price": 550000,
           "Beds": "2 BR",
-          "External m\u00b2": 79,
+          "External m²": 79,
           "Unit/Lot": "4",
-          "Internal m\u00b2": 77.5,
+          "Internal m²": 77.5,
           "Status": "Available"
         }
       ],
@@ -12751,7 +12805,7 @@
       "status": "accessible",
       "sale_status_evidence": "No explicit primary sold marker; accessible is not unit-inventory confirmation",
       "price_locator": "primary .property-sidebar__block.mod--first [fs-list-field=price/price-high]",
-      "primary_excerpt": "HomeProperties Investment PicksOur selected new-build investment properties.Explore Investment PicksAll propertiesEvery available home, including Investment Picks.Browse by locationAucklandfrom $529kHamiltonfrom $599kTaurangafrom $599kWellingtonfrom $489kChristchurch& Canterburyfrom $415kDunedinfrom $410kQueenstownfrom $649kW\u0101nakafrom $759kSold propertiesHelp me compare propertiesLearn Hub AllLearn More WebinarsLearn More EventsLearn More ArticlesLearn More CalculatorLearn More About UsGet in TouchHomeProperties Explore propertiesAll propertiesInvestment PicksBrowse by locationAucklandfrom $529kHamiltonfrom $599kTaurangafrom $599kWellingtonfrom $489kChristchurch & Canterburyfrom $415kDunedinfrom $410kQueenstownfrom $649kW\u0101nakafrom $759kMoreSold propertiesHelp me compare propertiesStart here First home buyersYour first investmentWhat could I borrow?Learn Hub AllArticlesEventsWebinarsCalculatorsEventsAbout usGet in Touch Townhouses2 Everard Street, Somerfield, ChristchurchNo items found. Available1TownhousesEstimated Completion38-87 m\u00b280-105 m\u00b21-211-1.510-10Turn-Key2 Everard Street, Somerfield is located at the back of the Barrington Mall and offers one and two-bedroom townhouses with a private outdoor area.Available1TownhousesEstimated Completion38-87 m\u00b280-105 m\u00b21-211-1.510-10Turn-Key2 Everard Street, Somerfield is located at the back of the Barrington Mall and offers one and two-bedroom townhouses with a private outdoor area.Welcome to 2 Everard Street, Somerfield, where meticulously designed spaces prioritize efficacy, intelligence, and functionality. This commitment ensures that every resident can effortlessly transform their living environment into a home tailored to their unique lifestyle. On the ground floor of each unit, you'll encounter a contemporary kitchen integrated into an open-plan layout. These kitchens are equipped with top-tier tristone benchtops and high-quality appliances. The seamless transition from the living area to the outdoors enhances the overall sense of space and connection. Additionally, a convenient powder room and discreetly positioned laundry are thoughtfully included for your ease and comfort. Venturing upstairs, you'll discover well-appointed bedrooms, bathrooms, and built-in wardrobes. The bedrooms offer generous proportions and come complete with their very own integrated study nook, making them ideal for individuals who work or study from the comfort of their homes. Each unit also boasts a private, low-maintenance outdoor area that faces north, creating the perfect setting for outdoor entertainment. Price range$439,000 - $649,000Capital Growth +%Gross Yield % Availability Enquire About this Property Request a Viewing Request for ContractLocationNearby EssentialsConveniently located near a wide range of amenities \u2014 including shops, restaurants, parks, and excellent schools \u2014 this neighborhood offers an ideal balance of modern urban living, accessibility, and a welcoming community atmosphere.Disclaimer: School zoning information is indicative only and subject to change. Zoning eligibility is determined by schools and may vary over time.2 Everard Street, Somerfield, Christchurch1-211-1.510-10Available1TownhousesEstimated CompletionPrice$ 439,000 - $ 649,000Discover the DetailsExplore GalleryNo items found. Investment OverviewView Property Cashflow$ - $Expected Weekly Rent% - %Gross YieldWeekly Cashflow%Capital Growth Rate 20 year averageDisclaimer: The figures shown above are indicative estimates only and are provided for general information purposes. Expected rent, yields, cashflow, and capital growth are not guaranteed and may change based on market conditions, interest rates, costs, and individual circumstances.View Property CashflowInvestment InsightsInvestment Analysis & InsightSold Properties!!! slug is needed to remove the \u2018price\u2019 line from the \u2018Sold Property\u2019 category !!! Unit/AddressUnit100100Request for Contract",
+      "primary_excerpt": "HomeProperties Investment PicksOur selected new-build investment properties.Explore Investment PicksAll propertiesEvery available home, including Investment Picks.Browse by locationAucklandfrom $529kHamiltonfrom $599kTaurangafrom $599kWellingtonfrom $489kChristchurch& Canterburyfrom $415kDunedinfrom $410kQueenstownfrom $649kWānakafrom $759kSold propertiesHelp me compare propertiesLearn Hub AllLearn More WebinarsLearn More EventsLearn More ArticlesLearn More CalculatorLearn More About UsGet in TouchHomeProperties Explore propertiesAll propertiesInvestment PicksBrowse by locationAucklandfrom $529kHamiltonfrom $599kTaurangafrom $599kWellingtonfrom $489kChristchurch & Canterburyfrom $415kDunedinfrom $410kQueenstownfrom $649kWānakafrom $759kMoreSold propertiesHelp me compare propertiesStart here First home buyersYour first investmentWhat could I borrow?Learn Hub AllArticlesEventsWebinarsCalculatorsEventsAbout usGet in Touch Townhouses2 Everard Street, Somerfield, ChristchurchNo items found. Available1TownhousesEstimated Completion38-87 m²80-105 m²1-211-1.510-10Turn-Key2 Everard Street, Somerfield is located at the back of the Barrington Mall and offers one and two-bedroom townhouses with a private outdoor area.Available1TownhousesEstimated Completion38-87 m²80-105 m²1-211-1.510-10Turn-Key2 Everard Street, Somerfield is located at the back of the Barrington Mall and offers one and two-bedroom townhouses with a private outdoor area.Welcome to 2 Everard Street, Somerfield, where meticulously designed spaces prioritize efficacy, intelligence, and functionality. This commitment ensures that every resident can effortlessly transform their living environment into a home tailored to their unique lifestyle. On the ground floor of each unit, you'll encounter a contemporary kitchen integrated into an open-plan layout. These kitchens are equipped with top-tier tristone benchtops and high-quality appliances. The seamless transition from the living area to the outdoors enhances the overall sense of space and connection. Additionally, a convenient powder room and discreetly positioned laundry are thoughtfully included for your ease and comfort. Venturing upstairs, you'll discover well-appointed bedrooms, bathrooms, and built-in wardrobes. The bedrooms offer generous proportions and come complete with their very own integrated study nook, making them ideal for individuals who work or study from the comfort of their homes. Each unit also boasts a private, low-maintenance outdoor area that faces north, creating the perfect setting for outdoor entertainment. Price range$439,000 - $649,000Capital Growth +%Gross Yield % Availability Enquire About this Property Request a Viewing Request for ContractLocationNearby EssentialsConveniently located near a wide range of amenities — including shops, restaurants, parks, and excellent schools — this neighborhood offers an ideal balance of modern urban living, accessibility, and a welcoming community atmosphere.Disclaimer: School zoning information is indicative only and subject to change. Zoning eligibility is determined by schools and may vary over time.2 Everard Street, Somerfield, Christchurch1-211-1.510-10Available1TownhousesEstimated CompletionPrice$ 439,000 - $ 649,000Discover the DetailsExplore GalleryNo items found. Investment OverviewView Property Cashflow$ - $Expected Weekly Rent% - %Gross YieldWeekly Cashflow%Capital Growth Rate 20 year averageDisclaimer: The figures shown above are indicative estimates only and are provided for general information purposes. Expected rent, yields, cashflow, and capital growth are not guaranteed and may change based on market conditions, interest rates, costs, and individual circumstances.View Property CashflowInvestment InsightsInvestment Analysis & InsightSold Properties!!! slug is needed to remove the ‘price’ line from the ‘Sold Property’ category !!! Unit/AddressUnit100100Request for Contract",
       "frozen_price": false,
       "sha256": "0b2e7db944cc8bfe9d4a1eb534d837dffe5798fe98f8b2521593be86b9b0b251",
       "snapshot_sha256": "9b060241f5b9397601cb14eb4fce9dedde93b080abf25b6116e88e7230253a2a",
@@ -12770,7 +12824,7 @@
       "status": "accessible",
       "sale_status_evidence": "No explicit primary sold marker; accessible is not unit-inventory confirmation",
       "price_locator": "primary .property-sidebar__block.mod--first [fs-list-field=price/price-high]",
-      "primary_excerpt": "HomeProperties Investment PicksOur selected new-build investment properties.Explore Investment PicksAll propertiesEvery available home, including Investment Picks.Browse by locationAucklandfrom $529kHamiltonfrom $599kTaurangafrom $599kWellingtonfrom $489kChristchurch& Canterburyfrom $415kDunedinfrom $410kQueenstownfrom $649kW\u0101nakafrom $759kSold propertiesHelp me compare propertiesLearn Hub AllLearn More WebinarsLearn More EventsLearn More ArticlesLearn More CalculatorLearn More About UsGet in TouchHomeProperties Explore propertiesAll propertiesInvestment PicksBrowse by locationAucklandfrom $529kHamiltonfrom $599kTaurangafrom $599kWellingtonfrom $489kChristchurch & Canterburyfrom $415kDunedinfrom $410kQueenstownfrom $649kW\u0101nakafrom $759kMoreSold propertiesHelp me compare propertiesStart here First home buyersYour first investmentWhat could I borrow?Learn Hub AllArticlesEventsWebinarsCalculatorsEventsAbout usGet in Touch Townhouses30-32 Dundonald Street, Tainui, DunedinNo items found. Available1TownhousesEstimated Completion75-113 m\u00b261-105 m\u00b22-321-210-10Turn-Key30-32 Dundonald Street is a beachside development consisting of eighteen two to three bedroom townhouses overlook the golf course and St Kilda Beach.Available1TownhousesEstimated Completion75-113 m\u00b261-105 m\u00b22-321-210-10Turn-Key30-32 Dundonald Street is a beachside development consisting of eighteen two to three bedroom townhouses overlook the golf course and St Kilda Beach.Welcome to The Links, an exceptional development in Tainui, Dunedin's coveted beachside suburb. Boasting eighteen impeccably designed homes along Dundonald Street, The Links offers a unique blend of coastal living and modern elegance.Inspired by it's prime location near Dunedin's St Kilda Beach and the prestigious Chisholm Links Golf Course, these homes are a testament to beachside aesthetic, featuring charming weatherboard cladding and gabled roofs that capture the essence of coastal living.Each residence at The Links offers two and three-bedroom layouts, thoughtfully designed to cater to varying lifestyle needs. All homes have their own carparks, ensuring convenience for residents.The three-bedroom homes offer spectacular vistas of the golf course and St Kilda Beach, visible from both the living areas and the master bedroom floors, providing a serene backdrop to everyday living.Inside, luxury awaits with quality finishes throughout. From stone benchtops to frameless showers, Fisher & Paykel appliances, and keyless entry, each property has premium amenities to enhance comfort and convenience.Key details include double-glazed windows and full insulation for energy efficiency, Mitsubishi heat pumps for climate control, and brushed nickel tapware for a touch of sophistication. An interior designer meticulously selected the interior colour schemes, reflecting contemporary elegance.Discover the epitome of coastal living at The Links, where every detail has been carefully curated to offer a lifestyle of luxury, comfort, and tranquility. Take your chance to call The Links home.\u200dPrice range$599,000 - $739,000Capital Growth +%Gross Yield % Availability Enquire About this Property Request a Viewing Request for ContractLocationNearby EssentialsConveniently located near a wide range of amenities \u2014 including shops, restaurants, parks, and excellent schools \u2014 this neighborhood offers an ideal balance of modern urban living, accessibility, and a welcoming community atmosphere.Disclaimer: School zoning information is indicative only and subject to change. Zoning eligibility is determined by schools and may vary over time.30-32 Dundonald Street, Tainui, Dunedin2-321-210-10Available1TownhousesEstimated CompletionPrice$ 599,000 - $ 739,000Discover the DetailsExplore GalleryNo items found. Investment OverviewView Property Cashflow$ - $Expected Weekly Rent% - %Gross YieldWeekly Cashflow%Capital Growth Rate 20 year averageDisclaimer: The figures shown above are indicative estimates only and are provided for general information purposes. Expected rent, yields, cashflow, and capital growth are not guaranteed and may change based on market conditions, interest rates, costs, and individual circumstances.View Property CashflowInvestment InsightsInvestment Analysis & InsightSold Properties!!! slug is needed to remove the \u2018price\u2019 line from the \u2018Sold Property\u2019 category !!! Unit/AddressUnit100100Request for Contract",
+      "primary_excerpt": "HomeProperties Investment PicksOur selected new-build investment properties.Explore Investment PicksAll propertiesEvery available home, including Investment Picks.Browse by locationAucklandfrom $529kHamiltonfrom $599kTaurangafrom $599kWellingtonfrom $489kChristchurch& Canterburyfrom $415kDunedinfrom $410kQueenstownfrom $649kWānakafrom $759kSold propertiesHelp me compare propertiesLearn Hub AllLearn More WebinarsLearn More EventsLearn More ArticlesLearn More CalculatorLearn More About UsGet in TouchHomeProperties Explore propertiesAll propertiesInvestment PicksBrowse by locationAucklandfrom $529kHamiltonfrom $599kTaurangafrom $599kWellingtonfrom $489kChristchurch & Canterburyfrom $415kDunedinfrom $410kQueenstownfrom $649kWānakafrom $759kMoreSold propertiesHelp me compare propertiesStart here First home buyersYour first investmentWhat could I borrow?Learn Hub AllArticlesEventsWebinarsCalculatorsEventsAbout usGet in Touch Townhouses30-32 Dundonald Street, Tainui, DunedinNo items found. Available1TownhousesEstimated Completion75-113 m²61-105 m²2-321-210-10Turn-Key30-32 Dundonald Street is a beachside development consisting of eighteen two to three bedroom townhouses overlook the golf course and St Kilda Beach.Available1TownhousesEstimated Completion75-113 m²61-105 m²2-321-210-10Turn-Key30-32 Dundonald Street is a beachside development consisting of eighteen two to three bedroom townhouses overlook the golf course and St Kilda Beach.Welcome to The Links, an exceptional development in Tainui, Dunedin's coveted beachside suburb. Boasting eighteen impeccably designed homes along Dundonald Street, The Links offers a unique blend of coastal living and modern elegance.Inspired by it's prime location near Dunedin's St Kilda Beach and the prestigious Chisholm Links Golf Course, these homes are a testament to beachside aesthetic, featuring charming weatherboard cladding and gabled roofs that capture the essence of coastal living.Each residence at The Links offers two and three-bedroom layouts, thoughtfully designed to cater to varying lifestyle needs. All homes have their own carparks, ensuring convenience for residents.The three-bedroom homes offer spectacular vistas of the golf course and St Kilda Beach, visible from both the living areas and the master bedroom floors, providing a serene backdrop to everyday living.Inside, luxury awaits with quality finishes throughout. From stone benchtops to frameless showers, Fisher & Paykel appliances, and keyless entry, each property has premium amenities to enhance comfort and convenience.Key details include double-glazed windows and full insulation for energy efficiency, Mitsubishi heat pumps for climate control, and brushed nickel tapware for a touch of sophistication. An interior designer meticulously selected the interior colour schemes, reflecting contemporary elegance.Discover the epitome of coastal living at The Links, where every detail has been carefully curated to offer a lifestyle of luxury, comfort, and tranquility. Take your chance to call The Links home.‍Price range$599,000 - $739,000Capital Growth +%Gross Yield % Availability Enquire About this Property Request a Viewing Request for ContractLocationNearby EssentialsConveniently located near a wide range of amenities — including shops, restaurants, parks, and excellent schools — this neighborhood offers an ideal balance of modern urban living, accessibility, and a welcoming community atmosphere.Disclaimer: School zoning information is indicative only and subject to change. Zoning eligibility is determined by schools and may vary over time.30-32 Dundonald Street, Tainui, Dunedin2-321-210-10Available1TownhousesEstimated CompletionPrice$ 599,000 - $ 739,000Discover the DetailsExplore GalleryNo items found. Investment OverviewView Property Cashflow$ - $Expected Weekly Rent% - %Gross YieldWeekly Cashflow%Capital Growth Rate 20 year averageDisclaimer: The figures shown above are indicative estimates only and are provided for general information purposes. Expected rent, yields, cashflow, and capital growth are not guaranteed and may change based on market conditions, interest rates, costs, and individual circumstances.View Property CashflowInvestment InsightsInvestment Analysis & InsightSold Properties!!! slug is needed to remove the ‘price’ line from the ‘Sold Property’ category !!! Unit/AddressUnit100100Request for Contract",
       "frozen_price": false,
       "sha256": "c6a07a286b114124839a3c6d52f7816c4a3da751dd8e4a220370a7f54c4e744b",
       "snapshot_sha256": "937550a85a6eb5cf10c9bf37ed9b261e0d30b518a205cbb01080a8261f5138a1",
@@ -12789,7 +12843,7 @@
       "status": "accessible",
       "sale_status_evidence": "No explicit primary sold marker; accessible is not unit-inventory confirmation",
       "price_locator": "primary .property-sidebar__block.mod--first [fs-list-field=price/price-high]",
-      "primary_excerpt": "HomeProperties Investment PicksOur selected new-build investment properties.Explore Investment PicksAll propertiesEvery available home, including Investment Picks.Browse by locationAucklandfrom $529kHamiltonfrom $599kTaurangafrom $599kWellingtonfrom $489kChristchurch& Canterburyfrom $415kDunedinfrom $410kQueenstownfrom $649kW\u0101nakafrom $759kSold propertiesHelp me compare propertiesLearn Hub AllLearn More WebinarsLearn More EventsLearn More ArticlesLearn More CalculatorLearn More About UsGet in TouchHomeProperties Explore propertiesAll propertiesInvestment PicksBrowse by locationAucklandfrom $529kHamiltonfrom $599kTaurangafrom $599kWellingtonfrom $489kChristchurch & Canterburyfrom $415kDunedinfrom $410kQueenstownfrom $649kW\u0101nakafrom $759kMoreSold propertiesHelp me compare propertiesStart here First home buyersYour first investmentWhat could I borrow?Learn Hub AllArticlesEventsWebinarsCalculatorsEventsAbout usGet in Touch Townhouses56-60 Grafton Street, Waltham, ChristchurchNo items found. Available1TownhousesEstimated Completion50-88 m\u00b268-137 m\u00b21-311-2.511-1Turn-Key56-60 Grafton Street, Waltham offers one to three-bedroom townhouses on the outskirts of the Central City in Waltham.Available1TownhousesEstimated Completion50-88 m\u00b268-137 m\u00b21-311-2.511-1Turn-Key56-60 Grafton Street, Waltham offers one to three-bedroom townhouses on the outskirts of the Central City in Waltham.Welcome to 56-60 Grafton Street, Waltham, where thoughtful design meets vibrant living! This exclusive property development offers a range of units tailored to your needs and desires, providing a perfect blend of comfort, style, and convenience.Unit 1 at 56-60 Grafton Street is a standout with its prime street interface and dual entry points, offering unparalleled accessibility. This unit features three bedrooms and two bathrooms meticulously arranged to optimise space utilisation. The square layout ensures a balanced and efficient use of every corner, enhancing the overall living experience.The two-bedroom units are ideal for those seeking a cosy yet spacious living space. With thoughtfully planned layouts and generous outdoor areas capturing either the noon or morning sun, these units offer a perfect blend of indoor comfort and outdoor enjoyment. Additionally, one of the two-bed units has the bonus of an internally accessed garage, adding extra convenience to your lifestyle.If privacy and autonomy are priorities for you, the standalone two-bedroom unit with generous outdoor spaces is an excellent find. With no attached neighbours, you can enjoy tranquillity and freedom while relishing in Waltham's vibrant community.The excellent one-bedroom unit provides ample living and dining areas for those desiring a more intimate setting, perfect for relaxation and entertainment. With ample outdoor spaces for gardening or enjoying the sunshine, these units offer a cosy retreat in the heart of the city.Located in the thriving Waltham area, 56-60 Grafton Street offers connectivity to public transport, making commuting to the CBD and other parts of the city a breeze. Whether you're a young professional, a couple, or a small family, our diverse range of units caters to your lifestyle needs, ensuring you find your perfect home in this vibrant community. Take advantage of the opportunity to experience the best urban living at 56-60 Grafton Street.Price range$549,000 - $599,000Capital Growth +%Gross Yield % Availability Enquire About this Property Request a Viewing Request for ContractLocationNearby EssentialsConveniently located near a wide range of amenities \u2014 including shops, restaurants, parks, and excellent schools \u2014 this neighborhood offers an ideal balance of modern urban living, accessibility, and a welcoming community atmosphere.Disclaimer: School zoning information is indicative only and subject to change. Zoning eligibility is determined by schools and may vary over time.56-60 Grafton Street, Waltham, Christchurch1-311-2.511-1Available1TownhousesEstimated CompletionPrice$ 549,000 - $ 599,000Discover the DetailsExplore GalleryNo items found. Investment OverviewView Property Cashflow$ - $Expected Weekly Rent% - %Gross YieldWeekly Cashflow%Capital Growth Rate 20 year averageDisclaimer: The figures shown above are indicative estimates only and are provided for general information purposes. Expected rent, yields, cashflow, and capital growth are not guaranteed and may change based on market conditions, interest rates, costs, and individual circumstances.View Property CashflowInvestment InsightsInvestment Analysis & InsightSold Properties!!! slug is needed to remove the \u2018price\u2019 line from the \u2018Sold Property\u2019 category !!! Unit/AddressUnit100100Request for Contract",
+      "primary_excerpt": "HomeProperties Investment PicksOur selected new-build investment properties.Explore Investment PicksAll propertiesEvery available home, including Investment Picks.Browse by locationAucklandfrom $529kHamiltonfrom $599kTaurangafrom $599kWellingtonfrom $489kChristchurch& Canterburyfrom $415kDunedinfrom $410kQueenstownfrom $649kWānakafrom $759kSold propertiesHelp me compare propertiesLearn Hub AllLearn More WebinarsLearn More EventsLearn More ArticlesLearn More CalculatorLearn More About UsGet in TouchHomeProperties Explore propertiesAll propertiesInvestment PicksBrowse by locationAucklandfrom $529kHamiltonfrom $599kTaurangafrom $599kWellingtonfrom $489kChristchurch & Canterburyfrom $415kDunedinfrom $410kQueenstownfrom $649kWānakafrom $759kMoreSold propertiesHelp me compare propertiesStart here First home buyersYour first investmentWhat could I borrow?Learn Hub AllArticlesEventsWebinarsCalculatorsEventsAbout usGet in Touch Townhouses56-60 Grafton Street, Waltham, ChristchurchNo items found. Available1TownhousesEstimated Completion50-88 m²68-137 m²1-311-2.511-1Turn-Key56-60 Grafton Street, Waltham offers one to three-bedroom townhouses on the outskirts of the Central City in Waltham.Available1TownhousesEstimated Completion50-88 m²68-137 m²1-311-2.511-1Turn-Key56-60 Grafton Street, Waltham offers one to three-bedroom townhouses on the outskirts of the Central City in Waltham.Welcome to 56-60 Grafton Street, Waltham, where thoughtful design meets vibrant living! This exclusive property development offers a range of units tailored to your needs and desires, providing a perfect blend of comfort, style, and convenience.Unit 1 at 56-60 Grafton Street is a standout with its prime street interface and dual entry points, offering unparalleled accessibility. This unit features three bedrooms and two bathrooms meticulously arranged to optimise space utilisation. The square layout ensures a balanced and efficient use of every corner, enhancing the overall living experience.The two-bedroom units are ideal for those seeking a cosy yet spacious living space. With thoughtfully planned layouts and generous outdoor areas capturing either the noon or morning sun, these units offer a perfect blend of indoor comfort and outdoor enjoyment. Additionally, one of the two-bed units has the bonus of an internally accessed garage, adding extra convenience to your lifestyle.If privacy and autonomy are priorities for you, the standalone two-bedroom unit with generous outdoor spaces is an excellent find. With no attached neighbours, you can enjoy tranquillity and freedom while relishing in Waltham's vibrant community.The excellent one-bedroom unit provides ample living and dining areas for those desiring a more intimate setting, perfect for relaxation and entertainment. With ample outdoor spaces for gardening or enjoying the sunshine, these units offer a cosy retreat in the heart of the city.Located in the thriving Waltham area, 56-60 Grafton Street offers connectivity to public transport, making commuting to the CBD and other parts of the city a breeze. Whether you're a young professional, a couple, or a small family, our diverse range of units caters to your lifestyle needs, ensuring you find your perfect home in this vibrant community. Take advantage of the opportunity to experience the best urban living at 56-60 Grafton Street.Price range$549,000 - $599,000Capital Growth +%Gross Yield % Availability Enquire About this Property Request a Viewing Request for ContractLocationNearby EssentialsConveniently located near a wide range of amenities — including shops, restaurants, parks, and excellent schools — this neighborhood offers an ideal balance of modern urban living, accessibility, and a welcoming community atmosphere.Disclaimer: School zoning information is indicative only and subject to change. Zoning eligibility is determined by schools and may vary over time.56-60 Grafton Street, Waltham, Christchurch1-311-2.511-1Available1TownhousesEstimated CompletionPrice$ 549,000 - $ 599,000Discover the DetailsExplore GalleryNo items found. Investment OverviewView Property Cashflow$ - $Expected Weekly Rent% - %Gross YieldWeekly Cashflow%Capital Growth Rate 20 year averageDisclaimer: The figures shown above are indicative estimates only and are provided for general information purposes. Expected rent, yields, cashflow, and capital growth are not guaranteed and may change based on market conditions, interest rates, costs, and individual circumstances.View Property CashflowInvestment InsightsInvestment Analysis & InsightSold Properties!!! slug is needed to remove the ‘price’ line from the ‘Sold Property’ category !!! Unit/AddressUnit100100Request for Contract",
       "frozen_price": false,
       "sha256": "b31254453edcd4588009af74048c284f2affa20020ae329eabb91a7c64971af7",
       "snapshot_sha256": "e3a6f5c7ae09a67c72c19d9b7fc4f15f4480285e67fd1d591a60d8cc084e8ab1",
@@ -13658,7 +13712,7 @@
       "https://www.thepropertyfactory.co.nz/property/15-picton-avenue-riccarton-christchurch",
       "https://www.thepropertyfactory.co.nz/property/canopy-55-deans-avenue-addington-christchurch"
     ],
-    "46\u201348 Rosebery Street": [
+    "46–48 Rosebery Street": [
       "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
       "https://www.thepropertyfactory.co.nz/property/138-simeon-street-spreydon-christchurch",
       "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch"

@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-06T20:47:57.568736+00:00",
+  "updated_at": "2026-12-06T21:03:38.772205+00:00",
   "source": "https://www.thepropertyfactory.co.nz/property-categories/investment-picks",
   "collection_pages": 3,
   "discovered": 36,
   "order": "Existing Hobson completed; Raymond pilot; Rutherford next; then remaining collection order, rechecking live status and existing audience versions before each",
-  "workflow": "One local preview first; no Zoho create/update before Karan approves; update exact existing investor if present, create only absent version",
+  "workflow": "Karan approved batch start; conservative2template batch completed; stop to conserve usage. Proposed subjects need separate approval; existing subjects preserved.",
   "items": [
     {
       "order": 0,
@@ -18,17 +18,21 @@
       "order": 1,
       "url": "https://www.thepropertyfactory.co.nz/property/43-raymond-street-fairview-downs-hamilton",
       "collection_member_verified": true,
-      "state": "preview_awaiting_karan",
+      "state": "saved_verified",
       "preview_run": "runs/20261206T204210Z-investment-picks-preview",
-      "existing_investor_id": "3992739000241225035"
+      "existing_investor_id": "3992739000241225035",
+      "saved_run": "runs/20261206T205534Z-investor-batch-01",
+      "saved_at": "2026-12-06T21:03:38.772205+00:00"
     },
     {
       "order": 2,
       "url": "https://www.thepropertyfactory.co.nz/property/54-rutherford-street-chedworth-hamilton",
       "collection_member_verified": true,
-      "state": "queued_live_facts_and_existing_template_check",
+      "state": "saved_verified",
       "preview_run": null,
-      "existing_investor_id": null
+      "existing_investor_id": "3992739000245432759",
+      "saved_run": "runs/20261206T205534Z-investor-batch-01",
+      "saved_at": "2026-12-06T21:03:38.772205+00:00"
     },
     {
       "order": 3,
