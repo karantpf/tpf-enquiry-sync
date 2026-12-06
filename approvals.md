@@ -67,4 +67,3 @@ These decisions supersede the original setup report and its approval gates.
 # Hobson investor content update — Karan, 7 December 2026
 
 Karan supplied an updated Hobson investor HTML and explicitly instructed: "be factual and follow what's on the live site and update the template accordingly please". Use the exact live Hobson webpage for its published financial overview rather than the differing linked cash-flow PDF. This resolves the pending source-choice question. Save only existing investor3992739000251776004, preserving name/subject/folder/native tokens. Vardon exclusion remains; show three-bedroom layouts as sold out per live stock. Other investor redesigns and go-live gates remain separate. Saved/read-back/links/images/desktop-mobile verification: runs/20261206T194353Z-hobson-investor-save.
-
