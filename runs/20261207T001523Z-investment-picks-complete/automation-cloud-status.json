@@ -1,0 +1,16 @@
+{
+  "id": "Automation_fa809b319f108191aae404bb4694b802",
+  "is_enabled": true,
+  "next_run_time": "2026-12-07T14:30:00+13:00",
+  "schedule": "BEGIN:VEVENT\nDTSTART;TZID=Pacific/Auckland:20261204T023000\nRRULE:FREQ=HOURLY;INTERVAL=12\nEND:VEVENT",
+  "environment_selection": "inherited",
+  "environments": [
+    {
+      "environmentConfigId": "da1ec96a-56ab-4b00-8a7d-4d457d60fc88~asenvcfg_1663d62154b0819192e2317d3f4a38e4",
+      "environmentId": "ccarenv_b64_Y2NhcmVudl83NTE1MDM1YTU2MDg4MTkxYjg2NjFmOTliZWVlMzgyMQ",
+      "cwd": "/workspace",
+      "displayName": "tpf-enquiry-sync"
+    }
+  ],
+  "checked_at": "2026-12-07T01:12:41.386Z"
+}

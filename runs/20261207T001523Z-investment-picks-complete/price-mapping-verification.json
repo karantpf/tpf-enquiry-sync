@@ -1,0 +1,1246 @@
+{
+  "templates": 30,
+  "asking_price_fields": 120,
+  "planned_updates": 0,
+  "exceptions": 0,
+  "obsolete_legacy_mapping_skipped": true,
+  "dry_run": {
+    "created_at": "2026-12-07T01:12:41.245755+00:00",
+    "scope": "live active and confirmed in-use templates; only exact reviewed locations are executable; unresolved scope/capability stays visible",
+    "planned_template_updates": [],
+    "held_template_updates": [],
+    "mapped_templates": [
+      {
+        "id": "3992739000246883031",
+        "name": "Lot 17 Aarts Estate Tuakau - Investor",
+        "evidence": [
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/22-lancaster-road-beach-haven-auckland",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$789,000",
+            "current": "$789,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-22-lancaster-road-beach-haven-auckland&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:34.105232+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/lot-18-aarts-estate-tuakau-auckland",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$860,000",
+            "current": "$860,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-lot-18-aarts-estate-tuakau-auckland&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:27.608809+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/lot-16-aarts-estate-tuakau-auckland",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$866,000",
+            "current": "$866,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-lot-16-aarts-estate-tuakau-auckland&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:26.904118+00:00"
+          },
+          {
+            "urls": [
+              "https://www.thepropertyfactory.co.nz/property/lot-17-aarts-estate-tuakau-auckland"
+            ],
+            "scope": "Unsold-stock minimum; Rolleston lots only for Rolleston header",
+            "old": "$824,000",
+            "current": "$824,000",
+            "xpath": "//h1/following-sibling::p[2]/span"
+          }
+        ],
+        "static_asking_price_locations": 0,
+        "state": "verified_no_change"
+      },
+      {
+        "id": "3992739000252340148",
+        "name": "Enquiry - 3 Mountain View Drive - Investor",
+        "evidence": [
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/121-tenby-street-wanaka",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$1,200,000",
+            "current": "$1,200,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-121-tenby-street-wanaka&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:32:07.828357+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/22-lancaster-road-beach-haven-auckland",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$789,000",
+            "current": "$789,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-22-lancaster-road-beach-haven-auckland&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:34.105232+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/canopy-55-deans-avenue-addington-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$709,000\u2013$1,109,000",
+            "current": "$709,000\u2013$1,109,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-canopy-55-deans-avenue-addington-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:33.563540+00:00"
+          },
+          {
+            "urls": [
+              "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka"
+            ],
+            "scope": "Unsold-stock minimum; Rolleston lots only for Rolleston header",
+            "old": "$759,000",
+            "current": "$759,000",
+            "xpath": "//h1/following-sibling::p[2]/span"
+          }
+        ],
+        "static_asking_price_locations": 0,
+        "state": "verified_no_change"
+      },
+      {
+        "id": "3992739000243933035",
+        "name": "14 Whiteleigh Avenue, Addington, Christchurch - Investors",
+        "evidence": [
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/29-berry-street-st-albans-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$435,000\u2013$460,000",
+            "current": "$435,000\u2013$460,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-29-berry-street-st-albans-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:29.355675+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/300-hereford-street-christchurch-central-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$459,000\u2013$479,000",
+            "current": "$459,000\u2013$479,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-300-hereford-street-christchurch-central-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:28.456372+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$539,000\u2013$689,000",
+            "current": "$539,000\u2013$689,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-9-forsyth-street-spreydon-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:29.115866+00:00"
+          },
+          {
+            "urls": [
+              "https://www.thepropertyfactory.co.nz/property/14-whiteleigh-avenue-addington-christchurch"
+            ],
+            "scope": "Unsold-stock minimum; Rolleston lots only for Rolleston header",
+            "old": "$415,000",
+            "current": "$415,000",
+            "xpath": "//h1/following-sibling::p[2]/span"
+          }
+        ],
+        "static_asking_price_locations": 0,
+        "state": "verified_no_change"
+      },
+      {
+        "id": "3992739000252299177",
+        "name": "Enquiry - 11 Kain Avenue - Investor",
+        "evidence": [
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$569,000\u2013$589,000",
+            "current": "$569,000\u2013$589,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-28-warrington-street-st-albans-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:30.645766+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$559,000\u2013$659,000",
+            "current": "$559,000\u2013$659,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-34-hillier-place-spreydon-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:28.874756+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/6-8-lyndon-place-manurewa-auckland",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$559,000\u2013$699,000",
+            "current": "$559,000\u2013$699,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-6-8-lyndon-place-manurewa-auckland&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:31.612635+00:00"
+          },
+          {
+            "urls": [
+              "https://www.thepropertyfactory.co.nz/property/11-kain-avenue-fenton-park-rotorua"
+            ],
+            "scope": "Unsold-stock minimum; Rolleston lots only for Rolleston header",
+            "old": "$565,000",
+            "current": "$565,000",
+            "xpath": "//h1/following-sibling::p[2]/span"
+          }
+        ],
+        "static_asking_price_locations": 0,
+        "state": "verified_no_change"
+      },
+      {
+        "id": "3992739000252300184",
+        "name": "Enquiry - 296 Shakespeare Street - Investor",
+        "evidence": [
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$629,000\u2013$829,000",
+            "current": "$629,000\u2013$829,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-332-oxford-terrace-christchurch-central-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:32.851025+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/31-bayfield-road-andersons-bay-dunedin",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$615,000\u2013$765,000",
+            "current": "$615,000\u2013$765,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-31-bayfield-road-andersons-bay-dunedin&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:33.207174+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/11-hobson-street-maeroa-hamilton",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$599,000\u2013$629,000",
+            "current": "$599,000\u2013$629,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-11-hobson-street-maeroa-hamilton&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:26.902234+00:00"
+          },
+          {
+            "urls": [
+              "https://www.thepropertyfactory.co.nz/property/296-shakespeare-street-leamington-cambridge"
+            ],
+            "scope": "Unsold-stock minimum; Rolleston lots only for Rolleston header",
+            "old": "$629,000",
+            "current": "$629,000",
+            "xpath": "//h1/following-sibling::p[2]/span"
+          }
+        ],
+        "static_asking_price_locations": 0,
+        "state": "verified_no_change"
+      },
+      {
+        "id": "3992739000241939033",
+        "name": "114 Coronation Road, Mangere Bridge, Auckland - Investor",
+        "evidence": [
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/6-8-lyndon-place-manurewa-auckland",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$559,000\u2013$699,000",
+            "current": "$559,000\u2013$699,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-6-8-lyndon-place-manurewa-auckland&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:31.612635+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/30-seon-place-birkdale-auckland",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$669,000\u2013$749,000",
+            "current": "$669,000\u2013$749,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-30-seon-place-birkdale-auckland&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:32.565857+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/22-lancaster-road-beach-haven-auckland",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$789,000",
+            "current": "$789,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-22-lancaster-road-beach-haven-auckland&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:34.105232+00:00"
+          },
+          {
+            "urls": [
+              "https://www.thepropertyfactory.co.nz/property/114-coronation-road-mangere-bridge-auckland"
+            ],
+            "scope": "Unsold-stock minimum; Rolleston lots only for Rolleston header",
+            "old": "$589,000",
+            "current": "$589,000",
+            "xpath": "//h1/following-sibling::p[2]/span"
+          }
+        ],
+        "static_asking_price_locations": 0,
+        "state": "verified_no_change"
+      },
+      {
+        "id": "3992739000251793008",
+        "name": "Enquiry - 300 Hereford Street - Investor",
+        "evidence": [
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/29-berry-street-st-albans-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$435,000\u2013$460,000",
+            "current": "$435,000\u2013$460,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-29-berry-street-st-albans-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:29.355675+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/14-whiteleigh-avenue-addington-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$415,000",
+            "current": "$415,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-14-whiteleigh-avenue-addington-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:27.764886+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$539,000\u2013$689,000",
+            "current": "$539,000\u2013$689,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-9-forsyth-street-spreydon-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:29.115866+00:00"
+          },
+          {
+            "urls": [
+              "https://www.thepropertyfactory.co.nz/property/300-hereford-street-christchurch-central-christchurch"
+            ],
+            "scope": "Unsold-stock minimum; Rolleston lots only for Rolleston header",
+            "old": "$459,000",
+            "current": "$459,000",
+            "xpath": "//h1/following-sibling::p[2]/span"
+          }
+        ],
+        "static_asking_price_locations": 0,
+        "state": "verified_no_change"
+      },
+      {
+        "id": "3992739000251789038",
+        "name": "Enquiry - 60 Division Street - Investor",
+        "evidence": [
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$559,000\u2013$659,000",
+            "current": "$559,000\u2013$659,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-34-hillier-place-spreydon-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:28.874756+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/fitzgerald-lane-lincoln",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$559,000\u2013$769,000",
+            "current": "$559,000\u2013$769,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-fitzgerald-lane-lincoln&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:31.995100+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$539,000\u2013$689,000",
+            "current": "$539,000\u2013$689,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-9-forsyth-street-spreydon-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:29.115866+00:00"
+          },
+          {
+            "urls": [
+              "https://www.thepropertyfactory.co.nz/property/60-division-street-riccarton-christchurch"
+            ],
+            "scope": "Unsold-stock minimum; Rolleston lots only for Rolleston header",
+            "old": "$550,000",
+            "current": "$550,000",
+            "xpath": "//h1/following-sibling::p[2]/span"
+          }
+        ],
+        "static_asking_price_locations": 0,
+        "state": "verified_no_change"
+      },
+      {
+        "id": "3992739000252409211",
+        "name": "Enquiry - 138 Simeon Street - Investor",
+        "evidence": [
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/canopy-55-deans-avenue-addington-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$709,000\u2013$1,109,000",
+            "current": "$709,000\u2013$1,109,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-canopy-55-deans-avenue-addington-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:33.563540+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/47-49-wychbury-street-spreydon-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$659,000\u2013$759,000",
+            "current": "$659,000\u2013$759,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-47-49-wychbury-street-spreydon-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:29.275044+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$629,000\u2013$829,000",
+            "current": "$629,000\u2013$829,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-332-oxford-terrace-christchurch-central-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:32.851025+00:00"
+          },
+          {
+            "urls": [
+              "https://www.thepropertyfactory.co.nz/property/138-simeon-street-spreydon-christchurch"
+            ],
+            "scope": "Unsold-stock minimum; Rolleston lots only for Rolleston header",
+            "old": "$699,000",
+            "current": "$699,000",
+            "xpath": "//h1/following-sibling::p[2]/span"
+          }
+        ],
+        "static_asking_price_locations": 0,
+        "state": "verified_no_change"
+      },
+      {
+        "id": "3992739000252297310",
+        "name": "Enquiry - 34 Hillier Place - Investor",
+        "evidence": [
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/fitzgerald-lane-lincoln",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$559,000\u2013$769,000",
+            "current": "$559,000\u2013$769,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-fitzgerald-lane-lincoln&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:31.995100+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/60-division-street-riccarton-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$550,000\u2013$575,000",
+            "current": "$550,000\u2013$575,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-60-division-street-riccarton-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:28.621551+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$569,000\u2013$589,000",
+            "current": "$569,000\u2013$589,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-28-warrington-street-st-albans-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:30.645766+00:00"
+          },
+          {
+            "urls": [
+              "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch"
+            ],
+            "scope": "Unsold-stock minimum; Rolleston lots only for Rolleston header",
+            "old": "$559,000",
+            "current": "$559,000",
+            "xpath": "//h1/following-sibling::p[2]/span"
+          }
+        ],
+        "static_asking_price_locations": 0,
+        "state": "verified_no_change"
+      },
+      {
+        "id": "3992739000252334175",
+        "name": "Enquiry - 9 Forsyth Street - Investor",
+        "evidence": [
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$539,000",
+            "current": "$539,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-46-48-rosebery-street-spreydon-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:30.901178+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/44-golf-links-road-shirley-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$539,000",
+            "current": "$539,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-44-golf-links-road-shirley-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:31.275759+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/60-division-street-riccarton-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$550,000\u2013$575,000",
+            "current": "$550,000\u2013$575,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-60-division-street-riccarton-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:28.621551+00:00"
+          },
+          {
+            "urls": [
+              "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch"
+            ],
+            "scope": "Unsold-stock minimum; Rolleston lots only for Rolleston header",
+            "old": "$539,000",
+            "current": "$539,000",
+            "xpath": "//h1/following-sibling::p[2]/span"
+          }
+        ],
+        "static_asking_price_locations": 0,
+        "state": "verified_no_change"
+      },
+      {
+        "id": "3992739000252366128",
+        "name": "Enquiry - 362 St Asaph Street - Investor",
+        "evidence": [
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/300-310-manchester-street-christchurch-central-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$599,000\u2013$1,199,000",
+            "current": "$599,000\u2013$1,199,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-300-310-manchester-street-christchurch-central-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:31.883053+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/27-29-kilmarnock-street-riccarton-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$599,000\u2013$999,000",
+            "current": "$599,000\u2013$999,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-27-29-kilmarnock-street-riccarton-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:32.150317+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/4-oakridge-street-halswell-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$579,000\u2013$629,000",
+            "current": "$579,000\u2013$629,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-4-oakridge-street-halswell-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:30.300006+00:00"
+          },
+          {
+            "urls": [
+              "https://www.thepropertyfactory.co.nz/property/362-st-asaph-street-christchurch-central-christchurch"
+            ],
+            "scope": "Unsold-stock minimum; Rolleston lots only for Rolleston header",
+            "old": "$599,000",
+            "current": "$599,000",
+            "xpath": "//h1/following-sibling::p[2]/span"
+          }
+        ],
+        "static_asking_price_locations": 0,
+        "state": "verified_no_change"
+      },
+      {
+        "id": "3992739000252396133",
+        "name": "Enquiry - 47-49 Wychbury Street - Investor",
+        "evidence": [
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$629,000\u2013$829,000",
+            "current": "$629,000\u2013$829,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-332-oxford-terrace-christchurch-central-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:32.851025+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/138-simeon-street-spreydon-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$699,000",
+            "current": "$699,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-138-simeon-street-spreydon-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:28.872981+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/canopy-55-deans-avenue-addington-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$709,000\u2013$1,109,000",
+            "current": "$709,000\u2013$1,109,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-canopy-55-deans-avenue-addington-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:33.563540+00:00"
+          },
+          {
+            "urls": [
+              "https://www.thepropertyfactory.co.nz/property/47-49-wychbury-street-spreydon-christchurch"
+            ],
+            "scope": "Unsold-stock minimum; Rolleston lots only for Rolleston header",
+            "old": "$659,000",
+            "current": "$659,000",
+            "xpath": "//h1/following-sibling::p[2]/span"
+          }
+        ],
+        "static_asking_price_locations": 0,
+        "state": "verified_no_change"
+      },
+      {
+        "id": "3992739000252340153",
+        "name": "Enquiry - 29 Berry Street - Investor",
+        "evidence": [
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/14-whiteleigh-avenue-addington-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$415,000",
+            "current": "$415,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-14-whiteleigh-avenue-addington-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:27.764886+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/300-hereford-street-christchurch-central-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$459,000\u2013$479,000",
+            "current": "$459,000\u2013$479,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-300-hereford-street-christchurch-central-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:28.456372+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$539,000\u2013$689,000",
+            "current": "$539,000\u2013$689,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-9-forsyth-street-spreydon-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:29.115866+00:00"
+          },
+          {
+            "urls": [
+              "https://www.thepropertyfactory.co.nz/property/29-berry-street-st-albans-christchurch"
+            ],
+            "scope": "Unsold-stock minimum; Rolleston lots only for Rolleston header",
+            "old": "$435,000",
+            "current": "$435,000",
+            "xpath": "//h1/following-sibling::p[2]/span"
+          }
+        ],
+        "static_asking_price_locations": 0,
+        "state": "verified_no_change"
+      },
+      {
+        "id": "3992739000252299182",
+        "name": "Enquiry - 2 Eversley Street - Investor",
+        "evidence": [
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/4-oakridge-street-halswell-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$579,000\u2013$629,000",
+            "current": "$579,000\u2013$629,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-4-oakridge-street-halswell-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:30.300006+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$569,000\u2013$589,000",
+            "current": "$569,000\u2013$589,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-28-warrington-street-st-albans-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:30.645766+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/11-kain-avenue-fenton-park-rotorua",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$565,000",
+            "current": "$565,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-11-kain-avenue-fenton-park-rotorua&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:28.030693+00:00"
+          },
+          {
+            "urls": [
+              "https://www.thepropertyfactory.co.nz/property/2-eversley-street-waimataitai-timaru"
+            ],
+            "scope": "Unsold-stock minimum; Rolleston lots only for Rolleston header",
+            "old": "$575,000",
+            "current": "$575,000",
+            "xpath": "//h1/following-sibling::p[2]/span"
+          }
+        ],
+        "static_asking_price_locations": 0,
+        "state": "verified_no_change"
+      },
+      {
+        "id": "3992739000252467109",
+        "name": "Enquiry - 111 Haverstock Road - Investor",
+        "evidence": [
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/22-lancaster-road-beach-haven-auckland",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$789,000",
+            "current": "$789,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-22-lancaster-road-beach-haven-auckland&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:34.105232+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/lot-17-aarts-estate-tuakau-auckland",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$824,000",
+            "current": "$824,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-lot-17-aarts-estate-tuakau-auckland&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:27.669194+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/lot-18-aarts-estate-tuakau-auckland",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$860,000",
+            "current": "$860,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-lot-18-aarts-estate-tuakau-auckland&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:27.608809+00:00"
+          },
+          {
+            "urls": [
+              "https://www.thepropertyfactory.co.nz/property/111-haverstock-road-sandringham-auckland"
+            ],
+            "scope": "Unsold-stock minimum; Rolleston lots only for Rolleston header",
+            "old": "$799,000",
+            "current": "$799,000",
+            "xpath": "//h1/following-sibling::p[2]/span"
+          }
+        ],
+        "static_asking_price_locations": 0,
+        "state": "verified_no_change"
+      },
+      {
+        "id": "3992739000251809019",
+        "name": "Enquiry - 4 Oakridge Street - Investor",
+        "evidence": [
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$569,000\u2013$589,000",
+            "current": "$569,000\u2013$589,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-28-warrington-street-st-albans-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:30.645766+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$559,000\u2013$659,000",
+            "current": "$559,000\u2013$659,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-34-hillier-place-spreydon-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:28.874756+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/300-310-manchester-street-christchurch-central-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$599,000\u2013$1,199,000",
+            "current": "$599,000\u2013$1,199,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-300-310-manchester-street-christchurch-central-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:31.883053+00:00"
+          },
+          {
+            "urls": [
+              "https://www.thepropertyfactory.co.nz/property/4-oakridge-street-halswell-christchurch"
+            ],
+            "scope": "Unsold-stock minimum; Rolleston lots only for Rolleston header",
+            "old": "$579,000",
+            "current": "$579,000",
+            "xpath": "//h1/following-sibling::p[2]/span"
+          }
+        ],
+        "static_asking_price_locations": 0,
+        "state": "verified_no_change"
+      },
+      {
+        "id": "3992739000252386167",
+        "name": "Enquiry - 28 Warrington Street - Investor",
+        "evidence": [
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$559,000\u2013$659,000",
+            "current": "$559,000\u2013$659,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-34-hillier-place-spreydon-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:28.874756+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/4-oakridge-street-halswell-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$579,000\u2013$629,000",
+            "current": "$579,000\u2013$629,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-4-oakridge-street-halswell-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:30.300006+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/fitzgerald-lane-lincoln",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$559,000\u2013$769,000",
+            "current": "$559,000\u2013$769,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-fitzgerald-lane-lincoln&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:31.995100+00:00"
+          },
+          {
+            "urls": [
+              "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch"
+            ],
+            "scope": "Unsold-stock minimum; Rolleston lots only for Rolleston header",
+            "old": "$569,000",
+            "current": "$569,000",
+            "xpath": "//h1/following-sibling::p[2]/span"
+          }
+        ],
+        "static_asking_price_locations": 0,
+        "state": "verified_no_change"
+      },
+      {
+        "id": "3992739000251769061",
+        "name": "Enquiry - 46\u201348 Rosebery Street - Investor",
+        "evidence": [
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$539,000\u2013$689,000",
+            "current": "$539,000\u2013$689,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-9-forsyth-street-spreydon-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:29.115866+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/44-golf-links-road-shirley-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$539,000",
+            "current": "$539,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-44-golf-links-road-shirley-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:31.275759+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/60-division-street-riccarton-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$550,000\u2013$575,000",
+            "current": "$550,000\u2013$575,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-60-division-street-riccarton-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:28.621551+00:00"
+          },
+          {
+            "urls": [
+              "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch"
+            ],
+            "scope": "Unsold-stock minimum; Rolleston lots only for Rolleston header",
+            "old": "$539,000",
+            "current": "$539,000",
+            "xpath": "//h1/following-sibling::p[2]/span"
+          }
+        ],
+        "static_asking_price_locations": 0,
+        "state": "verified_no_change"
+      },
+      {
+        "id": "3992739000251784044",
+        "name": "Enquiry - 44 Golf Links Road - Investor",
+        "evidence": [
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$539,000\u2013$689,000",
+            "current": "$539,000\u2013$689,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-9-forsyth-street-spreydon-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:29.115866+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$539,000",
+            "current": "$539,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-46-48-rosebery-street-spreydon-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:30.901178+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/60-division-street-riccarton-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$550,000\u2013$575,000",
+            "current": "$550,000\u2013$575,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-60-division-street-riccarton-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:28.621551+00:00"
+          },
+          {
+            "urls": [
+              "https://www.thepropertyfactory.co.nz/property/44-golf-links-road-shirley-christchurch"
+            ],
+            "scope": "Unsold-stock minimum; Rolleston lots only for Rolleston header",
+            "old": "$539,000",
+            "current": "$539,000",
+            "xpath": "//h1/following-sibling::p[2]/span"
+          }
+        ],
+        "static_asking_price_locations": 0,
+        "state": "verified_no_change"
+      },
+      {
+        "id": "3992739000252409216",
+        "name": "Enquiry - 6 and 8 Lyndon Place - Investor",
+        "evidence": [
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/114-coronation-road-mangere-bridge-auckland",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$589,000\u2013$879,000",
+            "current": "$589,000\u2013$879,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-114-coronation-road-mangere-bridge-auckland&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:28.282188+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/30-seon-place-birkdale-auckland",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$669,000\u2013$749,000",
+            "current": "$669,000\u2013$749,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-30-seon-place-birkdale-auckland&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:32.565857+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/22-lancaster-road-beach-haven-auckland",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$789,000",
+            "current": "$789,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-22-lancaster-road-beach-haven-auckland&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:34.105232+00:00"
+          },
+          {
+            "urls": [
+              "https://www.thepropertyfactory.co.nz/property/6-8-lyndon-place-manurewa-auckland"
+            ],
+            "scope": "Unsold-stock minimum; Rolleston lots only for Rolleston header",
+            "old": "$559,000",
+            "current": "$559,000",
+            "xpath": "//h1/following-sibling::p[2]/span"
+          }
+        ],
+        "static_asking_price_locations": 0,
+        "state": "verified_no_change"
+      },
+      {
+        "id": "3992739000251766044",
+        "name": "Enquiry - 300 and 310 Manchester Street - Investor",
+        "evidence": [
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/27-29-kilmarnock-street-riccarton-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$599,000\u2013$999,000",
+            "current": "$599,000\u2013$999,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-27-29-kilmarnock-street-riccarton-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:32.150317+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/4-oakridge-street-halswell-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$579,000\u2013$629,000",
+            "current": "$579,000\u2013$629,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-4-oakridge-street-halswell-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:30.300006+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$569,000\u2013$589,000",
+            "current": "$569,000\u2013$589,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-28-warrington-street-st-albans-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:30.645766+00:00"
+          },
+          {
+            "urls": [
+              "https://www.thepropertyfactory.co.nz/property/300-310-manchester-street-christchurch-central-christchurch"
+            ],
+            "scope": "Unsold-stock minimum; Rolleston lots only for Rolleston header",
+            "old": "$599,000",
+            "current": "$599,000",
+            "xpath": "//h1/following-sibling::p[2]/span"
+          }
+        ],
+        "static_asking_price_locations": 0,
+        "state": "verified_no_change"
+      },
+      {
+        "id": "3992739000252413139",
+        "name": "Enquiry - Fitzgerald Lane - Investor",
+        "evidence": [
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$559,000\u2013$659,000",
+            "current": "$559,000\u2013$659,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-34-hillier-place-spreydon-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:28.874756+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/60-division-street-riccarton-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$550,000\u2013$575,000",
+            "current": "$550,000\u2013$575,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-60-division-street-riccarton-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:28.621551+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$569,000\u2013$589,000",
+            "current": "$569,000\u2013$589,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-28-warrington-street-st-albans-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:30.645766+00:00"
+          },
+          {
+            "urls": [
+              "https://www.thepropertyfactory.co.nz/property/fitzgerald-lane-lincoln"
+            ],
+            "scope": "Unsold-stock minimum; Rolleston lots only for Rolleston header",
+            "old": "$559,000",
+            "current": "$559,000",
+            "xpath": "//h1/following-sibling::p[2]/span"
+          }
+        ],
+        "static_asking_price_locations": 0,
+        "state": "verified_no_change"
+      },
+      {
+        "id": "3992739000252334180",
+        "name": "Enquiry - 27-29 Kilmarnock Street - Investor",
+        "evidence": [
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/300-310-manchester-street-christchurch-central-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$599,000\u2013$1,199,000",
+            "current": "$599,000\u2013$1,199,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-300-310-manchester-street-christchurch-central-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:31.883053+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/4-oakridge-street-halswell-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$579,000\u2013$629,000",
+            "current": "$579,000\u2013$629,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-4-oakridge-street-halswell-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:30.300006+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$569,000\u2013$589,000",
+            "current": "$569,000\u2013$589,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-28-warrington-street-st-albans-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:30.645766+00:00"
+          },
+          {
+            "urls": [
+              "https://www.thepropertyfactory.co.nz/property/27-29-kilmarnock-street-riccarton-christchurch"
+            ],
+            "scope": "Unsold-stock minimum; Rolleston lots only for Rolleston header",
+            "old": "$599,000",
+            "current": "$599,000",
+            "xpath": "//h1/following-sibling::p[2]/span"
+          }
+        ],
+        "static_asking_price_locations": 0,
+        "state": "verified_no_change"
+      },
+      {
+        "id": "3992739000252299187",
+        "name": "Enquiry - 278-280 Cranford Street - Investor",
+        "evidence": [
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$559,000\u2013$659,000",
+            "current": "$559,000\u2013$659,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-34-hillier-place-spreydon-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:28.874756+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/fitzgerald-lane-lincoln",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$559,000\u2013$769,000",
+            "current": "$559,000\u2013$769,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-fitzgerald-lane-lincoln&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:31.995100+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/60-division-street-riccarton-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$550,000\u2013$575,000",
+            "current": "$550,000\u2013$575,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-60-division-street-riccarton-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:28.621551+00:00"
+          },
+          {
+            "urls": [
+              "https://www.thepropertyfactory.co.nz/property/118-mcfaddens-road-st-albans-christchurch"
+            ],
+            "scope": "Unsold-stock minimum; Rolleston lots only for Rolleston header",
+            "old": "$559,000",
+            "current": "$559,000",
+            "xpath": "//h1/following-sibling::p[2]/span"
+          }
+        ],
+        "static_asking_price_locations": 0,
+        "state": "verified_no_change"
+      },
+      {
+        "id": "3992739000252449118",
+        "name": "Enquiry - 30 Seon Place - Investor",
+        "evidence": [
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/114-coronation-road-mangere-bridge-auckland",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$589,000\u2013$879,000",
+            "current": "$589,000\u2013$879,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-114-coronation-road-mangere-bridge-auckland&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:28.282188+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/6-8-lyndon-place-manurewa-auckland",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$559,000\u2013$699,000",
+            "current": "$559,000\u2013$699,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-6-8-lyndon-place-manurewa-auckland&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:31.612635+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/22-lancaster-road-beach-haven-auckland",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$789,000",
+            "current": "$789,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-22-lancaster-road-beach-haven-auckland&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:34.105232+00:00"
+          },
+          {
+            "urls": [
+              "https://www.thepropertyfactory.co.nz/property/30-seon-place-birkdale-auckland"
+            ],
+            "scope": "Unsold-stock minimum; Rolleston lots only for Rolleston header",
+            "old": "$669,000",
+            "current": "$669,000",
+            "xpath": "//h1/following-sibling::p[2]/span"
+          }
+        ],
+        "static_asking_price_locations": 0,
+        "state": "verified_no_change"
+      },
+      {
+        "id": "3992739000251808032",
+        "name": "Enquiry - 332 Oxford Terrace - Investor",
+        "evidence": [
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/47-49-wychbury-street-spreydon-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$659,000\u2013$759,000",
+            "current": "$659,000\u2013$759,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-47-49-wychbury-street-spreydon-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:29.275044+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/300-310-manchester-street-christchurch-central-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$599,000\u2013$1,199,000",
+            "current": "$599,000\u2013$1,199,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-300-310-manchester-street-christchurch-central-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:31.883053+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/27-29-kilmarnock-street-riccarton-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$599,000\u2013$999,000",
+            "current": "$599,000\u2013$999,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-27-29-kilmarnock-street-riccarton-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:32.150317+00:00"
+          },
+          {
+            "urls": [
+              "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch"
+            ],
+            "scope": "Unsold-stock minimum; Rolleston lots only for Rolleston header",
+            "old": "$629,000",
+            "current": "$629,000",
+            "xpath": "//h1/following-sibling::p[2]/span"
+          }
+        ],
+        "static_asking_price_locations": 0,
+        "state": "verified_no_change"
+      },
+      {
+        "id": "3992739000252289208",
+        "name": "Enquiry - 31 Bayfield Road - Investor",
+        "evidence": [
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/204-high-street-dunedin-central-dunedin",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$410,000\u2013$570,000",
+            "current": "$410,000\u2013$570,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-204-high-street-dunedin-central-dunedin&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:32:07.828734+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/296-shakespeare-street-leamington-cambridge",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$629,000\u2013$769,000",
+            "current": "$629,000\u2013$769,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-296-shakespeare-street-leamington-cambridge&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:28.189541+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$629,000\u2013$829,000",
+            "current": "$629,000\u2013$829,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-332-oxford-terrace-christchurch-central-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:32.851025+00:00"
+          },
+          {
+            "urls": [
+              "https://www.thepropertyfactory.co.nz/property/31-bayfield-road-andersons-bay-dunedin"
+            ],
+            "scope": "Unsold-stock minimum; Rolleston lots only for Rolleston header",
+            "old": "$615,000",
+            "current": "$615,000",
+            "xpath": "//h1/following-sibling::p[2]/span"
+          }
+        ],
+        "static_asking_price_locations": 0,
+        "state": "verified_no_change"
+      },
+      {
+        "id": "3992739000252335183",
+        "name": "Enquiry - Canopy - 55 Deans Avenue - Investor",
+        "evidence": [
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/138-simeon-street-spreydon-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$699,000",
+            "current": "$699,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-138-simeon-street-spreydon-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:28.872981+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/47-49-wychbury-street-spreydon-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$659,000\u2013$759,000",
+            "current": "$659,000\u2013$759,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-47-49-wychbury-street-spreydon-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:29.275044+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$629,000\u2013$829,000",
+            "current": "$629,000\u2013$829,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-332-oxford-terrace-christchurch-central-christchurch&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:32.851025+00:00"
+          },
+          {
+            "urls": [
+              "https://www.thepropertyfactory.co.nz/property/canopy-55-deans-avenue-addington-christchurch"
+            ],
+            "scope": "Unsold-stock minimum; Rolleston lots only for Rolleston header",
+            "old": "$709,000",
+            "current": "$709,000",
+            "xpath": "//h1/following-sibling::p[2]/span"
+          }
+        ],
+        "static_asking_price_locations": 0,
+        "state": "verified_no_change"
+      },
+      {
+        "id": "3992739000252348215",
+        "name": "Enquiry - 22 Lancaster Road - Investor",
+        "evidence": [
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/lot-17-aarts-estate-tuakau-auckland",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$824,000",
+            "current": "$824,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-lot-17-aarts-estate-tuakau-auckland&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:27.669194+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/lot-18-aarts-estate-tuakau-auckland",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$860,000",
+            "current": "$860,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-lot-18-aarts-estate-tuakau-auckland&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:27.608809+00:00"
+          },
+          {
+            "url": "https://www.thepropertyfactory.co.nz/property/lot-16-aarts-estate-tuakau-auckland",
+            "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+            "old": "$866,000",
+            "current": "$866,000",
+            "xpath": "//a[contains(@href,\"utm_content=compare-lot-16-aarts-estate-tuakau-auckland&\")]/following-sibling::p[2]",
+            "source_checked_at": "2026-12-07T00:15:26.904118+00:00"
+          },
+          {
+            "urls": [
+              "https://www.thepropertyfactory.co.nz/property/22-lancaster-road-beach-haven-auckland"
+            ],
+            "scope": "Unsold-stock minimum; Rolleston lots only for Rolleston header",
+            "old": "$789,000",
+            "current": "$789,000",
+            "xpath": "//h1/following-sibling::p[2]/span"
+          }
+        ],
+        "static_asking_price_locations": 0,
+        "state": "verified_no_change"
+      }
+    ],
+    "mapping_exceptions": []
+  }
+}

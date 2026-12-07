@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T00:07:57.353728+00:00",
+  "updated_at": "2026-12-07T01:13:12.116670+00:00",
   "templates": [
     {
       "id": "3992739000251792041",
@@ -5547,6 +5547,3204 @@
       ],
       "financial_source": "Exact live listing overview per Karan; ambiguous/missing details omitted",
       "source_review": "runs/20261206T234935Z-mobile-photos/aarts-source-review.json"
+    },
+    {
+      "id": "3992739000246883031",
+      "name": "Lot 17 Aarts Estate Tuakau - Investor",
+      "subject": "Lot 17 Aarts Estate, Auckland | Investment Inquiry.",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "category": "static",
+      "audience": "investor",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/lot-17-aarts-estate-tuakau-auckland",
+      "primary_cta_url": "https://www.thepropertyfactory.co.nz/property/lot-17-aarts-estate-tuakau-auckland",
+      "primary_slug": "lot-17-aarts-estate-tuakau-auckland",
+      "city": "Auckland",
+      "campaign": "lot-17-aarts-estate-tuakau-auckland-investor",
+      "header_price": 824000,
+      "header_price_xpath": "//h1/following-sibling::p[2]/span",
+      "hero": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6aebd7c40b5c8516bbaa831e_Lot%2017,%20main%20image.jpg",
+      "layouts": [
+        {
+          "label": "3-bedroom homes",
+          "bathrooms": "2 bathrooms",
+          "parking": "2 garage",
+          "description": "Compare the individual plans and home pricing."
+        }
+      ],
+      "comparisons": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/22-lancaster-road-beach-haven-auckland",
+          "slug": "22-lancaster-road-beach-haven-auckland",
+          "city": "Auckland",
+          "suburb": "Beach Haven, Auckland",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6afe50f473836ad81b4beaf2_22%20Lancaster_1.jpg",
+          "price": "$789,000",
+          "specs": "3 beds · 2 baths · 1 car park",
+          "image_placement": "compare-22-lancaster-road-beach-haven-auckland-image",
+          "text_placement": "compare-22-lancaster-road-beach-haven-auckland",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-22-lancaster-road-beach-haven-auckland&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:34.105232+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/lot-18-aarts-estate-tuakau-auckland",
+          "slug": "lot-18-aarts-estate-tuakau-auckland",
+          "city": "Auckland",
+          "suburb": "Tuakau, Auckland",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6aebd7e5148acc377b20cff8_Lot%2018,%20main%20image.jpg",
+          "price": "$860,000",
+          "specs": "4 beds · 2 baths · 1 garage",
+          "image_placement": "compare-lot-18-aarts-estate-tuakau-auckland-image",
+          "text_placement": "compare-lot-18-aarts-estate-tuakau-auckland",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-lot-18-aarts-estate-tuakau-auckland&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:27.608809+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/lot-16-aarts-estate-tuakau-auckland",
+          "slug": "lot-16-aarts-estate-tuakau-auckland",
+          "city": "Auckland",
+          "suburb": "Tuakau, Auckland",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6aed21cc0c1f71787a75b9ce_Lot%2016,%206%20Taiporutu%20Crescent,%20Tuakau.jpg",
+          "price": "$866,000",
+          "specs": "4 beds · 2 baths · 2 garage",
+          "image_placement": "compare-lot-16-aarts-estate-tuakau-auckland-image",
+          "text_placement": "compare-lot-16-aarts-estate-tuakau-auckland",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-lot-16-aarts-estate-tuakau-auckland&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:26.904118+00:00"
+        }
+      ],
+      "saved": true,
+      "verified_at": "2026-12-07T01:13:12.116670+00:00",
+      "saved_html": "runs/20261207T001523Z-investment-picks-complete/lot-17-aarts-estate-tuakau-auckland-saved.html",
+      "sha256": "5f826ca943855daa312c57b7c5195c79f1d3ebf0c193fb347652dbda7cc5bc85",
+      "mobile_photo_layout": "full_width_above_details_at_620px",
+      "link_check": "runs/20261207T001523Z-investment-picks-complete/saved-link-checks.json",
+      "renders": [
+        "runs/20261207T001523Z-investment-picks-complete/lot-17-aarts-estate-tuakau-auckland-saved-800.png",
+        "runs/20261207T001523Z-investment-picks-complete/lot-17-aarts-estate-tuakau-auckland-saved-375.png"
+      ],
+      "financial_source": "Exact live webpage overview; website authority over PDFs per Karan; historical growth is not a forecast",
+      "source_review": "runs/20261207T001523Z-investment-picks-complete/facts.json",
+      "financial_metrics": [
+        [
+          "Expected weekly rent",
+          "$580–$630",
+          "Rental appraisal range"
+        ],
+        [
+          "Gross yield",
+          "3.82%",
+          "Before ownership costs"
+        ],
+        [
+          "Weekly cash flow",
+          "−$385",
+          "Estimated weekly shortfall"
+        ],
+        [
+          "Historical capital growth",
+          "4.94%",
+          "Historical figure; not a forecast"
+        ]
+      ],
+      "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold"
+    },
+    {
+      "id": "3992739000252340148",
+      "name": "Enquiry - 3 Mountain View Drive - Investor",
+      "subject": "3 Mountain View Drive, Wanaka | Investment Inquiry.",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "category": "static",
+      "audience": "investor",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+      "primary_cta_url": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+      "primary_slug": "3-mountain-view-drive-wanaka",
+      "city": "Wanaka",
+      "campaign": "3-mountain-view-drive-wanaka-investor",
+      "header_price": 759000,
+      "header_price_xpath": "//h1/following-sibling::p[2]/span",
+      "hero": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6ae3b8263f23138dd9ea535f_The%20Listings%20Factory%20-%20Thumbnail%20Image%20(7).jpg",
+      "layouts": [
+        {
+          "label": "2-bedroom homes",
+          "bathrooms": "2–2.5 bathrooms",
+          "parking": "1 car park / 1 garage",
+          "description": "Compare the individual plans and home pricing."
+        },
+        {
+          "label": "3-bedroom homes",
+          "bathrooms": "2 bathrooms",
+          "parking": "1 garage + 1 car park",
+          "description": "Compare the individual plans and home pricing."
+        }
+      ],
+      "comparisons": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/121-tenby-street-wanaka",
+          "slug": "121-tenby-street-wanaka",
+          "city": "Wanaka",
+          "suburb": "Wanaka",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08b345bda4e369288a6ec9_6b08b32f90b5cfb1659f6fce_tenby-6-121-thumb.jpeg",
+          "price": "$1,200,000",
+          "specs": "2 beds · 2 baths · 1 garage",
+          "image_placement": "compare-121-tenby-street-wanaka-image",
+          "text_placement": "compare-121-tenby-street-wanaka",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-121-tenby-street-wanaka&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:32:07.828357+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/22-lancaster-road-beach-haven-auckland",
+          "slug": "22-lancaster-road-beach-haven-auckland",
+          "city": "Auckland",
+          "suburb": "Beach Haven, Auckland",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6afe50f473836ad81b4beaf2_22%20Lancaster_1.jpg",
+          "price": "$789,000",
+          "specs": "3 beds · 2 baths · 1 car park",
+          "image_placement": "compare-22-lancaster-road-beach-haven-auckland-image",
+          "text_placement": "compare-22-lancaster-road-beach-haven-auckland",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-22-lancaster-road-beach-haven-auckland&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:34.105232+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/canopy-55-deans-avenue-addington-christchurch",
+          "slug": "canopy-55-deans-avenue-addington-christchurch",
+          "city": "Christchurch",
+          "suburb": "Addington, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62d66c85cc9c87ed4ee_email-canopy-55-deans-avenue-addington-christchurch-b3de8046.jpg",
+          "price": "$709,000–$1,109,000",
+          "specs": "Townhouse, dual-key and apartment configurations · Parking options vary by home",
+          "image_placement": "compare-canopy-55-deans-avenue-addington-christchurch-image",
+          "text_placement": "compare-canopy-55-deans-avenue-addington-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-canopy-55-deans-avenue-addington-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:33.563540+00:00"
+        }
+      ],
+      "saved": true,
+      "verified_at": "2026-12-07T01:13:12.116670+00:00",
+      "saved_html": "runs/20261207T001523Z-investment-picks-complete/3-mountain-view-drive-wanaka-saved.html",
+      "sha256": "845359b4af4a61a35f84325197704416e7fd9e2754e10ec6510a61f2ed08ee8b",
+      "mobile_photo_layout": "full_width_above_details_at_620px",
+      "link_check": "runs/20261207T001523Z-investment-picks-complete/saved-link-checks.json",
+      "renders": [
+        "runs/20261207T001523Z-investment-picks-complete/3-mountain-view-drive-wanaka-saved-800.png",
+        "runs/20261207T001523Z-investment-picks-complete/3-mountain-view-drive-wanaka-saved-375.png"
+      ],
+      "financial_source": "Exact live webpage overview; website authority over PDFs per Karan; historical growth is not a forecast",
+      "source_review": "runs/20261207T001523Z-investment-picks-complete/facts.json",
+      "financial_metrics": [
+        [
+          "Expected weekly rent",
+          "$750–$920",
+          "Rental appraisal range"
+        ],
+        [
+          "Gross yield",
+          "4.48%–5.28%",
+          "Before ownership costs"
+        ],
+        [
+          "Weekly cash flow",
+          "−$358 to −$188",
+          "Estimated weekly shortfall"
+        ],
+        [
+          "Historical capital growth",
+          "8.55%",
+          "Historical figure; not a forecast"
+        ]
+      ],
+      "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold"
+    },
+    {
+      "id": "3992739000243933035",
+      "name": "14 Whiteleigh Avenue, Addington, Christchurch - Investors",
+      "subject": "14 Whiteleigh Avenue, Christchurch | Investment Inquiry.",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "category": "static",
+      "audience": "investor",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/14-whiteleigh-avenue-addington-christchurch",
+      "primary_cta_url": "https://www.thepropertyfactory.co.nz/property/14-whiteleigh-avenue-addington-christchurch",
+      "primary_slug": "14-whiteleigh-avenue-addington-christchurch",
+      "city": "Christchurch",
+      "campaign": "14-whiteleigh-avenue-addington-christchurch-investor",
+      "header_price": 415000,
+      "header_price_xpath": "//h1/following-sibling::p[2]/span",
+      "hero": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08b6cc70d0cb11b10d16ae_6b08b44875a8121ef38c28e9_14-whiteleigh-avenue-addington-christchurch-thumb.jpeg",
+      "layouts": [
+        {
+          "label": "1-bedroom homes",
+          "bathrooms": "1 bathroom",
+          "parking": "No off-street parking",
+          "description": "Compare the individual plans and home pricing."
+        }
+      ],
+      "comparisons": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/29-berry-street-st-albans-christchurch",
+          "slug": "29-berry-street-st-albans-christchurch",
+          "city": "Christchurch",
+          "suburb": "St Albans, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08b6cd70d0cb11b10d16e3_6b08b44aeb1214784634b621_29-berry-street-st-albans-christchurch-thumb.jpeg",
+          "price": "$435,000–$460,000",
+          "specs": "1 beds · 1 baths · No off-street parking",
+          "image_placement": "compare-29-berry-street-st-albans-christchurch-image",
+          "text_placement": "compare-29-berry-street-st-albans-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-29-berry-street-st-albans-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:29.355675+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/300-hereford-street-christchurch-central-christchurch",
+          "slug": "300-hereford-street-christchurch-central-christchurch",
+          "city": "Christchurch",
+          "suburb": "Christchurch Central, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62a0a26a9c36fdb19ee_email-300-hereford-street-christchurch-central-christchurch-30dadde7.jpg",
+          "price": "$459,000–$479,000",
+          "specs": "1 beds · 1 baths · No off-street parking",
+          "image_placement": "compare-300-hereford-street-christchurch-central-christchurch-image",
+          "text_placement": "compare-300-hereford-street-christchurch-central-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-300-hereford-street-christchurch-central-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:28.456372+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch",
+          "slug": "9-forsyth-street-spreydon-christchurch",
+          "city": "Christchurch",
+          "suburb": "Spreydon, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62cfb4e54569bdb52d0_email-9-forsyth-street-spreydon-christchurch-005766ff.jpg",
+          "price": "$539,000–$689,000",
+          "specs": "2–3 beds · 1–2 baths · Parking options vary by home",
+          "image_placement": "compare-9-forsyth-street-spreydon-christchurch-image",
+          "text_placement": "compare-9-forsyth-street-spreydon-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-9-forsyth-street-spreydon-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:29.115866+00:00"
+        }
+      ],
+      "saved": true,
+      "verified_at": "2026-12-07T01:13:12.116670+00:00",
+      "saved_html": "runs/20261207T001523Z-investment-picks-complete/14-whiteleigh-avenue-addington-christchurch-saved.html",
+      "sha256": "1f82ae15972f7753d0c595098ac2d4580c9b4ffe493d9a8bc3405b3de320e9c3",
+      "mobile_photo_layout": "full_width_above_details_at_620px",
+      "link_check": "runs/20261207T001523Z-investment-picks-complete/saved-link-checks.json",
+      "renders": [
+        "runs/20261207T001523Z-investment-picks-complete/14-whiteleigh-avenue-addington-christchurch-saved-800.png",
+        "runs/20261207T001523Z-investment-picks-complete/14-whiteleigh-avenue-addington-christchurch-saved-375.png"
+      ],
+      "financial_source": "Exact live webpage overview; website authority over PDFs per Karan; historical growth is not a forecast",
+      "source_review": "runs/20261207T001523Z-investment-picks-complete/facts.json",
+      "financial_metrics": [
+        [
+          "Expected weekly rent",
+          "$430–$460",
+          "Rental appraisal range"
+        ],
+        [
+          "Gross yield",
+          "5.58%",
+          "Before ownership costs"
+        ],
+        [
+          "Weekly cash flow",
+          "−$130",
+          "Estimated weekly shortfall"
+        ],
+        [
+          "Historical capital growth",
+          "4.81%",
+          "Historical figure; not a forecast"
+        ]
+      ],
+      "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold"
+    },
+    {
+      "id": "3992739000252299177",
+      "name": "Enquiry - 11 Kain Avenue - Investor",
+      "subject": "11 Kain Avenue, Rotorua | Investment Inquiry.",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "category": "static",
+      "audience": "investor",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/11-kain-avenue-fenton-park-rotorua",
+      "primary_cta_url": "https://www.thepropertyfactory.co.nz/property/11-kain-avenue-fenton-park-rotorua",
+      "primary_slug": "11-kain-avenue-fenton-park-rotorua",
+      "city": "Rotorua",
+      "campaign": "11-kain-avenue-fenton-park-rotorua-investor",
+      "header_price": 565000,
+      "header_price_xpath": "//h1/following-sibling::p[2]/span",
+      "hero": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6ab598c1353882066ce16d9a_Render-1-Lower-Res-scaled.jpg",
+      "layouts": [
+        {
+          "label": "2-bedroom homes",
+          "bathrooms": "1 bathroom",
+          "parking": "1 car park",
+          "description": "Compare the individual plans and home pricing."
+        }
+      ],
+      "comparisons": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
+          "slug": "28-warrington-street-st-albans-christchurch",
+          "city": "Christchurch",
+          "suburb": "St Albans, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c629f85a95e341abfd51_email-28-warrington-street-st-albans-christchurch-35a426ba.jpg",
+          "price": "$569,000–$589,000",
+          "specs": "2 beds · 2 baths · Parking options vary by home",
+          "image_placement": "compare-28-warrington-street-st-albans-christchurch-image",
+          "text_placement": "compare-28-warrington-street-st-albans-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-28-warrington-street-st-albans-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:30.645766+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
+          "slug": "34-hillier-place-spreydon-christchurch",
+          "city": "Christchurch",
+          "suburb": "Spreydon, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62a0a26a9c36fdb1a4f_email-34-hillier-place-spreydon-christchurch-ea709a3e.jpg",
+          "price": "$559,000–$659,000",
+          "specs": "2 beds · 1–2 baths · Parking options vary by home",
+          "image_placement": "compare-34-hillier-place-spreydon-christchurch-image",
+          "text_placement": "compare-34-hillier-place-spreydon-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-34-hillier-place-spreydon-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:28.874756+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/6-8-lyndon-place-manurewa-auckland",
+          "slug": "6-8-lyndon-place-manurewa-auckland",
+          "city": "Auckland",
+          "suburb": "Manurewa, Auckland",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08d453a3cd4aa5bd25ba6b_6b08d379d71a5d5d7229ea0b_6-8-lyndon-place-manurewa-auckland-hero.jpeg",
+          "price": "$559,000–$699,000",
+          "specs": "2–3 beds · 2–2.5 baths · Parking options vary by home",
+          "image_placement": "compare-6-8-lyndon-place-manurewa-auckland-image",
+          "text_placement": "compare-6-8-lyndon-place-manurewa-auckland",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-6-8-lyndon-place-manurewa-auckland&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:31.612635+00:00"
+        }
+      ],
+      "saved": true,
+      "verified_at": "2026-12-07T01:13:12.116670+00:00",
+      "saved_html": "runs/20261207T001523Z-investment-picks-complete/11-kain-avenue-fenton-park-rotorua-saved.html",
+      "sha256": "3b427eeed6121e060340d5bfd16554d29f509d8b633fda817b194f36bfba37a5",
+      "mobile_photo_layout": "full_width_above_details_at_620px",
+      "link_check": "runs/20261207T001523Z-investment-picks-complete/saved-link-checks.json",
+      "renders": [
+        "runs/20261207T001523Z-investment-picks-complete/11-kain-avenue-fenton-park-rotorua-saved-800.png",
+        "runs/20261207T001523Z-investment-picks-complete/11-kain-avenue-fenton-park-rotorua-saved-375.png"
+      ],
+      "financial_source": "Exact live webpage overview; website authority over PDFs per Karan; historical growth is not a forecast",
+      "source_review": "runs/20261207T001523Z-investment-picks-complete/facts.json",
+      "financial_metrics": [
+        [
+          "Expected weekly rent",
+          "$580–$600",
+          "Rental appraisal range"
+        ],
+        [
+          "Gross yield",
+          "5.43%",
+          "Before ownership costs"
+        ],
+        [
+          "Weekly cash flow",
+          "−$135",
+          "Estimated weekly shortfall"
+        ],
+        [
+          "Historical capital growth",
+          "7.55%",
+          "Historical figure; not a forecast"
+        ]
+      ],
+      "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold"
+    },
+    {
+      "id": "3992739000252300184",
+      "name": "Enquiry - 296 Shakespeare Street - Investor",
+      "subject": "296 Shakespeare Street, Cambridge | Investment Inquiry.",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "category": "static",
+      "audience": "investor",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/296-shakespeare-street-leamington-cambridge",
+      "primary_cta_url": "https://www.thepropertyfactory.co.nz/property/296-shakespeare-street-leamington-cambridge",
+      "primary_slug": "296-shakespeare-street-leamington-cambridge",
+      "city": "Cambridge",
+      "campaign": "296-shakespeare-street-leamington-cambridge-investor",
+      "header_price": 629000,
+      "header_price_xpath": "//h1/following-sibling::p[2]/span",
+      "hero": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6ab1eb5a5909de0e6d4b038e_01.jpg",
+      "layouts": [
+        {
+          "label": "2-bedroom homes",
+          "bathrooms": "2–2.5 bathrooms",
+          "parking": "1 car park / 1 garage",
+          "description": "Compare the individual plans and home pricing."
+        },
+        {
+          "label": "3-bedroom homes",
+          "bathrooms": "2.5 bathrooms",
+          "parking": "1 car park",
+          "description": "Compare the individual plans and home pricing."
+        }
+      ],
+      "comparisons": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
+          "slug": "332-oxford-terrace-christchurch-central-christchurch",
+          "city": "Christchurch",
+          "suburb": "Christchurch Central, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62a733ede0f57729d3b_email-332-oxford-terrace-christchurch-central-christchurch-df84f57e.jpg",
+          "price": "$629,000–$829,000",
+          "specs": "2 beds · 1–2 baths · Parking options vary by home",
+          "image_placement": "compare-332-oxford-terrace-christchurch-central-christchurch-image",
+          "text_placement": "compare-332-oxford-terrace-christchurch-central-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-332-oxford-terrace-christchurch-central-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:32.851025+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/31-bayfield-road-andersons-bay-dunedin",
+          "slug": "31-bayfield-road-andersons-bay-dunedin",
+          "city": "Dunedin",
+          "suburb": "Andersons Bay, Dunedin",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08d455dca8643b64e97af8_6b08d3ab865191ea459e343b_31-bayfield-road-andersons-bay-dunedin-hero.jpeg",
+          "price": "$615,000–$765,000",
+          "specs": "2–3 beds · 2 baths · Parking options vary by home",
+          "image_placement": "compare-31-bayfield-road-andersons-bay-dunedin-image",
+          "text_placement": "compare-31-bayfield-road-andersons-bay-dunedin",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-31-bayfield-road-andersons-bay-dunedin&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:33.207174+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/11-hobson-street-maeroa-hamilton",
+          "slug": "11-hobson-street-maeroa-hamilton",
+          "city": "Hamilton",
+          "suburb": "Maeroa, Hamilton",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08d454dca8643b64e97aa3_6b08d3a985746393c2344bff_11-hobson-street-maeroa-hamilton-hero.jpeg",
+          "price": "$599,000–$629,000",
+          "specs": "2 beds · 2 baths · 1 car park",
+          "image_placement": "compare-11-hobson-street-maeroa-hamilton-image",
+          "text_placement": "compare-11-hobson-street-maeroa-hamilton",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-11-hobson-street-maeroa-hamilton&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:26.902234+00:00"
+        }
+      ],
+      "saved": true,
+      "verified_at": "2026-12-07T01:13:12.116670+00:00",
+      "saved_html": "runs/20261207T001523Z-investment-picks-complete/296-shakespeare-street-leamington-cambridge-saved.html",
+      "sha256": "56afb9b8484041434258db102314e805feaca7677d97b4f797af904e9789d49c",
+      "mobile_photo_layout": "full_width_above_details_at_620px",
+      "link_check": "runs/20261207T001523Z-investment-picks-complete/saved-link-checks.json",
+      "renders": [
+        "runs/20261207T001523Z-investment-picks-complete/296-shakespeare-street-leamington-cambridge-saved-800.png",
+        "runs/20261207T001523Z-investment-picks-complete/296-shakespeare-street-leamington-cambridge-saved-375.png"
+      ],
+      "financial_source": "Exact live webpage overview; website authority over PDFs per Karan; historical growth is not a forecast",
+      "source_review": "runs/20261207T001523Z-investment-picks-complete/facts.json",
+      "financial_metrics": [
+        [
+          "Expected weekly rent",
+          "$650–$750",
+          "Rental appraisal range"
+        ],
+        [
+          "Gross yield",
+          "5.07%–5.37%",
+          "Before ownership costs"
+        ],
+        [
+          "Weekly cash flow",
+          "−$188 to −$152",
+          "Estimated weekly shortfall"
+        ],
+        [
+          "Historical capital growth",
+          "5.61%",
+          "Historical figure; not a forecast"
+        ]
+      ],
+      "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold"
+    },
+    {
+      "id": "3992739000241939033",
+      "name": "114 Coronation Road, Mangere Bridge, Auckland - Investor",
+      "subject": "114 Coronation Road, Auckland | Investment Inquiry.",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "category": "static",
+      "audience": "investor",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/114-coronation-road-mangere-bridge-auckland",
+      "primary_cta_url": "https://www.thepropertyfactory.co.nz/property/114-coronation-road-mangere-bridge-auckland",
+      "primary_slug": "114-coronation-road-mangere-bridge-auckland",
+      "city": "Auckland",
+      "campaign": "114-coronation-road-mangere-bridge-auckland-investor",
+      "header_price": 589000,
+      "header_price_xpath": "//h1/following-sibling::p[2]/span",
+      "hero": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08b6cd70d0cb11b10d16d0_6b08b44aaa4360eb8810e877_114-coronation-road-mangere-bridge-auckland-thumb.jpeg",
+      "layouts": [
+        {
+          "label": "2-bedroom homes",
+          "bathrooms": "1.5 bathrooms",
+          "parking": "No off-street parking",
+          "description": "Compare the individual plans and home pricing."
+        },
+        {
+          "label": "4-bedroom homes",
+          "bathrooms": "3 bathrooms",
+          "parking": "1 car park",
+          "description": "Compare the individual plans and home pricing."
+        }
+      ],
+      "comparisons": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/6-8-lyndon-place-manurewa-auckland",
+          "slug": "6-8-lyndon-place-manurewa-auckland",
+          "city": "Auckland",
+          "suburb": "Manurewa, Auckland",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08d453a3cd4aa5bd25ba6b_6b08d379d71a5d5d7229ea0b_6-8-lyndon-place-manurewa-auckland-hero.jpeg",
+          "price": "$559,000–$699,000",
+          "specs": "2–3 beds · 2–2.5 baths · Parking options vary by home",
+          "image_placement": "compare-6-8-lyndon-place-manurewa-auckland-image",
+          "text_placement": "compare-6-8-lyndon-place-manurewa-auckland",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-6-8-lyndon-place-manurewa-auckland&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:31.612635+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/30-seon-place-birkdale-auckland",
+          "slug": "30-seon-place-birkdale-auckland",
+          "city": "Auckland",
+          "suburb": "Birkdale, Auckland",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08d454dca8643b64e97a9d_6b08d3a91ed22066013f8347_30-seon-place-birkdale-auckland-hero.jpeg",
+          "price": "$669,000–$749,000",
+          "specs": "2 beds · 1–2 baths · 1 car park",
+          "image_placement": "compare-30-seon-place-birkdale-auckland-image",
+          "text_placement": "compare-30-seon-place-birkdale-auckland",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-30-seon-place-birkdale-auckland&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:32.565857+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/22-lancaster-road-beach-haven-auckland",
+          "slug": "22-lancaster-road-beach-haven-auckland",
+          "city": "Auckland",
+          "suburb": "Beach Haven, Auckland",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6afe50f473836ad81b4beaf2_22%20Lancaster_1.jpg",
+          "price": "$789,000",
+          "specs": "3 beds · 2 baths · 1 car park",
+          "image_placement": "compare-22-lancaster-road-beach-haven-auckland-image",
+          "text_placement": "compare-22-lancaster-road-beach-haven-auckland",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-22-lancaster-road-beach-haven-auckland&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:34.105232+00:00"
+        }
+      ],
+      "saved": true,
+      "verified_at": "2026-12-07T01:13:12.116670+00:00",
+      "saved_html": "runs/20261207T001523Z-investment-picks-complete/114-coronation-road-mangere-bridge-auckland-saved.html",
+      "sha256": "b8eb6ff88660da60c0a8a5aceb1ba0ad55e3b0ec41dc745bbd1895334846a35a",
+      "mobile_photo_layout": "full_width_above_details_at_620px",
+      "link_check": "runs/20261207T001523Z-investment-picks-complete/saved-link-checks.json",
+      "renders": [
+        "runs/20261207T001523Z-investment-picks-complete/114-coronation-road-mangere-bridge-auckland-saved-800.png",
+        "runs/20261207T001523Z-investment-picks-complete/114-coronation-road-mangere-bridge-auckland-saved-375.png"
+      ],
+      "financial_source": "Exact live webpage overview; website authority over PDFs per Karan; historical growth is not a forecast",
+      "source_review": "runs/20261207T001523Z-investment-picks-complete/facts.json",
+      "financial_metrics": [
+        [
+          "Expected weekly rent",
+          "$550–$900",
+          "Rental appraisal range"
+        ],
+        [
+          "Gross yield",
+          "4.95%–5.18%",
+          "Before ownership costs"
+        ],
+        [
+          "Weekly cash flow",
+          "−$238 to −$185",
+          "Estimated weekly shortfall"
+        ],
+        [
+          "Historical capital growth",
+          "4.75%",
+          "Historical figure; not a forecast"
+        ]
+      ],
+      "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold"
+    },
+    {
+      "id": "3992739000251793008",
+      "name": "Enquiry - 300 Hereford Street - Investor",
+      "subject": "300 Hereford Street, Christchurch | Investment Inquiry.",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "category": "static",
+      "audience": "investor",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/300-hereford-street-christchurch-central-christchurch",
+      "primary_cta_url": "https://www.thepropertyfactory.co.nz/property/300-hereford-street-christchurch-central-christchurch",
+      "primary_slug": "300-hereford-street-christchurch-central-christchurch",
+      "city": "Christchurch",
+      "campaign": "300-hereford-street-christchurch-central-christchurch-investor",
+      "header_price": 459000,
+      "header_price_xpath": "//h1/following-sibling::p[2]/span",
+      "hero": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62a0a26a9c36fdb19ee_email-300-hereford-street-christchurch-central-christchurch-30dadde7.jpg",
+      "layouts": [
+        {
+          "label": "1-bedroom homes",
+          "bathrooms": "1 bathroom",
+          "parking": "No off-street parking",
+          "description": "Compare the individual plans and home pricing."
+        }
+      ],
+      "comparisons": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/29-berry-street-st-albans-christchurch",
+          "slug": "29-berry-street-st-albans-christchurch",
+          "city": "Christchurch",
+          "suburb": "St Albans, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08b6cd70d0cb11b10d16e3_6b08b44aeb1214784634b621_29-berry-street-st-albans-christchurch-thumb.jpeg",
+          "price": "$435,000–$460,000",
+          "specs": "1 beds · 1 baths · No off-street parking",
+          "image_placement": "compare-29-berry-street-st-albans-christchurch-image",
+          "text_placement": "compare-29-berry-street-st-albans-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-29-berry-street-st-albans-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:29.355675+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/14-whiteleigh-avenue-addington-christchurch",
+          "slug": "14-whiteleigh-avenue-addington-christchurch",
+          "city": "Christchurch",
+          "suburb": "Addington, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08b6cc70d0cb11b10d16ae_6b08b44875a8121ef38c28e9_14-whiteleigh-avenue-addington-christchurch-thumb.jpeg",
+          "price": "$415,000",
+          "specs": "1 beds · 1 baths · No off-street parking",
+          "image_placement": "compare-14-whiteleigh-avenue-addington-christchurch-image",
+          "text_placement": "compare-14-whiteleigh-avenue-addington-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-14-whiteleigh-avenue-addington-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:27.764886+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch",
+          "slug": "9-forsyth-street-spreydon-christchurch",
+          "city": "Christchurch",
+          "suburb": "Spreydon, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62cfb4e54569bdb52d0_email-9-forsyth-street-spreydon-christchurch-005766ff.jpg",
+          "price": "$539,000–$689,000",
+          "specs": "2–3 beds · 1–2 baths · Parking options vary by home",
+          "image_placement": "compare-9-forsyth-street-spreydon-christchurch-image",
+          "text_placement": "compare-9-forsyth-street-spreydon-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-9-forsyth-street-spreydon-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:29.115866+00:00"
+        }
+      ],
+      "saved": true,
+      "verified_at": "2026-12-07T01:13:12.116670+00:00",
+      "saved_html": "runs/20261207T001523Z-investment-picks-complete/300-hereford-street-christchurch-central-christchurch-saved.html",
+      "sha256": "f641166cb614c91acef9ef1dddd150a8409ea41b76b86fe6da0c3918ed92e40b",
+      "mobile_photo_layout": "full_width_above_details_at_620px",
+      "link_check": "runs/20261207T001523Z-investment-picks-complete/saved-link-checks.json",
+      "renders": [
+        "runs/20261207T001523Z-investment-picks-complete/300-hereford-street-christchurch-central-christchurch-saved-800.png",
+        "runs/20261207T001523Z-investment-picks-complete/300-hereford-street-christchurch-central-christchurch-saved-375.png"
+      ],
+      "financial_source": "Exact live webpage overview; website authority over PDFs per Karan; historical growth is not a forecast",
+      "source_review": "runs/20261207T001523Z-investment-picks-complete/facts.json",
+      "financial_metrics": [
+        [
+          "Expected weekly rent",
+          "$440–$500",
+          "Rental appraisal range"
+        ],
+        [
+          "Gross yield",
+          "5.21%–5.27%",
+          "Before ownership costs"
+        ],
+        [
+          "Weekly cash flow",
+          "−$132 to −$127",
+          "Estimated weekly shortfall"
+        ],
+        [
+          "Historical capital growth",
+          "4.41%",
+          "Historical figure; not a forecast"
+        ]
+      ],
+      "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold"
+    },
+    {
+      "id": "3992739000251789038",
+      "name": "Enquiry - 60 Division Street - Investor",
+      "subject": "60 Division Street, Christchurch | Investment Inquiry.",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "category": "static",
+      "audience": "investor",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/60-division-street-riccarton-christchurch",
+      "primary_cta_url": "https://www.thepropertyfactory.co.nz/property/60-division-street-riccarton-christchurch",
+      "primary_slug": "60-division-street-riccarton-christchurch",
+      "city": "Christchurch",
+      "campaign": "60-division-street-riccarton-christchurch-investor",
+      "header_price": 550000,
+      "header_price_xpath": "//h1/following-sibling::p[2]/span",
+      "hero": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62c3ed73ef9a5de3829_email-60-division-street-riccarton-christchurch-afb95711.jpg",
+      "layouts": [
+        {
+          "label": "2-bedroom homes",
+          "bathrooms": "1.5 bathrooms",
+          "parking": "No off-street parking / 1 car park",
+          "description": "Compare the individual plans and home pricing."
+        }
+      ],
+      "comparisons": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
+          "slug": "34-hillier-place-spreydon-christchurch",
+          "city": "Christchurch",
+          "suburb": "Spreydon, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62a0a26a9c36fdb1a4f_email-34-hillier-place-spreydon-christchurch-ea709a3e.jpg",
+          "price": "$559,000–$659,000",
+          "specs": "2 beds · 1–2 baths · Parking options vary by home",
+          "image_placement": "compare-34-hillier-place-spreydon-christchurch-image",
+          "text_placement": "compare-34-hillier-place-spreydon-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-34-hillier-place-spreydon-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:28.874756+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/fitzgerald-lane-lincoln",
+          "slug": "fitzgerald-lane-lincoln",
+          "city": "Christchurch",
+          "suburb": "Lincoln, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b04ed80a31d41ba04a7eb13_07_Hope_Drive_front_day.jpg",
+          "price": "$559,000–$769,000",
+          "specs": "2–4 beds · 2 baths · Parking options vary by home",
+          "image_placement": "compare-fitzgerald-lane-lincoln-image",
+          "text_placement": "compare-fitzgerald-lane-lincoln",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-fitzgerald-lane-lincoln&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:31.995100+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch",
+          "slug": "9-forsyth-street-spreydon-christchurch",
+          "city": "Christchurch",
+          "suburb": "Spreydon, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62cfb4e54569bdb52d0_email-9-forsyth-street-spreydon-christchurch-005766ff.jpg",
+          "price": "$539,000–$689,000",
+          "specs": "2–3 beds · 1–2 baths · Parking options vary by home",
+          "image_placement": "compare-9-forsyth-street-spreydon-christchurch-image",
+          "text_placement": "compare-9-forsyth-street-spreydon-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-9-forsyth-street-spreydon-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:29.115866+00:00"
+        }
+      ],
+      "saved": true,
+      "verified_at": "2026-12-07T01:13:12.116670+00:00",
+      "saved_html": "runs/20261207T001523Z-investment-picks-complete/60-division-street-riccarton-christchurch-saved.html",
+      "sha256": "35693da8f5ae10c52beae637676553aa90b9ebd9efe959176e0ae34293021db0",
+      "mobile_photo_layout": "full_width_above_details_at_620px",
+      "link_check": "runs/20261207T001523Z-investment-picks-complete/saved-link-checks.json",
+      "renders": [
+        "runs/20261207T001523Z-investment-picks-complete/60-division-street-riccarton-christchurch-saved-800.png",
+        "runs/20261207T001523Z-investment-picks-complete/60-division-street-riccarton-christchurch-saved-375.png"
+      ],
+      "financial_source": "Exact live webpage overview; website authority over PDFs per Karan; historical growth is not a forecast",
+      "source_review": "runs/20261207T001523Z-investment-picks-complete/facts.json",
+      "financial_metrics": [
+        [
+          "Expected weekly rent",
+          "$550–$570",
+          "Rental appraisal range"
+        ],
+        [
+          "Gross yield",
+          "5.15%–5.2%",
+          "Before ownership costs"
+        ],
+        [
+          "Weekly cash flow",
+          "−$137 to −$132",
+          "Estimated weekly shortfall"
+        ],
+        [
+          "Historical capital growth",
+          "3.87%",
+          "Historical figure; not a forecast"
+        ]
+      ],
+      "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold"
+    },
+    {
+      "id": "3992739000252409211",
+      "name": "Enquiry - 138 Simeon Street - Investor",
+      "subject": "138 Simeon Street, Christchurch | Investment Inquiry.",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "category": "static",
+      "audience": "investor",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/138-simeon-street-spreydon-christchurch",
+      "primary_cta_url": "https://www.thepropertyfactory.co.nz/property/138-simeon-street-spreydon-christchurch",
+      "primary_slug": "138-simeon-street-spreydon-christchurch",
+      "city": "Christchurch",
+      "campaign": "138-simeon-street-spreydon-christchurch-investor",
+      "header_price": 699000,
+      "header_price_xpath": "//h1/following-sibling::p[2]/span",
+      "hero": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c6281224c9bc7a0b1ceb_email-138-simeon-street-spreydon-christchurch-11e8a38c.jpg",
+      "layouts": [
+        {
+          "label": "3-bedroom homes",
+          "bathrooms": "2 bathrooms",
+          "parking": "1 garage",
+          "description": "Compare the individual plans and home pricing."
+        }
+      ],
+      "comparisons": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/canopy-55-deans-avenue-addington-christchurch",
+          "slug": "canopy-55-deans-avenue-addington-christchurch",
+          "city": "Christchurch",
+          "suburb": "Addington, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62d66c85cc9c87ed4ee_email-canopy-55-deans-avenue-addington-christchurch-b3de8046.jpg",
+          "price": "$709,000–$1,109,000",
+          "specs": "Townhouse, dual-key and apartment configurations · Parking options vary by home",
+          "image_placement": "compare-canopy-55-deans-avenue-addington-christchurch-image",
+          "text_placement": "compare-canopy-55-deans-avenue-addington-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-canopy-55-deans-avenue-addington-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:33.563540+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/47-49-wychbury-street-spreydon-christchurch",
+          "slug": "47-49-wychbury-street-spreydon-christchurch",
+          "city": "Christchurch",
+          "suburb": "Spreydon, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08b6cd70d0cb11b10d16d8_6b08b44a90b5cfb1659fc8b4_47-49-wychbury-street-spreydon-christchurch-thumb.jpeg",
+          "price": "$659,000–$759,000",
+          "specs": "2–3 beds · 2 baths · Parking options vary by home",
+          "image_placement": "compare-47-49-wychbury-street-spreydon-christchurch-image",
+          "text_placement": "compare-47-49-wychbury-street-spreydon-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-47-49-wychbury-street-spreydon-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:29.275044+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
+          "slug": "332-oxford-terrace-christchurch-central-christchurch",
+          "city": "Christchurch",
+          "suburb": "Christchurch Central, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62a733ede0f57729d3b_email-332-oxford-terrace-christchurch-central-christchurch-df84f57e.jpg",
+          "price": "$629,000–$829,000",
+          "specs": "2 beds · 1–2 baths · Parking options vary by home",
+          "image_placement": "compare-332-oxford-terrace-christchurch-central-christchurch-image",
+          "text_placement": "compare-332-oxford-terrace-christchurch-central-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-332-oxford-terrace-christchurch-central-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:32.851025+00:00"
+        }
+      ],
+      "saved": true,
+      "verified_at": "2026-12-07T01:13:12.116670+00:00",
+      "saved_html": "runs/20261207T001523Z-investment-picks-complete/138-simeon-street-spreydon-christchurch-saved.html",
+      "sha256": "935e7e1c85439dcf9daaa76ddacb6ff7e7be4be6186ec2b3816619fb8e4c8f00",
+      "mobile_photo_layout": "full_width_above_details_at_620px",
+      "link_check": "runs/20261207T001523Z-investment-picks-complete/saved-link-checks.json",
+      "renders": [
+        "runs/20261207T001523Z-investment-picks-complete/138-simeon-street-spreydon-christchurch-saved-800.png",
+        "runs/20261207T001523Z-investment-picks-complete/138-simeon-street-spreydon-christchurch-saved-375.png"
+      ],
+      "financial_source": "Exact live webpage overview; website authority over PDFs per Karan; historical growth is not a forecast",
+      "source_review": "runs/20261207T001523Z-investment-picks-complete/facts.json",
+      "financial_metrics": [
+        [
+          "Expected weekly rent",
+          "$550–$640",
+          "Rental appraisal range"
+        ],
+        [
+          "Gross yield",
+          "4.48%–4.49%",
+          "Before ownership costs"
+        ],
+        [
+          "Weekly cash flow",
+          "−$234 to −$224",
+          "Estimated weekly shortfall"
+        ],
+        [
+          "Historical capital growth",
+          "4.89%",
+          "Historical figure; not a forecast"
+        ]
+      ],
+      "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold"
+    },
+    {
+      "id": "3992739000252297310",
+      "name": "Enquiry - 34 Hillier Place - Investor",
+      "subject": "34 Hillier Place, Christchurch | Investment Inquiry.",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "category": "static",
+      "audience": "investor",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
+      "primary_cta_url": "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
+      "primary_slug": "34-hillier-place-spreydon-christchurch",
+      "city": "Christchurch",
+      "campaign": "34-hillier-place-spreydon-christchurch-investor",
+      "header_price": 559000,
+      "header_price_xpath": "//h1/following-sibling::p[2]/span",
+      "hero": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62a0a26a9c36fdb1a4f_email-34-hillier-place-spreydon-christchurch-ea709a3e.jpg",
+      "layouts": [
+        {
+          "label": "2-bedroom homes",
+          "bathrooms": "1–2 bathrooms",
+          "parking": "1 car park / 1 garage",
+          "description": "Compare the individual plans and home pricing."
+        }
+      ],
+      "comparisons": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/fitzgerald-lane-lincoln",
+          "slug": "fitzgerald-lane-lincoln",
+          "city": "Christchurch",
+          "suburb": "Lincoln, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b04ed80a31d41ba04a7eb13_07_Hope_Drive_front_day.jpg",
+          "price": "$559,000–$769,000",
+          "specs": "2–4 beds · 2 baths · Parking options vary by home",
+          "image_placement": "compare-fitzgerald-lane-lincoln-image",
+          "text_placement": "compare-fitzgerald-lane-lincoln",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-fitzgerald-lane-lincoln&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:31.995100+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/60-division-street-riccarton-christchurch",
+          "slug": "60-division-street-riccarton-christchurch",
+          "city": "Christchurch",
+          "suburb": "Riccarton, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62c3ed73ef9a5de3829_email-60-division-street-riccarton-christchurch-afb95711.jpg",
+          "price": "$550,000–$575,000",
+          "specs": "2 beds · 1.5 baths · Parking options vary by home",
+          "image_placement": "compare-60-division-street-riccarton-christchurch-image",
+          "text_placement": "compare-60-division-street-riccarton-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-60-division-street-riccarton-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:28.621551+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
+          "slug": "28-warrington-street-st-albans-christchurch",
+          "city": "Christchurch",
+          "suburb": "St Albans, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c629f85a95e341abfd51_email-28-warrington-street-st-albans-christchurch-35a426ba.jpg",
+          "price": "$569,000–$589,000",
+          "specs": "2 beds · 2 baths · Parking options vary by home",
+          "image_placement": "compare-28-warrington-street-st-albans-christchurch-image",
+          "text_placement": "compare-28-warrington-street-st-albans-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-28-warrington-street-st-albans-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:30.645766+00:00"
+        }
+      ],
+      "saved": true,
+      "verified_at": "2026-12-07T01:13:12.116670+00:00",
+      "saved_html": "runs/20261207T001523Z-investment-picks-complete/34-hillier-place-spreydon-christchurch-saved.html",
+      "sha256": "afdb5df6999b8bdf301a63f8e43773a8cfae5fb98379de09de550ac5bbfee26b",
+      "mobile_photo_layout": "full_width_above_details_at_620px",
+      "link_check": "runs/20261207T001523Z-investment-picks-complete/saved-link-checks.json",
+      "renders": [
+        "runs/20261207T001523Z-investment-picks-complete/34-hillier-place-spreydon-christchurch-saved-800.png",
+        "runs/20261207T001523Z-investment-picks-complete/34-hillier-place-spreydon-christchurch-saved-375.png"
+      ],
+      "financial_source": "Exact live webpage overview; website authority over PDFs per Karan; historical growth is not a forecast",
+      "source_review": "runs/20261207T001523Z-investment-picks-complete/facts.json",
+      "financial_metrics": [
+        [
+          "Expected weekly rent",
+          "$530–$580",
+          "Rental appraisal range"
+        ],
+        [
+          "Gross yield",
+          "4.6%–5.06%",
+          "Before ownership costs"
+        ],
+        [
+          "Weekly cash flow",
+          "−$203 to −$145",
+          "Estimated weekly shortfall"
+        ],
+        [
+          "Historical capital growth",
+          "4.89%",
+          "Historical figure; not a forecast"
+        ]
+      ],
+      "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold"
+    },
+    {
+      "id": "3992739000252334175",
+      "name": "Enquiry - 9 Forsyth Street - Investor",
+      "subject": "9 Forsyth Street, Christchurch | Investment Inquiry.",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "category": "static",
+      "audience": "investor",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch",
+      "primary_cta_url": "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch",
+      "primary_slug": "9-forsyth-street-spreydon-christchurch",
+      "city": "Christchurch",
+      "campaign": "9-forsyth-street-spreydon-christchurch-investor",
+      "header_price": 539000,
+      "header_price_xpath": "//h1/following-sibling::p[2]/span",
+      "hero": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62cfb4e54569bdb52d0_email-9-forsyth-street-spreydon-christchurch-005766ff.jpg",
+      "layouts": [
+        {
+          "label": "2-bedroom homes",
+          "bathrooms": "1–2 bathrooms",
+          "parking": "1 car park",
+          "description": "Compare the individual plans and home pricing."
+        },
+        {
+          "label": "3-bedroom homes",
+          "bathrooms": "2 bathrooms",
+          "parking": "1 garage",
+          "description": "Compare the individual plans and home pricing."
+        }
+      ],
+      "comparisons": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch",
+          "slug": "46-48-rosebery-street-spreydon-christchurch",
+          "city": "Christchurch",
+          "suburb": "Spreydon, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62c82e9062e043c4b4f_email-46-48-rosebery-street-spreydon-christchurch-3d64f887.jpg",
+          "price": "$539,000",
+          "specs": "2 beds · 2 baths · 1 car park",
+          "image_placement": "compare-46-48-rosebery-street-spreydon-christchurch-image",
+          "text_placement": "compare-46-48-rosebery-street-spreydon-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-46-48-rosebery-street-spreydon-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:30.901178+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/44-golf-links-road-shirley-christchurch",
+          "slug": "44-golf-links-road-shirley-christchurch",
+          "city": "Christchurch",
+          "suburb": "Shirley, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62b4cac15d5271cc71b_email-44-golf-links-road-shirley-christchurch-d498a1f1.jpg",
+          "price": "$539,000",
+          "specs": "2 beds · 2 baths · 1 car park",
+          "image_placement": "compare-44-golf-links-road-shirley-christchurch-image",
+          "text_placement": "compare-44-golf-links-road-shirley-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-44-golf-links-road-shirley-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:31.275759+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/60-division-street-riccarton-christchurch",
+          "slug": "60-division-street-riccarton-christchurch",
+          "city": "Christchurch",
+          "suburb": "Riccarton, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62c3ed73ef9a5de3829_email-60-division-street-riccarton-christchurch-afb95711.jpg",
+          "price": "$550,000–$575,000",
+          "specs": "2 beds · 1.5 baths · Parking options vary by home",
+          "image_placement": "compare-60-division-street-riccarton-christchurch-image",
+          "text_placement": "compare-60-division-street-riccarton-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-60-division-street-riccarton-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:28.621551+00:00"
+        }
+      ],
+      "saved": true,
+      "verified_at": "2026-12-07T01:13:12.116670+00:00",
+      "saved_html": "runs/20261207T001523Z-investment-picks-complete/9-forsyth-street-spreydon-christchurch-saved.html",
+      "sha256": "0a3358201b26718548f8ac4dc54ba1662a2f22c34c17d335a098cf3e5b9519f2",
+      "mobile_photo_layout": "full_width_above_details_at_620px",
+      "link_check": "runs/20261207T001523Z-investment-picks-complete/saved-link-checks.json",
+      "renders": [
+        "runs/20261207T001523Z-investment-picks-complete/9-forsyth-street-spreydon-christchurch-saved-800.png",
+        "runs/20261207T001523Z-investment-picks-complete/9-forsyth-street-spreydon-christchurch-saved-375.png"
+      ],
+      "financial_source": "Exact live webpage overview; website authority over PDFs per Karan; historical growth is not a forecast",
+      "source_review": "runs/20261207T001523Z-investment-picks-complete/facts.json",
+      "financial_metrics": [
+        [
+          "Expected weekly rent",
+          "$530–$640",
+          "Rental appraisal range"
+        ],
+        [
+          "Gross yield",
+          "4.51%–5.11%",
+          "Before ownership costs"
+        ],
+        [
+          "Weekly cash flow",
+          "−$252 to −$163",
+          "Estimated weekly shortfall"
+        ],
+        [
+          "Historical capital growth",
+          "4.89%",
+          "Historical figure; not a forecast"
+        ]
+      ],
+      "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold"
+    },
+    {
+      "id": "3992739000252366128",
+      "name": "Enquiry - 362 St Asaph Street - Investor",
+      "subject": "362 St Asaph Street, Christchurch | Investment Inquiry.",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "category": "static",
+      "audience": "investor",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/362-st-asaph-street-christchurch-central-christchurch",
+      "primary_cta_url": "https://www.thepropertyfactory.co.nz/property/362-st-asaph-street-christchurch-central-christchurch",
+      "primary_slug": "362-st-asaph-street-christchurch-central-christchurch",
+      "city": "Christchurch",
+      "campaign": "362-st-asaph-street-christchurch-central-christchurch-investor",
+      "header_price": 599000,
+      "header_price_xpath": "//h1/following-sibling::p[2]/span",
+      "hero": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F6909cf2af329db1b34712d1c%2F6a695ffd38cd9997d229c27b_02_St_Asaph_Hero_ArtImp.avif&w=1200&output=jpg&q=90",
+      "layouts": [
+        {
+          "label": "2-bedroom homes",
+          "bathrooms": "2 bathrooms",
+          "parking": "No off-street parking",
+          "description": "Compare the individual plans and home pricing."
+        },
+        {
+          "label": "3-bedroom homes",
+          "bathrooms": "2 bathrooms",
+          "parking": "No off-street parking",
+          "description": "Compare the individual plans and home pricing."
+        }
+      ],
+      "comparisons": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/300-310-manchester-street-christchurch-central-christchurch",
+          "slug": "300-310-manchester-street-christchurch-central-christchurch",
+          "city": "Christchurch",
+          "suburb": "Christchurch Central, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62945ffd9dfc37795c1_email-300-310-manchester-street-christchurch-central-christchurch-226b7c8d.jpg",
+          "price": "$599,000–$1,199,000",
+          "specs": "2–4 beds · 2–3 baths · Parking options vary by home",
+          "image_placement": "compare-300-310-manchester-street-christchurch-central-christchurch-image",
+          "text_placement": "compare-300-310-manchester-street-christchurch-central-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-300-310-manchester-street-christchurch-central-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:31.883053+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/27-29-kilmarnock-street-riccarton-christchurch",
+          "slug": "27-29-kilmarnock-street-riccarton-christchurch",
+          "city": "Christchurch",
+          "suburb": "Riccarton, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c6293e98251897c0a89c_email-27-29-kilmarnock-street-riccarton-christchurch-5014a1e3.jpg",
+          "price": "$599,000–$999,000",
+          "specs": "2–3 beds · 2 baths · Parking options vary by home",
+          "image_placement": "compare-27-29-kilmarnock-street-riccarton-christchurch-image",
+          "text_placement": "compare-27-29-kilmarnock-street-riccarton-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-27-29-kilmarnock-street-riccarton-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:32.150317+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/4-oakridge-street-halswell-christchurch",
+          "slug": "4-oakridge-street-halswell-christchurch",
+          "city": "Christchurch",
+          "suburb": "Halswell, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62b45ffd9dfc377960a_email-4-oakridge-street-halswell-christchurch-5f1a57a0.jpg",
+          "price": "$579,000–$629,000",
+          "specs": "2 beds · 1 baths · Parking options vary by home",
+          "image_placement": "compare-4-oakridge-street-halswell-christchurch-image",
+          "text_placement": "compare-4-oakridge-street-halswell-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-4-oakridge-street-halswell-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:30.300006+00:00"
+        }
+      ],
+      "saved": true,
+      "verified_at": "2026-12-07T01:13:12.116670+00:00",
+      "saved_html": "runs/20261207T001523Z-investment-picks-complete/362-st-asaph-street-christchurch-central-christchurch-saved.html",
+      "sha256": "335a0c2ce85989989186103780698c9c8a8d59708c32750ea39673a8a7a0c737",
+      "mobile_photo_layout": "full_width_above_details_at_620px",
+      "link_check": "runs/20261207T001523Z-investment-picks-complete/saved-link-checks.json",
+      "renders": [
+        "runs/20261207T001523Z-investment-picks-complete/362-st-asaph-street-christchurch-central-christchurch-saved-800.png",
+        "runs/20261207T001523Z-investment-picks-complete/362-st-asaph-street-christchurch-central-christchurch-saved-375.png"
+      ],
+      "financial_source": "Exact live webpage overview; website authority over PDFs per Karan; historical growth is not a forecast",
+      "source_review": "runs/20261207T001523Z-investment-picks-complete/facts.json",
+      "financial_metrics": [
+        [
+          "Expected weekly rent",
+          "$540–$610",
+          "Rental appraisal range"
+        ],
+        [
+          "Gross yield",
+          "4.1%–4.77%",
+          "Before ownership costs"
+        ],
+        [
+          "Weekly cash flow",
+          "−$288 to −$178",
+          "Estimated weekly shortfall"
+        ],
+        [
+          "Historical capital growth",
+          "4.41%",
+          "Historical figure; not a forecast"
+        ]
+      ],
+      "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold"
+    },
+    {
+      "id": "3992739000252396133",
+      "name": "Enquiry - 47-49 Wychbury Street - Investor",
+      "subject": "47-49 Wychbury Street, Christchurch | Investment Inquiry.",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "category": "static",
+      "audience": "investor",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/47-49-wychbury-street-spreydon-christchurch",
+      "primary_cta_url": "https://www.thepropertyfactory.co.nz/property/47-49-wychbury-street-spreydon-christchurch",
+      "primary_slug": "47-49-wychbury-street-spreydon-christchurch",
+      "city": "Christchurch",
+      "campaign": "47-49-wychbury-street-spreydon-christchurch-investor",
+      "header_price": 659000,
+      "header_price_xpath": "//h1/following-sibling::p[2]/span",
+      "hero": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08b6cd70d0cb11b10d16d8_6b08b44a90b5cfb1659fc8b4_47-49-wychbury-street-spreydon-christchurch-thumb.jpeg",
+      "layouts": [
+        {
+          "label": "2-bedroom homes",
+          "bathrooms": "2 bathrooms",
+          "parking": "1 garage",
+          "description": "Compare the individual plans and home pricing."
+        },
+        {
+          "label": "3-bedroom homes",
+          "bathrooms": "2 bathrooms",
+          "parking": "1 garage / 1 car park",
+          "description": "Compare the individual plans and home pricing."
+        }
+      ],
+      "comparisons": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
+          "slug": "332-oxford-terrace-christchurch-central-christchurch",
+          "city": "Christchurch",
+          "suburb": "Christchurch Central, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62a733ede0f57729d3b_email-332-oxford-terrace-christchurch-central-christchurch-df84f57e.jpg",
+          "price": "$629,000–$829,000",
+          "specs": "2 beds · 1–2 baths · Parking options vary by home",
+          "image_placement": "compare-332-oxford-terrace-christchurch-central-christchurch-image",
+          "text_placement": "compare-332-oxford-terrace-christchurch-central-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-332-oxford-terrace-christchurch-central-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:32.851025+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/138-simeon-street-spreydon-christchurch",
+          "slug": "138-simeon-street-spreydon-christchurch",
+          "city": "Christchurch",
+          "suburb": "Spreydon, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c6281224c9bc7a0b1ceb_email-138-simeon-street-spreydon-christchurch-11e8a38c.jpg",
+          "price": "$699,000",
+          "specs": "3 beds · 2 baths · 1 garage",
+          "image_placement": "compare-138-simeon-street-spreydon-christchurch-image",
+          "text_placement": "compare-138-simeon-street-spreydon-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-138-simeon-street-spreydon-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:28.872981+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/canopy-55-deans-avenue-addington-christchurch",
+          "slug": "canopy-55-deans-avenue-addington-christchurch",
+          "city": "Christchurch",
+          "suburb": "Addington, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62d66c85cc9c87ed4ee_email-canopy-55-deans-avenue-addington-christchurch-b3de8046.jpg",
+          "price": "$709,000–$1,109,000",
+          "specs": "Townhouse, dual-key and apartment configurations · Parking options vary by home",
+          "image_placement": "compare-canopy-55-deans-avenue-addington-christchurch-image",
+          "text_placement": "compare-canopy-55-deans-avenue-addington-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-canopy-55-deans-avenue-addington-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:33.563540+00:00"
+        }
+      ],
+      "saved": true,
+      "verified_at": "2026-12-07T01:13:12.116670+00:00",
+      "saved_html": "runs/20261207T001523Z-investment-picks-complete/47-49-wychbury-street-spreydon-christchurch-saved.html",
+      "sha256": "6a7bc1da42e97bc2f1284884b6c87ca23e27ddf2d1631ee1ad4d2ef5c3436633",
+      "mobile_photo_layout": "full_width_above_details_at_620px",
+      "link_check": "runs/20261207T001523Z-investment-picks-complete/saved-link-checks.json",
+      "renders": [
+        "runs/20261207T001523Z-investment-picks-complete/47-49-wychbury-street-spreydon-christchurch-saved-800.png",
+        "runs/20261207T001523Z-investment-picks-complete/47-49-wychbury-street-spreydon-christchurch-saved-375.png"
+      ],
+      "financial_source": "Exact live webpage overview; website authority over PDFs per Karan; historical growth is not a forecast",
+      "source_review": "runs/20261207T001523Z-investment-picks-complete/facts.json",
+      "financial_metrics": [
+        [
+          "Expected weekly rent",
+          "$550–$660",
+          "Rental appraisal range"
+        ],
+        [
+          "Gross yield",
+          "4.46%–4.66%",
+          "Before ownership costs"
+        ],
+        [
+          "Weekly cash flow",
+          "−$249 to −$214",
+          "Estimated weekly shortfall"
+        ],
+        [
+          "Historical capital growth",
+          "4.89%",
+          "Historical figure; not a forecast"
+        ]
+      ],
+      "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold"
+    },
+    {
+      "id": "3992739000252340153",
+      "name": "Enquiry - 29 Berry Street - Investor",
+      "subject": "29 Berry Street, Christchurch | Investment Inquiry.",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "category": "static",
+      "audience": "investor",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/29-berry-street-st-albans-christchurch",
+      "primary_cta_url": "https://www.thepropertyfactory.co.nz/property/29-berry-street-st-albans-christchurch",
+      "primary_slug": "29-berry-street-st-albans-christchurch",
+      "city": "Christchurch",
+      "campaign": "29-berry-street-st-albans-christchurch-investor",
+      "header_price": 435000,
+      "header_price_xpath": "//h1/following-sibling::p[2]/span",
+      "hero": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08b6cd70d0cb11b10d16e3_6b08b44aeb1214784634b621_29-berry-street-st-albans-christchurch-thumb.jpeg",
+      "layouts": [
+        {
+          "label": "1-bedroom homes",
+          "bathrooms": "1 bathroom",
+          "parking": "No off-street parking",
+          "description": "Compare the individual plans and home pricing."
+        }
+      ],
+      "comparisons": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/14-whiteleigh-avenue-addington-christchurch",
+          "slug": "14-whiteleigh-avenue-addington-christchurch",
+          "city": "Christchurch",
+          "suburb": "Addington, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08b6cc70d0cb11b10d16ae_6b08b44875a8121ef38c28e9_14-whiteleigh-avenue-addington-christchurch-thumb.jpeg",
+          "price": "$415,000",
+          "specs": "1 beds · 1 baths · No off-street parking",
+          "image_placement": "compare-14-whiteleigh-avenue-addington-christchurch-image",
+          "text_placement": "compare-14-whiteleigh-avenue-addington-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-14-whiteleigh-avenue-addington-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:27.764886+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/300-hereford-street-christchurch-central-christchurch",
+          "slug": "300-hereford-street-christchurch-central-christchurch",
+          "city": "Christchurch",
+          "suburb": "Christchurch Central, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62a0a26a9c36fdb19ee_email-300-hereford-street-christchurch-central-christchurch-30dadde7.jpg",
+          "price": "$459,000–$479,000",
+          "specs": "1 beds · 1 baths · No off-street parking",
+          "image_placement": "compare-300-hereford-street-christchurch-central-christchurch-image",
+          "text_placement": "compare-300-hereford-street-christchurch-central-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-300-hereford-street-christchurch-central-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:28.456372+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch",
+          "slug": "9-forsyth-street-spreydon-christchurch",
+          "city": "Christchurch",
+          "suburb": "Spreydon, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62cfb4e54569bdb52d0_email-9-forsyth-street-spreydon-christchurch-005766ff.jpg",
+          "price": "$539,000–$689,000",
+          "specs": "2–3 beds · 1–2 baths · Parking options vary by home",
+          "image_placement": "compare-9-forsyth-street-spreydon-christchurch-image",
+          "text_placement": "compare-9-forsyth-street-spreydon-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-9-forsyth-street-spreydon-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:29.115866+00:00"
+        }
+      ],
+      "saved": true,
+      "verified_at": "2026-12-07T01:13:12.116670+00:00",
+      "saved_html": "runs/20261207T001523Z-investment-picks-complete/29-berry-street-st-albans-christchurch-saved.html",
+      "sha256": "13ad0db483f59860711209be83d4341d3e101f2cf1103b9e2d3220879c22ac57",
+      "mobile_photo_layout": "full_width_above_details_at_620px",
+      "link_check": "runs/20261207T001523Z-investment-picks-complete/saved-link-checks.json",
+      "renders": [
+        "runs/20261207T001523Z-investment-picks-complete/29-berry-street-st-albans-christchurch-saved-800.png",
+        "runs/20261207T001523Z-investment-picks-complete/29-berry-street-st-albans-christchurch-saved-375.png"
+      ],
+      "financial_source": "Exact live webpage overview; website authority over PDFs per Karan; historical growth is not a forecast",
+      "source_review": "runs/20261207T001523Z-investment-picks-complete/facts.json",
+      "financial_metrics": [
+        [
+          "Expected weekly rent",
+          "$450–$520",
+          "Rental appraisal range"
+        ],
+        [
+          "Gross yield",
+          "5.65%–5.68%",
+          "Before ownership costs"
+        ],
+        [
+          "Weekly cash flow",
+          "−$84",
+          "Estimated weekly shortfall"
+        ],
+        [
+          "Historical capital growth",
+          "4.47%",
+          "Historical figure; not a forecast"
+        ]
+      ],
+      "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold"
+    },
+    {
+      "id": "3992739000252299182",
+      "name": "Enquiry - 2 Eversley Street - Investor",
+      "subject": "2 Eversley Street, Timaru | Investment Inquiry.",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "category": "static",
+      "audience": "investor",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/2-eversley-street-waimataitai-timaru",
+      "primary_cta_url": "https://www.thepropertyfactory.co.nz/property/2-eversley-street-waimataitai-timaru",
+      "primary_slug": "2-eversley-street-waimataitai-timaru",
+      "city": "Timaru",
+      "campaign": "2-eversley-street-waimataitai-timaru-investor",
+      "header_price": 575000,
+      "header_price_xpath": "//h1/following-sibling::p[2]/span",
+      "hero": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F6909cf2af329db1b34712d1c%2F6a20d8b4c261cbd3307ed18b_2_Eversley_Street_cam01_1_Final_2026-05-28.avif&w=1200&output=jpg&q=90",
+      "layouts": [
+        {
+          "label": "3-bedroom homes",
+          "bathrooms": "2 bathrooms",
+          "parking": "1 car park",
+          "description": "Compare the individual plans and home pricing."
+        }
+      ],
+      "comparisons": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/4-oakridge-street-halswell-christchurch",
+          "slug": "4-oakridge-street-halswell-christchurch",
+          "city": "Christchurch",
+          "suburb": "Halswell, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62b45ffd9dfc377960a_email-4-oakridge-street-halswell-christchurch-5f1a57a0.jpg",
+          "price": "$579,000–$629,000",
+          "specs": "2 beds · 1 baths · Parking options vary by home",
+          "image_placement": "compare-4-oakridge-street-halswell-christchurch-image",
+          "text_placement": "compare-4-oakridge-street-halswell-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-4-oakridge-street-halswell-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:30.300006+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
+          "slug": "28-warrington-street-st-albans-christchurch",
+          "city": "Christchurch",
+          "suburb": "St Albans, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c629f85a95e341abfd51_email-28-warrington-street-st-albans-christchurch-35a426ba.jpg",
+          "price": "$569,000–$589,000",
+          "specs": "2 beds · 2 baths · Parking options vary by home",
+          "image_placement": "compare-28-warrington-street-st-albans-christchurch-image",
+          "text_placement": "compare-28-warrington-street-st-albans-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-28-warrington-street-st-albans-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:30.645766+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/11-kain-avenue-fenton-park-rotorua",
+          "slug": "11-kain-avenue-fenton-park-rotorua",
+          "city": "Rotorua",
+          "suburb": "Fenton Park, Rotorua",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6ab598c1353882066ce16d9a_Render-1-Lower-Res-scaled.jpg",
+          "price": "$565,000",
+          "specs": "2 beds · 1 baths · 1 car park",
+          "image_placement": "compare-11-kain-avenue-fenton-park-rotorua-image",
+          "text_placement": "compare-11-kain-avenue-fenton-park-rotorua",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-11-kain-avenue-fenton-park-rotorua&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:28.030693+00:00"
+        }
+      ],
+      "saved": true,
+      "verified_at": "2026-12-07T01:13:12.116670+00:00",
+      "saved_html": "runs/20261207T001523Z-investment-picks-complete/2-eversley-street-waimataitai-timaru-saved.html",
+      "sha256": "e39c21240bc749995008452c2c09954f5d0f0bf15c1835c61f4beb80a714080c",
+      "mobile_photo_layout": "full_width_above_details_at_620px",
+      "link_check": "runs/20261207T001523Z-investment-picks-complete/saved-link-checks.json",
+      "renders": [
+        "runs/20261207T001523Z-investment-picks-complete/2-eversley-street-waimataitai-timaru-saved-800.png",
+        "runs/20261207T001523Z-investment-picks-complete/2-eversley-street-waimataitai-timaru-saved-375.png"
+      ],
+      "financial_source": "Exact live webpage overview; website authority over PDFs per Karan; historical growth is not a forecast",
+      "source_review": "runs/20261207T001523Z-investment-picks-complete/facts.json",
+      "financial_metrics": [
+        [
+          "Expected weekly rent",
+          "$570–$620",
+          "Rental appraisal range"
+        ],
+        [
+          "Gross yield",
+          "5.38%",
+          "Before ownership costs"
+        ],
+        [
+          "Weekly cash flow",
+          "−$86",
+          "Estimated weekly shortfall"
+        ],
+        [
+          "Historical capital growth",
+          "5.01%",
+          "Historical figure; not a forecast"
+        ]
+      ],
+      "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold"
+    },
+    {
+      "id": "3992739000252467109",
+      "name": "Enquiry - 111 Haverstock Road - Investor",
+      "subject": "111 Haverstock Road, Auckland | Investment Inquiry.",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "category": "static",
+      "audience": "investor",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/111-haverstock-road-sandringham-auckland",
+      "primary_cta_url": "https://www.thepropertyfactory.co.nz/property/111-haverstock-road-sandringham-auckland",
+      "primary_slug": "111-haverstock-road-sandringham-auckland",
+      "city": "Auckland",
+      "campaign": "111-haverstock-road-sandringham-auckland-investor",
+      "header_price": 799000,
+      "header_price_xpath": "//h1/following-sibling::p[2]/span",
+      "hero": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F6909cf2af329db1b34712d1c%2F6a03f28bac56dd65969c2674_111%2520Haverstock%2520Road%252001.avif&w=1200&output=jpg&q=90",
+      "layouts": [
+        {
+          "label": "2-bedroom homes",
+          "bathrooms": "2 bathrooms",
+          "parking": "1 car park / 1 garage",
+          "description": "Compare the individual plans and home pricing."
+        },
+        {
+          "label": "3-bedroom homes",
+          "bathrooms": "2.5 bathrooms",
+          "parking": "1 car park / 2 car park",
+          "description": "Compare the individual plans and home pricing."
+        }
+      ],
+      "comparisons": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/22-lancaster-road-beach-haven-auckland",
+          "slug": "22-lancaster-road-beach-haven-auckland",
+          "city": "Auckland",
+          "suburb": "Beach Haven, Auckland",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6afe50f473836ad81b4beaf2_22%20Lancaster_1.jpg",
+          "price": "$789,000",
+          "specs": "3 beds · 2 baths · 1 car park",
+          "image_placement": "compare-22-lancaster-road-beach-haven-auckland-image",
+          "text_placement": "compare-22-lancaster-road-beach-haven-auckland",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-22-lancaster-road-beach-haven-auckland&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:34.105232+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/lot-17-aarts-estate-tuakau-auckland",
+          "slug": "lot-17-aarts-estate-tuakau-auckland",
+          "city": "Auckland",
+          "suburb": "Tuakau, Auckland",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6aebd7c40b5c8516bbaa831e_Lot%2017,%20main%20image.jpg",
+          "price": "$824,000",
+          "specs": "3 beds · 2 baths · 2 garage",
+          "image_placement": "compare-lot-17-aarts-estate-tuakau-auckland-image",
+          "text_placement": "compare-lot-17-aarts-estate-tuakau-auckland",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-lot-17-aarts-estate-tuakau-auckland&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:27.669194+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/lot-18-aarts-estate-tuakau-auckland",
+          "slug": "lot-18-aarts-estate-tuakau-auckland",
+          "city": "Auckland",
+          "suburb": "Tuakau, Auckland",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6aebd7e5148acc377b20cff8_Lot%2018,%20main%20image.jpg",
+          "price": "$860,000",
+          "specs": "4 beds · 2 baths · 1 garage",
+          "image_placement": "compare-lot-18-aarts-estate-tuakau-auckland-image",
+          "text_placement": "compare-lot-18-aarts-estate-tuakau-auckland",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-lot-18-aarts-estate-tuakau-auckland&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:27.608809+00:00"
+        }
+      ],
+      "saved": true,
+      "verified_at": "2026-12-07T01:13:12.116670+00:00",
+      "saved_html": "runs/20261207T001523Z-investment-picks-complete/111-haverstock-road-sandringham-auckland-saved.html",
+      "sha256": "4b25a1d84334eeefb79fa310d0e24e7e7dada880388d788a9a6fc2d657b10af4",
+      "mobile_photo_layout": "full_width_above_details_at_620px",
+      "link_check": "runs/20261207T001523Z-investment-picks-complete/saved-link-checks.json",
+      "renders": [
+        "runs/20261207T001523Z-investment-picks-complete/111-haverstock-road-sandringham-auckland-saved-800.png",
+        "runs/20261207T001523Z-investment-picks-complete/111-haverstock-road-sandringham-auckland-saved-375.png"
+      ],
+      "financial_source": "Exact live webpage overview; website authority over PDFs per Karan; historical growth is not a forecast",
+      "source_review": "runs/20261207T001523Z-investment-picks-complete/facts.json",
+      "financial_metrics": [
+        [
+          "Expected weekly rent",
+          "$730–$930",
+          "Rental appraisal range"
+        ],
+        [
+          "Gross yield",
+          "4.5%–5.07%",
+          "Before ownership costs"
+        ],
+        [
+          "Weekly cash flow",
+          "−$158 to −$255",
+          "Estimated weekly shortfall"
+        ],
+        [
+          "Historical capital growth",
+          "5.24%",
+          "Historical figure; not a forecast"
+        ]
+      ],
+      "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold"
+    },
+    {
+      "id": "3992739000251809019",
+      "name": "Enquiry - 4 Oakridge Street - Investor",
+      "subject": "4 Oakridge Street, Christchurch | Investment Inquiry.",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "category": "static",
+      "audience": "investor",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/4-oakridge-street-halswell-christchurch",
+      "primary_cta_url": "https://www.thepropertyfactory.co.nz/property/4-oakridge-street-halswell-christchurch",
+      "primary_slug": "4-oakridge-street-halswell-christchurch",
+      "city": "Christchurch",
+      "campaign": "4-oakridge-street-halswell-christchurch-investor",
+      "header_price": 579000,
+      "header_price_xpath": "//h1/following-sibling::p[2]/span",
+      "hero": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62b45ffd9dfc377960a_email-4-oakridge-street-halswell-christchurch-5f1a57a0.jpg",
+      "layouts": [
+        {
+          "label": "2-bedroom homes",
+          "bathrooms": "1 bathroom",
+          "parking": "1 garage / 1 car park",
+          "description": "Compare the individual plans and home pricing."
+        }
+      ],
+      "comparisons": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
+          "slug": "28-warrington-street-st-albans-christchurch",
+          "city": "Christchurch",
+          "suburb": "St Albans, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c629f85a95e341abfd51_email-28-warrington-street-st-albans-christchurch-35a426ba.jpg",
+          "price": "$569,000–$589,000",
+          "specs": "2 beds · 2 baths · Parking options vary by home",
+          "image_placement": "compare-28-warrington-street-st-albans-christchurch-image",
+          "text_placement": "compare-28-warrington-street-st-albans-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-28-warrington-street-st-albans-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:30.645766+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
+          "slug": "34-hillier-place-spreydon-christchurch",
+          "city": "Christchurch",
+          "suburb": "Spreydon, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62a0a26a9c36fdb1a4f_email-34-hillier-place-spreydon-christchurch-ea709a3e.jpg",
+          "price": "$559,000–$659,000",
+          "specs": "2 beds · 1–2 baths · Parking options vary by home",
+          "image_placement": "compare-34-hillier-place-spreydon-christchurch-image",
+          "text_placement": "compare-34-hillier-place-spreydon-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-34-hillier-place-spreydon-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:28.874756+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/300-310-manchester-street-christchurch-central-christchurch",
+          "slug": "300-310-manchester-street-christchurch-central-christchurch",
+          "city": "Christchurch",
+          "suburb": "Christchurch Central, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62945ffd9dfc37795c1_email-300-310-manchester-street-christchurch-central-christchurch-226b7c8d.jpg",
+          "price": "$599,000–$1,199,000",
+          "specs": "2–4 beds · 2–3 baths · Parking options vary by home",
+          "image_placement": "compare-300-310-manchester-street-christchurch-central-christchurch-image",
+          "text_placement": "compare-300-310-manchester-street-christchurch-central-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-300-310-manchester-street-christchurch-central-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:31.883053+00:00"
+        }
+      ],
+      "saved": true,
+      "verified_at": "2026-12-07T01:13:12.116670+00:00",
+      "saved_html": "runs/20261207T001523Z-investment-picks-complete/4-oakridge-street-halswell-christchurch-saved.html",
+      "sha256": "1e9d65aebe1ba634723ae0e22262558d79215578918c5c7386b7886f3a1dc0d4",
+      "mobile_photo_layout": "full_width_above_details_at_620px",
+      "link_check": "runs/20261207T001523Z-investment-picks-complete/saved-link-checks.json",
+      "renders": [
+        "runs/20261207T001523Z-investment-picks-complete/4-oakridge-street-halswell-christchurch-saved-800.png",
+        "runs/20261207T001523Z-investment-picks-complete/4-oakridge-street-halswell-christchurch-saved-375.png"
+      ],
+      "financial_source": "Exact live webpage overview; website authority over PDFs per Karan; historical growth is not a forecast",
+      "source_review": "runs/20261207T001523Z-investment-picks-complete/facts.json",
+      "financial_metrics": [
+        [
+          "Expected weekly rent",
+          "$550–$690",
+          "Rental appraisal range"
+        ],
+        [
+          "Gross yield",
+          "5.07%–5.21%",
+          "Before ownership costs"
+        ],
+        [
+          "Weekly cash flow",
+          "−$130 to −$119",
+          "Estimated weekly shortfall"
+        ],
+        [
+          "Historical capital growth",
+          "4.49%",
+          "Historical figure; not a forecast"
+        ]
+      ],
+      "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold"
+    },
+    {
+      "id": "3992739000252386167",
+      "name": "Enquiry - 28 Warrington Street - Investor",
+      "subject": "28 Warrington Street, Christchurch | Investment Inquiry.",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "category": "static",
+      "audience": "investor",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
+      "primary_cta_url": "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
+      "primary_slug": "28-warrington-street-st-albans-christchurch",
+      "city": "Christchurch",
+      "campaign": "28-warrington-street-st-albans-christchurch-investor",
+      "header_price": 569000,
+      "header_price_xpath": "//h1/following-sibling::p[2]/span",
+      "hero": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c629f85a95e341abfd51_email-28-warrington-street-st-albans-christchurch-35a426ba.jpg",
+      "layouts": [
+        {
+          "label": "2-bedroom homes",
+          "bathrooms": "2 bathrooms",
+          "parking": "1 car park / No off-street parking",
+          "description": "Compare the individual plans and home pricing."
+        }
+      ],
+      "comparisons": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
+          "slug": "34-hillier-place-spreydon-christchurch",
+          "city": "Christchurch",
+          "suburb": "Spreydon, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62a0a26a9c36fdb1a4f_email-34-hillier-place-spreydon-christchurch-ea709a3e.jpg",
+          "price": "$559,000–$659,000",
+          "specs": "2 beds · 1–2 baths · Parking options vary by home",
+          "image_placement": "compare-34-hillier-place-spreydon-christchurch-image",
+          "text_placement": "compare-34-hillier-place-spreydon-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-34-hillier-place-spreydon-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:28.874756+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/4-oakridge-street-halswell-christchurch",
+          "slug": "4-oakridge-street-halswell-christchurch",
+          "city": "Christchurch",
+          "suburb": "Halswell, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62b45ffd9dfc377960a_email-4-oakridge-street-halswell-christchurch-5f1a57a0.jpg",
+          "price": "$579,000–$629,000",
+          "specs": "2 beds · 1 baths · Parking options vary by home",
+          "image_placement": "compare-4-oakridge-street-halswell-christchurch-image",
+          "text_placement": "compare-4-oakridge-street-halswell-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-4-oakridge-street-halswell-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:30.300006+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/fitzgerald-lane-lincoln",
+          "slug": "fitzgerald-lane-lincoln",
+          "city": "Christchurch",
+          "suburb": "Lincoln, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b04ed80a31d41ba04a7eb13_07_Hope_Drive_front_day.jpg",
+          "price": "$559,000–$769,000",
+          "specs": "2–4 beds · 2 baths · Parking options vary by home",
+          "image_placement": "compare-fitzgerald-lane-lincoln-image",
+          "text_placement": "compare-fitzgerald-lane-lincoln",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-fitzgerald-lane-lincoln&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:31.995100+00:00"
+        }
+      ],
+      "saved": true,
+      "verified_at": "2026-12-07T01:13:12.116670+00:00",
+      "saved_html": "runs/20261207T001523Z-investment-picks-complete/28-warrington-street-st-albans-christchurch-saved.html",
+      "sha256": "84e78b3dd17f5829dd33e4f2458c05e9df427164cd915ef120d073706b9ae008",
+      "mobile_photo_layout": "full_width_above_details_at_620px",
+      "link_check": "runs/20261207T001523Z-investment-picks-complete/saved-link-checks.json",
+      "renders": [
+        "runs/20261207T001523Z-investment-picks-complete/28-warrington-street-st-albans-christchurch-saved-800.png",
+        "runs/20261207T001523Z-investment-picks-complete/28-warrington-street-st-albans-christchurch-saved-375.png"
+      ],
+      "financial_source": "Exact live webpage overview; website authority over PDFs per Karan; historical growth is not a forecast",
+      "source_review": "runs/20261207T001523Z-investment-picks-complete/facts.json",
+      "financial_metrics": [
+        [
+          "Expected weekly rent",
+          "$510–$590",
+          "Rental appraisal range"
+        ],
+        [
+          "Gross yield",
+          "4.83%–5.08%",
+          "Before ownership costs"
+        ],
+        [
+          "Weekly cash flow",
+          "−$156 to −$130",
+          "Estimated weekly shortfall"
+        ],
+        [
+          "Historical capital growth",
+          "4.96%",
+          "Historical figure; not a forecast"
+        ]
+      ],
+      "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold"
+    },
+    {
+      "id": "3992739000251769061",
+      "name": "Enquiry - 46–48 Rosebery Street - Investor",
+      "subject": "46-48 Rosebery Street, Christchurch | Investment Inquiry.",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "category": "static",
+      "audience": "investor",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch",
+      "primary_cta_url": "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch",
+      "primary_slug": "46-48-rosebery-street-spreydon-christchurch",
+      "city": "Christchurch",
+      "campaign": "46-48-rosebery-street-spreydon-christchurch-investor",
+      "header_price": 539000,
+      "header_price_xpath": "//h1/following-sibling::p[2]/span",
+      "hero": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62c82e9062e043c4b4f_email-46-48-rosebery-street-spreydon-christchurch-3d64f887.jpg",
+      "layouts": [
+        {
+          "label": "2-bedroom homes",
+          "bathrooms": "2 bathrooms",
+          "parking": "1 car park",
+          "description": "Compare the individual plans and home pricing."
+        }
+      ],
+      "comparisons": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch",
+          "slug": "9-forsyth-street-spreydon-christchurch",
+          "city": "Christchurch",
+          "suburb": "Spreydon, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62cfb4e54569bdb52d0_email-9-forsyth-street-spreydon-christchurch-005766ff.jpg",
+          "price": "$539,000–$689,000",
+          "specs": "2–3 beds · 1–2 baths · Parking options vary by home",
+          "image_placement": "compare-9-forsyth-street-spreydon-christchurch-image",
+          "text_placement": "compare-9-forsyth-street-spreydon-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-9-forsyth-street-spreydon-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:29.115866+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/44-golf-links-road-shirley-christchurch",
+          "slug": "44-golf-links-road-shirley-christchurch",
+          "city": "Christchurch",
+          "suburb": "Shirley, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62b4cac15d5271cc71b_email-44-golf-links-road-shirley-christchurch-d498a1f1.jpg",
+          "price": "$539,000",
+          "specs": "2 beds · 2 baths · 1 car park",
+          "image_placement": "compare-44-golf-links-road-shirley-christchurch-image",
+          "text_placement": "compare-44-golf-links-road-shirley-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-44-golf-links-road-shirley-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:31.275759+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/60-division-street-riccarton-christchurch",
+          "slug": "60-division-street-riccarton-christchurch",
+          "city": "Christchurch",
+          "suburb": "Riccarton, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62c3ed73ef9a5de3829_email-60-division-street-riccarton-christchurch-afb95711.jpg",
+          "price": "$550,000–$575,000",
+          "specs": "2 beds · 1.5 baths · Parking options vary by home",
+          "image_placement": "compare-60-division-street-riccarton-christchurch-image",
+          "text_placement": "compare-60-division-street-riccarton-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-60-division-street-riccarton-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:28.621551+00:00"
+        }
+      ],
+      "saved": true,
+      "verified_at": "2026-12-07T01:13:12.116670+00:00",
+      "saved_html": "runs/20261207T001523Z-investment-picks-complete/46-48-rosebery-street-spreydon-christchurch-saved.html",
+      "sha256": "ded8e6e5842edf99669dff2d04449264fbb6242dd5eab3b7bae92acfa11225bd",
+      "mobile_photo_layout": "full_width_above_details_at_620px",
+      "link_check": "runs/20261207T001523Z-investment-picks-complete/saved-link-checks.json",
+      "renders": [
+        "runs/20261207T001523Z-investment-picks-complete/46-48-rosebery-street-spreydon-christchurch-saved-800.png",
+        "runs/20261207T001523Z-investment-picks-complete/46-48-rosebery-street-spreydon-christchurch-saved-375.png"
+      ],
+      "financial_source": "Exact live webpage overview; website authority over PDFs per Karan; historical growth is not a forecast",
+      "source_review": "runs/20261207T001523Z-investment-picks-complete/facts.json",
+      "financial_metrics": [
+        [
+          "Expected weekly rent",
+          "$540–$560",
+          "Rental appraisal range"
+        ],
+        [
+          "Gross yield",
+          "5.12%–5.21%",
+          "Before ownership costs"
+        ],
+        [
+          "Weekly cash flow",
+          "−$142 to −$133",
+          "Estimated weekly shortfall"
+        ],
+        [
+          "Historical capital growth",
+          "4.95%",
+          "Historical figure; not a forecast"
+        ]
+      ],
+      "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold"
+    },
+    {
+      "id": "3992739000251784044",
+      "name": "Enquiry - 44 Golf Links Road - Investor",
+      "subject": "44 Golf Links Road, Christchurch | Investment Inquiry.",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "category": "static",
+      "audience": "investor",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/44-golf-links-road-shirley-christchurch",
+      "primary_cta_url": "https://www.thepropertyfactory.co.nz/property/44-golf-links-road-shirley-christchurch",
+      "primary_slug": "44-golf-links-road-shirley-christchurch",
+      "city": "Christchurch",
+      "campaign": "44-golf-links-road-shirley-christchurch-investor",
+      "header_price": 539000,
+      "header_price_xpath": "//h1/following-sibling::p[2]/span",
+      "hero": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62b4cac15d5271cc71b_email-44-golf-links-road-shirley-christchurch-d498a1f1.jpg",
+      "layouts": [
+        {
+          "label": "2-bedroom homes",
+          "bathrooms": "2 bathrooms",
+          "parking": "1 car park",
+          "description": "Compare the individual plans and home pricing."
+        }
+      ],
+      "comparisons": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch",
+          "slug": "9-forsyth-street-spreydon-christchurch",
+          "city": "Christchurch",
+          "suburb": "Spreydon, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62cfb4e54569bdb52d0_email-9-forsyth-street-spreydon-christchurch-005766ff.jpg",
+          "price": "$539,000–$689,000",
+          "specs": "2–3 beds · 1–2 baths · Parking options vary by home",
+          "image_placement": "compare-9-forsyth-street-spreydon-christchurch-image",
+          "text_placement": "compare-9-forsyth-street-spreydon-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-9-forsyth-street-spreydon-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:29.115866+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch",
+          "slug": "46-48-rosebery-street-spreydon-christchurch",
+          "city": "Christchurch",
+          "suburb": "Spreydon, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62c82e9062e043c4b4f_email-46-48-rosebery-street-spreydon-christchurch-3d64f887.jpg",
+          "price": "$539,000",
+          "specs": "2 beds · 2 baths · 1 car park",
+          "image_placement": "compare-46-48-rosebery-street-spreydon-christchurch-image",
+          "text_placement": "compare-46-48-rosebery-street-spreydon-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-46-48-rosebery-street-spreydon-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:30.901178+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/60-division-street-riccarton-christchurch",
+          "slug": "60-division-street-riccarton-christchurch",
+          "city": "Christchurch",
+          "suburb": "Riccarton, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62c3ed73ef9a5de3829_email-60-division-street-riccarton-christchurch-afb95711.jpg",
+          "price": "$550,000–$575,000",
+          "specs": "2 beds · 1.5 baths · Parking options vary by home",
+          "image_placement": "compare-60-division-street-riccarton-christchurch-image",
+          "text_placement": "compare-60-division-street-riccarton-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-60-division-street-riccarton-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:28.621551+00:00"
+        }
+      ],
+      "saved": true,
+      "verified_at": "2026-12-07T01:13:12.116670+00:00",
+      "saved_html": "runs/20261207T001523Z-investment-picks-complete/44-golf-links-road-shirley-christchurch-saved.html",
+      "sha256": "6d473f04f64df795002e27085cdc43a2126ead579939f3ed15655d7f12414f5c",
+      "mobile_photo_layout": "full_width_above_details_at_620px",
+      "link_check": "runs/20261207T001523Z-investment-picks-complete/saved-link-checks.json",
+      "renders": [
+        "runs/20261207T001523Z-investment-picks-complete/44-golf-links-road-shirley-christchurch-saved-800.png",
+        "runs/20261207T001523Z-investment-picks-complete/44-golf-links-road-shirley-christchurch-saved-375.png"
+      ],
+      "financial_source": "Exact live webpage overview; website authority over PDFs per Karan; historical growth is not a forecast",
+      "source_review": "runs/20261207T001523Z-investment-picks-complete/facts.json",
+      "financial_metrics": [
+        [
+          "Expected weekly rent",
+          "$530–$560",
+          "Rental appraisal range"
+        ],
+        [
+          "Gross yield",
+          "5.36%",
+          "Before ownership costs"
+        ],
+        [
+          "Weekly cash flow",
+          "−$124",
+          "Estimated weekly shortfall"
+        ],
+        [
+          "Historical capital growth",
+          "4.33%",
+          "Historical figure; not a forecast"
+        ]
+      ],
+      "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold"
+    },
+    {
+      "id": "3992739000252409216",
+      "name": "Enquiry - 6 and 8 Lyndon Place - Investor",
+      "subject": "6 & 8 Lyndon Place, Auckland | Investment Inquiry.",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "category": "static",
+      "audience": "investor",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/6-8-lyndon-place-manurewa-auckland",
+      "primary_cta_url": "https://www.thepropertyfactory.co.nz/property/6-8-lyndon-place-manurewa-auckland",
+      "primary_slug": "6-8-lyndon-place-manurewa-auckland",
+      "city": "Auckland",
+      "campaign": "6-8-lyndon-place-manurewa-auckland-investor",
+      "header_price": 559000,
+      "header_price_xpath": "//h1/following-sibling::p[2]/span",
+      "hero": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08d453a3cd4aa5bd25ba6b_6b08d379d71a5d5d7229ea0b_6-8-lyndon-place-manurewa-auckland-hero.jpeg",
+      "layouts": [
+        {
+          "label": "2-bedroom homes",
+          "bathrooms": "2 bathrooms",
+          "parking": "1 car park / No off-street parking",
+          "description": "Compare the individual plans and home pricing."
+        },
+        {
+          "label": "3-bedroom homes",
+          "bathrooms": "2.5 bathrooms",
+          "parking": "1 car park",
+          "description": "Compare the individual plans and home pricing."
+        }
+      ],
+      "comparisons": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/114-coronation-road-mangere-bridge-auckland",
+          "slug": "114-coronation-road-mangere-bridge-auckland",
+          "city": "Auckland",
+          "suburb": "Mangere Bridge, Auckland",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08b6cd70d0cb11b10d16d0_6b08b44aaa4360eb8810e877_114-coronation-road-mangere-bridge-auckland-thumb.jpeg",
+          "price": "$589,000–$879,000",
+          "specs": "2–4 beds · 1.5–3 baths · Parking options vary by home",
+          "image_placement": "compare-114-coronation-road-mangere-bridge-auckland-image",
+          "text_placement": "compare-114-coronation-road-mangere-bridge-auckland",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-114-coronation-road-mangere-bridge-auckland&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:28.282188+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/30-seon-place-birkdale-auckland",
+          "slug": "30-seon-place-birkdale-auckland",
+          "city": "Auckland",
+          "suburb": "Birkdale, Auckland",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08d454dca8643b64e97a9d_6b08d3a91ed22066013f8347_30-seon-place-birkdale-auckland-hero.jpeg",
+          "price": "$669,000–$749,000",
+          "specs": "2 beds · 1–2 baths · 1 car park",
+          "image_placement": "compare-30-seon-place-birkdale-auckland-image",
+          "text_placement": "compare-30-seon-place-birkdale-auckland",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-30-seon-place-birkdale-auckland&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:32.565857+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/22-lancaster-road-beach-haven-auckland",
+          "slug": "22-lancaster-road-beach-haven-auckland",
+          "city": "Auckland",
+          "suburb": "Beach Haven, Auckland",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6afe50f473836ad81b4beaf2_22%20Lancaster_1.jpg",
+          "price": "$789,000",
+          "specs": "3 beds · 2 baths · 1 car park",
+          "image_placement": "compare-22-lancaster-road-beach-haven-auckland-image",
+          "text_placement": "compare-22-lancaster-road-beach-haven-auckland",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-22-lancaster-road-beach-haven-auckland&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:34.105232+00:00"
+        }
+      ],
+      "saved": true,
+      "verified_at": "2026-12-07T01:13:12.116670+00:00",
+      "saved_html": "runs/20261207T001523Z-investment-picks-complete/6-8-lyndon-place-manurewa-auckland-saved.html",
+      "sha256": "94351e58918b45f56548d418ca94120c02286c6935da5709cd6af4bffc756567",
+      "mobile_photo_layout": "full_width_above_details_at_620px",
+      "link_check": "runs/20261207T001523Z-investment-picks-complete/saved-link-checks.json",
+      "renders": [
+        "runs/20261207T001523Z-investment-picks-complete/6-8-lyndon-place-manurewa-auckland-saved-800.png",
+        "runs/20261207T001523Z-investment-picks-complete/6-8-lyndon-place-manurewa-auckland-saved-375.png"
+      ],
+      "financial_source": "Exact live webpage overview; website authority over PDFs per Karan; historical growth is not a forecast",
+      "source_review": "runs/20261207T001523Z-investment-picks-complete/facts.json",
+      "financial_metrics": [
+        [
+          "Expected weekly rent",
+          "$610–$710",
+          "Rental appraisal range"
+        ],
+        [
+          "Gross yield",
+          "5.25%–5.61%",
+          "Before ownership costs"
+        ],
+        [
+          "Weekly cash flow",
+          "−$112 to −$73",
+          "Estimated weekly shortfall"
+        ],
+        [
+          "Historical capital growth",
+          "5.75%",
+          "Historical figure; not a forecast"
+        ]
+      ],
+      "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold"
+    },
+    {
+      "id": "3992739000251766044",
+      "name": "Enquiry - 300 and 310 Manchester Street - Investor",
+      "subject": "300 & 310 Manchester Street, Christchurch | Investment Inquiry.",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "category": "static",
+      "audience": "investor",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/300-310-manchester-street-christchurch-central-christchurch",
+      "primary_cta_url": "https://www.thepropertyfactory.co.nz/property/300-310-manchester-street-christchurch-central-christchurch",
+      "primary_slug": "300-310-manchester-street-christchurch-central-christchurch",
+      "city": "Christchurch",
+      "campaign": "300-310-manchester-street-christchurch-central-christchurch-investor",
+      "header_price": 599000,
+      "header_price_xpath": "//h1/following-sibling::p[2]/span",
+      "hero": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62945ffd9dfc37795c1_email-300-310-manchester-street-christchurch-central-christchurch-226b7c8d.jpg",
+      "layouts": [
+        {
+          "label": "2-bedroom homes",
+          "bathrooms": "2 bathrooms",
+          "parking": "1 car park / No off-street parking / 1 garage",
+          "description": "Compare the individual plans and home pricing."
+        },
+        {
+          "label": "3-bedroom homes",
+          "bathrooms": "2–3 bathrooms",
+          "parking": "1 garage / 1 car park",
+          "description": "Compare the individual plans and home pricing."
+        },
+        {
+          "label": "4-bedroom homes",
+          "bathrooms": "3 bathrooms",
+          "parking": "1 car park",
+          "description": "Compare the individual plans and home pricing."
+        }
+      ],
+      "comparisons": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/27-29-kilmarnock-street-riccarton-christchurch",
+          "slug": "27-29-kilmarnock-street-riccarton-christchurch",
+          "city": "Christchurch",
+          "suburb": "Riccarton, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c6293e98251897c0a89c_email-27-29-kilmarnock-street-riccarton-christchurch-5014a1e3.jpg",
+          "price": "$599,000–$999,000",
+          "specs": "2–3 beds · 2 baths · Parking options vary by home",
+          "image_placement": "compare-27-29-kilmarnock-street-riccarton-christchurch-image",
+          "text_placement": "compare-27-29-kilmarnock-street-riccarton-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-27-29-kilmarnock-street-riccarton-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:32.150317+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/4-oakridge-street-halswell-christchurch",
+          "slug": "4-oakridge-street-halswell-christchurch",
+          "city": "Christchurch",
+          "suburb": "Halswell, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62b45ffd9dfc377960a_email-4-oakridge-street-halswell-christchurch-5f1a57a0.jpg",
+          "price": "$579,000–$629,000",
+          "specs": "2 beds · 1 baths · Parking options vary by home",
+          "image_placement": "compare-4-oakridge-street-halswell-christchurch-image",
+          "text_placement": "compare-4-oakridge-street-halswell-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-4-oakridge-street-halswell-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:30.300006+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
+          "slug": "28-warrington-street-st-albans-christchurch",
+          "city": "Christchurch",
+          "suburb": "St Albans, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c629f85a95e341abfd51_email-28-warrington-street-st-albans-christchurch-35a426ba.jpg",
+          "price": "$569,000–$589,000",
+          "specs": "2 beds · 2 baths · Parking options vary by home",
+          "image_placement": "compare-28-warrington-street-st-albans-christchurch-image",
+          "text_placement": "compare-28-warrington-street-st-albans-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-28-warrington-street-st-albans-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:30.645766+00:00"
+        }
+      ],
+      "saved": true,
+      "verified_at": "2026-12-07T01:13:12.116670+00:00",
+      "saved_html": "runs/20261207T001523Z-investment-picks-complete/300-310-manchester-street-christchurch-central-christchurch-saved.html",
+      "sha256": "26fed76d0c54237c5e330cbdcf9f132ede9c4d3b969f862ba8d3738a03901e34",
+      "mobile_photo_layout": "full_width_above_details_at_620px",
+      "link_check": "runs/20261207T001523Z-investment-picks-complete/saved-link-checks.json",
+      "renders": [
+        "runs/20261207T001523Z-investment-picks-complete/300-310-manchester-street-christchurch-central-christchurch-saved-800.png",
+        "runs/20261207T001523Z-investment-picks-complete/300-310-manchester-street-christchurch-central-christchurch-saved-375.png"
+      ],
+      "financial_source": "Exact live webpage overview; website authority over PDFs per Karan; historical growth is not a forecast",
+      "source_review": "runs/20261207T001523Z-investment-picks-complete/facts.json",
+      "financial_metrics": [
+        [
+          "Expected weekly rent",
+          "$530–$750",
+          "Rental appraisal range"
+        ],
+        [
+          "Gross yield",
+          "3.49%–4.62%",
+          "Before ownership costs"
+        ],
+        [
+          "Weekly cash flow",
+          "−$433 to −$177",
+          "Estimated weekly shortfall"
+        ],
+        [
+          "Historical capital growth",
+          "4.07%",
+          "Historical figure; not a forecast"
+        ]
+      ],
+      "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold"
+    },
+    {
+      "id": "3992739000252413139",
+      "name": "Enquiry - Fitzgerald Lane - Investor",
+      "subject": "Fitzgerald Lane, Christchurch | Investment Inquiry.",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "category": "static",
+      "audience": "investor",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/fitzgerald-lane-lincoln",
+      "primary_cta_url": "https://www.thepropertyfactory.co.nz/property/fitzgerald-lane-lincoln",
+      "primary_slug": "fitzgerald-lane-lincoln",
+      "city": "Christchurch",
+      "campaign": "fitzgerald-lane-lincoln-investor",
+      "header_price": 559000,
+      "header_price_xpath": "//h1/following-sibling::p[2]/span",
+      "hero": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b04ed80a31d41ba04a7eb13_07_Hope_Drive_front_day.jpg",
+      "layouts": [
+        {
+          "label": "2-bedroom homes",
+          "bathrooms": "2 bathrooms",
+          "parking": "1 car park",
+          "description": "Compare the individual plans and home pricing."
+        },
+        {
+          "label": "3-bedroom homes",
+          "bathrooms": "2 bathrooms",
+          "parking": "1 garage",
+          "description": "Compare the individual plans and home pricing."
+        },
+        {
+          "label": "4-bedroom homes",
+          "bathrooms": "2 bathrooms",
+          "parking": "1 garage",
+          "description": "Compare the individual plans and home pricing."
+        }
+      ],
+      "comparisons": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
+          "slug": "34-hillier-place-spreydon-christchurch",
+          "city": "Christchurch",
+          "suburb": "Spreydon, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62a0a26a9c36fdb1a4f_email-34-hillier-place-spreydon-christchurch-ea709a3e.jpg",
+          "price": "$559,000–$659,000",
+          "specs": "2 beds · 1–2 baths · Parking options vary by home",
+          "image_placement": "compare-34-hillier-place-spreydon-christchurch-image",
+          "text_placement": "compare-34-hillier-place-spreydon-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-34-hillier-place-spreydon-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:28.874756+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/60-division-street-riccarton-christchurch",
+          "slug": "60-division-street-riccarton-christchurch",
+          "city": "Christchurch",
+          "suburb": "Riccarton, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62c3ed73ef9a5de3829_email-60-division-street-riccarton-christchurch-afb95711.jpg",
+          "price": "$550,000–$575,000",
+          "specs": "2 beds · 1.5 baths · Parking options vary by home",
+          "image_placement": "compare-60-division-street-riccarton-christchurch-image",
+          "text_placement": "compare-60-division-street-riccarton-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-60-division-street-riccarton-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:28.621551+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
+          "slug": "28-warrington-street-st-albans-christchurch",
+          "city": "Christchurch",
+          "suburb": "St Albans, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c629f85a95e341abfd51_email-28-warrington-street-st-albans-christchurch-35a426ba.jpg",
+          "price": "$569,000–$589,000",
+          "specs": "2 beds · 2 baths · Parking options vary by home",
+          "image_placement": "compare-28-warrington-street-st-albans-christchurch-image",
+          "text_placement": "compare-28-warrington-street-st-albans-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-28-warrington-street-st-albans-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:30.645766+00:00"
+        }
+      ],
+      "saved": true,
+      "verified_at": "2026-12-07T01:13:12.116670+00:00",
+      "saved_html": "runs/20261207T001523Z-investment-picks-complete/fitzgerald-lane-lincoln-saved.html",
+      "sha256": "a514ad4dd3a3b7b30181cdc5538892ada2c8e1e8d3db53ec48671d92e0fc0af5",
+      "mobile_photo_layout": "full_width_above_details_at_620px",
+      "link_check": "runs/20261207T001523Z-investment-picks-complete/saved-link-checks.json",
+      "renders": [
+        "runs/20261207T001523Z-investment-picks-complete/fitzgerald-lane-lincoln-saved-800.png",
+        "runs/20261207T001523Z-investment-picks-complete/fitzgerald-lane-lincoln-saved-375.png"
+      ],
+      "financial_source": "Exact live webpage overview; website authority over PDFs per Karan; historical growth is not a forecast",
+      "source_review": "runs/20261207T001523Z-investment-picks-complete/facts.json",
+      "financial_metrics": [
+        [
+          "Expected weekly rent",
+          "$530–$730",
+          "Rental appraisal range"
+        ],
+        [
+          "Gross yield",
+          "6%",
+          "Before ownership costs"
+        ],
+        [
+          "Weekly cash flow",
+          "−$103 to −$95",
+          "Estimated weekly shortfall"
+        ],
+        [
+          "Historical capital growth",
+          "4.8%",
+          "Historical figure; not a forecast"
+        ]
+      ],
+      "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold"
+    },
+    {
+      "id": "3992739000252334180",
+      "name": "Enquiry - 27-29 Kilmarnock Street - Investor",
+      "subject": "27-29 Kilmarnock Street, Christchurch | Investment Inquiry.",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "category": "static",
+      "audience": "investor",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/27-29-kilmarnock-street-riccarton-christchurch",
+      "primary_cta_url": "https://www.thepropertyfactory.co.nz/property/27-29-kilmarnock-street-riccarton-christchurch",
+      "primary_slug": "27-29-kilmarnock-street-riccarton-christchurch",
+      "city": "Christchurch",
+      "campaign": "27-29-kilmarnock-street-riccarton-christchurch-investor",
+      "header_price": 599000,
+      "header_price_xpath": "//h1/following-sibling::p[2]/span",
+      "hero": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c6293e98251897c0a89c_email-27-29-kilmarnock-street-riccarton-christchurch-5014a1e3.jpg",
+      "layouts": [
+        {
+          "label": "2-bedroom homes",
+          "bathrooms": "2 bathrooms",
+          "parking": "1 car park",
+          "description": "Compare the individual plans and home pricing."
+        },
+        {
+          "label": "3-bedroom homes",
+          "bathrooms": "2 bathrooms",
+          "parking": "1 garage + 1 car park",
+          "description": "Compare the individual plans and home pricing."
+        }
+      ],
+      "comparisons": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/300-310-manchester-street-christchurch-central-christchurch",
+          "slug": "300-310-manchester-street-christchurch-central-christchurch",
+          "city": "Christchurch",
+          "suburb": "Christchurch Central, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62945ffd9dfc37795c1_email-300-310-manchester-street-christchurch-central-christchurch-226b7c8d.jpg",
+          "price": "$599,000–$1,199,000",
+          "specs": "2–4 beds · 2–3 baths · Parking options vary by home",
+          "image_placement": "compare-300-310-manchester-street-christchurch-central-christchurch-image",
+          "text_placement": "compare-300-310-manchester-street-christchurch-central-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-300-310-manchester-street-christchurch-central-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:31.883053+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/4-oakridge-street-halswell-christchurch",
+          "slug": "4-oakridge-street-halswell-christchurch",
+          "city": "Christchurch",
+          "suburb": "Halswell, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62b45ffd9dfc377960a_email-4-oakridge-street-halswell-christchurch-5f1a57a0.jpg",
+          "price": "$579,000–$629,000",
+          "specs": "2 beds · 1 baths · Parking options vary by home",
+          "image_placement": "compare-4-oakridge-street-halswell-christchurch-image",
+          "text_placement": "compare-4-oakridge-street-halswell-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-4-oakridge-street-halswell-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:30.300006+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
+          "slug": "28-warrington-street-st-albans-christchurch",
+          "city": "Christchurch",
+          "suburb": "St Albans, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c629f85a95e341abfd51_email-28-warrington-street-st-albans-christchurch-35a426ba.jpg",
+          "price": "$569,000–$589,000",
+          "specs": "2 beds · 2 baths · Parking options vary by home",
+          "image_placement": "compare-28-warrington-street-st-albans-christchurch-image",
+          "text_placement": "compare-28-warrington-street-st-albans-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-28-warrington-street-st-albans-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:30.645766+00:00"
+        }
+      ],
+      "saved": true,
+      "verified_at": "2026-12-07T01:13:12.116670+00:00",
+      "saved_html": "runs/20261207T001523Z-investment-picks-complete/27-29-kilmarnock-street-riccarton-christchurch-saved.html",
+      "sha256": "12f204a309c8a2f999946fa0933fc5d54d1fb6249196f7894e1d0ac8f3ce71d2",
+      "mobile_photo_layout": "full_width_above_details_at_620px",
+      "link_check": "runs/20261207T001523Z-investment-picks-complete/saved-link-checks.json",
+      "renders": [
+        "runs/20261207T001523Z-investment-picks-complete/27-29-kilmarnock-street-riccarton-christchurch-saved-800.png",
+        "runs/20261207T001523Z-investment-picks-complete/27-29-kilmarnock-street-riccarton-christchurch-saved-375.png"
+      ],
+      "financial_source": "Exact live webpage overview; website authority over PDFs per Karan; historical growth is not a forecast",
+      "source_review": "runs/20261207T001523Z-investment-picks-complete/facts.json",
+      "financial_metrics": [
+        [
+          "Expected weekly rent",
+          "$565–$695",
+          "Rental appraisal range"
+        ],
+        [
+          "Gross yield",
+          "3.62%–4.9%",
+          "Before ownership costs"
+        ],
+        [
+          "Weekly cash flow",
+          "−$398 to −$146",
+          "Estimated weekly shortfall"
+        ],
+        [
+          "Historical capital growth",
+          "3.98%",
+          "Historical figure; not a forecast"
+        ]
+      ],
+      "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold"
+    },
+    {
+      "id": "3992739000252299187",
+      "name": "Enquiry - 278-280 Cranford Street - Investor",
+      "subject": "278-280 Cranford Street, Christchurch | Investment Inquiry.",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "category": "static",
+      "audience": "investor",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/118-mcfaddens-road-st-albans-christchurch",
+      "primary_cta_url": "https://www.thepropertyfactory.co.nz/property/118-mcfaddens-road-st-albans-christchurch",
+      "primary_slug": "118-mcfaddens-road-st-albans-christchurch",
+      "city": "Christchurch",
+      "campaign": "118-mcfaddens-road-st-albans-christchurch-investor",
+      "header_price": 559000,
+      "header_price_xpath": "//h1/following-sibling::p[2]/span",
+      "hero": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F6909cf2af329db1b34712d1c%2F6a8f8716521a0f37e3a04528_Shot%25201.avif&w=1200&output=jpg&q=90",
+      "layouts": [
+        {
+          "label": "2-bedroom homes",
+          "bathrooms": "1–1.5 bathrooms",
+          "parking": "1 car park",
+          "description": "Compare the individual plans and home pricing."
+        },
+        {
+          "label": "3-bedroom homes",
+          "bathrooms": "2–2.5 bathrooms",
+          "parking": "1 garage",
+          "description": "Compare the individual plans and home pricing."
+        }
+      ],
+      "comparisons": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
+          "slug": "34-hillier-place-spreydon-christchurch",
+          "city": "Christchurch",
+          "suburb": "Spreydon, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62a0a26a9c36fdb1a4f_email-34-hillier-place-spreydon-christchurch-ea709a3e.jpg",
+          "price": "$559,000–$659,000",
+          "specs": "2 beds · 1–2 baths · Parking options vary by home",
+          "image_placement": "compare-34-hillier-place-spreydon-christchurch-image",
+          "text_placement": "compare-34-hillier-place-spreydon-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-34-hillier-place-spreydon-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:28.874756+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/fitzgerald-lane-lincoln",
+          "slug": "fitzgerald-lane-lincoln",
+          "city": "Christchurch",
+          "suburb": "Lincoln, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b04ed80a31d41ba04a7eb13_07_Hope_Drive_front_day.jpg",
+          "price": "$559,000–$769,000",
+          "specs": "2–4 beds · 2 baths · Parking options vary by home",
+          "image_placement": "compare-fitzgerald-lane-lincoln-image",
+          "text_placement": "compare-fitzgerald-lane-lincoln",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-fitzgerald-lane-lincoln&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:31.995100+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/60-division-street-riccarton-christchurch",
+          "slug": "60-division-street-riccarton-christchurch",
+          "city": "Christchurch",
+          "suburb": "Riccarton, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62c3ed73ef9a5de3829_email-60-division-street-riccarton-christchurch-afb95711.jpg",
+          "price": "$550,000–$575,000",
+          "specs": "2 beds · 1.5 baths · Parking options vary by home",
+          "image_placement": "compare-60-division-street-riccarton-christchurch-image",
+          "text_placement": "compare-60-division-street-riccarton-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-60-division-street-riccarton-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:28.621551+00:00"
+        }
+      ],
+      "saved": true,
+      "verified_at": "2026-12-07T01:13:12.116670+00:00",
+      "saved_html": "runs/20261207T001523Z-investment-picks-complete/118-mcfaddens-road-st-albans-christchurch-saved.html",
+      "sha256": "6a1d351bb72426e794bb007d5bce0918eafaf2208d845941a5e48bf3f5d88b27",
+      "mobile_photo_layout": "full_width_above_details_at_620px",
+      "link_check": "runs/20261207T001523Z-investment-picks-complete/saved-link-checks.json",
+      "renders": [
+        "runs/20261207T001523Z-investment-picks-complete/118-mcfaddens-road-st-albans-christchurch-saved-800.png",
+        "runs/20261207T001523Z-investment-picks-complete/118-mcfaddens-road-st-albans-christchurch-saved-375.png"
+      ],
+      "financial_source": "Exact live webpage overview; website authority over PDFs per Karan; historical growth is not a forecast",
+      "source_review": "runs/20261207T001523Z-investment-picks-complete/facts.json",
+      "financial_metrics": [
+        [
+          "Expected weekly rent",
+          "$550–$700",
+          "Rental appraisal range"
+        ],
+        [
+          "Gross yield",
+          "4.69%–5.17%",
+          "Before ownership costs"
+        ],
+        [
+          "Weekly cash flow",
+          "−$183 to −$123",
+          "Estimated weekly shortfall"
+        ],
+        [
+          "Historical capital growth",
+          "4.66%",
+          "Historical figure; not a forecast"
+        ]
+      ],
+      "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold"
+    },
+    {
+      "id": "3992739000252449118",
+      "name": "Enquiry - 30 Seon Place - Investor",
+      "subject": "30 Seon Place, Auckland | Investment Inquiry.",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "category": "static",
+      "audience": "investor",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/30-seon-place-birkdale-auckland",
+      "primary_cta_url": "https://www.thepropertyfactory.co.nz/property/30-seon-place-birkdale-auckland",
+      "primary_slug": "30-seon-place-birkdale-auckland",
+      "city": "Auckland",
+      "campaign": "30-seon-place-birkdale-auckland-investor",
+      "header_price": 669000,
+      "header_price_xpath": "//h1/following-sibling::p[2]/span",
+      "hero": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08d454dca8643b64e97a9d_6b08d3a91ed22066013f8347_30-seon-place-birkdale-auckland-hero.jpeg",
+      "layouts": [
+        {
+          "label": "2-bedroom homes",
+          "bathrooms": "1–2 bathrooms",
+          "parking": "1 car park",
+          "description": "Compare the individual plans and home pricing."
+        }
+      ],
+      "comparisons": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/114-coronation-road-mangere-bridge-auckland",
+          "slug": "114-coronation-road-mangere-bridge-auckland",
+          "city": "Auckland",
+          "suburb": "Mangere Bridge, Auckland",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08b6cd70d0cb11b10d16d0_6b08b44aaa4360eb8810e877_114-coronation-road-mangere-bridge-auckland-thumb.jpeg",
+          "price": "$589,000–$879,000",
+          "specs": "2–4 beds · 1.5–3 baths · Parking options vary by home",
+          "image_placement": "compare-114-coronation-road-mangere-bridge-auckland-image",
+          "text_placement": "compare-114-coronation-road-mangere-bridge-auckland",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-114-coronation-road-mangere-bridge-auckland&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:28.282188+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/6-8-lyndon-place-manurewa-auckland",
+          "slug": "6-8-lyndon-place-manurewa-auckland",
+          "city": "Auckland",
+          "suburb": "Manurewa, Auckland",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08d453a3cd4aa5bd25ba6b_6b08d379d71a5d5d7229ea0b_6-8-lyndon-place-manurewa-auckland-hero.jpeg",
+          "price": "$559,000–$699,000",
+          "specs": "2–3 beds · 2–2.5 baths · Parking options vary by home",
+          "image_placement": "compare-6-8-lyndon-place-manurewa-auckland-image",
+          "text_placement": "compare-6-8-lyndon-place-manurewa-auckland",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-6-8-lyndon-place-manurewa-auckland&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:31.612635+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/22-lancaster-road-beach-haven-auckland",
+          "slug": "22-lancaster-road-beach-haven-auckland",
+          "city": "Auckland",
+          "suburb": "Beach Haven, Auckland",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6afe50f473836ad81b4beaf2_22%20Lancaster_1.jpg",
+          "price": "$789,000",
+          "specs": "3 beds · 2 baths · 1 car park",
+          "image_placement": "compare-22-lancaster-road-beach-haven-auckland-image",
+          "text_placement": "compare-22-lancaster-road-beach-haven-auckland",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-22-lancaster-road-beach-haven-auckland&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:34.105232+00:00"
+        }
+      ],
+      "saved": true,
+      "verified_at": "2026-12-07T01:13:12.116670+00:00",
+      "saved_html": "runs/20261207T001523Z-investment-picks-complete/30-seon-place-birkdale-auckland-saved.html",
+      "sha256": "eb3279b7f73390586e86f61cf30f6d3d71be3d5df981ef1f77c44cfb9409c5bc",
+      "mobile_photo_layout": "full_width_above_details_at_620px",
+      "link_check": "runs/20261207T001523Z-investment-picks-complete/saved-link-checks.json",
+      "renders": [
+        "runs/20261207T001523Z-investment-picks-complete/30-seon-place-birkdale-auckland-saved-800.png",
+        "runs/20261207T001523Z-investment-picks-complete/30-seon-place-birkdale-auckland-saved-375.png"
+      ],
+      "financial_source": "Exact live webpage overview; website authority over PDFs per Karan; historical growth is not a forecast",
+      "source_review": "runs/20261207T001523Z-investment-picks-complete/facts.json",
+      "financial_metrics": [
+        [
+          "Expected weekly rent",
+          "$600–$770",
+          "Rental appraisal range"
+        ],
+        [
+          "Gross yield",
+          "4.51%–5.11%",
+          "Before ownership costs"
+        ],
+        [
+          "Weekly cash flow",
+          "−$292 to −$194",
+          "Estimated weekly shortfall"
+        ],
+        [
+          "Historical capital growth",
+          "4.8%",
+          "Historical figure; not a forecast"
+        ]
+      ],
+      "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold"
+    },
+    {
+      "id": "3992739000251808032",
+      "name": "Enquiry - 332 Oxford Terrace - Investor",
+      "subject": "332 Oxford Terrace, Christchurch | Investment Inquiry.",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "category": "static",
+      "audience": "investor",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
+      "primary_cta_url": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
+      "primary_slug": "332-oxford-terrace-christchurch-central-christchurch",
+      "city": "Christchurch",
+      "campaign": "332-oxford-terrace-christchurch-central-christchurch-investor",
+      "header_price": 629000,
+      "header_price_xpath": "//h1/following-sibling::p[2]/span",
+      "hero": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62a733ede0f57729d3b_email-332-oxford-terrace-christchurch-central-christchurch-df84f57e.jpg",
+      "layouts": [
+        {
+          "label": "2-bedroom homes",
+          "bathrooms": "1–2 bathrooms",
+          "parking": "1 garage / 1 car park / No off-street parking",
+          "description": "Compare the individual plans and home pricing."
+        }
+      ],
+      "comparisons": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/47-49-wychbury-street-spreydon-christchurch",
+          "slug": "47-49-wychbury-street-spreydon-christchurch",
+          "city": "Christchurch",
+          "suburb": "Spreydon, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08b6cd70d0cb11b10d16d8_6b08b44a90b5cfb1659fc8b4_47-49-wychbury-street-spreydon-christchurch-thumb.jpeg",
+          "price": "$659,000–$759,000",
+          "specs": "2–3 beds · 2 baths · Parking options vary by home",
+          "image_placement": "compare-47-49-wychbury-street-spreydon-christchurch-image",
+          "text_placement": "compare-47-49-wychbury-street-spreydon-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-47-49-wychbury-street-spreydon-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:29.275044+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/300-310-manchester-street-christchurch-central-christchurch",
+          "slug": "300-310-manchester-street-christchurch-central-christchurch",
+          "city": "Christchurch",
+          "suburb": "Christchurch Central, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62945ffd9dfc37795c1_email-300-310-manchester-street-christchurch-central-christchurch-226b7c8d.jpg",
+          "price": "$599,000–$1,199,000",
+          "specs": "2–4 beds · 2–3 baths · Parking options vary by home",
+          "image_placement": "compare-300-310-manchester-street-christchurch-central-christchurch-image",
+          "text_placement": "compare-300-310-manchester-street-christchurch-central-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-300-310-manchester-street-christchurch-central-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:31.883053+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/27-29-kilmarnock-street-riccarton-christchurch",
+          "slug": "27-29-kilmarnock-street-riccarton-christchurch",
+          "city": "Christchurch",
+          "suburb": "Riccarton, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c6293e98251897c0a89c_email-27-29-kilmarnock-street-riccarton-christchurch-5014a1e3.jpg",
+          "price": "$599,000–$999,000",
+          "specs": "2–3 beds · 2 baths · Parking options vary by home",
+          "image_placement": "compare-27-29-kilmarnock-street-riccarton-christchurch-image",
+          "text_placement": "compare-27-29-kilmarnock-street-riccarton-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-27-29-kilmarnock-street-riccarton-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:32.150317+00:00"
+        }
+      ],
+      "saved": true,
+      "verified_at": "2026-12-07T01:13:12.116670+00:00",
+      "saved_html": "runs/20261207T001523Z-investment-picks-complete/332-oxford-terrace-christchurch-central-christchurch-saved.html",
+      "sha256": "095f39f6bbd6f64621f65fb250c8331fdb88c4b5c8841e9f4e4a41f09cfce3b0",
+      "mobile_photo_layout": "full_width_above_details_at_620px",
+      "link_check": "runs/20261207T001523Z-investment-picks-complete/saved-link-checks.json",
+      "renders": [
+        "runs/20261207T001523Z-investment-picks-complete/332-oxford-terrace-christchurch-central-christchurch-saved-800.png",
+        "runs/20261207T001523Z-investment-picks-complete/332-oxford-terrace-christchurch-central-christchurch-saved-375.png"
+      ],
+      "financial_source": "Exact live webpage overview; website authority over PDFs per Karan; historical growth is not a forecast",
+      "source_review": "runs/20261207T001523Z-investment-picks-complete/facts.json",
+      "financial_metrics": [
+        [
+          "Expected weekly rent",
+          "$490–$570",
+          "Rental appraisal range"
+        ],
+        [
+          "Gross yield",
+          "3.64%–4.45%",
+          "Before ownership costs"
+        ],
+        [
+          "Weekly cash flow",
+          "−$337 to −$202",
+          "Estimated weekly shortfall"
+        ],
+        [
+          "Historical capital growth",
+          "4.07%",
+          "Historical figure; not a forecast"
+        ]
+      ],
+      "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold"
+    },
+    {
+      "id": "3992739000252289208",
+      "name": "Enquiry - 31 Bayfield Road - Investor",
+      "subject": "31 Bayfield Road, Dunedin | Investment Inquiry.",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "category": "static",
+      "audience": "investor",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/31-bayfield-road-andersons-bay-dunedin",
+      "primary_cta_url": "https://www.thepropertyfactory.co.nz/property/31-bayfield-road-andersons-bay-dunedin",
+      "primary_slug": "31-bayfield-road-andersons-bay-dunedin",
+      "city": "Dunedin",
+      "campaign": "31-bayfield-road-andersons-bay-dunedin-investor",
+      "header_price": 615000,
+      "header_price_xpath": "//h1/following-sibling::p[2]/span",
+      "hero": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08d455dca8643b64e97af8_6b08d3ab865191ea459e343b_31-bayfield-road-andersons-bay-dunedin-hero.jpeg",
+      "layouts": [
+        {
+          "label": "2-bedroom homes",
+          "bathrooms": "2 bathrooms",
+          "parking": "1 car park",
+          "description": "Compare the individual plans and home pricing."
+        },
+        {
+          "label": "3-bedroom homes",
+          "bathrooms": "2 bathrooms",
+          "parking": "1 car park / 1 garage",
+          "description": "Compare the individual plans and home pricing."
+        }
+      ],
+      "comparisons": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/204-high-street-dunedin-central-dunedin",
+          "slug": "204-high-street-dunedin-central-dunedin",
+          "city": "Dunedin",
+          "suburb": "Dunedin Central, Dunedin",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08b6cd70d0cb11b10d16f9_6b08b44a6f8be13faa18fe54_204-high-street-dunedin-central-dunedin-thumb.jpeg",
+          "price": "$410,000–$570,000",
+          "specs": "1–2 beds · 1 baths · Parking options vary by home",
+          "image_placement": "compare-204-high-street-dunedin-central-dunedin-image",
+          "text_placement": "compare-204-high-street-dunedin-central-dunedin",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-204-high-street-dunedin-central-dunedin&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:32:07.828734+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/296-shakespeare-street-leamington-cambridge",
+          "slug": "296-shakespeare-street-leamington-cambridge",
+          "city": "Cambridge",
+          "suburb": "Leamington, Cambridge",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6ab1eb5a5909de0e6d4b038e_01.jpg",
+          "price": "$629,000–$769,000",
+          "specs": "2–3 beds · 2–2.5 baths · Parking options vary by home",
+          "image_placement": "compare-296-shakespeare-street-leamington-cambridge-image",
+          "text_placement": "compare-296-shakespeare-street-leamington-cambridge",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-296-shakespeare-street-leamington-cambridge&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:28.189541+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
+          "slug": "332-oxford-terrace-christchurch-central-christchurch",
+          "city": "Christchurch",
+          "suburb": "Christchurch Central, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62a733ede0f57729d3b_email-332-oxford-terrace-christchurch-central-christchurch-df84f57e.jpg",
+          "price": "$629,000–$829,000",
+          "specs": "2 beds · 1–2 baths · Parking options vary by home",
+          "image_placement": "compare-332-oxford-terrace-christchurch-central-christchurch-image",
+          "text_placement": "compare-332-oxford-terrace-christchurch-central-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-332-oxford-terrace-christchurch-central-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:32.851025+00:00"
+        }
+      ],
+      "saved": true,
+      "verified_at": "2026-12-07T01:13:12.116670+00:00",
+      "saved_html": "runs/20261207T001523Z-investment-picks-complete/31-bayfield-road-andersons-bay-dunedin-saved.html",
+      "sha256": "6c92874286f11ec820146816f01f68c9ba544a5f5cbf7a399ee6248aebf3b9da",
+      "mobile_photo_layout": "full_width_above_details_at_620px",
+      "link_check": "runs/20261207T001523Z-investment-picks-complete/saved-link-checks.json",
+      "renders": [
+        "runs/20261207T001523Z-investment-picks-complete/31-bayfield-road-andersons-bay-dunedin-saved-800.png",
+        "runs/20261207T001523Z-investment-picks-complete/31-bayfield-road-andersons-bay-dunedin-saved-375.png"
+      ],
+      "financial_source": "Exact live webpage overview; website authority over PDFs per Karan; historical growth is not a forecast",
+      "source_review": "runs/20261207T001523Z-investment-picks-complete/facts.json",
+      "financial_metrics": [
+        [
+          "Expected weekly rent",
+          "$620–$770",
+          "Rental appraisal range"
+        ],
+        [
+          "Gross yield",
+          "5.13%–5.51%",
+          "Before ownership costs"
+        ],
+        [
+          "Weekly cash flow",
+          "−$130 to −$83",
+          "Estimated weekly shortfall"
+        ],
+        [
+          "Historical capital growth",
+          "5.08%",
+          "Historical figure; not a forecast"
+        ]
+      ],
+      "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold"
+    },
+    {
+      "id": "3992739000252335183",
+      "name": "Enquiry - Canopy - 55 Deans Avenue - Investor",
+      "subject": "Canopy, 55 Deans Avenue, Christchurch | Investment Inquiry.",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "category": "static",
+      "audience": "investor",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/canopy-55-deans-avenue-addington-christchurch",
+      "primary_cta_url": "https://www.thepropertyfactory.co.nz/property/canopy-55-deans-avenue-addington-christchurch",
+      "primary_slug": "canopy-55-deans-avenue-addington-christchurch",
+      "city": "Christchurch",
+      "campaign": "canopy-55-deans-avenue-addington-christchurch-investor",
+      "header_price": 709000,
+      "header_price_xpath": "//h1/following-sibling::p[2]/span",
+      "hero": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62d66c85cc9c87ed4ee_email-canopy-55-deans-avenue-addington-christchurch-b3de8046.jpg",
+      "layouts": [
+        {
+          "label": "1 + 2 bedroom dual-key homes",
+          "bathrooms": "1 + 2 bathrooms",
+          "parking": "1 car park",
+          "description": "Compare the individual plans and home pricing."
+        },
+        {
+          "label": "2-bedroom apartments",
+          "bathrooms": "2 bathrooms",
+          "parking": "1 car park",
+          "description": "Compare the individual plans and home pricing."
+        },
+        {
+          "label": "2-bedroom townhouses",
+          "bathrooms": "2 bathrooms",
+          "parking": "1 garage / 1 car park",
+          "description": "Compare the individual plans and home pricing."
+        },
+        {
+          "label": "3-bedroom townhouses",
+          "bathrooms": "3 bathrooms",
+          "parking": "1 car park",
+          "description": "Compare the individual plans and home pricing."
+        }
+      ],
+      "comparisons": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/138-simeon-street-spreydon-christchurch",
+          "slug": "138-simeon-street-spreydon-christchurch",
+          "city": "Christchurch",
+          "suburb": "Spreydon, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c6281224c9bc7a0b1ceb_email-138-simeon-street-spreydon-christchurch-11e8a38c.jpg",
+          "price": "$699,000",
+          "specs": "3 beds · 2 baths · 1 garage",
+          "image_placement": "compare-138-simeon-street-spreydon-christchurch-image",
+          "text_placement": "compare-138-simeon-street-spreydon-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-138-simeon-street-spreydon-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:28.872981+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/47-49-wychbury-street-spreydon-christchurch",
+          "slug": "47-49-wychbury-street-spreydon-christchurch",
+          "city": "Christchurch",
+          "suburb": "Spreydon, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08b6cd70d0cb11b10d16d8_6b08b44a90b5cfb1659fc8b4_47-49-wychbury-street-spreydon-christchurch-thumb.jpeg",
+          "price": "$659,000–$759,000",
+          "specs": "2–3 beds · 2 baths · Parking options vary by home",
+          "image_placement": "compare-47-49-wychbury-street-spreydon-christchurch-image",
+          "text_placement": "compare-47-49-wychbury-street-spreydon-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-47-49-wychbury-street-spreydon-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:29.275044+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
+          "slug": "332-oxford-terrace-christchurch-central-christchurch",
+          "city": "Christchurch",
+          "suburb": "Christchurch Central, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62a733ede0f57729d3b_email-332-oxford-terrace-christchurch-central-christchurch-df84f57e.jpg",
+          "price": "$629,000–$829,000",
+          "specs": "2 beds · 1–2 baths · Parking options vary by home",
+          "image_placement": "compare-332-oxford-terrace-christchurch-central-christchurch-image",
+          "text_placement": "compare-332-oxford-terrace-christchurch-central-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-332-oxford-terrace-christchurch-central-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:32.851025+00:00"
+        }
+      ],
+      "saved": true,
+      "verified_at": "2026-12-07T01:13:12.116670+00:00",
+      "saved_html": "runs/20261207T001523Z-investment-picks-complete/canopy-55-deans-avenue-addington-christchurch-saved.html",
+      "sha256": "99e08438391b4e0c78b006d5e59ae50c7697d6e9ac02ad2ab69c68ea5665eb89",
+      "mobile_photo_layout": "full_width_above_details_at_620px",
+      "link_check": "runs/20261207T001523Z-investment-picks-complete/saved-link-checks.json",
+      "renders": [
+        "runs/20261207T001523Z-investment-picks-complete/canopy-55-deans-avenue-addington-christchurch-saved-800.png",
+        "runs/20261207T001523Z-investment-picks-complete/canopy-55-deans-avenue-addington-christchurch-saved-375.png"
+      ],
+      "financial_source": "Exact live webpage overview; website authority over PDFs per Karan; historical growth is not a forecast",
+      "source_review": "runs/20261207T001523Z-investment-picks-complete/facts.json",
+      "financial_metrics": [
+        [
+          "Expected weekly rent",
+          "$500–$1060",
+          "Rental appraisal range"
+        ],
+        [
+          "Gross yield",
+          "3.6%–4.78%",
+          "Before ownership costs"
+        ],
+        [
+          "Weekly cash flow",
+          "−$358 to −$225",
+          "Estimated weekly shortfall"
+        ],
+        [
+          "Historical capital growth",
+          "5.01%",
+          "Historical figure; not a forecast"
+        ]
+      ],
+      "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold"
+    },
+    {
+      "id": "3992739000252348215",
+      "name": "Enquiry - 22 Lancaster Road - Investor",
+      "subject": "22 Lancaster Road, Auckland | Investment Inquiry.",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "category": "static",
+      "audience": "investor",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/22-lancaster-road-beach-haven-auckland",
+      "primary_cta_url": "https://www.thepropertyfactory.co.nz/property/22-lancaster-road-beach-haven-auckland",
+      "primary_slug": "22-lancaster-road-beach-haven-auckland",
+      "city": "Auckland",
+      "campaign": "22-lancaster-road-beach-haven-auckland-investor",
+      "header_price": 789000,
+      "header_price_xpath": "//h1/following-sibling::p[2]/span",
+      "hero": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6afe50f473836ad81b4beaf2_22%20Lancaster_1.jpg",
+      "layouts": [
+        {
+          "label": "3-bedroom homes",
+          "bathrooms": "2 bathrooms",
+          "parking": "1 car park",
+          "description": "Compare the individual plans and home pricing."
+        }
+      ],
+      "comparisons": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/lot-17-aarts-estate-tuakau-auckland",
+          "slug": "lot-17-aarts-estate-tuakau-auckland",
+          "city": "Auckland",
+          "suburb": "Tuakau, Auckland",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6aebd7c40b5c8516bbaa831e_Lot%2017,%20main%20image.jpg",
+          "price": "$824,000",
+          "specs": "3 beds · 2 baths · 2 garage",
+          "image_placement": "compare-lot-17-aarts-estate-tuakau-auckland-image",
+          "text_placement": "compare-lot-17-aarts-estate-tuakau-auckland",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-lot-17-aarts-estate-tuakau-auckland&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:27.669194+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/lot-18-aarts-estate-tuakau-auckland",
+          "slug": "lot-18-aarts-estate-tuakau-auckland",
+          "city": "Auckland",
+          "suburb": "Tuakau, Auckland",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6aebd7e5148acc377b20cff8_Lot%2018,%20main%20image.jpg",
+          "price": "$860,000",
+          "specs": "4 beds · 2 baths · 1 garage",
+          "image_placement": "compare-lot-18-aarts-estate-tuakau-auckland-image",
+          "text_placement": "compare-lot-18-aarts-estate-tuakau-auckland",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-lot-18-aarts-estate-tuakau-auckland&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:27.608809+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/lot-16-aarts-estate-tuakau-auckland",
+          "slug": "lot-16-aarts-estate-tuakau-auckland",
+          "city": "Auckland",
+          "suburb": "Tuakau, Auckland",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6aed21cc0c1f71787a75b9ce_Lot%2016,%206%20Taiporutu%20Crescent,%20Tuakau.jpg",
+          "price": "$866,000",
+          "specs": "4 beds · 2 baths · 2 garage",
+          "image_placement": "compare-lot-16-aarts-estate-tuakau-auckland-image",
+          "text_placement": "compare-lot-16-aarts-estate-tuakau-auckland",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-lot-16-aarts-estate-tuakau-auckland&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:26.904118+00:00"
+        }
+      ],
+      "saved": true,
+      "verified_at": "2026-12-07T01:13:12.116670+00:00",
+      "saved_html": "runs/20261207T001523Z-investment-picks-complete/22-lancaster-road-beach-haven-auckland-saved.html",
+      "sha256": "8c37fe753a3d8e845b68d12dd334ba42d3a6fbfb0f3f61959cf159612eb7a435",
+      "mobile_photo_layout": "full_width_above_details_at_620px",
+      "link_check": "runs/20261207T001523Z-investment-picks-complete/saved-link-checks.json",
+      "renders": [
+        "runs/20261207T001523Z-investment-picks-complete/22-lancaster-road-beach-haven-auckland-saved-800.png",
+        "runs/20261207T001523Z-investment-picks-complete/22-lancaster-road-beach-haven-auckland-saved-375.png"
+      ],
+      "financial_source": "Exact live webpage overview; website authority over PDFs per Karan; historical growth is not a forecast",
+      "source_review": "runs/20261207T001523Z-investment-picks-complete/facts.json",
+      "financial_metrics": [
+        [
+          "Expected weekly rent",
+          "$500–$780",
+          "Rental appraisal range"
+        ],
+        [
+          "Gross yield",
+          "4.1%–4.5%",
+          "Before ownership costs"
+        ],
+        [
+          "Weekly cash flow",
+          "−$327 to −$217",
+          "Estimated weekly shortfall"
+        ],
+        [
+          "Historical capital growth",
+          "5.35%",
+          "Historical figure; not a forecast"
+        ]
+      ],
+      "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold"
     }
   ],
   "remaining_investor_ids": [

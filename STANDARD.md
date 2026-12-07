@@ -165,3 +165,20 @@ The following fenced blocks are literal slices of the attached file, not reconst
 # Hobson investor supplied revision — 7 December 2026
 
 For Hobson investor3992739000251776004 only, Karan supplied and requested the updated financial-overview design, then selected the live listing webpage as factual source. Current verified saved HTML: runs/20261206T194353Z-hobson-investor-save/saved.html. Preserve the supplied investment metrics panel and calculator, tracked header logo, native tokens, and approved Rutherford/Storey/Raymond rows. Its mobile investment grid must stack at full width (table/tbody/row plus cells), not collapse to a narrow column. Three-bedroom card is explicitly sold out; two-bedroom stock is available. Price-sync header locator is now //h1/following-sibling::p[2]/span. Published rent/yield/cashflow/historical-growth figures are distinct from asking prices and must never be swept by numerical price replacements. Other investor rollout is not authorized by this one-template request.
+# Completed investor rollout refinements —7December2026
+
+Karan approved JPEG delivery URLs for the exact live AVIF photos on St Asaph,Eversley,Haverstock and Cranford/McFaddens. Preserve the exact source photo; no substitute property imagery. This is the approved exception to the earlier Webflow-only photo URL rule.
+
+Multi-row layout grids must stack the outer table,tbody and rows on mobile, as well as the cells. Set class="layout-grid" on the outer layout table and retain this block after saving to Zoho:
+
+```css
+@media only screen and (max-width:620px){
+  .layout-grid,.layout-grid>tbody,.layout-grid>tbody>tr{
+    display:block!important;width:100%!important;box-sizing:border-box!important
+  }
+  .layout-grid .layout-col>table{width:100%!important}
+}
+```
+
+Verify every mobile layout cell and its inner card are full width; a page-level no-overflow check alone does not detect collapsed cards. Keep16px between desktop rows. Comparison photos remain full-width above details on mobile and176px beside details on desktop. Zoho may strip alt text containing a slash; use descriptive unit-at-street wording and verify readback. Encode non-ASCII body characters as HTML character references when importing to avoid transport corruption; rendered text must remain exact.
+

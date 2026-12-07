@@ -10,10 +10,11 @@ async def main(stage,ids):
    source=R/(tid+'-'+stage+'.html');content=source.read_text().replace('${!Contacts.id}','TPF_LINK_CHECK')
    for width in [800,375]:
     await page.set_viewport_size({'width':width,'height':1000});await page.set_content(content,wait_until='load',timeout=60000);await page.screenshot(path=str(R/(tid+'-'+stage+'-'+str(width)+'.png')),full_page=True)
-    d=await page.evaluate('''({width:innerWidth,scroll:document.documentElement.scrollWidth,broken:[...document.images].filter(i=>!i.complete||!i.naturalWidth).map(i=>i.src),photos:[...document.querySelectorAll('.compare-image')].map(i=>{let a=i.getBoundingClientRect(),c=i.closest('tr').querySelector('.compare-copy').getBoundingClientRect();return{imageWidth:a.width,imageBottom:a.bottom,copyTop:i.closest('tr').querySelector('.compare-copy a').getBoundingClientRect().top,copyLeft:c.left,imageLeft:a.left}}),generic:[...document.querySelectorAll('.home-photo')].map(i=>({width:i.getBoundingClientRect().width,frame:i.closest('td').getBoundingClientRect().width}))})''')
+    d=await page.evaluate('''({width:innerWidth,scroll:document.documentElement.scrollWidth,broken:[...document.images].filter(i=>!i.complete||!i.naturalWidth).map(i=>i.src),photos:[...document.querySelectorAll('.compare-image')].map(i=>{let a=i.getBoundingClientRect(),c=i.closest('tr').querySelector('.compare-copy').getBoundingClientRect();return{imageWidth:a.width,imageBottom:a.bottom,copyTop:i.closest('tr').querySelector('.compare-copy a').getBoundingClientRect().top,copyLeft:c.left,imageLeft:a.left}}),layouts:[...document.querySelectorAll('.layout-col')].map(i=>({width:i.getBoundingClientRect().width,card:i.querySelector('table').getBoundingClientRect().width})),generic:[...document.querySelectorAll('.home-photo')].map(i=>({width:i.getBoundingClientRect().width,frame:i.closest('td').getBoundingClientRect().width}))})''')
     d.update(id=tid,stage=stage)
     assert d['scroll']<=width and not d['broken'],d
     if width==375:
+     assert all(v['width']>=width-60 and v['card']>=width-60 for v in d['layouts']),d
      assert all(v['imageWidth']>=width-60 and v['copyTop']>=v['imageBottom']+10 and abs(v['copyLeft']-v['imageLeft'])<1 for v in d['photos']),d
      assert all(v['width']>=v['frame']-2 for v in d['generic']),d
     else:assert all(175<=v['imageWidth']<=177 and v['copyLeft']>v['imageLeft']+170 for v in d['photos']),d

@@ -1,12 +1,12 @@
 {
-  "run_id": "20261206T133441Z",
+  "run_id": "20261207T001523Z-investment-picks-complete",
   "properties": {
     "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch": [
       {
         "template_id": "3992739000251792041",
         "scope": "all currently Available published stock rows",
         "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-hillier&\")]]//p[@class=\"home-price\"]",
-        "verified_price": "$559,000\u2013$659,000",
+        "verified_price": "$559,000–$659,000",
         "state": "verified_current"
       },
       {
@@ -20,7 +20,7 @@
         "template_id": "3992739000251807006",
         "scope": "all currently Available published stock rows",
         "xpath": "//a[contains(@href,\"utm_content=compare-hillier&\")]/following-sibling::p[2]",
-        "verified_price": "$559,000\u2013$659,000",
+        "verified_price": "$559,000–$659,000",
         "state": "verified_current"
       },
       {
@@ -34,8 +34,64 @@
         "template_id": "3992739000236088292",
         "scope": "Currently Available published stock in each named development; generic minimum excludes confirmed sold cards",
         "xpath": "/html/body/div/table/tbody/tr/td/table/tbody/tr/td/div/table/tbody/tr[21]/td/div/div/table/tbody/tr/td/table[1]/tbody/tr/td/div/div/table/tbody/tr/td/p[9]/span/b",
-        "verified_price": "$559,000\u2013$659,000",
+        "verified_price": "$559,000–$659,000",
         "state": "source_verified_legacy_edit_blocked"
+      },
+      {
+        "template_id": "3992739000252299177",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-34-hillier-place-spreydon-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$559,000–$659,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000251789038",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-34-hillier-place-spreydon-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$559,000–$659,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252297310",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//h1/following-sibling::p[2]/span",
+        "verified_price": "$559,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000251809019",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-34-hillier-place-spreydon-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$559,000–$659,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252386167",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-34-hillier-place-spreydon-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$559,000–$659,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252413139",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-34-hillier-place-spreydon-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$559,000–$659,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252299187",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-34-hillier-place-spreydon-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$559,000–$659,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch": [
@@ -80,6 +136,30 @@
         "xpath": "/html/body/div/table/tbody/tr/td/table/tbody/tr/td/div/table/tbody/tr[15]/td/div/div/table/tbody/tr/td/table[1]/tbody/tr/td/div/div/table/tbody/tr/td/p[8]/span/b",
         "verified_price": "$539,000",
         "state": "source_verified_legacy_edit_blocked"
+      },
+      {
+        "template_id": "3992739000252334175",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-46-48-rosebery-street-spreydon-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$539,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000251769061",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//h1/following-sibling::p[2]/span",
+        "verified_price": "$539,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000251784044",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-46-48-rosebery-street-spreydon-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$539,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch": [
@@ -87,7 +167,7 @@
         "template_id": "3992739000251792041",
         "scope": "all currently Available published stock rows",
         "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-forsyth&\")]]//p[@class=\"home-price\"]",
-        "verified_price": "$539,000\u2013$555,000",
+        "verified_price": "$539,000–$555,000",
         "state": "verified_current"
       },
       {
@@ -101,7 +181,7 @@
         "template_id": "3992739000251807006",
         "scope": "all currently Available published stock rows",
         "xpath": "//a[contains(@href,\"utm_content=compare-forsyth&\")]/following-sibling::p[2]",
-        "verified_price": "$539,000\u2013$555,000",
+        "verified_price": "$539,000–$555,000",
         "state": "verified_current"
       },
       {
@@ -115,8 +195,64 @@
         "template_id": "3992739000236088292",
         "scope": "Currently Available published stock in each named development; generic minimum excludes confirmed sold cards",
         "xpath": "/html/body/div/table/tbody/tr/td/table/tbody/tr/td/div/table/tbody/tr[9]/td/div/div/table/tbody/tr/td/table[1]/tbody/tr/td/div/div/table/tbody/tr/td/div/font[1]/b",
-        "verified_price": "$539,000\u2013$555,000",
+        "verified_price": "$539,000–$555,000",
         "state": "source_verified_legacy_edit_blocked"
+      },
+      {
+        "template_id": "3992739000243933035",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-9-forsyth-street-spreydon-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$539,000–$689,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000251793008",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-9-forsyth-street-spreydon-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$539,000–$689,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000251789038",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-9-forsyth-street-spreydon-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$539,000–$689,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252334175",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//h1/following-sibling::p[2]/span",
+        "verified_price": "$539,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252340153",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-9-forsyth-street-spreydon-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$539,000–$689,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000251769061",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-9-forsyth-street-spreydon-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$539,000–$689,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000251784044",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-9-forsyth-street-spreydon-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$539,000–$689,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/328-330-armagh-street-christchurch-central-christchurch": [
@@ -124,26 +260,26 @@
         "template_id": "3992739000251784049",
         "scope": "all currently Available published stock rows",
         "xpath": "//a[contains(@href,\"utm_content=compare-armagh&\")]/following-sibling::p[2]",
-        "verified_price": "$899,000\u2013$919,000",
+        "verified_price": "$899,000–$919,000",
         "state": "verified_current"
       },
       {
         "template_id": "3992739000251790036",
         "scope": "all currently Available published stock rows",
         "xpath": "//a[contains(@href,\"utm_content=compare-armagh&\")]/following-sibling::p[2]",
-        "verified_price": "$899,000\u2013$919,000",
+        "verified_price": "$899,000–$919,000",
         "state": "verified_current"
       },
       {
         "template_id": "3992739000246688277",
-        "scope": "Armagh Mews/328\u2013330Armagh: Available three-bedroom/two-bathroom/garage From price",
+        "scope": "Armagh Mews/328–330Armagh: Available three-bedroom/two-bathroom/garage From price",
         "xpath": null,
         "verified_price": null,
         "state": "verified_current"
       },
       {
         "template_id": "3992739000246455089",
-        "scope": "Armagh Mews/328\u2013330Armagh: Available three-bedroom/two-bathroom/garage From price",
+        "scope": "Armagh Mews/328–330Armagh: Available three-bedroom/two-bathroom/garage From price",
         "xpath": null,
         "verified_price": null,
         "state": "verified_current"
@@ -154,7 +290,7 @@
         "template_id": "3992739000251784049",
         "scope": "all currently Available published stock rows",
         "xpath": "//a[contains(@href,\"utm_content=compare-oxford&\")]/following-sibling::p[2]",
-        "verified_price": "$629,000\u2013$829,000",
+        "verified_price": "$629,000–$829,000",
         "state": "verified_current"
       },
       {
@@ -170,6 +306,54 @@
         "xpath": null,
         "verified_price": null,
         "state": "source_verified_legacy_edit_blocked"
+      },
+      {
+        "template_id": "3992739000252300184",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-332-oxford-terrace-christchurch-central-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$629,000–$829,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252409211",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-332-oxford-terrace-christchurch-central-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$629,000–$829,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252396133",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-332-oxford-terrace-christchurch-central-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$629,000–$829,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000251808032",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//h1/following-sibling::p[2]/span",
+        "verified_price": "$629,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252289208",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-332-oxford-terrace-christchurch-central-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$629,000–$829,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252335183",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-332-oxford-terrace-christchurch-central-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$629,000–$829,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/287-barbadoes-street-christchurch-central-christchurch": [
@@ -177,7 +361,7 @@
         "template_id": "3992739000251784049",
         "scope": "all currently Available published stock rows",
         "xpath": "//a[contains(@href,\"utm_content=compare-barbadoes&\")]/following-sibling::p[2]",
-        "verified_price": "$679,000\u2013$719,000",
+        "verified_price": "$679,000–$719,000",
         "state": "verified_current"
       }
     ],
@@ -193,7 +377,7 @@
         "template_id": "3992739000251790036",
         "scope": "all currently Available published stock rows",
         "xpath": "//a[contains(@href,\"utm_content=compare-manchester&\")]/following-sibling::p[2]",
-        "verified_price": "$599,000\u2013$1,199,000",
+        "verified_price": "$599,000–$1,199,000",
         "state": "verified_current"
       },
       {
@@ -202,6 +386,46 @@
         "xpath": null,
         "verified_price": null,
         "state": "source_verified_legacy_edit_blocked"
+      },
+      {
+        "template_id": "3992739000252366128",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-300-310-manchester-street-christchurch-central-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$599,000–$1,199,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000251809019",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-300-310-manchester-street-christchurch-central-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$599,000–$1,199,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000251766044",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//h1/following-sibling::p[2]/span",
+        "verified_price": "$599,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252334180",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-300-310-manchester-street-christchurch-central-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$599,000–$1,199,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000251808032",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-300-310-manchester-street-christchurch-central-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$599,000–$1,199,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/29-berry-street-st-albans-christchurch": [
@@ -209,8 +433,32 @@
         "template_id": "3992739000251807011",
         "scope": "all currently Available published stock rows",
         "xpath": "//a[contains(@href,\"utm_content=compare-berry&\")]/following-sibling::p[2]",
-        "verified_price": "$435,000\u2013$460,000",
+        "verified_price": "$435,000–$460,000",
         "state": "verified_current"
+      },
+      {
+        "template_id": "3992739000243933035",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-29-berry-street-st-albans-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$435,000–$460,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000251793008",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-29-berry-street-st-albans-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$435,000–$460,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252340153",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//h1/following-sibling::p[2]/span",
+        "verified_price": "$435,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/2-138-fitzgerald-avenue-christchurch-central-christchurch": [
@@ -229,6 +477,30 @@
         "xpath": "//a[contains(@href,\"utm_content=compare-whiteleigh&\")]/following-sibling::p[2]",
         "verified_price": "$415,000",
         "state": "verified_current"
+      },
+      {
+        "template_id": "3992739000243933035",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//h1/following-sibling::p[2]/span",
+        "verified_price": "$415,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000251793008",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-14-whiteleigh-avenue-addington-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$415,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252340153",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-14-whiteleigh-avenue-addington-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$415,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/300-hereford-street-christchurch-central-christchurch": [
@@ -243,15 +515,39 @@
         "template_id": "3992739000251790036",
         "scope": "all currently Available published stock rows",
         "xpath": "//a[contains(@href,\"utm_content=compare-hereford&\")]/following-sibling::p[2]",
-        "verified_price": "$459,000\u2013$479,000",
+        "verified_price": "$459,000–$479,000",
         "state": "verified_current"
       },
       {
         "template_id": "3992739000236557083",
-        "scope": "development-wide one-bedroom From price;440\u2013500weekly rental appraisal preserved",
+        "scope": "development-wide one-bedroom From price;440–500weekly rental appraisal preserved",
         "xpath": null,
         "verified_price": null,
         "state": "verified_current"
+      },
+      {
+        "template_id": "3992739000243933035",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-300-hereford-street-christchurch-central-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$459,000–$479,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000251793008",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//h1/following-sibling::p[2]/span",
+        "verified_price": "$459,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252340153",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-300-hereford-street-christchurch-central-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$459,000–$479,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/138-simeon-street-spreydon-christchurch": [
@@ -275,6 +571,30 @@
         "xpath": "/html/body/div/table/tbody/tr/td/table/tbody/tr/td/div/table/tbody/tr[18]/td/div/div/table/tbody/tr/td/table[2]/tbody/tr/td/div/div/table/tbody/tr/td/p[8]/span/b",
         "verified_price": "$699,000",
         "state": "source_verified_legacy_edit_blocked"
+      },
+      {
+        "template_id": "3992739000252409211",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//h1/following-sibling::p[2]/span",
+        "verified_price": "$699,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252396133",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-138-simeon-street-spreydon-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$699,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252335183",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-138-simeon-street-spreydon-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$699,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/27-29-kilmarnock-street-riccarton-christchurch": [
@@ -282,7 +602,7 @@
         "template_id": "3992739000251782039",
         "scope": "all currently Available published stock rows",
         "xpath": "//a[contains(@href,\"utm_content=compare-kilmarnock&\")]/following-sibling::p[2]",
-        "verified_price": "$599,000\u2013$999,000",
+        "verified_price": "$599,000–$999,000",
         "state": "verified_current"
       },
       {
@@ -291,6 +611,38 @@
         "xpath": null,
         "verified_price": null,
         "state": "source_verified_legacy_edit_blocked"
+      },
+      {
+        "template_id": "3992739000252366128",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-27-29-kilmarnock-street-riccarton-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$599,000–$999,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000251766044",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-27-29-kilmarnock-street-riccarton-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$599,000–$999,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252334180",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//h1/following-sibling::p[2]/span",
+        "verified_price": "$599,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000251808032",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-27-29-kilmarnock-street-riccarton-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$599,000–$999,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/15-picton-avenue-riccarton-christchurch": [
@@ -298,7 +650,7 @@
         "template_id": "3992739000251782039",
         "scope": "all currently Available published stock rows",
         "xpath": "//a[contains(@href,\"utm_content=compare-picton&\")]/following-sibling::p[2]",
-        "verified_price": "$639,000\u2013$859,000",
+        "verified_price": "$639,000–$859,000",
         "state": "verified_current"
       }
     ],
@@ -307,8 +659,40 @@
         "template_id": "3992739000251782039",
         "scope": "all currently Available published stock rows",
         "xpath": "//a[contains(@href,\"utm_content=compare-canopy&\")]/following-sibling::p[2]",
-        "verified_price": "$709,000\u2013$1,109,000",
+        "verified_price": "$709,000–$1,109,000",
         "state": "verified_current"
+      },
+      {
+        "template_id": "3992739000252340148",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-canopy-55-deans-avenue-addington-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$709,000–$1,109,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252409211",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-canopy-55-deans-avenue-addington-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$709,000–$1,109,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252396133",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-canopy-55-deans-avenue-addington-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$709,000–$1,109,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252335183",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//h1/following-sibling::p[2]/span",
+        "verified_price": "$709,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/60-division-street-riccarton-christchurch": [
@@ -318,6 +702,62 @@
         "xpath": "//h1/following-sibling::p[1]/span",
         "verified_price": "$550,000",
         "state": "verified_current"
+      },
+      {
+        "template_id": "3992739000251789038",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//h1/following-sibling::p[2]/span",
+        "verified_price": "$550,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252297310",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-60-division-street-riccarton-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$550,000–$575,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252334175",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-60-division-street-riccarton-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$550,000–$575,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000251769061",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-60-division-street-riccarton-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$550,000–$575,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000251784044",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-60-division-street-riccarton-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$550,000–$575,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252413139",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-60-division-street-riccarton-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$550,000–$575,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252299187",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-60-division-street-riccarton-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$550,000–$575,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/54-rutherford-street-chedworth-hamilton": [
@@ -325,21 +765,21 @@
         "template_id": "3992739000251789033",
         "scope": "all currently Available published stock rows",
         "xpath": "//a[contains(@href,\"utm_content=compare-rutherford&\")]/following-sibling::p[2]",
-        "verified_price": "$599,000\u2013$619,000",
+        "verified_price": "$599,000–$619,000",
         "state": "verified_current"
       },
       {
         "template_id": "3992739000251776004",
         "scope": "all currently Available published stock rows",
         "xpath": "//a[contains(@href,\"utm_content=compare-rutherford&\")]/following-sibling::p[2]",
-        "verified_price": "$599,000\u2013$619,000",
+        "verified_price": "$599,000–$619,000",
         "state": "verified_current"
       },
       {
         "template_id": "3992739000241225035",
         "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
         "xpath": "//a[contains(@href,\"utm_content=compare-rutherford&\")]/following-sibling::p[2]",
-        "verified_price": "$599,000\u2013$619,000",
+        "verified_price": "$599,000–$619,000",
         "state": "verified_current",
         "verified_run": "20261206T205534Z-investor-batch-01"
       },
@@ -357,21 +797,21 @@
         "template_id": "3992739000251789033",
         "scope": "all currently Available published stock rows",
         "xpath": "//a[contains(@href,\"utm_content=compare-storey&\")]/following-sibling::p[2]",
-        "verified_price": "$599,000\u2013$699,000",
+        "verified_price": "$599,000–$699,000",
         "state": "verified_current"
       },
       {
         "template_id": "3992739000251776004",
         "scope": "all currently Available published stock rows",
         "xpath": "//a[contains(@href,\"utm_content=compare-storey&\")]/following-sibling::p[2]",
-        "verified_price": "$599,000\u2013$699,000",
+        "verified_price": "$599,000–$699,000",
         "state": "verified_current"
       },
       {
         "template_id": "3992739000241225035",
         "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
         "xpath": "//a[contains(@href,\"utm_content=compare-storey&\")]/following-sibling::p[2]",
-        "verified_price": "$599,000\u2013$699,000",
+        "verified_price": "$599,000–$699,000",
         "state": "verified_current",
         "verified_run": "20261206T205534Z-investor-batch-01"
       },
@@ -379,7 +819,7 @@
         "template_id": "3992739000245432759",
         "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
         "xpath": "//a[contains(@href,\"utm_content=compare-storey&\")]/following-sibling::p[2]",
-        "verified_price": "$599,000\u2013$699,000",
+        "verified_price": "$599,000–$699,000",
         "state": "verified_current",
         "verified_run": "20261206T205534Z-investor-batch-01"
       }
@@ -435,7 +875,7 @@
         "template_id": "3992739000241225035",
         "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
         "xpath": "//a[contains(@href,\"utm_content=compare-hobson&\")]/following-sibling::p[2]",
-        "verified_price": "$599,000\u2013$629,000",
+        "verified_price": "$599,000–$629,000",
         "state": "verified_current",
         "verified_run": "20261206T205534Z-investor-batch-01"
       },
@@ -443,9 +883,17 @@
         "template_id": "3992739000245432759",
         "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
         "xpath": "//a[contains(@href,\"utm_content=compare-hobson&\")]/following-sibling::p[2]",
-        "verified_price": "$599,000\u2013$629,000",
+        "verified_price": "$599,000–$629,000",
         "state": "verified_current",
         "verified_run": "20261206T205534Z-investor-batch-01"
+      },
+      {
+        "template_id": "3992739000252300184",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-11-hobson-street-maeroa-hamilton&\")]/following-sibling::p[2]",
+        "verified_price": "$599,000–$629,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/coe-street-halswell-christchurch": [
@@ -453,14 +901,14 @@
         "template_id": "3992739000251809014",
         "scope": "all currently Available published stock rows",
         "xpath": "//a[contains(@href,\"utm_content=compare-coe&\")]/following-sibling::p[2]",
-        "verified_price": "$679,000\u2013$929,000",
+        "verified_price": "$679,000–$929,000",
         "state": "verified_current"
       },
       {
         "template_id": "3992739000252019012",
         "scope": "all currently Available published stock rows",
         "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-coe&\")]]//p[@class=\"home-price\"]",
-        "verified_price": "$679,000\u2013$929,000",
+        "verified_price": "$679,000–$929,000",
         "state": "verified_current"
       },
       {
@@ -476,7 +924,7 @@
         "template_id": "3992739000251809014",
         "scope": "all currently Available published stock rows",
         "xpath": "//a[contains(@href,\"utm_content=compare-creekside&\")]/following-sibling::p[2]",
-        "verified_price": "$735,000\u2013$765,000",
+        "verified_price": "$735,000–$765,000",
         "state": "verified_current"
       }
     ],
@@ -487,6 +935,54 @@
         "xpath": "//h1/following-sibling::p[1]/span",
         "verified_price": "$579,000",
         "state": "verified_current"
+      },
+      {
+        "template_id": "3992739000252366128",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-4-oakridge-street-halswell-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$579,000–$629,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252299182",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-4-oakridge-street-halswell-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$579,000–$629,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000251809019",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//h1/following-sibling::p[2]/span",
+        "verified_price": "$579,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252386167",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-4-oakridge-street-halswell-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$579,000–$629,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000251766044",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-4-oakridge-street-halswell-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$579,000–$629,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252334180",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-4-oakridge-street-halswell-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$579,000–$629,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/103-warden-street-richmond-christchurch": [
@@ -494,7 +990,7 @@
         "template_id": "3992739000251769056",
         "scope": "all currently Available published stock rows",
         "xpath": "//a[contains(@href,\"utm_content=compare-warden&\")]/following-sibling::p[2]",
-        "verified_price": "$509,000\u2013$639,000",
+        "verified_price": "$509,000–$639,000",
         "state": "verified_current"
       }
     ],
@@ -503,7 +999,7 @@
         "template_id": "3992739000251769056",
         "scope": "all currently Available published stock rows",
         "xpath": "//a[contains(@href,\"utm_content=compare-north&\")]/following-sibling::p[2]",
-        "verified_price": "$599,000\u2013$659,000",
+        "verified_price": "$599,000–$659,000",
         "state": "verified_current"
       }
     ],
@@ -512,8 +1008,72 @@
         "template_id": "3992739000251769056",
         "scope": "all currently Available published stock rows",
         "xpath": "//a[contains(@href,\"utm_content=compare-warrington&\")]/following-sibling::p[2]",
-        "verified_price": "$569,000\u2013$589,000",
+        "verified_price": "$569,000–$589,000",
         "state": "verified_current"
+      },
+      {
+        "template_id": "3992739000252299177",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-28-warrington-street-st-albans-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$569,000–$589,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252297310",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-28-warrington-street-st-albans-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$569,000–$589,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252299182",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-28-warrington-street-st-albans-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$569,000–$589,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000251809019",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-28-warrington-street-st-albans-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$569,000–$589,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252386167",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//h1/following-sibling::p[2]/span",
+        "verified_price": "$569,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000251766044",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-28-warrington-street-st-albans-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$569,000–$589,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252413139",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-28-warrington-street-st-albans-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$569,000–$589,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252334180",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-28-warrington-street-st-albans-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$569,000–$589,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/44-golf-links-road-shirley-christchurch": [
@@ -530,6 +1090,30 @@
         "xpath": null,
         "verified_price": null,
         "state": "source_verified_legacy_edit_blocked"
+      },
+      {
+        "template_id": "3992739000252334175",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-44-golf-links-road-shirley-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$539,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000251769061",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-44-golf-links-road-shirley-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$539,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000251784044",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//h1/following-sibling::p[2]/span",
+        "verified_price": "$539,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/lot-476-arbor-green-rolleston": [
@@ -569,7 +1153,7 @@
         "template_id": "3992739000252046032",
         "scope": "all currently Available published stock rows",
         "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-mangahoe&\")]]//p[@class=\"home-price\"]",
-        "verified_price": "$795,000\u2013$925,000",
+        "verified_price": "$795,000–$925,000",
         "state": "verified_current"
       },
       {
@@ -599,7 +1183,7 @@
         "template_id": "3992739000247181367",
         "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
         "xpath": "//a[contains(@href,\"utm_content=compare-coronation&\")]/following-sibling::p[2]",
-        "verified_price": "$589,000\u2013$879,000",
+        "verified_price": "$589,000–$879,000",
         "state": "verified_current",
         "verified_run": "20261206T234935Z-mobile-photos"
       },
@@ -607,9 +1191,33 @@
         "template_id": "3992739000246881030",
         "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
         "xpath": "//a[contains(@href,\"utm_content=compare-coronation&\")]/following-sibling::p[2]",
-        "verified_price": "$589,000\u2013$879,000",
+        "verified_price": "$589,000–$879,000",
         "state": "verified_current",
         "verified_run": "20261206T234935Z-mobile-photos"
+      },
+      {
+        "template_id": "3992739000241939033",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//h1/following-sibling::p[2]/span",
+        "verified_price": "$589,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252409216",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-114-coronation-road-mangere-bridge-auckland&\")]/following-sibling::p[2]",
+        "verified_price": "$589,000–$879,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252449118",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-114-coronation-road-mangere-bridge-auckland&\")]/following-sibling::p[2]",
+        "verified_price": "$589,000–$879,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/2-william-avenue-cole-place-manurewa-auckland": [
@@ -617,7 +1225,7 @@
         "template_id": "3992739000252046032",
         "scope": "all currently Available published stock rows",
         "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-william&\")]]//p[@class=\"home-price\"]",
-        "verified_price": "$539,000\u2013$579,000",
+        "verified_price": "$539,000–$579,000",
         "state": "verified_current"
       },
       {
@@ -633,7 +1241,7 @@
         "template_id": "3992739000252046032",
         "scope": "all currently Available published stock rows",
         "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-beachhaven&\")]]//p[@class=\"home-price\"]",
-        "verified_price": "$699,000\u2013$849,000",
+        "verified_price": "$699,000–$849,000",
         "state": "verified_current"
       },
       {
@@ -651,6 +1259,22 @@
         "xpath": null,
         "verified_price": null,
         "state": "source_verified_legacy_edit_blocked"
+      },
+      {
+        "template_id": "3992739000252300184",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-31-bayfield-road-andersons-bay-dunedin&\")]/following-sibling::p[2]",
+        "verified_price": "$615,000–$765,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252289208",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//h1/following-sibling::p[2]/span",
+        "verified_price": "$615,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/75-randolph-street-woolston-christchurch": [
@@ -681,8 +1305,40 @@
         "template_id": "3992739000236088292",
         "scope": "Currently Available published stock in each named development; generic minimum excludes confirmed sold cards",
         "xpath": "/html/body/div/table/tbody/tr/td/table/tbody/tr/td/div/table/tbody/tr[24]/td/div/div/table/tbody/tr/td/table[2]/tbody/tr/td/div/div/table/tbody/tr/td/p[9]/span/b",
-        "verified_price": "$659,000\u2013$759,000",
+        "verified_price": "$659,000–$759,000",
         "state": "source_verified_legacy_edit_blocked"
+      },
+      {
+        "template_id": "3992739000252409211",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-47-49-wychbury-street-spreydon-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$659,000–$759,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252396133",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//h1/following-sibling::p[2]/span",
+        "verified_price": "$659,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000251808032",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-47-49-wychbury-street-spreydon-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$659,000–$759,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252335183",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-47-49-wychbury-street-spreydon-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": "$659,000–$759,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/10-12-meadowville-avenue-spreydon-christchurch": [
@@ -717,6 +1373,30 @@
         "verified_price": "$860,000",
         "state": "verified_current",
         "verified_run": "20261206T234935Z-mobile-photos"
+      },
+      {
+        "template_id": "3992739000246883031",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-lot-18-aarts-estate-tuakau-auckland&\")]/following-sibling::p[2]",
+        "verified_price": "$860,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252467109",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-lot-18-aarts-estate-tuakau-auckland&\")]/following-sibling::p[2]",
+        "verified_price": "$860,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252348215",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-lot-18-aarts-estate-tuakau-auckland&\")]/following-sibling::p[2]",
+        "verified_price": "$860,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/lot-17-aarts-estate-tuakau-auckland": [
@@ -735,6 +1415,30 @@
         "verified_price": "$824,000",
         "state": "verified_current",
         "verified_run": "20261206T234935Z-mobile-photos"
+      },
+      {
+        "template_id": "3992739000246883031",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//h1/following-sibling::p[2]/span",
+        "verified_price": "$824,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252467109",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-lot-17-aarts-estate-tuakau-auckland&\")]/following-sibling::p[2]",
+        "verified_price": "$824,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252348215",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-lot-17-aarts-estate-tuakau-auckland&\")]/following-sibling::p[2]",
+        "verified_price": "$824,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/lot-16-aarts-estate-tuakau-auckland": [
@@ -753,6 +1457,288 @@
         "verified_price": "$866,000",
         "state": "verified_current",
         "verified_run": "20261206T234935Z-mobile-photos"
+      },
+      {
+        "template_id": "3992739000246883031",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-lot-16-aarts-estate-tuakau-auckland&\")]/following-sibling::p[2]",
+        "verified_price": "$866,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252348215",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-lot-16-aarts-estate-tuakau-auckland&\")]/following-sibling::p[2]",
+        "verified_price": "$866,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      }
+    ],
+    "https://www.thepropertyfactory.co.nz/property/22-lancaster-road-beach-haven-auckland": [
+      {
+        "template_id": "3992739000246883031",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-22-lancaster-road-beach-haven-auckland&\")]/following-sibling::p[2]",
+        "verified_price": "$789,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252340148",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-22-lancaster-road-beach-haven-auckland&\")]/following-sibling::p[2]",
+        "verified_price": "$789,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000241939033",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-22-lancaster-road-beach-haven-auckland&\")]/following-sibling::p[2]",
+        "verified_price": "$789,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252467109",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-22-lancaster-road-beach-haven-auckland&\")]/following-sibling::p[2]",
+        "verified_price": "$789,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252409216",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-22-lancaster-road-beach-haven-auckland&\")]/following-sibling::p[2]",
+        "verified_price": "$789,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252449118",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-22-lancaster-road-beach-haven-auckland&\")]/following-sibling::p[2]",
+        "verified_price": "$789,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252348215",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//h1/following-sibling::p[2]/span",
+        "verified_price": "$789,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      }
+    ],
+    "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka": [
+      {
+        "template_id": "3992739000252340148",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//h1/following-sibling::p[2]/span",
+        "verified_price": "$759,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      }
+    ],
+    "https://www.thepropertyfactory.co.nz/property/121-tenby-street-wanaka": [
+      {
+        "template_id": "3992739000252340148",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-121-tenby-street-wanaka&\")]/following-sibling::p[2]",
+        "verified_price": "$1,200,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      }
+    ],
+    "https://www.thepropertyfactory.co.nz/property/11-kain-avenue-fenton-park-rotorua": [
+      {
+        "template_id": "3992739000252299177",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//h1/following-sibling::p[2]/span",
+        "verified_price": "$565,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252299182",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-11-kain-avenue-fenton-park-rotorua&\")]/following-sibling::p[2]",
+        "verified_price": "$565,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      }
+    ],
+    "https://www.thepropertyfactory.co.nz/property/6-8-lyndon-place-manurewa-auckland": [
+      {
+        "template_id": "3992739000252299177",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-6-8-lyndon-place-manurewa-auckland&\")]/following-sibling::p[2]",
+        "verified_price": "$559,000–$699,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000241939033",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-6-8-lyndon-place-manurewa-auckland&\")]/following-sibling::p[2]",
+        "verified_price": "$559,000–$699,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252409216",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//h1/following-sibling::p[2]/span",
+        "verified_price": "$559,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252449118",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-6-8-lyndon-place-manurewa-auckland&\")]/following-sibling::p[2]",
+        "verified_price": "$559,000–$699,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      }
+    ],
+    "https://www.thepropertyfactory.co.nz/property/296-shakespeare-street-leamington-cambridge": [
+      {
+        "template_id": "3992739000252300184",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//h1/following-sibling::p[2]/span",
+        "verified_price": "$629,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252289208",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-296-shakespeare-street-leamington-cambridge&\")]/following-sibling::p[2]",
+        "verified_price": "$629,000–$769,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      }
+    ],
+    "https://www.thepropertyfactory.co.nz/property/30-seon-place-birkdale-auckland": [
+      {
+        "template_id": "3992739000241939033",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-30-seon-place-birkdale-auckland&\")]/following-sibling::p[2]",
+        "verified_price": "$669,000–$749,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252409216",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-30-seon-place-birkdale-auckland&\")]/following-sibling::p[2]",
+        "verified_price": "$669,000–$749,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252449118",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//h1/following-sibling::p[2]/span",
+        "verified_price": "$669,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      }
+    ],
+    "https://www.thepropertyfactory.co.nz/property/fitzgerald-lane-lincoln": [
+      {
+        "template_id": "3992739000251789038",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-fitzgerald-lane-lincoln&\")]/following-sibling::p[2]",
+        "verified_price": "$559,000–$769,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252297310",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-fitzgerald-lane-lincoln&\")]/following-sibling::p[2]",
+        "verified_price": "$559,000–$769,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252386167",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-fitzgerald-lane-lincoln&\")]/following-sibling::p[2]",
+        "verified_price": "$559,000–$769,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252413139",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//h1/following-sibling::p[2]/span",
+        "verified_price": "$559,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      },
+      {
+        "template_id": "3992739000252299187",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-fitzgerald-lane-lincoln&\")]/following-sibling::p[2]",
+        "verified_price": "$559,000–$769,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      }
+    ],
+    "https://www.thepropertyfactory.co.nz/property/362-st-asaph-street-christchurch-central-christchurch": [
+      {
+        "template_id": "3992739000252366128",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//h1/following-sibling::p[2]/span",
+        "verified_price": "$599,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      }
+    ],
+    "https://www.thepropertyfactory.co.nz/property/2-eversley-street-waimataitai-timaru": [
+      {
+        "template_id": "3992739000252299182",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//h1/following-sibling::p[2]/span",
+        "verified_price": "$575,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      }
+    ],
+    "https://www.thepropertyfactory.co.nz/property/111-haverstock-road-sandringham-auckland": [
+      {
+        "template_id": "3992739000252467109",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//h1/following-sibling::p[2]/span",
+        "verified_price": "$799,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      }
+    ],
+    "https://www.thepropertyfactory.co.nz/property/118-mcfaddens-road-st-albans-christchurch": [
+      {
+        "template_id": "3992739000252299187",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//h1/following-sibling::p[2]/span",
+        "verified_price": "$559,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
+      }
+    ],
+    "https://www.thepropertyfactory.co.nz/property/204-high-street-dunedin-central-dunedin": [
+      {
+        "template_id": "3992739000252289208",
+        "scope": "Exact live development headline; unsold stock includes Under Contract until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-204-high-street-dunedin-central-dunedin&\")]/following-sibling::p[2]",
+        "verified_price": "$410,000–$570,000",
+        "state": "verified_current",
+        "verified_at": "2026-12-07T01:13:12.116670+00:00"
       }
     ]
   }

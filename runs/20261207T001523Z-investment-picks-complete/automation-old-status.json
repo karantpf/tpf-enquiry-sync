@@ -1,0 +1,9 @@
+{
+  "id": "Automation_7967523a87888191a744b1f31a257cbc",
+  "is_enabled": false,
+  "next_run_time": "2026-12-08T01:42:25+13:00",
+  "schedule": "BEGIN:VEVENT\nDTSTART:20261130T004225Z\nRRULE:FREQ=HOURLY;INTERVAL=12\nEND:VEVENT",
+  "environment_selection": "inherited",
+  "environments": null,
+  "checked_at": "2026-12-07T01:12:41.949Z"
+}
