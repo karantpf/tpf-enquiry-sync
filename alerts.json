@@ -43,14 +43,25 @@
       "code": "NOT_SUPPORTED",
       "ui_fallback": "runtime unavailable",
       "first_reported_at": "2026-12-04T13:54:58.642083+00:00",
-      "evidence": "runs/20261207T012816Z/post-dry-run.json",
+      "evidence": "runs/20261207T133457Z/dry-run.json",
       "delivery": "canonical task Description updated/read back",
       "fingerprint": "876e54cf0108233b236d55db380b2d4a7574d5d0522b933e123516a51b342b8a",
-      "last_rechecked_at": "2026-12-07T01:42:21.683212+00:00",
+      "last_rechecked_at": "2026-12-07T13:46:26.749075+00:00",
       "recheck_run": "20261205T133244Z",
       "price_rule": "Live website; Under Contract retained until explicitly Sold",
       "api_price_plans": 7,
-      "legacy_card_holds": 1
+      "legacy_card_holds": 1,
+      "latest_source_price_change": {
+        "template_id": "3992739000219959636",
+        "property": "75 Randolph Street",
+        "previous_live_price": 509000,
+        "current_live_price": 499000,
+        "remaining_stale_range": "$509,000 \u2013 $529,000",
+        "target_range": "$499,000",
+        "current_heading_subject_already_match": true,
+        "write_retry": "NOT_SUPPORTED",
+        "run_id": "20261207T133457Z"
+      }
     },
     "asking-price-scope:3992739000245699007": {
       "status": "decision_needed",
@@ -64,7 +75,7 @@
       "first_reported_at": "2026-12-04T13:54:58.642083+00:00",
       "evidence": "runs/20261204T132622Z/scope-holds.json",
       "delivery": "canonical task Description updated/read back",
-      "last_rechecked_at": "2026-12-07T01:42:21.683212+00:00",
+      "last_rechecked_at": "2026-12-07T13:46:26.749075+00:00",
       "recheck_run": "20261205T133244Z"
     },
     "asking-price-scope:3992739000246512026": {
@@ -79,7 +90,7 @@
       "first_reported_at": "2026-12-04T13:54:58.642083+00:00",
       "evidence": "runs/20261204T132622Z/scope-holds.json",
       "delivery": "canonical task Description updated/read back",
-      "last_rechecked_at": "2026-12-07T01:42:21.683212+00:00",
+      "last_rechecked_at": "2026-12-07T13:46:26.749075+00:00",
       "recheck_run": "20261205T133244Z"
     },
     "asking-price-scope:3992739000219556378": {
@@ -94,13 +105,13 @@
       "first_reported_at": "2026-12-04T13:54:58.642083+00:00",
       "evidence": "runs/20261204T132622Z/scope-holds.json",
       "delivery": "canonical task Description updated/read back",
-      "last_rechecked_at": "2026-12-07T01:42:21.683212+00:00",
+      "last_rechecked_at": "2026-12-07T13:46:26.749075+00:00",
       "recheck_run": "20261205T133244Z"
     },
     "legacy-sold-comparison:3992739000236088292:meadowville": {
       "status": "blocked_editor_and_replacement_scope_decision",
       "first_reported_at": "2026-12-06T13:40:42.417501+00:00",
-      "last_rechecked_at": "2026-12-07T01:42:21.683212+00:00",
+      "last_rechecked_at": "2026-12-07T13:46:26.749075+00:00",
       "templates": [
         {
           "id": "3992739000236088292",
@@ -115,10 +126,10 @@
       "delivery": "canonical Slack task Description updated/read back"
     }
   },
-  "last_successful_update_at": "2026-12-07T01:42:21.683212+00:00",
+  "last_successful_update_at": "2026-12-07T13:46:26.749075+00:00",
   "delivery_verified": true,
-  "method": "canonical task Description corrected/read back; no new problem alert",
-  "last_content_hash": "65fe25c1ec9b748f43d6967427715087003d10ce3b3a53f7ba492a919ff6ee0b",
+  "method": "existing canonical Randolph problem updated/read back",
+  "last_content_hash": "76591ff91fd70aef021a05ff034eba6235562afe90db1cc867e18521f5718a81",
   "closed_by_karan_2026_12_03": [
     "three price holds: live page is source of truth",
     "legacy identity exceptions: excluded",
@@ -268,7 +279,7 @@
   "historical_global_baseline_alert_retired": true,
   "current_scope_evidence": "active-price-scope.json",
   "creation_reconciliation": "runs/active-scope-2026-12-04/creation-requests.json",
-  "last_scope_run_id": "20261207T012816Z",
+  "last_scope_run_id": "20261207T133457Z",
   "resolved": {
     "false-price-discrepancy:coe-available-only": {
       "reason": "Karan clarified retain Under Contract until Sold; Lot47 is Under Contract at939000; website upper price939000 matches existing template",

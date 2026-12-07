@@ -66,10 +66,10 @@ for rule in review_rules:
  if not t or not eligible(t) or t.get('body_state')!='current_body_cached':continue
  try:
   p=live[rule['source']];rows=available(p);assert p['status']=='active' and not p.get('stock_error') and rows,'Source not verified'
-  vals=[r['Price'] for r in rows];headline=p.get('headline_price',{});quotes={'min':money(headline.get('low') or min(vals)),'max':money(headline.get('high') or max(vals)),'range':rangeprice(p)};working={'content':body(t),'subject':t['subject']};edits=[]
+  vals=[r['Price'] for r in rows];headline=p.get('headline_price',{});quotes={'min':money(headline.get('low') or min(vals)),'max':money(headline.get('high') or max(vals)),'range':rangeprice(p)};original={'content':body(t),'subject':t['subject']};working=dict(original);edits=[]
   for field in rule['reviewed_replacements']:
    old=field['current_quote'];new=quotes[field['source_aggregation']];value=working[field['field']]
-   if old==new:assert value.count(old)==field['count'],'Quote count changed; re-review'
+   if old==new:assert original[field['field']].count(old)==field['count'],'Quote count changed; re-review'
    elif value.count(old)==field['count']:
     edits.append({'field':field['field'],'before':old,'after':new,'count':field['count']});working[field['field']]=value.replace(old,new)
    else:raise AssertionError('Reviewed quote/count drift; re-map exact price location')

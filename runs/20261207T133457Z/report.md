@@ -1,0 +1,11 @@
+# Price maintenance —20261207T133457Z
+
+59eligible live/in-use templates,59complete bodies covered:36newer versions read in full and23verified current caches reused at normalized server timestamps. Latest subject/HTML-head edits preserved;copy,links and images did not change. All46modern enquiry templates/184asking-price fields match exact live prices. No modern price edits required.
+
+Live Randolph headline changed509k→499k. Its current template3992739000219959636heading/subject already match499k;only the stale509k–529kbody range requires499k. Exact current native snapshot committed before a price-only retry;Zoho returnedNOT_SUPPORTED. Full reread verifies no saved subject/body/attachment/inline-image change. Cloud editor fallback failed before openingZoho. Existing canonical Slack task updated/read back;no third task orDM. All other prior source prices/status/stock and known blockers unchanged. Seven API price plans plus one older-editor Spreydon card hold remain;three unchanged offer-scope decisions preserved. Meadowville is a previously known sold comparison,confirmed by explicit category;empty table independently recorded,never sale proof.
+
+53mapped exact live pages/public stock tables read:52active,one known sold with empty-stock exception. No new sold primary/comparison,swaps or route pauses. Nineexisting Jess request anchors/addresses unchanged;one Sadie comment was resolved,not a new creation request. 336broader current-use discovery records remain held for exact body/offer/identity reconciliation;no historical library audit claim or body sweep.33reviewed non-asking currency classifications preserved at matching current versions.
+
+Planner safety fix: validate already-current quote counts against the original body,so replacing a range with an already-present matching minimum cannot falsely inflate later quote-count checks. Randolph proof preserves its two current499kbody mentions and499ksubject;only stale range planned. No rents,yields,historical prices or unrelated amounts touched.
+
+No successful remote saves;no changed-template link/renderQA required. No emails,test sends,new templates,routing/activation,generic-rule or website edits. Old price job paused;cloud owner active,next2026-12-08T14:30:00+13:00. Main holds all current caches/evidence/run records.

@@ -1,0 +1,21 @@
+{
+  "status": "failure",
+  "headers": {
+    "content-length": "195",
+    "content-type": "application/json;charset=UTF-8"
+  },
+  "data": {
+    "email_templates": [
+      {
+        "code": "NOT_SUPPORTED",
+        "details": {
+          "api_name": "content_type",
+          "json_path": "$.email_templates[0].content_type"
+        },
+        "message": "api not supported in this version",
+        "status": "error"
+      }
+    ]
+  },
+  "error_code": "INVALID_ARGUMENT"
+}
