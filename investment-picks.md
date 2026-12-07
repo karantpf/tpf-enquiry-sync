@@ -1,3 +1,5 @@
+Current instruction — Karan,7December2026: continue through all remaining Investment Pick templates and notify when the full queue is complete. The earlier two-template batch cap is superseded. Approved pattern,subject formula,mobile photos,live website authority and no-send/no-activation boundaries remain. Record exact blockers rather than claim completion for blocked templates.
+
 Latest batch: Lots16and18AartsEstate saved/verified with full-width stacked mobile comparison photos and approved subjects.5complete,31remaining;nextLot17. Website financial figures used;TBCcompletion and disputed Lot18area omitted. Apply scripts/stack_mobile_property_photos.py to future templates before saving.
 
 Latest batch approval — Karan,7Dec2026: Raymond design approved; start batching. A conservative two-template cap (Raymond/Rutherford) is used because exact five-hour usage telemetry is unavailable. Existing Zoho subjects stay unchanged pending the subject table revisions. Other design preview gates below are history superseded by this batch authorization.

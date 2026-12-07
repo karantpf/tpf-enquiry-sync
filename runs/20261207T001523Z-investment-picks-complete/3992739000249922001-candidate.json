@@ -1,0 +1,18 @@
+{
+  "id": "3992739000249922001",
+  "name": "3 Mountain View Drive - Personal Email Template 2",
+  "subject": "3 Mountain View update – where things are at",
+  "modified_time": "2026-12-03T22:28:10.405Z",
+  "folder": {
+    "name": "Sam B Templates",
+    "id": "3992739000245686270",
+    "rid": "ac90c2c6-9f74-4619-8cb1-abb1522926b0"
+  },
+  "category": "static",
+  "content_type": "html",
+  "primary_module": {
+    "api_name": "Contacts",
+    "id": "3992739000000002179"
+  },
+  "content": "<html><head>\n<meta http-equiv=\"Content-Type\" content=\"text/html;charset=UTF-8\"/>\n<meta content=\"width=device-width\" name=\"viewport\"/>\n<style>@media only screen and (max-width: 480px) {}</style>\n</head><body><div style=\"\"><div style=\"\"><div style=\"\"><font face=\"Arial, Helvetica, sans-serif\" size=\"2\"><div>Hi ${!Contacts.First_Name},</div><div><br/></div><div>Here's a quick update on 3 Mountain View Drive in Wanaka.</div><div><br/></div><div>All of the Stage 1 three-bedroom homes are now under contract. Contracts do sometimes fall through, though, and that's happened a few times already, mostly due to finance. If you'd like to be first in line if one comes back, just reply to this email and I'll put your name down.</div><div><br/></div><div>There are also five three-bedroom homes available in Stage 2, at $1,099,000.</div><div><br/></div><div>For two-bedrooms, I have two left at Stage 1 pricing, at $759,000. Once these go, the remaining two-bedrooms will be at Stage 2 pricing.</div><div><br/></div><div>As a reminder, once you sign you have 10 working days to sort finance and do your due diligence, and if anything doesn't stack up for any reason, you can step away.</div><div><br/></div><div>You can view the listing and live updates <a href=\"https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka\" title=\"https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka\" target=\"_blank\" data_issistrackenabled=\"false\" data_siqtrackparam=\"siq_name=${!Contacts.Full_Name}&amp;siq_email=${!Contacts.Email}\">here</a>.&nbsp;</div><div><br/></div><div>Just reply if you'd like the detailed plans, want your name on the three-bedroom waitlist, or would like to request a contract.</div><div><br/></div><div>Cheers,</div><div>${!userSignature}</div></font></div></div></div></body></html>"
+}
