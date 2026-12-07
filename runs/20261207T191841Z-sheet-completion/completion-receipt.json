@@ -13,7 +13,7 @@
   "native_boolean_true_readback": true,
   "validation_formatting_and_other_cells_preserved": true,
   "proof": "Full A1:M45 cell metadata compared before/after; only4planned userEnteredValue/effectiveValue/formattedValue changes",
-  "visual_verification": "Cloud browser unavailable before connection;artifact-tool unavailable;native Sheets values/validation/formatting metadata verified",
+  "visual_verification": "Cloud browser unavailable before connection;read-only native XLSX export imported/inspected/rendered with artifact-tool. Four cells TRUE verified in export;native BOOLEAN checkbox validation/format preserved verified separately via Sheets API. Export preview may not reproduce Google checkbox graphics.",
   "rows": [
     {
       "cell": "K2",
@@ -282,5 +282,6 @@
   "sheet_comments_modified": false,
   "emails_sent": 0,
   "automation_activation_changes": 0,
-  "receipt_run": "runs/20261207T191841Z-sheet-completion"
+  "receipt_run": "runs/20261207T191841Z-sheet-completion",
+  "export_preview": "runs/20261207T191841Z-sheet-completion/sheet-completion-preview.png"
 }

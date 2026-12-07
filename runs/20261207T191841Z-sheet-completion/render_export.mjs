@@ -1,0 +1,12 @@
+import fs from 'node:fs/promises';
+import {FileBlob,SpreadsheetFile} from '/opt/codex/runtimes/codex-primary-runtime/dependencies/node/node_modules/@oai/artifact-tool/dist/artifact_tool.mjs';
+const root='/workspace/tpf-enquiry-sync/runs/20261207T191841Z-sheet-completion';
+const workbook=await SpreadsheetFile.importXlsx(await FileBlob.load('/workspace/attachments/925863b1-7974-418b-ba0d-a6a85682de89/Upcoming Listings.xlsx'));
+const inspect=await workbook.inspect({kind:'region',sheetId:'Sheet1',range:'B1:K14',maxChars:2500});
+await fs.writeFile(root+'/export-inspection.json',JSON.stringify(inspect,null,2));
+const sheet=workbook.worksheets.getItem('Sheet1');
+const values={K2_K3:sheet.getRange('K2:K3').values,K12_K13:sheet.getRange('K12:K13').values};
+await fs.writeFile(root+'/export-checkbox-values.json',JSON.stringify(values,null,2));
+const preview=await workbook.render({sheetName:'Sheet1',range:'B1:K14',scale:1,format:'png'});
+await fs.writeFile(root+'/sheet-completion-preview.png',new Uint8Array(await preview.arrayBuffer()));
+console.log(JSON.stringify(values));
