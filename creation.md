@@ -1,5 +1,11 @@
 # New-template requests from Jess
 
+## Completion-checkbox authority — Karan,8December2026
+
+After the requested template versions are saved and verified in Zoho, tick the matching Upcoming Listings → Sheet1 → column K (Email Template) checkbox. Karan explicitly authorized this completion handoff. Re-read the exact address/city and checkbox cell immediately before writing; use native BOOLEAN true and a userEnteredValue-only field mask. Preserve validation, formatting, chips, formulas, other columns and comments. Re-read written cells and verify only the planned checkboxes changed. Keep a completion receipt on main with row/cell, property, requested audiences, Zoho IDs and verification evidence; identify rows by property/request, not a permanent row number.
+
+For an unspecified property request, confirm both buyer/owner-occupier and investor versions; for an explicitly audience-specific request, confirm only the requested version(s). Existing saved templates may satisfy a request after verification; never create duplicates because a checkbox is false. Preserve Review names/folders and any separate sending/activation gate. Do not tick rows with missing versions or unresolved factual/price/availability review. Price-only maintenance of an incomplete template is not template-creation completion. Do not resolve comments or change other sheet controls without separate authorization. Rows already checked stay unchanged unless Karan requests a correction. This completion instruction supersedes the earlier blanket no-checkbox-edit wording below, for verified completion only.
+
 Source: https://docs.google.com/spreadsheets/d/1wDpSazl_W_rFImfKkO4Lp-yyCsxDpjasukpNbZR-B4w/edit
 Verified tab Sheet1 (sheetId0); Email Template is column K, property/address B, city C, listing type F, website M. This is a separate task from scheduled price maintenance.
 
