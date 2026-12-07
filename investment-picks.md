@@ -1,3 +1,5 @@
+Latest batch: Lots16and18AartsEstate saved/verified with full-width stacked mobile comparison photos and approved subjects.5complete,31remaining;nextLot17. Website financial figures used;TBCcompletion and disputed Lot18area omitted. Apply scripts/stack_mobile_property_photos.py to future templates before saving.
+
 Latest batch approval — Karan,7Dec2026: Raymond design approved; start batching. A conservative two-template cap (Raymond/Rutherford) is used because exact five-hour usage telemetry is unavailable. Existing Zoho subjects stay unchanged pending the subject table revisions. Other design preview gates below are history superseded by this batch authorization.
 
 Investment Picks production — Karan,7December2026

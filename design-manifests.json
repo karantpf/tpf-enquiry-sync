@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T21:03:38.772205+00:00",
+  "updated_at": "2026-12-07T00:07:57.353728+00:00",
   "templates": [
     {
       "id": "3992739000251792041",
@@ -244,13 +244,13 @@
       "campaign": "enquiry-spreydon-new-builds-generic",
       "generic_price_scope": "minimum across the three featured active Spreydon developments",
       "saved": true,
-      "verified_at": "2026-12-04T01:26:05.818419+00:00",
-      "saved_html": "runs/generic-approved-rollout/3992739000251792041-saved.html",
-      "sha256": "f40e78fea8ffc6db00d8b65b948ffd2ce624f12f075fa8c717833032337c5ab0",
-      "link_check": "runs/neutral-rollout-2026-12-03/link-checks/saved/3992739000251792041.json",
+      "verified_at": "2026-12-07T00:07:57.353728+00:00",
+      "saved_html": "runs/20261206T234935Z-mobile-photos/3992739000251792041-saved.html",
+      "sha256": "87e54d7414763a0e1c59040fd1ca8a8c772aae6e7da312b6c25eb85ecdd0e877",
+      "link_check": "runs/20261206T234935Z-mobile-photos/saved-link-checks.json",
       "renders": [
-        "runs/neutral-rollout-2026-12-03/qa/saved/3992739000251792041-800.png",
-        "runs/neutral-rollout-2026-12-03/qa/saved/3992739000251792041-375.png"
+        "runs/20261206T234935Z-mobile-photos/3992739000251792041-saved-800.png",
+        "runs/20261206T234935Z-mobile-photos/3992739000251792041-saved-375.png"
       ],
       "mso_wrapper_retained": false,
       "mso_properties_retained": false,
@@ -478,7 +478,8 @@
       "sync_enabled": true,
       "design_status": "approved_equal_property_generic",
       "hero_slug": null,
-      "subject_verified_at": "2026-12-06T21:47:10.291435+00:00"
+      "subject_verified_at": "2026-12-06T21:47:10.291435+00:00",
+      "mobile_photo_layout": "full_width_above_details_at_620px"
     },
     {
       "id": "3992739000251784049",
@@ -968,16 +969,17 @@
       "campaign": "enquiry-300-310-manchester-street-christchurch-central-christchurch-home",
       "generic_price_scope": null,
       "saved": true,
-      "verified_at": "2026-12-03T20:03:56.228950+00:00",
-      "saved_html": "runs/neutral-rollout-2026-12-03/saved/3992739000251784049.html",
-      "sha256": "55086cbb2c4dc3f2c54e89e2a27a2f31520f8229895a9619c2a3a585b573a85e",
-      "link_check": "runs/neutral-rollout-2026-12-03/link-checks/saved/3992739000251784049.json",
+      "verified_at": "2026-12-07T00:07:57.353728+00:00",
+      "saved_html": "runs/20261206T234935Z-mobile-photos/3992739000251784049-saved.html",
+      "sha256": "efb6a474b74d6272840951f0135ea92189fa6eca8797a98c274540651f660f38",
+      "link_check": "runs/20261206T234935Z-mobile-photos/saved-link-checks.json",
       "renders": [
-        "runs/neutral-rollout-2026-12-03/qa/saved/3992739000251784049-800.png",
-        "runs/neutral-rollout-2026-12-03/qa/saved/3992739000251784049-375.png"
+        "runs/20261206T234935Z-mobile-photos/3992739000251784049-saved-800.png",
+        "runs/20261206T234935Z-mobile-photos/3992739000251784049-saved-375.png"
       ],
       "mso_wrapper_retained": false,
-      "mso_properties_retained": false
+      "mso_properties_retained": false,
+      "mobile_photo_layout": "full_width_above_details_at_620px"
     },
     {
       "id": "3992739000251807011",
@@ -1325,16 +1327,17 @@
       "campaign": "enquiry-300-hereford-street-christchurch-central-christchurch-home",
       "generic_price_scope": null,
       "saved": true,
-      "verified_at": "2026-12-03T20:03:56.228950+00:00",
-      "saved_html": "runs/neutral-rollout-2026-12-03/saved/3992739000251807011.html",
-      "sha256": "77548c037bfc8a5e73ba4c318845a50d7048027d84bc9ed82e560135f42397e1",
-      "link_check": "runs/neutral-rollout-2026-12-03/link-checks/saved/3992739000251807011.json",
+      "verified_at": "2026-12-07T00:07:57.353728+00:00",
+      "saved_html": "runs/20261206T234935Z-mobile-photos/3992739000251807011-saved.html",
+      "sha256": "23e2dbf056fdfc4cbbd61add2349c239b90922db9b565c2ea87de67a0766bca0",
+      "link_check": "runs/20261206T234935Z-mobile-photos/saved-link-checks.json",
       "renders": [
-        "runs/neutral-rollout-2026-12-03/qa/saved/3992739000251807011-800.png",
-        "runs/neutral-rollout-2026-12-03/qa/saved/3992739000251807011-375.png"
+        "runs/20261206T234935Z-mobile-photos/3992739000251807011-saved-800.png",
+        "runs/20261206T234935Z-mobile-photos/3992739000251807011-saved-375.png"
       ],
       "mso_wrapper_retained": false,
-      "mso_properties_retained": false
+      "mso_properties_retained": false,
+      "mobile_photo_layout": "full_width_above_details_at_620px"
     },
     {
       "id": "3992739000251807006",
@@ -1523,16 +1526,17 @@
       "campaign": "enquiry-46-48-rosebery-street-spreydon-christchurch-home",
       "generic_price_scope": null,
       "saved": true,
-      "verified_at": "2026-12-03T20:03:56.228950+00:00",
-      "saved_html": "runs/neutral-rollout-2026-12-03/saved/3992739000251807006.html",
-      "sha256": "2721e5c60c99acf511de7e93a6306d0d0b1a216c3d86d5aa3ecef7c5890c1189",
-      "link_check": "runs/neutral-rollout-2026-12-03/link-checks/saved/3992739000251807006.json",
+      "verified_at": "2026-12-07T00:07:57.353728+00:00",
+      "saved_html": "runs/20261206T234935Z-mobile-photos/3992739000251807006-saved.html",
+      "sha256": "51217319627de3f446dbe371b6edc77660e018c8813cee698d0359aefbee9447",
+      "link_check": "runs/20261206T234935Z-mobile-photos/saved-link-checks.json",
       "renders": [
-        "runs/neutral-rollout-2026-12-03/qa/saved/3992739000251807006-800.png",
-        "runs/neutral-rollout-2026-12-03/qa/saved/3992739000251807006-375.png"
+        "runs/20261206T234935Z-mobile-photos/3992739000251807006-saved-800.png",
+        "runs/20261206T234935Z-mobile-photos/3992739000251807006-saved-375.png"
       ],
       "mso_wrapper_retained": false,
-      "mso_properties_retained": false
+      "mso_properties_retained": false,
+      "mobile_photo_layout": "full_width_above_details_at_620px"
     },
     {
       "id": "3992739000251782039",
@@ -2493,16 +2497,17 @@
       "campaign": "enquiry-60-division-street-riccarton-christchurch-home",
       "generic_price_scope": null,
       "saved": true,
-      "verified_at": "2026-12-03T20:03:56.228950+00:00",
-      "saved_html": "runs/neutral-rollout-2026-12-03/saved/3992739000251782039.html",
-      "sha256": "10301b4bfabc1985df0bfae05478da1ad68a95943005eeb6152ec44bf9d378e6",
-      "link_check": "runs/neutral-rollout-2026-12-03/link-checks/saved/3992739000251782039.json",
+      "verified_at": "2026-12-07T00:07:57.353728+00:00",
+      "saved_html": "runs/20261206T234935Z-mobile-photos/3992739000251782039-saved.html",
+      "sha256": "97701cef838873e130f0188b7bccee1492198341b6d2741284673cdc7dcf503e",
+      "link_check": "runs/20261206T234935Z-mobile-photos/saved-link-checks.json",
       "renders": [
-        "runs/neutral-rollout-2026-12-03/qa/saved/3992739000251782039-800.png",
-        "runs/neutral-rollout-2026-12-03/qa/saved/3992739000251782039-375.png"
+        "runs/20261206T234935Z-mobile-photos/3992739000251782039-saved-800.png",
+        "runs/20261206T234935Z-mobile-photos/3992739000251782039-saved-375.png"
       ],
       "mso_wrapper_retained": false,
-      "mso_properties_retained": false
+      "mso_properties_retained": false,
+      "mobile_photo_layout": "full_width_above_details_at_620px"
     },
     {
       "id": "3992739000251789033",
@@ -2741,17 +2746,18 @@
       "campaign": "enquiry-11-hobson-street-maeroa-hamilton-home",
       "generic_price_scope": null,
       "saved": true,
-      "verified_at": "2026-12-03T20:03:56.228950+00:00",
-      "saved_html": "runs/20261204T132622Z/price-edits/3992739000251789033-saved.html",
-      "sha256": "7b2d3940b3f3ceb051ab209f3a71b9ace45e2fd47bdfbe80794cb88d4bd4686e",
-      "link_check": "runs/20261204T132622Z/price-edits/3992739000251789033-links.json",
+      "verified_at": "2026-12-07T00:07:57.353728+00:00",
+      "saved_html": "runs/20261206T234935Z-mobile-photos/3992739000251789033-saved.html",
+      "sha256": "0b10307c4083e6f8d95bd86c07bef5af0435745d4961541f242dbfb03e99d293",
+      "link_check": "runs/20261206T234935Z-mobile-photos/saved-link-checks.json",
       "renders": [
-        "runs/20261204T132622Z/price-edits/3992739000251789033-800.png",
-        "runs/20261204T132622Z/price-edits/3992739000251789033-375.png"
+        "runs/20261206T234935Z-mobile-photos/3992739000251789033-saved-800.png",
+        "runs/20261206T234935Z-mobile-photos/3992739000251789033-saved-375.png"
       ],
       "mso_wrapper_retained": false,
       "mso_properties_retained": false,
-      "subject_verified_at": "2026-12-06T21:47:10.291435+00:00"
+      "subject_verified_at": "2026-12-06T21:47:10.291435+00:00",
+      "mobile_photo_layout": "full_width_above_details_at_620px"
     },
     {
       "id": "3992739000251776004",
@@ -2997,13 +3003,13 @@
       "campaign": "hobson-meta-investor-enquiry",
       "generic_price_scope": null,
       "saved": true,
-      "verified_at": "2026-12-06T19:46:14.176429+00:00",
-      "saved_html": "runs/20261206T194353Z-hobson-investor-save/saved.html",
-      "sha256": "ada03004c3d7f5838b16196af2a4bbe0cca6733af8d0455cf481260de7d6144c",
-      "link_check": "runs/20261206T194353Z-hobson-investor-save/saved-links.json",
+      "verified_at": "2026-12-07T00:07:57.353728+00:00",
+      "saved_html": "runs/20261206T234935Z-mobile-photos/3992739000251776004-saved.html",
+      "sha256": "ca5eb69b05a099ec9abf05a3a6ceee6b2d6d5a61cda58afe3e3d7319ef8e22e3",
+      "link_check": "runs/20261206T234935Z-mobile-photos/saved-link-checks.json",
       "renders": [
-        "runs/20261206T194353Z-hobson-investor-save/saved-800.png",
-        "runs/20261206T194353Z-hobson-investor-save/saved-375.png"
+        "runs/20261206T234935Z-mobile-photos/3992739000251776004-saved-800.png",
+        "runs/20261206T234935Z-mobile-photos/3992739000251776004-saved-375.png"
       ],
       "mso_wrapper_retained": false,
       "mso_properties_retained": false,
@@ -3015,7 +3021,8 @@
         "historical_twenty_year_capital_growth": "5.39%",
         "indicative_development_overview": true
       },
-      "subject_verified_at": "2026-12-06T21:47:10.291435+00:00"
+      "subject_verified_at": "2026-12-06T21:47:10.291435+00:00",
+      "mobile_photo_layout": "full_width_above_details_at_620px"
     },
     {
       "id": "3992739000251790036",
@@ -3644,16 +3651,17 @@
       "campaign": "enquiry-332-oxford-terrace-christchurch-central-christchurch-home",
       "generic_price_scope": null,
       "saved": true,
-      "verified_at": "2026-12-03T20:03:56.228950+00:00",
-      "saved_html": "runs/neutral-rollout-2026-12-03/saved/3992739000251790036.html",
-      "sha256": "3f6e0099beae096e381ed1530bc4b8b58f73522fb35e432cb13ef0d974282136",
-      "link_check": "runs/neutral-rollout-2026-12-03/link-checks/saved/3992739000251790036.json",
+      "verified_at": "2026-12-07T00:07:57.353728+00:00",
+      "saved_html": "runs/20261206T234935Z-mobile-photos/3992739000251790036-saved.html",
+      "sha256": "a2f9e7db04df12c4b79916669fa2ec42a711de82fe1a0c79a74c1534ed13d8fe",
+      "link_check": "runs/20261206T234935Z-mobile-photos/saved-link-checks.json",
       "renders": [
-        "runs/neutral-rollout-2026-12-03/qa/saved/3992739000251790036-800.png",
-        "runs/neutral-rollout-2026-12-03/qa/saved/3992739000251790036-375.png"
+        "runs/20261206T234935Z-mobile-photos/3992739000251790036-saved-800.png",
+        "runs/20261206T234935Z-mobile-photos/3992739000251790036-saved-375.png"
       ],
       "mso_wrapper_retained": false,
-      "mso_properties_retained": false
+      "mso_properties_retained": false,
+      "mobile_photo_layout": "full_width_above_details_at_620px"
     },
     {
       "id": "3992739000251809014",
@@ -3987,16 +3995,17 @@
       "campaign": "enquiry-4-oakridge-street-halswell-christchurch-home",
       "generic_price_scope": null,
       "saved": true,
-      "verified_at": "2026-12-03T20:03:56.228950+00:00",
-      "saved_html": "runs/neutral-rollout-2026-12-03/saved/3992739000251809014.html",
-      "sha256": "658a0a34d25ac341f5f2cb4a330efba008fc2bac61a14e2715d8b784066d0b81",
-      "link_check": "runs/neutral-rollout-2026-12-03/link-checks/saved/3992739000251809014.json",
+      "verified_at": "2026-12-07T00:07:57.353728+00:00",
+      "saved_html": "runs/20261206T234935Z-mobile-photos/3992739000251809014-saved.html",
+      "sha256": "ec63a37657a514c0f4f3723a125e989a17670807a409200ee4d7e3520e097fee",
+      "link_check": "runs/20261206T234935Z-mobile-photos/saved-link-checks.json",
       "renders": [
-        "runs/neutral-rollout-2026-12-03/qa/saved/3992739000251809014-800.png",
-        "runs/neutral-rollout-2026-12-03/qa/saved/3992739000251809014-375.png"
+        "runs/20261206T234935Z-mobile-photos/3992739000251809014-saved-800.png",
+        "runs/20261206T234935Z-mobile-photos/3992739000251809014-saved-375.png"
       ],
       "mso_wrapper_retained": false,
-      "mso_properties_retained": false
+      "mso_properties_retained": false,
+      "mobile_photo_layout": "full_width_above_details_at_620px"
     },
     {
       "id": "3992739000251769056",
@@ -4195,16 +4204,17 @@
       "campaign": "enquiry-44-golf-links-road-shirley-christchurch-home",
       "generic_price_scope": null,
       "saved": true,
-      "verified_at": "2026-12-03T20:03:56.228950+00:00",
-      "saved_html": "runs/active-scope-2026-12-04/price-edits/3992739000251769056-saved.html",
-      "sha256": "2320bf12737b32f96238cdded88a41cc39a67a8141c01f8b85a217d43fe7c67b",
-      "link_check": "runs/active-scope-2026-12-04/price-edits/3992739000251769056-links.json",
+      "verified_at": "2026-12-07T00:07:57.353728+00:00",
+      "saved_html": "runs/20261206T234935Z-mobile-photos/3992739000251769056-saved.html",
+      "sha256": "0d3fe75d12055e89546ad5b05a15ea7b4c5f181986a4aa51f8a037126572531d",
+      "link_check": "runs/20261206T234935Z-mobile-photos/saved-link-checks.json",
       "renders": [
-        "runs/active-scope-2026-12-04/price-edits/3992739000251769056-800.png",
-        "runs/active-scope-2026-12-04/price-edits/3992739000251769056-375.png"
+        "runs/20261206T234935Z-mobile-photos/3992739000251769056-saved-800.png",
+        "runs/20261206T234935Z-mobile-photos/3992739000251769056-saved-375.png"
       ],
       "mso_wrapper_retained": false,
-      "mso_properties_retained": false
+      "mso_properties_retained": false,
+      "mobile_photo_layout": "full_width_above_details_at_620px"
     },
     {
       "key": "rolleston-house-land",
@@ -4495,7 +4505,7 @@
       "saved": true,
       "id": "3992739000252019012",
       "saved_at": "2026-12-03T20:57:42.283314+00:00",
-      "saved_html": "runs/20261204T132622Z/price-edits/3992739000252019012-saved.html",
+      "saved_html": "runs/20261206T234935Z-mobile-photos/3992739000252019012-saved.html",
       "saved_sha256": "8c53614bb5d869724b5cb8404720235dae1ec9325f8da52945b41d68e5fc0a53",
       "sync_enabled": true,
       "sync_pending_reason": "Karan confirmed the other ChatGPT job has NOT excluded these IDs yet; keep this cloud sync pending until ownership is confirmed.",
@@ -4746,15 +4756,16 @@
         }
       ],
       "design": "approved equal-weight property cards",
-      "verified_at": "2026-12-04T01:26:05.818419+00:00",
+      "verified_at": "2026-12-07T00:07:57.353728+00:00",
       "design_status": "approved_equal_property_generic",
-      "sha256": "8a777ec1a3247b97601df66bb461710abd78102a7e77c91fb6857dfc9c0c14aa",
-      "link_check": "runs/20261204T132622Z/price-edits/3992739000252019012-links.json",
+      "sha256": "2c55b743e8231480d051d704bbae3912ec4f11beedc96e71435e4bdb62ccc0b2",
+      "link_check": "runs/20261206T234935Z-mobile-photos/saved-link-checks.json",
       "renders": [
-        "runs/20261204T132622Z/price-edits/3992739000252019012-800.png",
-        "runs/20261204T132622Z/price-edits/3992739000252019012-375.png"
+        "runs/20261206T234935Z-mobile-photos/3992739000252019012-saved-800.png",
+        "runs/20261206T234935Z-mobile-photos/3992739000252019012-saved-375.png"
       ],
-      "subject_verified_at": "2026-12-06T21:47:10.291435+00:00"
+      "subject_verified_at": "2026-12-06T21:47:10.291435+00:00",
+      "mobile_photo_layout": "full_width_above_details_at_620px"
     },
     {
       "key": "auckland-new-builds",
@@ -5197,7 +5208,7 @@
       "saved": true,
       "id": "3992739000252046032",
       "saved_at": "2026-12-03T20:57:42.283314+00:00",
-      "saved_html": "runs/generic-equal-weight-pilot/saved.html",
+      "saved_html": "runs/20261206T234935Z-mobile-photos/3992739000252046032-saved.html",
       "saved_sha256": "0983be98524f28b8077a7c6d55490b9f2df09f7974ffa34e58fbd3c0dd32e82f",
       "sync_enabled": true,
       "sync_pending_reason": "Karan confirmed the other ChatGPT job has NOT excluded these IDs yet; keep this cloud sync pending until ownership is confirmed.",
@@ -5205,7 +5216,15 @@
       "design_status": "approved_equal_property_generic",
       "design": "four equal property cards; no single-property hero; properties before quiz",
       "pilot_manifest": "runs/generic-equal-weight-pilot/manifest.json",
-      "subject_verified_at": "2026-12-06T21:47:10.291435+00:00"
+      "subject_verified_at": "2026-12-06T21:47:10.291435+00:00",
+      "sha256": "459f49fe1f05cba18850004b970e34c3946f81892e4cade6b2e57d56482d2e42",
+      "verified_at": "2026-12-07T00:07:57.353728+00:00",
+      "mobile_photo_layout": "full_width_above_details_at_620px",
+      "link_check": "runs/20261206T234935Z-mobile-photos/saved-link-checks.json",
+      "renders": [
+        "runs/20261206T234935Z-mobile-photos/3992739000252046032-saved-800.png",
+        "runs/20261206T234935Z-mobile-photos/3992739000252046032-saved-375.png"
+      ]
     },
     {
       "id": "3992739000241225035",
@@ -5273,19 +5292,20 @@
       ],
       "campaign": "raymond-meta-investor-enquiry",
       "saved": true,
-      "verified_at": "2026-12-06T21:03:38.772205+00:00",
-      "saved_html": "runs/20261206T205534Z-investor-batch-01/3992739000241225035-saved.html",
-      "sha256": "472f94d59a36aece6c0614d69c6be6e4e702faa2b8d2adcb314cc5989a294776",
-      "link_check": "runs/20261206T205534Z-investor-batch-01/3992739000241225035-saved-links.json",
+      "verified_at": "2026-12-07T00:07:57.353728+00:00",
+      "saved_html": "runs/20261206T234935Z-mobile-photos/3992739000241225035-saved.html",
+      "sha256": "2877ed780e692b706f9ea26e8408e996702f585d0b48b0ee2e8a83e105779f32",
+      "link_check": "runs/20261206T234935Z-mobile-photos/saved-link-checks.json",
       "renders": [
-        "runs/20261206T205534Z-investor-batch-01/3992739000241225035-saved-800.png",
-        "runs/20261206T205534Z-investor-batch-01/3992739000241225035-saved-375.png"
+        "runs/20261206T234935Z-mobile-photos/3992739000241225035-saved-800.png",
+        "runs/20261206T234935Z-mobile-photos/3992739000241225035-saved-375.png"
       ],
       "financial_source": "Exact live listing financial overview; historical growth not a forecast",
       "design_approved": "Raymond pilot approved; Karan authorized batch start7Dec2026",
       "mso_wrapper_retained": false,
       "mso_properties_retained": false,
-      "subject_verified_at": "2026-12-06T21:47:10.291435+00:00"
+      "subject_verified_at": "2026-12-06T21:47:10.291435+00:00",
+      "mobile_photo_layout": "full_width_above_details_at_620px"
     },
     {
       "id": "3992739000245432759",
@@ -5357,19 +5377,176 @@
       ],
       "campaign": "rutherford-meta-investor-enquiry",
       "saved": true,
-      "verified_at": "2026-12-06T21:03:38.772205+00:00",
-      "saved_html": "runs/20261206T205534Z-investor-batch-01/3992739000245432759-saved.html",
-      "sha256": "cf9bb432cdc1405fb4c3f5db2c560b9cf5d70bab48cd382443e106e130e7e6eb",
-      "link_check": "runs/20261206T205534Z-investor-batch-01/3992739000245432759-saved-links.json",
+      "verified_at": "2026-12-07T00:07:57.353728+00:00",
+      "saved_html": "runs/20261206T234935Z-mobile-photos/3992739000245432759-saved.html",
+      "sha256": "baafa29d068525133d2e948e43d7bd4963c41523582d53136c76942118bb9736",
+      "link_check": "runs/20261206T234935Z-mobile-photos/saved-link-checks.json",
       "renders": [
-        "runs/20261206T205534Z-investor-batch-01/3992739000245432759-saved-800.png",
-        "runs/20261206T205534Z-investor-batch-01/3992739000245432759-saved-375.png"
+        "runs/20261206T234935Z-mobile-photos/3992739000245432759-saved-800.png",
+        "runs/20261206T234935Z-mobile-photos/3992739000245432759-saved-375.png"
       ],
       "financial_source": "Exact live listing financial overview; historical growth not a forecast",
       "design_approved": "Raymond pilot approved; Karan authorized batch start7Dec2026",
       "mso_wrapper_retained": false,
       "mso_properties_retained": false,
-      "subject_verified_at": "2026-12-06T21:47:10.291435+00:00"
+      "subject_verified_at": "2026-12-06T21:47:10.291435+00:00",
+      "mobile_photo_layout": "full_width_above_details_at_620px"
+    },
+    {
+      "id": "3992739000247181367",
+      "name": "Lot 16 Aarts Estate Tuakau - Investor",
+      "subject": "Lot 16 Aarts Estate, Auckland | Investment Inquiry.",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "category": "static",
+      "audience": "investor",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/lot-16-aarts-estate-tuakau-auckland",
+      "primary_cta_url": "https://www.thepropertyfactory.co.nz/property/lot-16-aarts-estate-tuakau-auckland",
+      "primary_slug": "lot-16-aarts-estate-tuakau-auckland",
+      "city": "Auckland",
+      "campaign": "lot-16-aarts-estate-investor-enquiry",
+      "header_price": 866000,
+      "header_price_xpath": "//h1/following-sibling::p[2]/span",
+      "hero": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6aed21cc0c1f71787a75b9ce_Lot%2016%2C%206%20Taiporutu%20Crescent%2C%20Tuakau.jpg",
+      "layouts": [
+        {
+          "label": "3 bedrooms + flexible room",
+          "status": "Available"
+        }
+      ],
+      "comparisons": [
+        {
+          "slug": "lot-18-aarts-estate-tuakau-auckland",
+          "url": "https://www.thepropertyfactory.co.nz/property/lot-18-aarts-estate-tuakau-auckland",
+          "city": "Auckland",
+          "suburb": "Tuakau",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6aebd7e5148acc377b20cff8_Lot%2018%2C%20main%20image.jpg",
+          "price": "$860,000",
+          "specs": "4 beds · 2 baths · Single garage",
+          "image_placement": "compare-lot-18-image",
+          "text_placement": "compare-lot-18",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-lot-18&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-06T23:52:26.903335+00:00"
+        },
+        {
+          "slug": "lot-17-aarts-estate-tuakau-auckland",
+          "url": "https://www.thepropertyfactory.co.nz/property/lot-17-aarts-estate-tuakau-auckland",
+          "city": "Auckland",
+          "suburb": "Tuakau",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6aebd7c40b5c8516bbaa831e_Lot%2017%2C%20main%20image.jpg",
+          "price": "$824,000",
+          "specs": "3 beds · 2 baths · Double garage",
+          "image_placement": "compare-lot-17-image",
+          "text_placement": "compare-lot-17",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-lot-17&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-06T23:52:26.903559+00:00"
+        },
+        {
+          "slug": "114-coronation-road-mangere-bridge-auckland",
+          "url": "https://www.thepropertyfactory.co.nz/property/114-coronation-road-mangere-bridge-auckland",
+          "city": "Auckland",
+          "suburb": "Mangere Bridge",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08b6cd70d0cb11b10d16d0_6b08b44aaa4360eb8810e877_114-coronation-road-mangere-bridge-auckland-thumb.jpeg",
+          "price": "$589,000–$879,000",
+          "specs": "2–4 beds · 1.5–3 baths · 0–1 car parks",
+          "image_placement": "compare-coronation-image",
+          "text_placement": "compare-coronation",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-coronation&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-06T23:52:28.709987+00:00"
+        }
+      ],
+      "saved": true,
+      "verified_at": "2026-12-07T00:07:57.353728+00:00",
+      "saved_html": "runs/20261206T234935Z-mobile-photos/3992739000247181367-saved.html",
+      "sha256": "da1f291f6df4bf805845f400223dc6e07f5a59e551d8f43635ddd13ddcf81f27",
+      "mobile_photo_layout": "full_width_above_details_at_620px",
+      "link_check": "runs/20261206T234935Z-mobile-photos/saved-link-checks.json",
+      "renders": [
+        "runs/20261206T234935Z-mobile-photos/3992739000247181367-saved-800.png",
+        "runs/20261206T234935Z-mobile-photos/3992739000247181367-saved-375.png"
+      ],
+      "financial_source": "Exact live listing overview per Karan; ambiguous/missing details omitted",
+      "source_review": "runs/20261206T234935Z-mobile-photos/aarts-source-review.json"
+    },
+    {
+      "id": "3992739000246881030",
+      "name": "Lot 18 Aarts Estate Tuakau - Investor",
+      "subject": "Lot 18 Aarts Estate, Auckland | Investment Inquiry.",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "category": "static",
+      "audience": "investor",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/lot-18-aarts-estate-tuakau-auckland",
+      "primary_cta_url": "https://www.thepropertyfactory.co.nz/property/lot-18-aarts-estate-tuakau-auckland",
+      "primary_slug": "lot-18-aarts-estate-tuakau-auckland",
+      "city": "Auckland",
+      "campaign": "lot-18-aarts-estate-investor-enquiry",
+      "header_price": 860000,
+      "header_price_xpath": "//h1/following-sibling::p[2]/span",
+      "hero": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6aebd7e5148acc377b20cff8_Lot%2018%2C%20main%20image.jpg",
+      "layouts": [
+        {
+          "label": "4-bedroom home",
+          "status": "Available"
+        }
+      ],
+      "comparisons": [
+        {
+          "slug": "lot-16-aarts-estate-tuakau-auckland",
+          "url": "https://www.thepropertyfactory.co.nz/property/lot-16-aarts-estate-tuakau-auckland",
+          "city": "Auckland",
+          "suburb": "Tuakau",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6aed21cc0c1f71787a75b9ce_Lot%2016%2C%206%20Taiporutu%20Crescent%2C%20Tuakau.jpg",
+          "price": "$866,000",
+          "specs": "3 beds + flexible room · 2 baths · Double garage",
+          "image_placement": "compare-lot-16-image",
+          "text_placement": "compare-lot-16",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-lot-16&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-06T23:52:26.902984+00:00"
+        },
+        {
+          "slug": "lot-17-aarts-estate-tuakau-auckland",
+          "url": "https://www.thepropertyfactory.co.nz/property/lot-17-aarts-estate-tuakau-auckland",
+          "city": "Auckland",
+          "suburb": "Tuakau",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6aebd7c40b5c8516bbaa831e_Lot%2017%2C%20main%20image.jpg",
+          "price": "$824,000",
+          "specs": "3 beds · 2 baths · Double garage",
+          "image_placement": "compare-lot-17-image",
+          "text_placement": "compare-lot-17",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-lot-17&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-06T23:52:26.903559+00:00"
+        },
+        {
+          "slug": "114-coronation-road-mangere-bridge-auckland",
+          "url": "https://www.thepropertyfactory.co.nz/property/114-coronation-road-mangere-bridge-auckland",
+          "city": "Auckland",
+          "suburb": "Mangere Bridge",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08b6cd70d0cb11b10d16d0_6b08b44aaa4360eb8810e877_114-coronation-road-mangere-bridge-auckland-thumb.jpeg",
+          "price": "$589,000–$879,000",
+          "specs": "2–4 beds · 1.5–3 baths · 0–1 car parks",
+          "image_placement": "compare-coronation-image",
+          "text_placement": "compare-coronation",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-coronation&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-06T23:52:28.709987+00:00"
+        }
+      ],
+      "saved": true,
+      "verified_at": "2026-12-07T00:07:57.353728+00:00",
+      "saved_html": "runs/20261206T234935Z-mobile-photos/3992739000246881030-saved.html",
+      "sha256": "5b4ed2fa80e15f6bced9f2e15619732e965c929488aac2bbda99bf13dc128472",
+      "mobile_photo_layout": "full_width_above_details_at_620px",
+      "link_check": "runs/20261206T234935Z-mobile-photos/saved-link-checks.json",
+      "renders": [
+        "runs/20261206T234935Z-mobile-photos/3992739000246881030-saved-800.png",
+        "runs/20261206T234935Z-mobile-photos/3992739000246881030-saved-375.png"
+      ],
+      "financial_source": "Exact live listing overview per Karan; ambiguous/missing details omitted",
+      "source_review": "runs/20261206T234935Z-mobile-photos/aarts-source-review.json"
     }
   ],
   "remaining_investor_ids": [

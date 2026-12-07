@@ -594,6 +594,22 @@
         "xpath": "//h1/following-sibling::p[1]/span",
         "verified_price": "$539,000",
         "state": "verified_current"
+      },
+      {
+        "template_id": "3992739000247181367",
+        "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+        "xpath": "//a[contains(@href,\"utm_content=compare-coronation&\")]/following-sibling::p[2]",
+        "verified_price": "$589,000\u2013$879,000",
+        "state": "verified_current",
+        "verified_run": "20261206T234935Z-mobile-photos"
+      },
+      {
+        "template_id": "3992739000246881030",
+        "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+        "xpath": "//a[contains(@href,\"utm_content=compare-coronation&\")]/following-sibling::p[2]",
+        "verified_price": "$589,000\u2013$879,000",
+        "state": "verified_current",
+        "verified_run": "20261206T234935Z-mobile-photos"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/2-william-avenue-cole-place-manurewa-auckland": [
@@ -683,6 +699,60 @@
         "xpath": "/html/body/div/table/tbody/tr/td/table/tbody/tr/td/div/table/tbody/tr[12]/td/div/div/table/tbody/tr/td/table[2]/tbody/tr/td/div/div/table/tbody/tr/td/p[7]/span/b",
         "verified_price": null,
         "state": "source_verified_legacy_edit_blocked"
+      }
+    ],
+    "https://www.thepropertyfactory.co.nz/property/lot-18-aarts-estate-tuakau-auckland": [
+      {
+        "template_id": "3992739000247181367",
+        "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+        "xpath": "//a[contains(@href,\"utm_content=compare-lot-18&\")]/following-sibling::p[2]",
+        "verified_price": "$860,000",
+        "state": "verified_current",
+        "verified_run": "20261206T234935Z-mobile-photos"
+      },
+      {
+        "template_id": "3992739000246881030",
+        "scope": "Unsold-stock minimum; Rolleston lots only for Rolleston header",
+        "xpath": "//h1/following-sibling::p[2]/span",
+        "verified_price": "$860,000",
+        "state": "verified_current",
+        "verified_run": "20261206T234935Z-mobile-photos"
+      }
+    ],
+    "https://www.thepropertyfactory.co.nz/property/lot-17-aarts-estate-tuakau-auckland": [
+      {
+        "template_id": "3992739000247181367",
+        "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+        "xpath": "//a[contains(@href,\"utm_content=compare-lot-17&\")]/following-sibling::p[2]",
+        "verified_price": "$824,000",
+        "state": "verified_current",
+        "verified_run": "20261206T234935Z-mobile-photos"
+      },
+      {
+        "template_id": "3992739000246881030",
+        "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+        "xpath": "//a[contains(@href,\"utm_content=compare-lot-17&\")]/following-sibling::p[2]",
+        "verified_price": "$824,000",
+        "state": "verified_current",
+        "verified_run": "20261206T234935Z-mobile-photos"
+      }
+    ],
+    "https://www.thepropertyfactory.co.nz/property/lot-16-aarts-estate-tuakau-auckland": [
+      {
+        "template_id": "3992739000247181367",
+        "scope": "Unsold-stock minimum; Rolleston lots only for Rolleston header",
+        "xpath": "//h1/following-sibling::p[2]/span",
+        "verified_price": "$866,000",
+        "state": "verified_current",
+        "verified_run": "20261206T234935Z-mobile-photos"
+      },
+      {
+        "template_id": "3992739000246881030",
+        "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+        "xpath": "//a[contains(@href,\"utm_content=compare-lot-16&\")]/following-sibling::p[2]",
+        "verified_price": "$866,000",
+        "state": "verified_current",
+        "verified_run": "20261206T234935Z-mobile-photos"
       }
     ]
   }

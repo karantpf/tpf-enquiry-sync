@@ -1,0 +1,89 @@
+{
+  "passed": true,
+  "asking_price_locations": 8,
+  "unexpected_financial_updates": 0,
+  "mapped": [
+    {
+      "id": "3992739000247181367",
+      "name": "Lot 16 Aarts Estate Tuakau - Investor",
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/lot-18-aarts-estate-tuakau-auckland",
+          "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+          "old": "$860,000",
+          "current": "$860,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-lot-18&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-06T23:52:26.903335+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/lot-17-aarts-estate-tuakau-auckland",
+          "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+          "old": "$824,000",
+          "current": "$824,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-lot-17&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-06T23:52:26.903559+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/114-coronation-road-mangere-bridge-auckland",
+          "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+          "old": "$589,000\u2013$879,000",
+          "current": "$589,000\u2013$879,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-coronation&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-06T23:52:28.709987+00:00"
+        },
+        {
+          "urls": [
+            "https://www.thepropertyfactory.co.nz/property/lot-16-aarts-estate-tuakau-auckland"
+          ],
+          "scope": "Unsold-stock minimum; Rolleston lots only for Rolleston header",
+          "old": "$866,000",
+          "current": "$866,000",
+          "xpath": "//h1/following-sibling::p[2]/span"
+        }
+      ],
+      "static_asking_price_locations": 0,
+      "state": "verified_no_change"
+    },
+    {
+      "id": "3992739000246881030",
+      "name": "Lot 18 Aarts Estate Tuakau - Investor",
+      "evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/lot-16-aarts-estate-tuakau-auckland",
+          "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+          "old": "$866,000",
+          "current": "$866,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-lot-16&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-06T23:52:26.902984+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/lot-17-aarts-estate-tuakau-auckland",
+          "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+          "old": "$824,000",
+          "current": "$824,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-lot-17&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-06T23:52:26.903559+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/114-coronation-road-mangere-bridge-auckland",
+          "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
+          "old": "$589,000\u2013$879,000",
+          "current": "$589,000\u2013$879,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-coronation&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-06T23:52:28.709987+00:00"
+        },
+        {
+          "urls": [
+            "https://www.thepropertyfactory.co.nz/property/lot-18-aarts-estate-tuakau-auckland"
+          ],
+          "scope": "Unsold-stock minimum; Rolleston lots only for Rolleston header",
+          "old": "$860,000",
+          "current": "$860,000",
+          "xpath": "//h1/following-sibling::p[2]/span"
+        }
+      ],
+      "static_asking_price_locations": 0,
+      "state": "verified_no_change"
+    }
+  ]
+}

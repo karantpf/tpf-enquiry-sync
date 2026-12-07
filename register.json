@@ -250,12 +250,16 @@
       "design_status": "approved_equal_property_generic",
       "design_manifest": "design-manifests.json",
       "design_manifest_id": "3992739000251792041",
-      "current_snapshot": "runs/generic-approved-rollout/3992739000251792041-saved.html",
+      "current_snapshot": "runs/20261206T234935Z-mobile-photos/3992739000251792041-saved.html",
       "price_check_enabled": true,
       "exclusion_reason": null,
       "design_changes_authorized": true,
       "price_scope_state": "eligible",
-      "subject_verified_at": "2026-12-06T21:47:10.291435+00:00"
+      "subject_verified_at": "2026-12-06T21:47:10.291435+00:00",
+      "saved_html": "runs/20261206T234935Z-mobile-photos/3992739000251792041-saved.html",
+      "current_sha256": "87e54d7414763a0e1c59040fd1ca8a8c772aae6e7da312b6c25eb85ecdd0e877",
+      "last_verified_at": "2026-12-07T00:07:57.353728+00:00",
+      "mobile_photo_layout": "full_width_above_details_at_620px"
     },
     {
       "id": "3992739000251784049",
@@ -342,8 +346,8 @@
           "price_hold": false
         }
       ],
-      "current_snapshot": "runs/neutral-rollout-2026-12-03/saved/3992739000251784049.html",
-      "current_sha256": "d0b97d923740b3a6e08dab5baf6022294d1957021ddeb8d0cd323272306bcd68",
+      "current_snapshot": "runs/20261206T234935Z-mobile-photos/3992739000251784049-saved.html",
+      "current_sha256": "efb6a474b74d6272840951f0135ea92189fa6eca8797a98c274540651f660f38",
       "related_links_verified": true,
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:22:56.243509+00:00",
@@ -354,7 +358,10 @@
       "price_check_enabled": true,
       "exclusion_reason": null,
       "design_changes_authorized": true,
-      "price_scope_state": "eligible"
+      "price_scope_state": "eligible",
+      "saved_html": "runs/20261206T234935Z-mobile-photos/3992739000251784049-saved.html",
+      "last_verified_at": "2026-12-07T00:07:57.353728+00:00",
+      "mobile_photo_layout": "full_width_above_details_at_620px"
     },
     {
       "id": "3992739000251793008",
@@ -510,8 +517,8 @@
           "price_hold": false
         }
       ],
-      "current_snapshot": "runs/neutral-rollout-2026-12-03/saved/3992739000251807011.html",
-      "current_sha256": "d5d0297aefb0ff014629e2b157b1b03de6b50214f06f5546750289fbd18d5798",
+      "current_snapshot": "runs/20261206T234935Z-mobile-photos/3992739000251807011-saved.html",
+      "current_sha256": "23e2dbf056fdfc4cbbd61add2349c239b90922db9b565c2ea87de67a0766bca0",
       "related_links_verified": true,
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:37.428594+00:00",
@@ -522,7 +529,10 @@
       "price_check_enabled": true,
       "exclusion_reason": null,
       "design_changes_authorized": true,
-      "price_scope_state": "eligible"
+      "price_scope_state": "eligible",
+      "saved_html": "runs/20261206T234935Z-mobile-photos/3992739000251807011-saved.html",
+      "last_verified_at": "2026-12-07T00:07:57.353728+00:00",
+      "mobile_photo_layout": "full_width_above_details_at_620px"
     },
     {
       "id": "3992739000251769061",
@@ -747,8 +757,8 @@
           "price_hold": false
         }
       ],
-      "current_snapshot": "runs/neutral-rollout-2026-12-03/saved/3992739000251807006.html",
-      "current_sha256": "9a69f9f6595a75e406ba0c0f1cc2ea991deaff67b397316d55906f2ad18047d1",
+      "current_snapshot": "runs/20261206T234935Z-mobile-photos/3992739000251807006-saved.html",
+      "current_sha256": "51217319627de3f446dbe371b6edc77660e018c8813cee698d0359aefbee9447",
       "related_links_verified": true,
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:39.034038+00:00",
@@ -759,7 +769,10 @@
       "price_check_enabled": true,
       "exclusion_reason": null,
       "design_changes_authorized": true,
-      "price_scope_state": "eligible"
+      "price_scope_state": "eligible",
+      "saved_html": "runs/20261206T234935Z-mobile-photos/3992739000251807006-saved.html",
+      "last_verified_at": "2026-12-07T00:07:57.353728+00:00",
+      "mobile_photo_layout": "full_width_above_details_at_620px"
     },
     {
       "id": "3992739000251782039",
@@ -846,8 +859,8 @@
           "price_hold": false
         }
       ],
-      "current_snapshot": "runs/neutral-rollout-2026-12-03/saved/3992739000251782039.html",
-      "current_sha256": "d1104eaef0675b2d5dda2685fb32ac82771e2ec652b8d61bbdb59f64b3e03b2d",
+      "current_snapshot": "runs/20261206T234935Z-mobile-photos/3992739000251782039-saved.html",
+      "current_sha256": "97701cef838873e130f0188b7bccee1492198341b6d2741284673cdc7dcf503e",
       "related_links_verified": true,
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:39.490171+00:00",
@@ -858,7 +871,10 @@
       "price_check_enabled": true,
       "exclusion_reason": null,
       "design_changes_authorized": true,
-      "price_scope_state": "eligible"
+      "price_scope_state": "eligible",
+      "saved_html": "runs/20261206T234935Z-mobile-photos/3992739000251782039-saved.html",
+      "last_verified_at": "2026-12-07T00:07:57.353728+00:00",
+      "mobile_photo_layout": "full_width_above_details_at_620px"
     },
     {
       "id": "3992739000251789033",
@@ -942,8 +958,8 @@
           "price_hold": false
         }
       ],
-      "current_snapshot": "runs/neutral-rollout-2026-12-03/saved/3992739000251789033.html",
-      "current_sha256": "6dc22d8067a9e2c602868249e2588c46320c89339a97137f39de46a85d2dfc37",
+      "current_snapshot": "runs/20261206T234935Z-mobile-photos/3992739000251789033-saved.html",
+      "current_sha256": "0b10307c4083e6f8d95bd86c07bef5af0435745d4961541f242dbfb03e99d293",
       "related_links_verified": true,
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:38.740894+00:00",
@@ -957,7 +973,10 @@
       "exclusion_reason": null,
       "design_changes_authorized": true,
       "price_scope_state": "eligible",
-      "subject_verified_at": "2026-12-06T21:47:10.291435+00:00"
+      "subject_verified_at": "2026-12-06T21:47:10.291435+00:00",
+      "saved_html": "runs/20261206T234935Z-mobile-photos/3992739000251789033-saved.html",
+      "last_verified_at": "2026-12-07T00:07:57.353728+00:00",
+      "mobile_photo_layout": "full_width_above_details_at_620px"
     },
     {
       "id": "3992739000251776004",
@@ -1036,8 +1055,8 @@
           "price_hold": false
         }
       ],
-      "current_snapshot": "runs/neutral-rollout-2026-12-03/saved/3992739000251776004.html",
-      "current_sha256": "2aede0ae284d67783614358b914b1d6332c6948ec55dff32bce2d3f9062aa08a",
+      "current_snapshot": "runs/20261206T234935Z-mobile-photos/3992739000251776004-saved.html",
+      "current_sha256": "ca5eb69b05a099ec9abf05a3a6ceee6b2d6d5a61cda58afe3e3d7319ef8e22e3",
       "related_links_verified": true,
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:38.740894+00:00",
@@ -1049,11 +1068,12 @@
       "exclusion_reason": null,
       "design_changes_authorized": false,
       "price_scope_state": "eligible",
-      "last_verified_at": "2026-12-06T19:46:14.176429+00:00",
-      "saved_html": "runs/20261206T194353Z-hobson-investor-save/saved.html",
+      "last_verified_at": "2026-12-07T00:07:57.353728+00:00",
+      "saved_html": "runs/20261206T234935Z-mobile-photos/3992739000251776004-saved.html",
       "updated_from_user_attachment": "runs/20261206T192206Z-hobson-investor/user-supplied.html",
       "financial_source": "live listing webpage by explicit Karan instruction",
-      "subject_verified_at": "2026-12-06T21:47:10.291435+00:00"
+      "subject_verified_at": "2026-12-06T21:47:10.291435+00:00",
+      "mobile_photo_layout": "full_width_above_details_at_620px"
     },
     {
       "id": "3992739000251809019",
@@ -1269,8 +1289,8 @@
           "price_hold": false
         }
       ],
-      "current_snapshot": "runs/neutral-rollout-2026-12-03/saved/3992739000251790036.html",
-      "current_sha256": "16fac1752a8c039dc6755f7ed579f720cd7327ffc916307fdf7f859e833b932d",
+      "current_snapshot": "runs/20261206T234935Z-mobile-photos/3992739000251790036-saved.html",
+      "current_sha256": "a2f9e7db04df12c4b79916669fa2ec42a711de82fe1a0c79a74c1534ed13d8fe",
       "related_links_verified": true,
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:22:56.243509+00:00",
@@ -1281,7 +1301,10 @@
       "price_check_enabled": true,
       "exclusion_reason": null,
       "design_changes_authorized": true,
-      "price_scope_state": "eligible"
+      "price_scope_state": "eligible",
+      "saved_html": "runs/20261206T234935Z-mobile-photos/3992739000251790036-saved.html",
+      "last_verified_at": "2026-12-07T00:07:57.353728+00:00",
+      "mobile_photo_layout": "full_width_above_details_at_620px"
     },
     {
       "id": "3992739000251809014",
@@ -1360,8 +1383,8 @@
           "price_hold": false
         }
       ],
-      "current_snapshot": "runs/neutral-rollout-2026-12-03/saved/3992739000251809014.html",
-      "current_sha256": "adb159527dfaadc6e4c96cbd59b7d80481f03391a19d1c35d11e79dd148b6db6",
+      "current_snapshot": "runs/20261206T234935Z-mobile-photos/3992739000251809014-saved.html",
+      "current_sha256": "ec63a37657a514c0f4f3723a125e989a17670807a409200ee4d7e3520e097fee",
       "related_links_verified": true,
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:39.507490+00:00",
@@ -1372,7 +1395,10 @@
       "price_check_enabled": true,
       "exclusion_reason": null,
       "design_changes_authorized": true,
-      "price_scope_state": "eligible"
+      "price_scope_state": "eligible",
+      "saved_html": "runs/20261206T234935Z-mobile-photos/3992739000251809014-saved.html",
+      "last_verified_at": "2026-12-07T00:07:57.353728+00:00",
+      "mobile_photo_layout": "full_width_above_details_at_620px"
     },
     {
       "id": "3992739000251784044",
@@ -1528,8 +1554,8 @@
           "price_hold": false
         }
       ],
-      "current_snapshot": "runs/neutral-rollout-2026-12-03/saved/3992739000251769056.html",
-      "current_sha256": "97c6c672442088f71fb4e2ec29c035c67cd65c30ca637f2cf74cbc6053f12c78",
+      "current_snapshot": "runs/20261206T234935Z-mobile-photos/3992739000251769056-saved.html",
+      "current_sha256": "0d3fe75d12055e89546ad5b05a15ea7b4c5f181986a4aa51f8a037126572531d",
       "related_links_verified": true,
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:38.168742+00:00",
@@ -1540,7 +1566,10 @@
       "price_check_enabled": true,
       "exclusion_reason": null,
       "design_changes_authorized": true,
-      "price_scope_state": "eligible"
+      "price_scope_state": "eligible",
+      "saved_html": "runs/20261206T234935Z-mobile-photos/3992739000251769056-saved.html",
+      "last_verified_at": "2026-12-07T00:07:57.353728+00:00",
+      "mobile_photo_layout": "full_width_above_details_at_620px"
     },
     {
       "id": "3992739000248534066",
@@ -3812,7 +3841,7 @@
       "content_type": "html",
       "folder_id": "3992739000110561098",
       "snapshot": "runs/generic-additions-2026-12-04/saved/rolleston-house-land.html",
-      "current_snapshot": "runs/generic-approved-rollout/3992739000252019012-saved.html",
+      "current_snapshot": "runs/20261206T234935Z-mobile-photos/3992739000252019012-saved.html",
       "primary_url": null,
       "primary_match": "generic campaign / collection",
       "related_urls": [
@@ -3861,7 +3890,11 @@
       "price_check_enabled": true,
       "design_changes_authorized": true,
       "price_scope_state": "eligible",
-      "subject_verified_at": "2026-12-06T21:47:10.291435+00:00"
+      "subject_verified_at": "2026-12-06T21:47:10.291435+00:00",
+      "saved_html": "runs/20261206T234935Z-mobile-photos/3992739000252019012-saved.html",
+      "current_sha256": "2c55b743e8231480d051d704bbae3912ec4f11beedc96e71435e4bdb62ccc0b2",
+      "last_verified_at": "2026-12-07T00:07:57.353728+00:00",
+      "mobile_photo_layout": "full_width_above_details_at_620px"
     },
     {
       "id": "3992739000252046032",
@@ -3871,7 +3904,7 @@
       "content_type": "html",
       "folder_id": "3992739000110561098",
       "snapshot": "runs/generic-equal-weight-pilot/saved.html",
-      "current_snapshot": "runs/generic-equal-weight-pilot/saved.html",
+      "current_snapshot": "runs/20261206T234935Z-mobile-photos/3992739000252046032-saved.html",
       "primary_url": null,
       "primary_match": "generic campaign / collection",
       "related_urls": [
@@ -3929,7 +3962,11 @@
       "price_check_enabled": true,
       "design_changes_authorized": false,
       "price_scope_state": "eligible",
-      "subject_verified_at": "2026-12-06T21:47:10.291435+00:00"
+      "subject_verified_at": "2026-12-06T21:47:10.291435+00:00",
+      "saved_html": "runs/20261206T234935Z-mobile-photos/3992739000252046032-saved.html",
+      "current_sha256": "459f49fe1f05cba18850004b970e34c3946f81892e4cade6b2e57d56482d2e42",
+      "last_verified_at": "2026-12-07T00:07:57.353728+00:00",
+      "mobile_photo_layout": "full_width_above_details_at_620px"
     },
     {
       "id": "3992739000241225035",
@@ -3951,13 +3988,14 @@
       "price_check_enabled": true,
       "price_scope_state": "eligible",
       "design_manifest": "design-manifests.json",
-      "saved_html": "runs/20261206T205534Z-investor-batch-01/3992739000241225035-saved.html",
-      "current_snapshot": "runs/20261206T205534Z-investor-batch-01/3992739000241225035-saved.html",
-      "current_sha256": "472f94d59a36aece6c0614d69c6be6e4e702faa2b8d2adcb314cc5989a294776",
-      "last_verified_at": "2026-12-06T21:03:38.772205+00:00",
+      "saved_html": "runs/20261206T234935Z-mobile-photos/3992739000241225035-saved.html",
+      "current_snapshot": "runs/20261206T234935Z-mobile-photos/3992739000241225035-saved.html",
+      "current_sha256": "2877ed780e692b706f9ea26e8408e996702f585d0b48b0ee2e8a83e105779f32",
+      "last_verified_at": "2026-12-07T00:07:57.353728+00:00",
       "design_status": "approved_batch_saved_verified",
       "price_scope": "Published live headline and exact unsold unit/group, retaining Under Contract until Sold",
-      "subject_verified_at": "2026-12-06T21:47:10.291435+00:00"
+      "subject_verified_at": "2026-12-06T21:47:10.291435+00:00",
+      "mobile_photo_layout": "full_width_above_details_at_620px"
     },
     {
       "id": "3992739000245432759",
@@ -3979,13 +4017,68 @@
       "price_check_enabled": true,
       "price_scope_state": "eligible",
       "design_manifest": "design-manifests.json",
-      "saved_html": "runs/20261206T205534Z-investor-batch-01/3992739000245432759-saved.html",
-      "current_snapshot": "runs/20261206T205534Z-investor-batch-01/3992739000245432759-saved.html",
-      "current_sha256": "cf9bb432cdc1405fb4c3f5db2c560b9cf5d70bab48cd382443e106e130e7e6eb",
-      "last_verified_at": "2026-12-06T21:03:38.772205+00:00",
+      "saved_html": "runs/20261206T234935Z-mobile-photos/3992739000245432759-saved.html",
+      "current_snapshot": "runs/20261206T234935Z-mobile-photos/3992739000245432759-saved.html",
+      "current_sha256": "baafa29d068525133d2e948e43d7bd4963c41523582d53136c76942118bb9736",
+      "last_verified_at": "2026-12-07T00:07:57.353728+00:00",
       "design_status": "approved_batch_saved_verified",
       "price_scope": "Published live headline and exact unsold unit/group, retaining Under Contract until Sold",
-      "subject_verified_at": "2026-12-06T21:47:10.291435+00:00"
+      "subject_verified_at": "2026-12-06T21:47:10.291435+00:00",
+      "mobile_photo_layout": "full_width_above_details_at_620px"
+    },
+    {
+      "id": "3992739000247181367",
+      "name": "Lot 16 Aarts Estate Tuakau - Investor",
+      "subject": "Lot 16 Aarts Estate, Auckland | Investment Inquiry.",
+      "folder_id": "3992739000099673465",
+      "category": "static",
+      "content_type": "html",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/lot-16-aarts-estate-tuakau-auckland",
+      "related_urls": [
+        "https://www.thepropertyfactory.co.nz/property/lot-18-aarts-estate-tuakau-auckland",
+        "https://www.thepropertyfactory.co.nz/property/lot-17-aarts-estate-tuakau-auckland",
+        "https://www.thepropertyfactory.co.nz/property/114-coronation-road-mangere-bridge-auckland"
+      ],
+      "scope": "listing_enquiry",
+      "audience": "investor",
+      "route_key": null,
+      "sync_enabled": true,
+      "price_check_enabled": true,
+      "price_scope_state": "eligible",
+      "design_manifest": "design-manifests.json",
+      "saved_html": "runs/20261206T234935Z-mobile-photos/3992739000247181367-saved.html",
+      "current_snapshot": "runs/20261206T234935Z-mobile-photos/3992739000247181367-saved.html",
+      "current_sha256": "da1f291f6df4bf805845f400223dc6e07f5a59e551d8f43635ddd13ddcf81f27",
+      "last_verified_at": "2026-12-07T00:07:57.353728+00:00",
+      "design_status": "approved_batch_saved_verified",
+      "mobile_photo_layout": "full_width_above_details_at_620px"
+    },
+    {
+      "id": "3992739000246881030",
+      "name": "Lot 18 Aarts Estate Tuakau - Investor",
+      "subject": "Lot 18 Aarts Estate, Auckland | Investment Inquiry.",
+      "folder_id": "3992739000099673465",
+      "category": "static",
+      "content_type": "html",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/lot-18-aarts-estate-tuakau-auckland",
+      "related_urls": [
+        "https://www.thepropertyfactory.co.nz/property/lot-16-aarts-estate-tuakau-auckland",
+        "https://www.thepropertyfactory.co.nz/property/lot-17-aarts-estate-tuakau-auckland",
+        "https://www.thepropertyfactory.co.nz/property/114-coronation-road-mangere-bridge-auckland"
+      ],
+      "scope": "listing_enquiry",
+      "audience": "investor",
+      "route_key": null,
+      "sync_enabled": true,
+      "price_check_enabled": true,
+      "price_scope_state": "eligible",
+      "design_manifest": "design-manifests.json",
+      "saved_html": "runs/20261206T234935Z-mobile-photos/3992739000246881030-saved.html",
+      "current_snapshot": "runs/20261206T234935Z-mobile-photos/3992739000246881030-saved.html",
+      "current_sha256": "5b4ed2fa80e15f6bced9f2e15619732e965c929488aac2bbda99bf13dc128472",
+      "last_verified_at": "2026-12-07T00:07:57.353728+00:00",
+      "design_status": "approved_batch_saved_verified",
+      "mobile_photo_layout": "full_width_above_details_at_620px"
     }
   ],
   "properties": [
