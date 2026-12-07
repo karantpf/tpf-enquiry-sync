@@ -122,3 +122,9 @@ Deliver the final ZIP, subjects/preheaders and the verified Zoho draft name, ID 
 
 
 
+
+## Investor cash-flow caption — approved by Karan,8 December 2026
+
+For a negative weekly cash-flow figure whose analysis is verified as fully borrowed, use this exact caption: **Estimated weekly shortfall, assuming 100% borrowing**. This replaces “Estimated weekly shortfall (based on 100% lending)” and the shorter unqualified caption for that verified scenario. Keep the published cash-flow amount/range, its sign and the surrounding design unchanged. Do not recalculate figures or copy Whiteleigh’s −$130 into another property. Use the exact live website’s financial figures; a linked analysis can establish the borrowing basis but does not override differing live figures.
+
+Apply this wording in future investor email builds and substantive revisions when the same fully borrowed basis is verified for the featured property/unit/group. Retain a different sourced basis where applicable. If the basis is unknown, do not assert 100%; omit that qualifier and record the missing evidence for review. Owner/FHB emails remain without investor figures. A caption update does not authorize emails, activation or routing changes.
