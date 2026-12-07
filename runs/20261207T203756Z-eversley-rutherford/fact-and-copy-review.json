@@ -1,0 +1,60 @@
+{
+  "buyer_brief": {
+    "audience": "combined first-home-buyer/owner-occupier",
+    "featured_group": "Unsold3-bedroom,2-bathroom,106m2homes with1off-streetcarpark;UnderContract retained untilSold",
+    "asking_price": 575000,
+    "hook": "Three-bedroom flexibility in established Waimataitai",
+    "differentiators": [
+      "three bedrooms for family/guests/homeoffice",
+      "two bathrooms",
+      "106m2internal area and off-street parking"
+    ],
+    "optional_omissions": [
+      "freehold tenure not reasserted without current source",
+      "garage claim in older general email rejected by current stock:carpark",
+      "unverified employment/port/economic statistics omitted"
+    ],
+    "hero": "Exact approved JPEG delivery of live listing AVIF;artist impression labelled in alt",
+    "completion": "Q1 2027"
+  },
+  "claim_ledger": [
+    {
+      "claim": "3bedrooms;2bathrooms;106m2;1off-streetcarpark;$575000",
+      "audience": "owner/FHB",
+      "unit_scope": "matching unsold3bedroomgroup",
+      "source_url": "https://www.thepropertyfactory.co.nz/property/2-eversley-street-waimataitai-timaru",
+      "source_locator": "exact published unsold stock rows",
+      "excerpt": "[{'Beds': '3 BR', 'Baths': '2 BA', 'Stage': 'Stage One', 'Price': 575000, 'Lot': '95', 'Unit/Lot': '2', 'Internal': 106, 'Status': 'Available', 'Car Park': '1 Carpark'}, {'Beds': '3 BR', 'Baths': '2 BA', 'Stage': 'Stage One', 'Price': 575000, 'Lot': '150', 'Unit/Lot': '1', 'Internal': 106, 'Status': 'Under Contract', 'Car Park': '1 Carpark'}, {'Beds': '3 BR', 'Baths': '2 BA', 'Stage': 'Stage Two', 'Price': 575000, 'Lot': '156', 'Unit/Lot': '5', 'Internal': 106, 'Status': 'Available', 'Car Park': '1 Carpark'}, {'Beds': '3 BR', 'Baths': '2 BA', 'Stage': 'Stage Two', 'Price': 575000, 'Lot': '106', 'Unit/Lot': '4', 'Internal': 106, 'Status': 'Available', 'Car Park': '1 Carpark'}]",
+      "checked_at": "2026-12-07T20:38:31.716901+00:00",
+      "status": "verified"
+    },
+    {
+      "claim": "Established Waimataitai;access to centralTimaru andCarolineBay",
+      "audience": "owner/FHB",
+      "unit_scope": "matching unsold3bedroomgroup",
+      "source_url": "https://www.thepropertyfactory.co.nz/property/2-eversley-street-waimataitai-timaru",
+      "source_locator": "primary property description",
+      "excerpt": "development in established suburb;easy access to centralTimaru;coastline aroundCarolineBay",
+      "checked_at": "2026-12-07T20:38:31.716901+00:00",
+      "status": "verified"
+    },
+    {
+      "claim": "Estimated completion:Q1 2027",
+      "audience": "owner/FHB",
+      "unit_scope": "matching unsold3bedroomgroup",
+      "source_url": "https://www.thepropertyfactory.co.nz/property/2-eversley-street-waimataitai-timaru",
+      "source_locator": "fs-list-field=completion",
+      "excerpt": "Q1 2027",
+      "checked_at": "2026-12-07T20:38:31.716901+00:00",
+      "status": "verified"
+    }
+  ],
+  "feature_benefit_inference": "Three bedrooms can be used for family,guests orhomeoffice;no new physical feature implied",
+  "editorial_review": "Owner copy omits investor figures/financial outcomes;CTA followsintro;no garage orunsupported employmentclaims",
+  "existing_template_audience_decision": "Legacy general Eversley combines buyer and investor/economic copy and incorrectly saysgarage;preserved as separate general email. No dedicated owner/FHB template found across unrestricted metadata/drafts. Rutherford pair and Eversley investor already exist;do not duplicate.",
+  "existing_ids": {
+    "eversley_investor": "3992739000252299182",
+    "rutherford_owner": "3992739000245432756",
+    "rutherford_investor": "3992739000245432759"
+  }
+}
