@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06T13:40:42.417501+00:00",
+  "checked_at": "2026-12-07T01:42:21.683212+00:00",
   "scope": "live and in-use templates remain eligible regardless of editor; unsupported edits are blocked, not excluded",
   "legacy_editor_update": "NOT_SUPPORTED",
   "direct_probe_ids": [
@@ -13,12 +13,13 @@
     "3992739000206234913",
     "3992739000211098161",
     "3992739000216248174",
-    "3992739000219959636"
+    "3992739000219959636",
+    "3992739000236088292"
   ],
-  "browser_fallback": "same runtime failure confirmed this run",
+  "browser_fallback": "Retried; fails before connection: gaas-browser node_repl sandbox cannot be disabled",
   "native_inline_image_qa": "saved-template generate preview without record_id yields verified HTTP200 images; compare fresh read-time CID aliases by persisted file_name/file_size; never change image bindings",
   "remediation": "working Zoho UI/editor or compatible API required; preserve existing design/type/attachments, never clone/convert to get around limitation",
-  "last_probe_run": "20261206T133441Z",
+  "last_probe_run": "20261207T012816Z",
   "same_legacy_editor_with_additional_availability_hold_ids": [
     "3992739000236088292"
   ]

@@ -197,7 +197,7 @@
           "kind": "property_card",
           "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-hillier&\")]]//p[@class=\"home-price\"]",
           "url": "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
-          "price": "$559,000–$659,000",
+          "price": "$559,000\u2013$659,000",
           "scope": "Available stock min/max"
         },
         {
@@ -211,7 +211,7 @@
           "kind": "property_card",
           "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-forsyth&\")]]//p[@class=\"home-price\"]",
           "url": "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch",
-          "price": "$539,000–$555,000",
+          "price": "$539,000\u2013$555,000",
           "scope": "Available stock min/max"
         }
       ],
@@ -255,15 +255,15 @@
       "design_status": "approved_equal_property_generic",
       "design_manifest": "design-manifests.json",
       "design_manifest_id": "3992739000251792041",
-      "current_snapshot": "runs/20261206T234935Z-mobile-photos/3992739000251792041-saved.html",
+      "current_snapshot": "runs/20261207T012816Z/price-edits/3992739000251792041-saved.html",
       "price_check_enabled": true,
       "exclusion_reason": null,
       "design_changes_authorized": true,
       "price_scope_state": "eligible",
       "subject_verified_at": "2026-12-06T21:47:10.291435+00:00",
-      "saved_html": "runs/20261206T234935Z-mobile-photos/3992739000251792041-saved.html",
-      "current_sha256": "87e54d7414763a0e1c59040fd1ca8a8c772aae6e7da312b6c25eb85ecdd0e877",
-      "last_verified_at": "2026-12-07T00:07:57.353728+00:00",
+      "saved_html": "runs/20261207T012816Z/price-edits/3992739000251792041-saved.html",
+      "current_sha256": "2441e2c59db264a1a328374162601d6187edba839a16985d418d42c15d62daf2",
+      "last_verified_at": "2026-12-07T01:38:02.543902+00:00",
       "mobile_photo_layout": "full_width_above_details_at_620px"
     },
     {
@@ -302,21 +302,21 @@
         {
           "kind": "comparison",
           "url": "https://www.thepropertyfactory.co.nz/property/328-330-armagh-street-christchurch-central-christchurch",
-          "price": "$899,000–$919,000",
+          "price": "$899,000\u2013$919,000",
           "xpath": "//a[contains(@href,\"utm_content=compare-armagh&\")]/following-sibling::p[2]",
           "scope": "published development price/range"
         },
         {
           "kind": "comparison",
           "url": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
-          "price": "$629,000–$829,000",
+          "price": "$629,000\u2013$829,000",
           "xpath": "//a[contains(@href,\"utm_content=compare-oxford&\")]/following-sibling::p[2]",
           "scope": "published development price/range"
         },
         {
           "kind": "comparison",
           "url": "https://www.thepropertyfactory.co.nz/property/287-barbadoes-street-christchurch-central-christchurch",
-          "price": "$679,000–$719,000",
+          "price": "$679,000\u2013$719,000",
           "xpath": "//a[contains(@href,\"utm_content=compare-barbadoes&\")]/following-sibling::p[2]",
           "scope": "published development price/range"
         }
@@ -478,7 +478,7 @@
         {
           "kind": "comparison",
           "url": "https://www.thepropertyfactory.co.nz/property/29-berry-street-st-albans-christchurch",
-          "price": "$435,000–$460,000",
+          "price": "$435,000\u2013$460,000",
           "xpath": "//a[contains(@href,\"utm_content=compare-berry&\")]/following-sibling::p[2]",
           "scope": "published development price/range"
         },
@@ -546,7 +546,7 @@
     },
     {
       "id": "3992739000251769061",
-      "name": "Enquiry - 46–48 Rosebery Street - Investor",
+      "name": "Enquiry - 46\u201348 Rosebery Street - Investor",
       "subject": "46-48 Rosebery Street, Christchurch | Investment Inquiry.",
       "category": "static",
       "associated": false,
@@ -563,7 +563,7 @@
         "https://www.thepropertyfactory.co.nz/property/44-golf-links-road-shirley-christchurch",
         "https://www.thepropertyfactory.co.nz/property/60-division-street-riccarton-christchurch"
       ],
-      "route_key": "46–48 Rosebery Street",
+      "route_key": "46\u201348 Rosebery Street",
       "scope": "listing_enquiry",
       "price_mentions": [],
       "baseline_sha256": "b00df9e4fa27ef50f92503d3388474e8a4212d417c644cb0a44007dae46ab48b",
@@ -694,7 +694,7 @@
     },
     {
       "id": "3992739000251807006",
-      "name": "Enquiry - 46–48 Rosebery Street - FHB and Owner-Occupier",
+      "name": "Enquiry - 46\u201348 Rosebery Street - FHB and Owner-Occupier",
       "subject": "Your Rosebery Street enquiry | Spreydon homes",
       "category": "static",
       "associated": false,
@@ -711,7 +711,7 @@
         "https://www.thepropertyfactory.co.nz/property/138-simeon-street-spreydon-christchurch",
         "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch"
       ],
-      "route_key": "46–48 Rosebery Street",
+      "route_key": "46\u201348 Rosebery Street",
       "scope": "listing_enquiry",
       "price_mentions": [],
       "baseline_sha256": "665f33b4a99917f4dba923c4c9e61b44ae183f2631613b04c2d32b6ed8c00b05",
@@ -728,7 +728,7 @@
         {
           "kind": "comparison",
           "url": "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
-          "price": "$559,000–$659,000",
+          "price": "$559,000\u2013$659,000",
           "xpath": "//a[contains(@href,\"utm_content=compare-hillier&\")]/following-sibling::p[2]",
           "scope": "published development price/range"
         },
@@ -742,7 +742,7 @@
         {
           "kind": "comparison",
           "url": "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch",
-          "price": "$539,000–$689,000",
+          "price": "$539,000\u2013$689,000",
           "xpath": "//a[contains(@href,\"utm_content=compare-forsyth&\")]/following-sibling::p[2]",
           "scope": "published development price/range"
         }
@@ -777,8 +777,8 @@
           "price_hold": false
         }
       ],
-      "current_snapshot": "runs/20261206T234935Z-mobile-photos/3992739000251807006-saved.html",
-      "current_sha256": "51217319627de3f446dbe371b6edc77660e018c8813cee698d0359aefbee9447",
+      "current_snapshot": "runs/20261207T012816Z/price-edits/3992739000251807006-saved.html",
+      "current_sha256": "54d0d0046ad10a81f19908da00b84a5a12bf64a0781d9216635c552fc3d074ee",
       "related_links_verified": true,
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:39.034038+00:00",
@@ -790,8 +790,8 @@
       "exclusion_reason": null,
       "design_changes_authorized": true,
       "price_scope_state": "eligible",
-      "saved_html": "runs/20261206T234935Z-mobile-photos/3992739000251807006-saved.html",
-      "last_verified_at": "2026-12-07T00:07:57.353728+00:00",
+      "saved_html": "runs/20261207T012816Z/price-edits/3992739000251807006-saved.html",
+      "last_verified_at": "2026-12-07T01:38:02.543902+00:00",
       "mobile_photo_layout": "full_width_above_details_at_620px"
     },
     {
@@ -830,21 +830,21 @@
         {
           "kind": "comparison",
           "url": "https://www.thepropertyfactory.co.nz/property/27-29-kilmarnock-street-riccarton-christchurch",
-          "price": "$599,000–$999,000",
+          "price": "$599,000\u2013$999,000",
           "xpath": "//a[contains(@href,\"utm_content=compare-kilmarnock&\")]/following-sibling::p[2]",
           "scope": "published development price/range"
         },
         {
           "kind": "comparison",
           "url": "https://www.thepropertyfactory.co.nz/property/15-picton-avenue-riccarton-christchurch",
-          "price": "$639,000–$859,000",
+          "price": "$639,000\u2013$859,000",
           "xpath": "//a[contains(@href,\"utm_content=compare-picton&\")]/following-sibling::p[2]",
           "scope": "published development price/range"
         },
         {
           "kind": "comparison",
           "url": "https://www.thepropertyfactory.co.nz/property/canopy-55-deans-avenue-addington-christchurch",
-          "price": "$709,000–$1,109,000",
+          "price": "$709,000\u2013$1,109,000",
           "xpath": "//a[contains(@href,\"utm_content=compare-canopy&\")]/following-sibling::p[2]",
           "scope": "published development price/range"
         }
@@ -899,7 +899,7 @@
     {
       "id": "3992739000251789033",
       "name": "Enquiry - 11 Hobson Street - FHB and Owner-Occupier",
-      "subject": "11 Hobson Street, Hamilton — Brochure & Availability.",
+      "subject": "11 Hobson Street, Hamilton \u2014 Brochure & Availability.",
       "category": "static",
       "associated": false,
       "content_type": "html",
@@ -919,8 +919,8 @@
       "scope": "listing_enquiry",
       "price_mentions": [
         "$599,000",
-        "$599,000–$619,000",
-        "$599,000–$699,000",
+        "$599,000\u2013$619,000",
+        "$599,000\u2013$699,000",
         "$599,000"
       ],
       "baseline_sha256": "cea49fb0b055b1b81710ea9be709a41eda8a2c97d0190d6471e65907682298bf",
@@ -937,14 +937,14 @@
         {
           "kind": "comparison",
           "url": "https://www.thepropertyfactory.co.nz/property/54-rutherford-street-chedworth-hamilton",
-          "price": "$599,000–$619,000",
+          "price": "$599,000\u2013$619,000",
           "xpath": "//a[contains(@href,\"utm_content=compare-rutherford&\")]/following-sibling::p[2]",
           "scope": "published development price/range"
         },
         {
           "kind": "comparison",
           "url": "https://www.thepropertyfactory.co.nz/property/68-storey-avenue-forest-lake-hamilton",
-          "price": "$599,000–$699,000",
+          "price": "$599,000\u2013$699,000",
           "xpath": "//a[contains(@href,\"utm_content=compare-storey&\")]/following-sibling::p[2]",
           "scope": "published development price/range"
         },
@@ -1034,14 +1034,14 @@
         {
           "kind": "comparison",
           "url": "https://www.thepropertyfactory.co.nz/property/54-rutherford-street-chedworth-hamilton",
-          "price": "$599,000–$619,000",
+          "price": "$599,000\u2013$619,000",
           "xpath": "//a[contains(@href,\"utm_content=compare-rutherford&\")]/following-sibling::p[2]",
           "scope": "published development price/range"
         },
         {
           "kind": "comparison",
           "url": "https://www.thepropertyfactory.co.nz/property/68-storey-avenue-forest-lake-hamilton",
-          "price": "$599,000–$699,000",
+          "price": "$599,000\u2013$699,000",
           "xpath": "//a[contains(@href,\"utm_content=compare-storey&\")]/following-sibling::p[2]",
           "scope": "published development price/range"
         },
@@ -1271,21 +1271,21 @@
         {
           "kind": "comparison",
           "url": "https://www.thepropertyfactory.co.nz/property/300-310-manchester-street-christchurch-central-christchurch",
-          "price": "$599,000–$1,199,000",
+          "price": "$599,000\u2013$1,199,000",
           "xpath": "//a[contains(@href,\"utm_content=compare-manchester&\")]/following-sibling::p[2]",
           "scope": "published development price/range"
         },
         {
           "kind": "comparison",
           "url": "https://www.thepropertyfactory.co.nz/property/328-330-armagh-street-christchurch-central-christchurch",
-          "price": "$899,000–$919,000",
+          "price": "$899,000\u2013$919,000",
           "xpath": "//a[contains(@href,\"utm_content=compare-armagh&\")]/following-sibling::p[2]",
           "scope": "published development price/range"
         },
         {
           "kind": "comparison",
           "url": "https://www.thepropertyfactory.co.nz/property/300-hereford-street-christchurch-central-christchurch",
-          "price": "$459,000–$479,000",
+          "price": "$459,000\u2013$479,000",
           "xpath": "//a[contains(@href,\"utm_content=compare-hereford&\")]/following-sibling::p[2]",
           "scope": "published development price/range"
         }
@@ -1373,21 +1373,21 @@
         {
           "kind": "comparison",
           "url": "https://www.thepropertyfactory.co.nz/property/coe-street-halswell-christchurch",
-          "price": "$679,000–$939,000",
+          "price": "$679,000\u2013$939,000",
           "xpath": "//a[contains(@href,\"utm_content=compare-coe&\")]/following-sibling::p[2]",
           "scope": "published development price/range"
         },
         {
           "kind": "comparison",
           "url": "https://www.thepropertyfactory.co.nz/property/52-creekside-drive-halswell-christchurch",
-          "price": "$735,000–$765,000",
+          "price": "$735,000\u2013$765,000",
           "xpath": "//a[contains(@href,\"utm_content=compare-creekside&\")]/following-sibling::p[2]",
           "scope": "published development price/range"
         },
         {
           "kind": "comparison",
           "url": "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
-          "price": "$559,000–$659,000",
+          "price": "$559,000\u2013$659,000",
           "xpath": "//a[contains(@href,\"utm_content=compare-hillier&\")]/following-sibling::p[2]",
           "scope": "published development price/range"
         }
@@ -1414,8 +1414,8 @@
           "price_hold": false
         }
       ],
-      "current_snapshot": "runs/20261206T234935Z-mobile-photos/3992739000251809014-saved.html",
-      "current_sha256": "ec63a37657a514c0f4f3723a125e989a17670807a409200ee4d7e3520e097fee",
+      "current_snapshot": "runs/20261207T012816Z/price-edits/3992739000251809014-saved.html",
+      "current_sha256": "bba632c2184f531b9d9e1d4329d67ccc549843f81e028c6bf0cf5d4289b37bee",
       "related_links_verified": true,
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:39.507490+00:00",
@@ -1427,8 +1427,8 @@
       "exclusion_reason": null,
       "design_changes_authorized": true,
       "price_scope_state": "eligible",
-      "saved_html": "runs/20261206T234935Z-mobile-photos/3992739000251809014-saved.html",
-      "last_verified_at": "2026-12-07T00:07:57.353728+00:00",
+      "saved_html": "runs/20261207T012816Z/price-edits/3992739000251809014-saved.html",
+      "last_verified_at": "2026-12-07T01:38:02.543902+00:00",
       "mobile_photo_layout": "full_width_above_details_at_620px"
     },
     {
@@ -1541,21 +1541,21 @@
         {
           "kind": "comparison",
           "url": "https://www.thepropertyfactory.co.nz/property/103-warden-street-richmond-christchurch",
-          "price": "$499,000–$639,000",
+          "price": "$499,000\u2013$639,000",
           "xpath": "//a[contains(@href,\"utm_content=compare-warden&\")]/following-sibling::p[2]",
           "scope": "published development price/range"
         },
         {
           "kind": "comparison",
           "url": "https://www.thepropertyfactory.co.nz/property/104-north-parade-richmond-christchurch",
-          "price": "$599,000–$659,000",
+          "price": "$599,000\u2013$659,000",
           "xpath": "//a[contains(@href,\"utm_content=compare-north&\")]/following-sibling::p[2]",
           "scope": "published development price/range"
         },
         {
           "kind": "comparison",
           "url": "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
-          "price": "$569,000–$589,000",
+          "price": "$569,000\u2013$589,000",
           "xpath": "//a[contains(@href,\"utm_content=compare-warrington&\")]/following-sibling::p[2]",
           "scope": "published development price/range"
         }
@@ -1590,8 +1590,8 @@
           "price_hold": false
         }
       ],
-      "current_snapshot": "runs/20261206T234935Z-mobile-photos/3992739000251769056-saved.html",
-      "current_sha256": "0d3fe75d12055e89546ad5b05a15ea7b4c5f181986a4aa51f8a037126572531d",
+      "current_snapshot": "runs/20261207T012816Z/price-edits/3992739000251769056-saved.html",
+      "current_sha256": "1f75a15059b57ed91d25b0a90b075ca6798dab4620ac932f78aa0e4c4f6caded",
       "related_links_verified": true,
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:38.168742+00:00",
@@ -1603,8 +1603,8 @@
       "exclusion_reason": null,
       "design_changes_authorized": true,
       "price_scope_state": "eligible",
-      "saved_html": "runs/20261206T234935Z-mobile-photos/3992739000251769056-saved.html",
-      "last_verified_at": "2026-12-07T00:07:57.353728+00:00",
+      "saved_html": "runs/20261207T012816Z/price-edits/3992739000251769056-saved.html",
+      "last_verified_at": "2026-12-07T01:38:02.543902+00:00",
       "mobile_photo_layout": "full_width_above_details_at_620px"
     },
     {
@@ -1636,7 +1636,7 @@
           "amounts": [
             "$2,395,000"
           ],
-          "text_excerpt": "Home 1: four bedrooms, a double internal-access garage and space to entertain. Asking $2,395,000.͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌",
+          "text_excerpt": "Home 1: four bedrooms, a double internal-access garage and space to entertain. Asking $2,395,000.\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c",
           "locator": "/html/body/div",
           "property_url": "https://www.thepropertyfactory.co.nz/property/163-deans-avenue-riccarton-christchurch",
           "mapping_status": "requires unit/context verification"
@@ -1698,7 +1698,7 @@
             "$950",
             "$2,195,000"
           ],
-          "text_excerpt": "Home 2: three bedrooms, double garaging and a dated $950-per-week rental appraisal. Asking $2,195,000.͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌",
+          "text_excerpt": "Home 2: three bedrooms, double garaging and a dated $950-per-week rental appraisal. Asking $2,195,000.\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c",
           "locator": "/html/body/div",
           "property_url": "https://www.thepropertyfactory.co.nz/property/163-deans-avenue-riccarton-christchurch",
           "mapping_status": "requires unit/context verification"
@@ -1796,7 +1796,7 @@
             "$719,000",
             "$1,079,000"
           ],
-          "text_excerpt": "$719,000 – $1,079,000",
+          "text_excerpt": "$719,000 \u2013 $1,079,000",
           "locator": "/html/body/div/table/tbody/tr/td/table/tbody/tr/td/div/table/tbody/tr[11]/td/div/table/tbody/tr/td/div[1]/font[1]/span/p[1]/span[3]",
           "property_url": null,
           "mapping_status": "requires unit/context verification"
@@ -1855,7 +1855,7 @@
             "$1,695,000,",
             "$790"
           ],
-          "text_excerpt": "Home 2: $1,695,000, internal-access garaging and a $790/week rental estimate dated 5 June 2026.͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌",
+          "text_excerpt": "Home 2: $1,695,000, internal-access garaging and a $790/week rental estimate dated 5 June 2026.\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c",
           "locator": "/html/body/div",
           "property_url": "https://www.thepropertyfactory.co.nz/property/88-office-road-merivale-christchurch",
           "mapping_status": "requires unit/context verification"
@@ -1882,7 +1882,7 @@
           "amounts": [
             "$1,695,000"
           ],
-          "text_excerpt": "Considering a new-build investment in Merivale? Home 2 at 88 Office Road pairs three bedrooms, two full bathrooms plus a separate WC, and an internal-access garage with a $1,695,000 asking price. Merivale Mall and St George’s Hospital are nearby.",
+          "text_excerpt": "Considering a new-build investment in Merivale? Home 2 at 88 Office Road pairs three bedrooms, two full bathrooms plus a separate WC, and an internal-access garage with a $1,695,000 asking price. Merivale Mall and St George\u2019s Hospital are nearby.",
           "locator": "/html/body/table/tbody/tr/td/table[1]/tbody/tr[8]/td/p[2]",
           "property_url": "https://www.thepropertyfactory.co.nz/property/88-office-road-merivale-christchurch",
           "mapping_status": "requires unit/context verification"
@@ -1891,7 +1891,7 @@
           "amounts": [
             "$790"
           ],
-          "text_excerpt": "Wolfbrook Property Management’s appraisal dated 5 June 2026 estimates $790 per week for Home 2. It was prepared without a site visit, may change with the market and is not guaranteed.",
+          "text_excerpt": "Wolfbrook Property Management\u2019s appraisal dated 5 June 2026 estimates $790 per week for Home 2. It was prepared without a site visit, may change with the market and is not guaranteed.",
           "locator": "/html/body/table/tbody/tr/td/table[1]/tbody/tr[10]/td/table/tbody/tr/td[2]/p[1]",
           "property_url": "https://www.thepropertyfactory.co.nz/property/88-office-road-merivale-christchurch",
           "mapping_status": "requires unit/context verification"
@@ -1940,7 +1940,7 @@
           "amounts": [
             "$1,695,000"
           ],
-          "text_excerpt": "Home 2 at 88 Office Road: open-plan living, private outdoor space and a freehold title. $1,695,000.͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌",
+          "text_excerpt": "Home 2 at 88 Office Road: open-plan living, private outdoor space and a freehold title. $1,695,000.\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c",
           "locator": "/html/body/div",
           "property_url": "https://www.thepropertyfactory.co.nz/property/88-office-road-merivale-christchurch",
           "mapping_status": "requires unit/context verification"
@@ -1980,7 +1980,7 @@
     {
       "id": "3992739000248319002",
       "name": "245 Grange Road Tauranga - Investor",
-      "subject": "Otūmoetai investment: two-bed homes from $719,000",
+      "subject": "Ot\u016bmoetai investment: two-bed homes from $719,000",
       "category": "static",
       "associated": false,
       "content_type": "html",
@@ -2009,7 +2009,7 @@
           "amounts": [
             "$680"
           ],
-          "text_excerpt": "Two bathrooms, an off-street car park and a $680-per-week rental appraisal dated 14 October 2026.͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌",
+          "text_excerpt": "Two bathrooms, an off-street car park and a $680-per-week rental appraisal dated 14 October 2026.\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c",
           "locator": "/html/body/div",
           "property_url": "https://www.thepropertyfactory.co.nz/property/245-grange-road-otumoetai-tauranga",
           "mapping_status": "requires unit/context verification"
@@ -2143,7 +2143,7 @@
           "amounts": [
             "$819,000,"
           ],
-          "text_excerpt": "New-build freehold homes from $819,000, with Riccarton amenities and practical tenant features.͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌",
+          "text_excerpt": "New-build freehold homes from $819,000, with Riccarton amenities and practical tenant features.\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c",
           "locator": "/html/body/div/div",
           "property_url": "https://www.thepropertyfactory.co.nz/property/15-picton-avenue-riccarton-christchurch",
           "mapping_status": "requires unit/context verification"
@@ -2210,7 +2210,7 @@
           "amounts": [
             "$819,000,"
           ],
-          "text_excerpt": "Three-bedroom homes from $819,000, with north-facing balconies and Hagley Park approximately 600m away.͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌",
+          "text_excerpt": "Three-bedroom homes from $819,000, with north-facing balconies and Hagley Park approximately 600m away.\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c\u00a0\u034f\u200c",
           "locator": "/html/body/div",
           "property_url": "https://www.thepropertyfactory.co.nz/property/15-picton-avenue-riccarton-christchurch",
           "mapping_status": "requires unit/context verification"
@@ -2334,7 +2334,7 @@
           "amounts": [
             "$539,000"
           ],
-          "text_excerpt": "• Price range: $539,000",
+          "text_excerpt": "\u2022 Price range: $539,000",
           "locator": "/html/body/div[2]/div[2]/font/span[1]",
           "property_url": "https://www.thepropertyfactory.co.nz/property/11-cargill-place-richmond-christchurch",
           "mapping_status": "requires unit/context verification"
@@ -2544,7 +2544,7 @@
           "amounts": [
             "$549,000"
           ],
-          "text_excerpt": "• Price range: $549,000",
+          "text_excerpt": "\u2022 Price range: $549,000",
           "locator": "/html/body/div/div[1]/font[2]/span[1]",
           "property_url": "https://www.thepropertyfactory.co.nz/property/11-cargill-place-richmond-christchurch",
           "mapping_status": "requires unit/context verification"
@@ -2793,7 +2793,7 @@
     },
     {
       "id": "3992739000163998239",
-      "name": "48 Tennessee Avenue, Māngere East, Auckland - tease",
+      "name": "48 Tennessee Avenue, M\u0101ngere East, Auckland - tease",
       "subject": "VIP sneak peak - New Release at Tennessee Avenue, Mangere East, Auckland from $599,000",
       "category": "static",
       "associated": false,
@@ -3877,7 +3877,7 @@
       "content_type": "html",
       "folder_id": "3992739000110561098",
       "snapshot": "runs/generic-additions-2026-12-04/saved/rolleston-house-land.html",
-      "current_snapshot": "runs/20261206T234935Z-mobile-photos/3992739000252019012-saved.html",
+      "current_snapshot": "runs/20261207T012816Z/price-edits/3992739000252019012-saved.html",
       "primary_url": null,
       "primary_match": "generic campaign / collection",
       "related_urls": [
@@ -3910,7 +3910,7 @@
           "kind": "property_card",
           "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-coe&\")]]//p[@class=\"home-price\"]",
           "url": "https://www.thepropertyfactory.co.nz/property/coe-street-halswell-christchurch",
-          "price": "$679,000–$929,000",
+          "price": "$679,000\u2013$929,000",
           "scope": "minimum and maximum of explicit Available stock rows"
         },
         {
@@ -3927,9 +3927,9 @@
       "design_changes_authorized": true,
       "price_scope_state": "eligible",
       "subject_verified_at": "2026-12-06T21:47:10.291435+00:00",
-      "saved_html": "runs/20261206T234935Z-mobile-photos/3992739000252019012-saved.html",
-      "current_sha256": "2c55b743e8231480d051d704bbae3912ec4f11beedc96e71435e4bdb62ccc0b2",
-      "last_verified_at": "2026-12-07T00:07:57.353728+00:00",
+      "saved_html": "runs/20261207T012816Z/price-edits/3992739000252019012-saved.html",
+      "current_sha256": "355bbc1a5a19f2e4542d43a2819dfd86ff7cd85abd9aef37a517f23f9e385e11",
+      "last_verified_at": "2026-12-07T01:38:02.543902+00:00",
       "mobile_photo_layout": "full_width_above_details_at_620px"
     },
     {
@@ -3940,7 +3940,7 @@
       "content_type": "html",
       "folder_id": "3992739000110561098",
       "snapshot": "runs/generic-equal-weight-pilot/saved.html",
-      "current_snapshot": "runs/20261206T234935Z-mobile-photos/3992739000252046032-saved.html",
+      "current_snapshot": "runs/20261207T012816Z/price-edits/3992739000252046032-saved.html",
       "primary_url": null,
       "primary_match": "generic campaign / collection",
       "related_urls": [
@@ -3967,7 +3967,7 @@
         {
           "kind": "property_card",
           "url": "https://www.thepropertyfactory.co.nz/property/1-mangahoe-road-mount-wellington-auckland",
-          "price": "$795,000–$925,000",
+          "price": "$795,000\u2013$925,000",
           "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-mangahoe&\")]]//p[@class=\"home-price\"]",
           "scope": "minimum and maximum of explicit Available stock rows"
         },
@@ -3981,14 +3981,14 @@
         {
           "kind": "property_card",
           "url": "https://www.thepropertyfactory.co.nz/property/2-william-avenue-cole-place-manurewa-auckland",
-          "price": "$539,000–$579,000",
+          "price": "$539,000\u2013$579,000",
           "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-william&\")]]//p[@class=\"home-price\"]",
           "scope": "minimum and maximum of explicit Available stock rows"
         },
         {
           "kind": "property_card",
           "url": "https://www.thepropertyfactory.co.nz/property/82-beach-haven-road-beach-haven-auckland",
-          "price": "$699,000–$849,000",
+          "price": "$699,000\u2013$849,000",
           "xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-beachhaven&\")]]//p[@class=\"home-price\"]",
           "scope": "minimum and maximum of explicit Available stock rows"
         }
@@ -3999,9 +3999,9 @@
       "design_changes_authorized": false,
       "price_scope_state": "eligible",
       "subject_verified_at": "2026-12-06T21:47:10.291435+00:00",
-      "saved_html": "runs/20261206T234935Z-mobile-photos/3992739000252046032-saved.html",
-      "current_sha256": "459f49fe1f05cba18850004b970e34c3946f81892e4cade6b2e57d56482d2e42",
-      "last_verified_at": "2026-12-07T00:07:57.353728+00:00",
+      "saved_html": "runs/20261207T012816Z/price-edits/3992739000252046032-saved.html",
+      "current_sha256": "b7a8a1a0bfb25e7bb75fb8b92a32f43b96f26ba00c5e5584752d1bf2f621c7f7",
+      "last_verified_at": "2026-12-07T01:38:02.543902+00:00",
       "mobile_photo_layout": "full_width_above_details_at_620px"
     },
     {
@@ -4767,7 +4767,7 @@
     {
       "url": "https://www.thepropertyfactory.co.nz/property/103-warden-street-richmond-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/103-warden-street-richmond-christchurch",
-      "checked_at": "2026-12-06T13:36:33.328574+00:00",
+      "checked_at": "2026-12-07T01:30:36.258300+00:00",
       "title": "103 Warden Street, Richmond, Christchurch",
       "status": "active",
       "category": "current-properties",
@@ -4861,15 +4861,15 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "62a0c06d58be689019defa67c1c8bc89e2ced1452a1a29ca0bd206931ba6c2d4",
-      "snapshot_sha256": "5e55c6c4935c7241e81e160b4e476016fe156f8f6dbaa489fc86f14b666385a4",
+      "source_sha256": "03d0d267526ed628181d04610540d20b19e7d4004336f39902ecc7f51aabca98",
+      "snapshot_sha256": "aeb266b93466e499fe3a8b2467baada5557ac118f7f02c701ff79222b23f01b2",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261206T133441Z/listings/103-warden-street-richmond-christchurch.html"
+      "snapshot": "runs/20261207T012816Z/listings/103-warden-street-richmond-christchurch.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/104-north-parade-richmond-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/104-north-parade-richmond-christchurch",
-      "checked_at": "2026-12-06T13:36:33.328866+00:00",
+      "checked_at": "2026-12-07T01:30:36.824894+00:00",
       "title": "104 North Parade, Richmond, Christchurch",
       "status": "active",
       "category": "current-properties",
@@ -4963,17 +4963,17 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "ad7f47d050c3388ba1542361b6a412c03130e4068e67f0f94bfdbf47c6be79ba",
-      "snapshot_sha256": "a540424eb3185c4d023c23fcc718b58e6fedb8566fe6e23ce5deb3f3b70fa3f8",
+      "source_sha256": "1423b4b1404b0ae1012fc716a038ad12c73c6038b7ba85e68e9612a73c743e96",
+      "snapshot_sha256": "d0631230d4317a6ee035d4bca942cd973268bb199236e43f87d08b0e411117ad",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261206T133441Z/listings/104-north-parade-richmond-christchurch.html"
+      "snapshot": "runs/20261207T012816Z/listings/104-north-parade-richmond-christchurch.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/11-cargill-place-richmond-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/11-cargill-place-richmond-christchurch",
-      "checked_at": "2026-12-05T01:30:14.018235+00:00",
+      "checked_at": "2026-12-07T01:39:46.321577+00:00",
       "title": "11 Cargill Place, Richmond, Christchurch",
-      "status": "accessible",
+      "status": "active",
       "category": "current-properties",
       "headline_price": {
         "low": 539000,
@@ -5030,15 +5030,15 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "f4370a8c4147f16d3f77aacd14ab9df9853db6502c248a046df41a07e5de6c40",
-      "snapshot_sha256": "c847b64add13b9c1a5655386471986e8a5e344ee08d6abe9d56b9ec1a90efc37",
+      "source_sha256": "e5d76317356e597726d81719c88812c9b895f9fa16b636c78b8698063a1222ec",
+      "snapshot_sha256": "1f92a730a2b800cea7e777060d8cc7af27e6a473cf7e616e7c7c73d558994cfe",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261205T012714Z/listings/11-cargill-place-richmond-christchurch.html"
+      "snapshot": "runs/20261207T012816Z/listings/11-cargill-place-richmond-christchurch.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/11-hobson-street-maeroa-hamilton",
       "final_url": "https://www.thepropertyfactory.co.nz/property/11-hobson-street-maeroa-hamilton",
-      "checked_at": "2026-12-07T00:15:26.902234+00:00",
+      "checked_at": "2026-12-07T01:30:36.935901+00:00",
       "title": "11 Hobson Street, Maeroa, Hamilton",
       "status": "active",
       "category": "investment-picks",
@@ -5132,15 +5132,15 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "b5e89fee735b4aa084dc450b33724b272355b6d6b750fac57d28eac086d3c7af",
-      "snapshot_sha256": "e565ac573e6000023657ffd56b94055ebe8d2acdb123cf71bb583afaf3de0ff4",
+      "source_sha256": "5378dc44f13d31acab617eb56ce7a656c67ac8588a08b928ecb2631ac6bfa8f8",
+      "snapshot_sha256": "b18aea0726472d025ce02479c2589d31944aaa0624699893451521f830c1233a",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261207T001523Z-investment-picks-complete/listings/11-hobson-street-maeroa-hamilton.html"
+      "snapshot": "runs/20261207T012816Z/listings/11-hobson-street-maeroa-hamilton.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/138-simeon-street-spreydon-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/138-simeon-street-spreydon-christchurch",
-      "checked_at": "2026-12-07T00:15:28.872981+00:00",
+      "checked_at": "2026-12-07T01:30:38.437068+00:00",
       "title": "138 Simeon Street, Spreydon, Christchurch",
       "status": "active",
       "category": "investment-picks",
@@ -5224,15 +5224,15 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "3912ec221f5d0171efe742559c18d75cab59bd26c01eeb51e350132f4d86bf6d",
-      "snapshot_sha256": "5f12c1ed58f53ccdc7e57d0bcd8b95072afbb9dcd09d61a832ca1ad2d32733c5",
+      "source_sha256": "e43fbf3abe70c06927aadff69393217d8d060a6e2c06f49679de9717cd470c3d",
+      "snapshot_sha256": "3a8cd6729d1d1faa486586f615f0781ed296f5a3e4b41c5fa8a5486de47ee00e",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261207T001523Z-investment-picks-complete/listings/138-simeon-street-spreydon-christchurch.html"
+      "snapshot": "runs/20261207T012816Z/listings/138-simeon-street-spreydon-christchurch.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/14-whiteleigh-avenue-addington-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/14-whiteleigh-avenue-addington-christchurch",
-      "checked_at": "2026-12-07T00:15:27.764886+00:00",
+      "checked_at": "2026-12-07T01:30:38.566435+00:00",
       "title": "14 Whiteleigh Avenue, Addington, Christchurch",
       "status": "active",
       "category": "investment-picks",
@@ -5435,15 +5435,15 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "c2bbd4d1efcaab6155cf18a2a173ca75604a9a2a197d452dcadb247950797acd",
-      "snapshot_sha256": "da8707690d45acc5020dba71ec20b0f9b1d0a3283597987bf74da81ed2ac7c1f",
+      "source_sha256": "4494daa46e2b76761dce09e35bf5416d311d3d92e101a6783ea357c526fd9bac",
+      "snapshot_sha256": "7a743f24a4bd3c42e6745a9670420f19445711b356a58f0e6a1139c86d058971",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261207T001523Z-investment-picks-complete/listings/14-whiteleigh-avenue-addington-christchurch.html"
+      "snapshot": "runs/20261207T012816Z/listings/14-whiteleigh-avenue-addington-christchurch.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/15-picton-avenue-riccarton-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/15-picton-avenue-riccarton-christchurch",
-      "checked_at": "2026-12-06T13:36:34.309882+00:00",
+      "checked_at": "2026-12-07T01:30:38.787850+00:00",
       "title": "15 Picton Avenue, Riccarton, Christchurch",
       "status": "active",
       "category": "current-properties",
@@ -5557,10 +5557,10 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "4580891f4252416a321157e8c47d2574186a64aa9751d87bc1252a7dd3ae9bc4",
-      "snapshot_sha256": "e325bd57d22778e8524d898f0270340986ac334c286f1d718329308c2509b4fb",
+      "source_sha256": "974c8f9f9bc50f330e86e6504e32fa33fa32695e4511429a29cf93ec19a5f869",
+      "snapshot_sha256": "1ff3373297ab5ba00b43944ad22d50b0f3546fc359473a43c5bbe4044d241c8e",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261206T133441Z/listings/15-picton-avenue-riccarton-christchurch.html"
+      "snapshot": "runs/20261207T012816Z/listings/15-picton-avenue-riccarton-christchurch.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/16-sladden-street-naenae-lower-hutt-7c1e4",
@@ -5754,7 +5754,7 @@
     {
       "url": "https://www.thepropertyfactory.co.nz/property/2-138-fitzgerald-avenue-christchurch-central-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/2-138-fitzgerald-avenue-christchurch-central-christchurch",
-      "checked_at": "2026-12-06T13:36:34.332524+00:00",
+      "checked_at": "2026-12-07T01:30:38.830439+00:00",
       "title": "2/138 Fitzgerald Avenue, Christchurch Central, Christchurch",
       "status": "active",
       "category": "current-properties",
@@ -5778,21 +5778,21 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "41f21a62659ee055e398c9e1fb5f5c0a27d1394bcc92e5288b48c7db9956f38e",
-      "snapshot_sha256": "342030bb7053611b4bdf39188c235f3738bada0ba8e7c4d3b40955b9dc0976dd",
+      "source_sha256": "e1ab9422d2c7bdf4a5c152fd5621630a96e9e635a5ae4cf8baa667ac8514353e",
+      "snapshot_sha256": "4b505b71e58eea61b27d636eda7b4bfcb93aa81c969bed6ffb821b17eb1f244f",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261206T133441Z/listings/2-138-fitzgerald-avenue-christchurch-central-christchurch.html"
+      "snapshot": "runs/20261207T012816Z/listings/2-138-fitzgerald-avenue-christchurch-central-christchurch.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/245-grange-road-otumoetai-tauranga",
       "final_url": "https://www.thepropertyfactory.co.nz/property/245-grange-road-otumoetai-tauranga",
-      "checked_at": "2026-12-04T13:29:17.668481+00:00",
+      "checked_at": "2026-12-07T01:39:48.890912+00:00",
       "title": "245 Grange Road, Otumoetai, Tauranga",
       "status": "active",
       "category": "current-properties",
       "headline_price": {
-        "low": 719000,
-        "high": 809000
+        "low": 699000,
+        "high": 789000
       },
       "price_locator": "exact primary sidebar / published stock rows",
       "stock_table": "245 Grange Road - Wolfbrook",
@@ -5800,7 +5800,7 @@
         {
           "Lot": 81,
           "Unit/Lot": "2",
-          "Price": 759000,
+          "Price": 739000,
           "Beds": "2 BR",
           "Internal": 82.48,
           "Status": "Available",
@@ -5810,7 +5810,7 @@
         {
           "Lot": 59,
           "Unit/Lot": "5",
-          "Price": 719000,
+          "Price": 699000,
           "Beds": "2 BR",
           "Internal": 71.67,
           "Status": "Available",
@@ -5820,7 +5820,7 @@
         {
           "Lot": 100,
           "Unit/Lot": "3",
-          "Price": 809000,
+          "Price": 789000,
           "Beds": "2 BR",
           "Internal": 83.19,
           "Status": "Available",
@@ -5830,7 +5830,7 @@
         {
           "Lot": 80,
           "Unit/Lot": "4",
-          "Price": 739000,
+          "Price": 719000,
           "Beds": "2 BR",
           "Internal": 72.47,
           "Status": "Available",
@@ -5840,7 +5840,7 @@
         {
           "Lot": 81,
           "Unit/Lot": "7",
-          "Price": 739000,
+          "Price": 719000,
           "Beds": "2 BR",
           "Internal": 72.49,
           "Status": "Available",
@@ -5850,7 +5850,7 @@
         {
           "Lot": 89,
           "Unit/Lot": "1",
-          "Price": 779000,
+          "Price": 759000,
           "Beds": "2 BR",
           "Internal": 82.48,
           "Status": "Available",
@@ -5860,7 +5860,7 @@
         {
           "Lot": 59,
           "Unit/Lot": "6",
-          "Price": 719000,
+          "Price": 699000,
           "Beds": "2 BR",
           "Internal": 71.67,
           "Status": "Available",
@@ -5870,10 +5870,10 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "e4f77359d3bc6135a86d66e7652cc5b4e54b02ef7d6f2dc59fcec05e16827e29",
-      "snapshot_sha256": "7b0710d6eac4e6ebe7b9f3f4c54882bb2c4606a462a72dddb34117024be2d1e5",
+      "source_sha256": "5a078fb20f3d1bb83a81898cf2cc0ac27ecad65eece5b7a17e6263cbd54970e8",
+      "snapshot_sha256": "196ad3b01f82ff9743ba03dc140050d0f07798d0f482f59bf8fcd8e048fa9440",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261204T132622Z/listings/245-grange-road-otumoetai-tauranga.html"
+      "snapshot": "runs/20261207T012816Z/listings/245-grange-road-otumoetai-tauranga.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/266-kilmore-street-christchurch-central-christchurch-c6136",
@@ -5985,7 +5985,7 @@
     {
       "url": "https://www.thepropertyfactory.co.nz/property/27-29-kilmarnock-street-riccarton-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/27-29-kilmarnock-street-riccarton-christchurch",
-      "checked_at": "2026-12-07T00:15:32.150317+00:00",
+      "checked_at": "2026-12-07T01:30:39.579251+00:00",
       "title": "27-29 Kilmarnock Street, Riccarton, Christchurch",
       "status": "active",
       "category": "investment-picks",
@@ -6604,15 +6604,15 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "12b0f4fcc9cc9d99c20b1aa9613de9fb2b0183fcd7bc6515fc8a68e2a4b0f71f",
-      "snapshot_sha256": "0279ab40becf82ecf43ee71bf0e20ee4925ff1d97f4a8eafb5a15e9f3bb67fd3",
+      "source_sha256": "0bdd713c2ec99afb3f8e3257b5bfd259c414a3f881f395879d21bc69b91a562f",
+      "snapshot_sha256": "59dc877580ece2ac46e38df395f23333f43c281e87bf136d9a70e3c0bd8bfb93",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261207T001523Z-investment-picks-complete/listings/27-29-kilmarnock-street-riccarton-christchurch.html"
+      "snapshot": "runs/20261207T012816Z/listings/27-29-kilmarnock-street-riccarton-christchurch.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
-      "checked_at": "2026-12-07T00:15:30.645766+00:00",
+      "checked_at": "2026-12-07T01:30:39.598079+00:00",
       "title": "28 Warrington Street, St Albans, Christchurch",
       "status": "active",
       "category": "investment-picks",
@@ -6676,15 +6676,15 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "ceb20b5fd4816b75cc36eeeb817034d1a7e2e396195d82b70e1d708542d6f52b",
-      "snapshot_sha256": "fff5781bf3ecd03bfc80c11fe603daafe1dc2a4b90a38fdbd8ba3eb3f8882319",
+      "source_sha256": "de7c69b0e9f3451b57b35ba3b839705f3ed999c52653560aad0917f8063ff65a",
+      "snapshot_sha256": "2ac871962f9c19672dfc3160781a4656989dbb84f3ad48085272f21ba44ed1cb",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261207T001523Z-investment-picks-complete/listings/28-warrington-street-st-albans-christchurch.html"
+      "snapshot": "runs/20261207T012816Z/listings/28-warrington-street-st-albans-christchurch.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/287-barbadoes-street-christchurch-central-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/287-barbadoes-street-christchurch-central-christchurch",
-      "checked_at": "2026-12-06T13:36:35.063988+00:00",
+      "checked_at": "2026-12-07T01:30:39.848601+00:00",
       "title": "287 Barbadoes Street, Christchurch Central, Christchurch",
       "status": "active",
       "category": "current-properties",
@@ -6940,15 +6940,15 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "85357c27f81a1b1d359fccacfd4d634b8d66b7703bf3c3f42845a4ef86fd4072",
-      "snapshot_sha256": "6b243f0f8c73c6e766dc618a64e9c10f7f66e8bcc3f6403c43de06f1906c6143",
+      "source_sha256": "39227d1180da111fb08d4fcdee2faae0d4e1aa5e79595822afa346c14ab0365f",
+      "snapshot_sha256": "49d5b198efb6f8968b14c11cb5eb23c6371a80d28a896e73dc3814fb7df7bf7c",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261206T133441Z/listings/287-barbadoes-street-christchurch-central-christchurch.html"
+      "snapshot": "runs/20261207T012816Z/listings/287-barbadoes-street-christchurch-central-christchurch.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/29-berry-street-st-albans-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/29-berry-street-st-albans-christchurch",
-      "checked_at": "2026-12-07T00:15:29.355675+00:00",
+      "checked_at": "2026-12-07T01:30:39.951458+00:00",
       "title": "29 Berry Street, St Albans, Christchurch",
       "status": "active",
       "category": "investment-picks",
@@ -7062,15 +7062,15 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "86a6798865149a11dfe7d6fb55264dd6a74b4cb9e703488c5986af254ef33591",
-      "snapshot_sha256": "55301b95f6de06c33b9daa8d86b5bf316a3e3449bc028243a70d44e908d00c3a",
+      "source_sha256": "70752f1ff4a9faa6c3ad37aabdab7afaa706db16ccc5e22914806ac21cc2b86a",
+      "snapshot_sha256": "842bcd002d1ccccd393f1266314afc1b747ab0b84ff5b2fdfd325c76fcbb2f38",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261207T001523Z-investment-picks-complete/listings/29-berry-street-st-albans-christchurch.html"
+      "snapshot": "runs/20261207T012816Z/listings/29-berry-street-st-albans-christchurch.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/300-310-manchester-street-christchurch-central-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/300-310-manchester-street-christchurch-central-christchurch",
-      "checked_at": "2026-12-07T00:15:31.883053+00:00",
+      "checked_at": "2026-12-07T01:30:40.323028+00:00",
       "title": "300 & 310 Manchester Street, Christchurch Central, Christchurch",
       "status": "active",
       "category": "investment-picks",
@@ -7744,15 +7744,15 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "4a2db2be718c02e69760088a7d6417a4a321f336aa22f8d2e22266a39029a02e",
-      "snapshot_sha256": "50100ff146539c049556e94201f6d6e53b473149d4a9143a8c4d97ff2aa5ca54",
+      "source_sha256": "01df2b396566af93a242cc8a7a6299cab9adc19db277cc43078fb68cfaf7921a",
+      "snapshot_sha256": "5015644c333bc3d7820618723d0249196b9935f6c41d7dd4cde93764d9dabac9",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261207T001523Z-investment-picks-complete/listings/300-310-manchester-street-christchurch-central-christchurch.html"
+      "snapshot": "runs/20261207T012816Z/listings/300-310-manchester-street-christchurch-central-christchurch.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/300-hereford-street-christchurch-central-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/300-hereford-street-christchurch-central-christchurch",
-      "checked_at": "2026-12-07T00:15:28.456372+00:00",
+      "checked_at": "2026-12-07T01:30:40.520756+00:00",
       "title": "300 Hereford Street, Christchurch Central, Christchurch",
       "status": "active",
       "category": "investment-picks",
@@ -7883,16 +7883,16 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "b1dd53a538f70c56ff1c9710d33fc1aafb54496c1791afdf42edd49ba6c9ac28",
-      "snapshot_sha256": "08bfc97eada48b823fded92a0073c251c8df002ed60278e8b09783ffada5063d",
+      "source_sha256": "25069daadd2af9fe889fad25e36ca77b0c7d688c8aba0b0e0718ee5df3618f80",
+      "snapshot_sha256": "02bc1d4769be5c978a8159507b2dfbf9ff1364716655695d622920f166e613e0",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261207T001523Z-investment-picks-complete/listings/300-hereford-street-christchurch-central-christchurch.html"
+      "snapshot": "runs/20261207T012816Z/listings/300-hereford-street-christchurch-central-christchurch.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/328-330-armagh-street-christchurch-central-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/328-330-armagh-street-christchurch-central-christchurch",
-      "checked_at": "2026-12-06T13:36:35.724795+00:00",
-      "title": "328–330 Armagh Street, Christchurch Central, Christchurch",
+      "checked_at": "2026-12-07T01:30:40.719769+00:00",
+      "title": "328\u2013330 Armagh Street, Christchurch Central, Christchurch",
       "status": "active",
       "category": "current-properties",
       "headline_price": {
@@ -7914,7 +7914,7 @@
         {
           "Price": 919000,
           "Internal": 133,
-          "Status": "Under Contract",
+          "Status": "Sold",
           "Car Park": "1 Gar",
           "Baths": "2 BA",
           "Beds": "3 BR",
@@ -8031,15 +8031,15 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "e0690cf8801627a244bc2983cee90244ee487ed698eefcafe567b25c2155ba42",
-      "snapshot_sha256": "0e4d9e3151d123b933ee5b99b9b8c8b4e786a940a9c7daef2abca6963c87ae1a",
+      "source_sha256": "e81674594b1e6e3b301aea80fb2099c0e0af3c7ab7f4a8777bb87875a5e5a09c",
+      "snapshot_sha256": "f9da356d651ff0d918034ce29eb9fc55619d316ad88848562575160e43187901",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261206T133441Z/listings/328-330-armagh-street-christchurch-central-christchurch.html"
+      "snapshot": "runs/20261207T012816Z/listings/328-330-armagh-street-christchurch-central-christchurch.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
-      "checked_at": "2026-12-07T00:15:32.851025+00:00",
+      "checked_at": "2026-12-07T01:30:40.818928+00:00",
       "title": "332 Oxford Terrace, Christchurch Central, Christchurch",
       "status": "active",
       "category": "investment-picks",
@@ -8469,15 +8469,15 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "158d4fb24e06a1894fe533578dbc040ff9c530eca9c43195e0b3913988213129",
-      "snapshot_sha256": "3f6cbd912679d885717f04330c3e3e47a14d52698b4c18985de8579cf378cd9c",
+      "source_sha256": "c51379d2813f263fd6a2f222a03b697ce1d970d82ca89ae3bc1a831d41102c74",
+      "snapshot_sha256": "c65fbbc6ced62210aafbf01347c59a122a5840c3c9efca374272d8976f2de794",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261207T001523Z-investment-picks-complete/listings/332-oxford-terrace-christchurch-central-christchurch.html"
+      "snapshot": "runs/20261207T012816Z/listings/332-oxford-terrace-christchurch-central-christchurch.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
-      "checked_at": "2026-12-07T00:15:28.874756+00:00",
+      "checked_at": "2026-12-07T01:30:40.875904+00:00",
       "title": "34 Hillier Place, Spreydon, Christchurch",
       "status": "active",
       "category": "investment-picks",
@@ -8561,15 +8561,15 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "240b2fda7a3a704670a8203fc555758125cd0edfcd51cc63be80bcd3c9f1ed72",
-      "snapshot_sha256": "a261b8c89540c6e097d2405ecbec8de33ceecc93f26aaa4a079379995a7be8e3",
+      "source_sha256": "e3deaed1c9ec62eb0f19a0365a01c53e48f4dc9022d602c48b5c2886d8d3e0cb",
+      "snapshot_sha256": "cc5acc47603990545c0d604859baea982c5e19b708b7107d9dfef6077d86df94",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261207T001523Z-investment-picks-complete/listings/34-hillier-place-spreydon-christchurch.html"
+      "snapshot": "runs/20261207T012816Z/listings/34-hillier-place-spreydon-christchurch.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/4-oakridge-street-halswell-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/4-oakridge-street-halswell-christchurch",
-      "checked_at": "2026-12-07T00:15:30.300006+00:00",
+      "checked_at": "2026-12-07T01:30:41.204273+00:00",
       "title": "4 Oakridge Street, Halswell, Christchurch",
       "status": "active",
       "category": "investment-picks",
@@ -8673,15 +8673,15 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "a3d5e23e0ff42e9df6441999bf0bce55e833ab36e00ac02fb14858f74869cbd9",
-      "snapshot_sha256": "29bb0832811f11668c48a61d71c8cf146c16ceddec0ed96b9f6920be70e17068",
+      "source_sha256": "f934194a90ff7463dc4100bcafd89096bc51f5d94d8e4bc1d92addb018a9d218",
+      "snapshot_sha256": "e2920dda5d7daf05873ac5bf6ff150e526c918ec32aea8815d061745dc29f332",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261207T001523Z-investment-picks-complete/listings/4-oakridge-street-halswell-christchurch.html"
+      "snapshot": "runs/20261207T012816Z/listings/4-oakridge-street-halswell-christchurch.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/44-golf-links-road-shirley-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/44-golf-links-road-shirley-christchurch",
-      "checked_at": "2026-12-07T00:15:31.275759+00:00",
+      "checked_at": "2026-12-07T01:30:41.437703+00:00",
       "title": "44 Golf Links Road, Shirley, Christchurch",
       "status": "active",
       "category": "investment-picks",
@@ -8772,15 +8772,15 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "8e84d10db9730c3f280d00d5990857204a866a5aa170651840423df2a01cb9c8",
-      "snapshot_sha256": "bd77c8ff12a986bbc28406708f05de582b3067f39f06923325730bae705813d3",
+      "source_sha256": "49eeb1609e062496a752d9df52a7efc737a5440b6a5263d1dd88ad554fc35589",
+      "snapshot_sha256": "c431c32f421f9517afdb921d1231276f84aae800be5bf93555aec48cb2b74c74",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261207T001523Z-investment-picks-complete/listings/44-golf-links-road-shirley-christchurch.html"
+      "snapshot": "runs/20261207T012816Z/listings/44-golf-links-road-shirley-christchurch.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch",
-      "checked_at": "2026-12-07T00:15:30.901178+00:00",
+      "checked_at": "2026-12-07T01:30:41.491362+00:00",
       "title": "46-48 Rosebery Street, Spreydon, Christchurch",
       "status": "active",
       "category": "investment-picks",
@@ -8914,15 +8914,15 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "ca196480d10cf316b4908f72fd6d7e541c3f283a218532761dad176f58a458a7",
-      "snapshot_sha256": "5586fa5c4e5089dff9347df0d87d12a9f05a2deadb28e1780824d30ef5f9273f",
+      "source_sha256": "491d1dc3bfc5493e3e13faea537e90b2d077d4502755f13a65dc7d2f68c460b9",
+      "snapshot_sha256": "9bf156eaff6c144866176b14e910cfc093f23196d11d0024392da4c46075bbc3",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261207T001523Z-investment-picks-complete/listings/46-48-rosebery-street-spreydon-christchurch.html"
+      "snapshot": "runs/20261207T012816Z/listings/46-48-rosebery-street-spreydon-christchurch.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/52-creekside-drive-halswell-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/52-creekside-drive-halswell-christchurch",
-      "checked_at": "2026-12-06T13:36:36.531776+00:00",
+      "checked_at": "2026-12-07T01:30:41.731053+00:00",
       "title": "52 Creekside Drive, Halswell, Christchurch",
       "status": "active",
       "category": "current-properties",
@@ -9076,15 +9076,15 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "8292764f7d5772e6ff8ecc4c99559c0388775501a4e0b4e6010314fd73d13e70",
-      "snapshot_sha256": "1b66de5fdd727cd12b3110e81ee812999b7162054b07d5d77aa6eecad918ee9f",
+      "source_sha256": "2870ca59251e70864c8db5285f0ae39545b4f63f508577a74188eac6df08b54f",
+      "snapshot_sha256": "7d73de8cb83df309c2dbb1784a261446779f83ad12a8a23d7a13c27765c06a2e",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261206T133441Z/listings/52-creekside-drive-halswell-christchurch.html"
+      "snapshot": "runs/20261207T012816Z/listings/52-creekside-drive-halswell-christchurch.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/54-rutherford-street-chedworth-hamilton",
       "final_url": "https://www.thepropertyfactory.co.nz/property/54-rutherford-street-chedworth-hamilton",
-      "checked_at": "2026-12-07T00:15:26.903632+00:00",
+      "checked_at": "2026-12-07T01:30:41.877644+00:00",
       "title": "54 Rutherford Street, Chedworth, Hamilton",
       "status": "active",
       "category": "investment-picks",
@@ -9158,15 +9158,15 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "a171c01208b3bc7fb59f52193337f72ad45126418bc6a0d705dcae4bbf8fc7e7",
-      "snapshot_sha256": "011a784ea785fdadfa4a40d0a7a5eac8e289c43c9fd5e3501c555137b091541b",
+      "source_sha256": "51e6dfd2472882770edb0e5e52f2c09b8f3f9f26a88d7cb72744f4774b5fb6f6",
+      "snapshot_sha256": "ee593cb070e0de738ea33bb3e749ea69f5d7d2aa99bca7f5f9dd971f726229cf",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261207T001523Z-investment-picks-complete/listings/54-rutherford-street-chedworth-hamilton.html"
+      "snapshot": "runs/20261207T012816Z/listings/54-rutherford-street-chedworth-hamilton.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/60-division-street-riccarton-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/60-division-street-riccarton-christchurch",
-      "checked_at": "2026-12-07T00:15:28.621551+00:00",
+      "checked_at": "2026-12-07T01:30:42.086211+00:00",
       "title": "60 Division Street, Riccarton, Christchurch",
       "status": "active",
       "category": "investment-picks",
@@ -9182,9 +9182,9 @@
           "Baths": "1.5 BA",
           "Price": 550000,
           "Beds": "2 BR",
-          "External m²": 71,
+          "External m\u00b2": 71,
           "Unit/Lot": "2",
-          "Internal m²": 77.5,
+          "Internal m\u00b2": 77.5,
           "Status": "Available"
         },
         {
@@ -9192,9 +9192,9 @@
           "Baths": "1.5 BA",
           "Price": 575000,
           "Beds": "2 BR",
-          "External m²": 70,
+          "External m\u00b2": 70,
           "Unit/Lot": "6",
-          "Internal m²": 77.5,
+          "Internal m\u00b2": 77.5,
           "Status": "Sold"
         },
         {
@@ -9202,9 +9202,9 @@
           "Baths": "1.5 BA",
           "Price": 575000,
           "Beds": "2 BR",
-          "External m²": 71,
+          "External m\u00b2": 71,
           "Unit/Lot": "9",
-          "Internal m²": 77.5,
+          "Internal m\u00b2": 77.5,
           "Status": "Sold"
         },
         {
@@ -9212,9 +9212,9 @@
           "Baths": "1.5 BA",
           "Price": 575000,
           "Beds": "2 BR",
-          "External m²": 71,
+          "External m\u00b2": 71,
           "Unit/Lot": "10",
-          "Internal m²": 77.5,
+          "Internal m\u00b2": 77.5,
           "Status": "Sold"
         },
         {
@@ -9222,9 +9222,9 @@
           "Baths": "1.5 BA",
           "Price": 550000,
           "Beds": "2 BR",
-          "External m²": 88,
+          "External m\u00b2": 88,
           "Unit/Lot": "1",
-          "Internal m²": 77.5,
+          "Internal m\u00b2": 77.5,
           "Status": "Available"
         },
         {
@@ -9232,9 +9232,9 @@
           "Baths": "1.5 BA",
           "Price": 575000,
           "Beds": "2 BR",
-          "External m²": 70,
+          "External m\u00b2": 70,
           "Unit/Lot": "5",
-          "Internal m²": 77.5,
+          "Internal m\u00b2": 77.5,
           "Status": "Available"
         },
         {
@@ -9242,9 +9242,9 @@
           "Baths": "1.5 BA",
           "Price": 595000,
           "Beds": "2 BR",
-          "External m²": 97,
+          "External m\u00b2": 97,
           "Unit/Lot": "11",
-          "Internal m²": 77.5,
+          "Internal m\u00b2": 77.5,
           "Status": "Sold"
         },
         {
@@ -9252,9 +9252,9 @@
           "Baths": "1.5 BA",
           "Price": 575000,
           "Beds": "2 BR",
-          "External m²": 113,
+          "External m\u00b2": 113,
           "Unit/Lot": "8",
-          "Internal m²": 77.5,
+          "Internal m\u00b2": 77.5,
           "Status": "Sold"
         },
         {
@@ -9262,9 +9262,9 @@
           "Baths": "1.5 BA",
           "Price": 550000,
           "Beds": "2 BR",
-          "External m²": 113,
+          "External m\u00b2": 113,
           "Unit/Lot": "3",
-          "Internal m²": 77.5,
+          "Internal m\u00b2": 77.5,
           "Status": "Available"
         },
         {
@@ -9272,9 +9272,9 @@
           "Baths": "1.5 BA",
           "Price": 575000,
           "Beds": "2 BR",
-          "External m²": 79,
+          "External m\u00b2": 79,
           "Unit/Lot": "7",
-          "Internal m²": 77.5,
+          "Internal m\u00b2": 77.5,
           "Status": "Sold"
         },
         {
@@ -9282,23 +9282,23 @@
           "Baths": "1.5 BA",
           "Price": 550000,
           "Beds": "2 BR",
-          "External m²": 79,
+          "External m\u00b2": 79,
           "Unit/Lot": "4",
-          "Internal m²": 77.5,
+          "Internal m\u00b2": 77.5,
           "Status": "Available"
         }
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "12328ca4c1b9d47104b4fae2e55c2d90ef6d0dd806c1754f28b24f7f330102eb",
-      "snapshot_sha256": "f3d2fcc72db9c659883fbc3271f2f91edbbb879393190e8de4b0c5405dddc921",
+      "source_sha256": "93f12db8c70ea0f329a7a46ed765a82fabf86110180f1a323fa6bb66d1804e64",
+      "snapshot_sha256": "1c9e5912997b63dd5584d05267da2b2ae773b7aedee05c6e18e1895d689d1744",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261207T001523Z-investment-picks-complete/listings/60-division-street-riccarton-christchurch.html"
+      "snapshot": "runs/20261207T012816Z/listings/60-division-street-riccarton-christchurch.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/68-storey-avenue-forest-lake-hamilton",
       "final_url": "https://www.thepropertyfactory.co.nz/property/68-storey-avenue-forest-lake-hamilton",
-      "checked_at": "2026-12-06T13:36:36.900466+00:00",
+      "checked_at": "2026-12-07T01:30:42.131023+00:00",
       "title": "68 Storey Avenue, Forest Lake, Hamilton",
       "status": "active",
       "category": "current-properties",
@@ -9392,10 +9392,10 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "3c702eb1f1bdd3cc00aa974336768c1bffdfd8d5df14e5d93a64845c37e181cd",
-      "snapshot_sha256": "b31128075ab8245f5ff6c29c3287d840f5e94b7fab6d2dd3f04709c889b00b17",
+      "source_sha256": "ce739b0548aabe489979dc0c03a012a09e5dc330307bd07ff5cd1e798c6afa07",
+      "snapshot_sha256": "ffd7b8a62aa45204e2bc922e3f79c9bcbbad083b2cc80daaf2d33b93018ef6a5",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261206T133441Z/listings/68-storey-avenue-forest-lake-hamilton.html"
+      "snapshot": "runs/20261207T012816Z/listings/68-storey-avenue-forest-lake-hamilton.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/867-colombo-street-christchurch-central-christchurch-b25a7",
@@ -10313,7 +10313,7 @@
     {
       "url": "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch",
-      "checked_at": "2026-12-07T00:15:29.115866+00:00",
+      "checked_at": "2026-12-07T01:30:42.593671+00:00",
       "title": "9 Forsyth Street, Spreydon, Christchurch",
       "status": "active",
       "category": "investment-picks",
@@ -10427,10 +10427,10 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "c02695e8f31963ef0ef5c8c181a791a0f421f767921ce31cda693fedc9c52494",
-      "snapshot_sha256": "761f5dae6d267e71576b44003f220a59bff7d7d5b0b56be153258dd7cd38a03b",
+      "source_sha256": "dae486ac38376a6289209cb48563f056dde31b0a8e2a2b2cf2b3a866759837d6",
+      "snapshot_sha256": "aee7a8bc68be92a716c9a3de32485814b57104a97fcaff1f6979b64fa0501aa1",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261207T001523Z-investment-picks-complete/listings/9-forsyth-street-spreydon-christchurch.html"
+      "snapshot": "runs/20261207T012816Z/listings/9-forsyth-street-spreydon-christchurch.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/9-grant-street-central-dunedin-dunedin-ee083",
@@ -10681,7 +10681,7 @@
     {
       "url": "https://www.thepropertyfactory.co.nz/property/canopy-55-deans-avenue-addington-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/canopy-55-deans-avenue-addington-christchurch",
-      "checked_at": "2026-12-07T00:15:33.563540+00:00",
+      "checked_at": "2026-12-07T01:30:42.647265+00:00",
       "title": "Canopy, 55 Deans Avenue, Addington, Christchurch",
       "status": "active",
       "category": "investment-picks",
@@ -12371,15 +12371,15 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "5585c0ef04ba9cbed76052d9c26a29021cbbfacc35bb1b12ce20c764cd12b76e",
-      "snapshot_sha256": "e6375ec6c6baa61bf20b4de274dbcc92096575a15087375e2e6718c54b67364f",
+      "source_sha256": "7e7ed4919c141443095e19b50f96d34b02d2f435e704f7f7f3a4528bb76bd828",
+      "snapshot_sha256": "29e8092a88c50b4a15289300929bb6eba7962d1ff0e7ad4bd748c4666229c641",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261207T001523Z-investment-picks-complete/listings/canopy-55-deans-avenue-addington-christchurch.html"
+      "snapshot": "runs/20261207T012816Z/listings/canopy-55-deans-avenue-addington-christchurch.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/coe-street-halswell-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/coe-street-halswell-christchurch",
-      "checked_at": "2026-12-06T13:36:37.311627+00:00",
+      "checked_at": "2026-12-07T01:30:42.681717+00:00",
       "title": "Coe Street, Halswell, Christchurch",
       "status": "active",
       "category": "current-properties",
@@ -12643,10 +12643,10 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "1e6398a55713afaaedc6644a4a7948cc6466f614ce077c278ffdfd7582568cc9",
-      "snapshot_sha256": "0c0c815f4cc9766a38b18a499d593e89723adf5b9e1f70c3afdbbb6515bd513d",
+      "source_sha256": "acce16af403462d67eddc1b1ef52042e40045acebb7f03c4634d03c0c7ee97c5",
+      "snapshot_sha256": "0d25368bfe65c0649d791566615398614d08346cb0a20a9788170ece56d3e718",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261206T133441Z/listings/coe-street-halswell-christchurch.html"
+      "snapshot": "runs/20261207T012816Z/listings/coe-street-halswell-christchurch.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/quil",
@@ -13551,7 +13551,7 @@
     {
       "url": "https://www.thepropertyfactory.co.nz/property/100-peterborough-street-christchurch-central-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/100-peterborough-street-christchurch-central-christchurch",
-      "checked_at": "2026-12-04T13:29:12.792287+00:00",
+      "checked_at": "2026-12-07T01:39:46.321256+00:00",
       "title": "100 Peterborough Street, Christchurch Central, Christchurch",
       "status": "sold_out",
       "category": "sold-properties",
@@ -13564,10 +13564,10 @@
       "stock_rows": [],
       "stock_error": "HTTP 403 from source",
       "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
-      "source_sha256": "9b8582587cda4c65f3be5efac74f31bbc2ca0f80fd0d7daf37ae2f5f9f6be09e",
-      "snapshot_sha256": "1f3da5d4a139164be523d0cc728cd0ce1132bf5ab25bf42d8354d0d0dc5841c2",
+      "source_sha256": "13eaaf648bcfa933389be9daee95eb8630b79c280508c90f0d2242dd2348bf80",
+      "snapshot_sha256": "cdde00b8e43a71aecf537f3aab4076d79aab256d6679a6d5c6cee04070a1b20e",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261204T132622Z/listings/100-peterborough-street-christchurch-central-christchurch.html"
+      "snapshot": "runs/20261207T012816Z/listings/100-peterborough-street-christchurch-central-christchurch.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/2-everard-street-somerfield-christchurch-be38d",
@@ -13582,7 +13582,7 @@
       "status": "accessible",
       "sale_status_evidence": "No explicit primary sold marker; accessible is not unit-inventory confirmation",
       "price_locator": "primary .property-sidebar__block.mod--first [fs-list-field=price/price-high]",
-      "primary_excerpt": "HomeProperties Investment PicksOur selected new-build investment properties.Explore Investment PicksAll propertiesEvery available home, including Investment Picks.Browse by locationAucklandfrom $529kHamiltonfrom $599kTaurangafrom $599kWellingtonfrom $489kChristchurch& Canterburyfrom $415kDunedinfrom $410kQueenstownfrom $649kWānakafrom $759kSold propertiesHelp me compare propertiesLearn Hub AllLearn More WebinarsLearn More EventsLearn More ArticlesLearn More CalculatorLearn More About UsGet in TouchHomeProperties Explore propertiesAll propertiesInvestment PicksBrowse by locationAucklandfrom $529kHamiltonfrom $599kTaurangafrom $599kWellingtonfrom $489kChristchurch & Canterburyfrom $415kDunedinfrom $410kQueenstownfrom $649kWānakafrom $759kMoreSold propertiesHelp me compare propertiesStart here First home buyersYour first investmentWhat could I borrow?Learn Hub AllArticlesEventsWebinarsCalculatorsEventsAbout usGet in Touch Townhouses2 Everard Street, Somerfield, ChristchurchNo items found. Available1TownhousesEstimated Completion38-87 m²80-105 m²1-211-1.510-10Turn-Key2 Everard Street, Somerfield is located at the back of the Barrington Mall and offers one and two-bedroom townhouses with a private outdoor area.Available1TownhousesEstimated Completion38-87 m²80-105 m²1-211-1.510-10Turn-Key2 Everard Street, Somerfield is located at the back of the Barrington Mall and offers one and two-bedroom townhouses with a private outdoor area.Welcome to 2 Everard Street, Somerfield, where meticulously designed spaces prioritize efficacy, intelligence, and functionality. This commitment ensures that every resident can effortlessly transform their living environment into a home tailored to their unique lifestyle. On the ground floor of each unit, you'll encounter a contemporary kitchen integrated into an open-plan layout. These kitchens are equipped with top-tier tristone benchtops and high-quality appliances. The seamless transition from the living area to the outdoors enhances the overall sense of space and connection. Additionally, a convenient powder room and discreetly positioned laundry are thoughtfully included for your ease and comfort. Venturing upstairs, you'll discover well-appointed bedrooms, bathrooms, and built-in wardrobes. The bedrooms offer generous proportions and come complete with their very own integrated study nook, making them ideal for individuals who work or study from the comfort of their homes. Each unit also boasts a private, low-maintenance outdoor area that faces north, creating the perfect setting for outdoor entertainment. Price range$439,000 - $649,000Capital Growth +%Gross Yield % Availability Enquire About this Property Request a Viewing Request for ContractLocationNearby EssentialsConveniently located near a wide range of amenities — including shops, restaurants, parks, and excellent schools — this neighborhood offers an ideal balance of modern urban living, accessibility, and a welcoming community atmosphere.Disclaimer: School zoning information is indicative only and subject to change. Zoning eligibility is determined by schools and may vary over time.2 Everard Street, Somerfield, Christchurch1-211-1.510-10Available1TownhousesEstimated CompletionPrice$ 439,000 - $ 649,000Discover the DetailsExplore GalleryNo items found. Investment OverviewView Property Cashflow$ - $Expected Weekly Rent% - %Gross YieldWeekly Cashflow%Capital Growth Rate 20 year averageDisclaimer: The figures shown above are indicative estimates only and are provided for general information purposes. Expected rent, yields, cashflow, and capital growth are not guaranteed and may change based on market conditions, interest rates, costs, and individual circumstances.View Property CashflowInvestment InsightsInvestment Analysis & InsightSold Properties!!! slug is needed to remove the ‘price’ line from the ‘Sold Property’ category !!! Unit/AddressUnit100100Request for Contract",
+      "primary_excerpt": "HomeProperties Investment PicksOur selected new-build investment properties.Explore Investment PicksAll propertiesEvery available home, including Investment Picks.Browse by locationAucklandfrom $529kHamiltonfrom $599kTaurangafrom $599kWellingtonfrom $489kChristchurch& Canterburyfrom $415kDunedinfrom $410kQueenstownfrom $649kW\u0101nakafrom $759kSold propertiesHelp me compare propertiesLearn Hub AllLearn More WebinarsLearn More EventsLearn More ArticlesLearn More CalculatorLearn More About UsGet in TouchHomeProperties Explore propertiesAll propertiesInvestment PicksBrowse by locationAucklandfrom $529kHamiltonfrom $599kTaurangafrom $599kWellingtonfrom $489kChristchurch & Canterburyfrom $415kDunedinfrom $410kQueenstownfrom $649kW\u0101nakafrom $759kMoreSold propertiesHelp me compare propertiesStart here First home buyersYour first investmentWhat could I borrow?Learn Hub AllArticlesEventsWebinarsCalculatorsEventsAbout usGet in Touch Townhouses2 Everard Street, Somerfield, ChristchurchNo items found. Available1TownhousesEstimated Completion38-87 m\u00b280-105 m\u00b21-211-1.510-10Turn-Key2 Everard Street, Somerfield is located at the back of the Barrington Mall and offers one and two-bedroom townhouses with a private outdoor area.Available1TownhousesEstimated Completion38-87 m\u00b280-105 m\u00b21-211-1.510-10Turn-Key2 Everard Street, Somerfield is located at the back of the Barrington Mall and offers one and two-bedroom townhouses with a private outdoor area.Welcome to 2 Everard Street, Somerfield, where meticulously designed spaces prioritize efficacy, intelligence, and functionality. This commitment ensures that every resident can effortlessly transform their living environment into a home tailored to their unique lifestyle. On the ground floor of each unit, you'll encounter a contemporary kitchen integrated into an open-plan layout. These kitchens are equipped with top-tier tristone benchtops and high-quality appliances. The seamless transition from the living area to the outdoors enhances the overall sense of space and connection. Additionally, a convenient powder room and discreetly positioned laundry are thoughtfully included for your ease and comfort. Venturing upstairs, you'll discover well-appointed bedrooms, bathrooms, and built-in wardrobes. The bedrooms offer generous proportions and come complete with their very own integrated study nook, making them ideal for individuals who work or study from the comfort of their homes. Each unit also boasts a private, low-maintenance outdoor area that faces north, creating the perfect setting for outdoor entertainment. Price range$439,000 - $649,000Capital Growth +%Gross Yield % Availability Enquire About this Property Request a Viewing Request for ContractLocationNearby EssentialsConveniently located near a wide range of amenities \u2014 including shops, restaurants, parks, and excellent schools \u2014 this neighborhood offers an ideal balance of modern urban living, accessibility, and a welcoming community atmosphere.Disclaimer: School zoning information is indicative only and subject to change. Zoning eligibility is determined by schools and may vary over time.2 Everard Street, Somerfield, Christchurch1-211-1.510-10Available1TownhousesEstimated CompletionPrice$ 439,000 - $ 649,000Discover the DetailsExplore GalleryNo items found. Investment OverviewView Property Cashflow$ - $Expected Weekly Rent% - %Gross YieldWeekly Cashflow%Capital Growth Rate 20 year averageDisclaimer: The figures shown above are indicative estimates only and are provided for general information purposes. Expected rent, yields, cashflow, and capital growth are not guaranteed and may change based on market conditions, interest rates, costs, and individual circumstances.View Property CashflowInvestment InsightsInvestment Analysis & InsightSold Properties!!! slug is needed to remove the \u2018price\u2019 line from the \u2018Sold Property\u2019 category !!! Unit/AddressUnit100100Request for Contract",
       "frozen_price": false,
       "sha256": "0b2e7db944cc8bfe9d4a1eb534d837dffe5798fe98f8b2521593be86b9b0b251",
       "snapshot_sha256": "9b060241f5b9397601cb14eb4fce9dedde93b080abf25b6116e88e7230253a2a",
@@ -13803,7 +13803,7 @@
       "status": "accessible",
       "sale_status_evidence": "No explicit primary sold marker; accessible is not unit-inventory confirmation",
       "price_locator": "primary .property-sidebar__block.mod--first [fs-list-field=price/price-high]",
-      "primary_excerpt": "HomeProperties Investment PicksOur selected new-build investment properties.Explore Investment PicksAll propertiesEvery available home, including Investment Picks.Browse by locationAucklandfrom $529kHamiltonfrom $599kTaurangafrom $599kWellingtonfrom $489kChristchurch& Canterburyfrom $415kDunedinfrom $410kQueenstownfrom $649kWānakafrom $759kSold propertiesHelp me compare propertiesLearn Hub AllLearn More WebinarsLearn More EventsLearn More ArticlesLearn More CalculatorLearn More About UsGet in TouchHomeProperties Explore propertiesAll propertiesInvestment PicksBrowse by locationAucklandfrom $529kHamiltonfrom $599kTaurangafrom $599kWellingtonfrom $489kChristchurch & Canterburyfrom $415kDunedinfrom $410kQueenstownfrom $649kWānakafrom $759kMoreSold propertiesHelp me compare propertiesStart here First home buyersYour first investmentWhat could I borrow?Learn Hub AllArticlesEventsWebinarsCalculatorsEventsAbout usGet in Touch Townhouses56-60 Grafton Street, Waltham, ChristchurchNo items found. Available1TownhousesEstimated Completion50-88 m²68-137 m²1-311-2.511-1Turn-Key56-60 Grafton Street, Waltham offers one to three-bedroom townhouses on the outskirts of the Central City in Waltham.Available1TownhousesEstimated Completion50-88 m²68-137 m²1-311-2.511-1Turn-Key56-60 Grafton Street, Waltham offers one to three-bedroom townhouses on the outskirts of the Central City in Waltham.Welcome to 56-60 Grafton Street, Waltham, where thoughtful design meets vibrant living! This exclusive property development offers a range of units tailored to your needs and desires, providing a perfect blend of comfort, style, and convenience.Unit 1 at 56-60 Grafton Street is a standout with its prime street interface and dual entry points, offering unparalleled accessibility. This unit features three bedrooms and two bathrooms meticulously arranged to optimise space utilisation. The square layout ensures a balanced and efficient use of every corner, enhancing the overall living experience.The two-bedroom units are ideal for those seeking a cosy yet spacious living space. With thoughtfully planned layouts and generous outdoor areas capturing either the noon or morning sun, these units offer a perfect blend of indoor comfort and outdoor enjoyment. Additionally, one of the two-bed units has the bonus of an internally accessed garage, adding extra convenience to your lifestyle.If privacy and autonomy are priorities for you, the standalone two-bedroom unit with generous outdoor spaces is an excellent find. With no attached neighbours, you can enjoy tranquillity and freedom while relishing in Waltham's vibrant community.The excellent one-bedroom unit provides ample living and dining areas for those desiring a more intimate setting, perfect for relaxation and entertainment. With ample outdoor spaces for gardening or enjoying the sunshine, these units offer a cosy retreat in the heart of the city.Located in the thriving Waltham area, 56-60 Grafton Street offers connectivity to public transport, making commuting to the CBD and other parts of the city a breeze. Whether you're a young professional, a couple, or a small family, our diverse range of units caters to your lifestyle needs, ensuring you find your perfect home in this vibrant community. Take advantage of the opportunity to experience the best urban living at 56-60 Grafton Street.Price range$549,000 - $599,000Capital Growth +%Gross Yield % Availability Enquire About this Property Request a Viewing Request for ContractLocationNearby EssentialsConveniently located near a wide range of amenities — including shops, restaurants, parks, and excellent schools — this neighborhood offers an ideal balance of modern urban living, accessibility, and a welcoming community atmosphere.Disclaimer: School zoning information is indicative only and subject to change. Zoning eligibility is determined by schools and may vary over time.56-60 Grafton Street, Waltham, Christchurch1-311-2.511-1Available1TownhousesEstimated CompletionPrice$ 549,000 - $ 599,000Discover the DetailsExplore GalleryNo items found. Investment OverviewView Property Cashflow$ - $Expected Weekly Rent% - %Gross YieldWeekly Cashflow%Capital Growth Rate 20 year averageDisclaimer: The figures shown above are indicative estimates only and are provided for general information purposes. Expected rent, yields, cashflow, and capital growth are not guaranteed and may change based on market conditions, interest rates, costs, and individual circumstances.View Property CashflowInvestment InsightsInvestment Analysis & InsightSold Properties!!! slug is needed to remove the ‘price’ line from the ‘Sold Property’ category !!! Unit/AddressUnit100100Request for Contract",
+      "primary_excerpt": "HomeProperties Investment PicksOur selected new-build investment properties.Explore Investment PicksAll propertiesEvery available home, including Investment Picks.Browse by locationAucklandfrom $529kHamiltonfrom $599kTaurangafrom $599kWellingtonfrom $489kChristchurch& Canterburyfrom $415kDunedinfrom $410kQueenstownfrom $649kW\u0101nakafrom $759kSold propertiesHelp me compare propertiesLearn Hub AllLearn More WebinarsLearn More EventsLearn More ArticlesLearn More CalculatorLearn More About UsGet in TouchHomeProperties Explore propertiesAll propertiesInvestment PicksBrowse by locationAucklandfrom $529kHamiltonfrom $599kTaurangafrom $599kWellingtonfrom $489kChristchurch & Canterburyfrom $415kDunedinfrom $410kQueenstownfrom $649kW\u0101nakafrom $759kMoreSold propertiesHelp me compare propertiesStart here First home buyersYour first investmentWhat could I borrow?Learn Hub AllArticlesEventsWebinarsCalculatorsEventsAbout usGet in Touch Townhouses56-60 Grafton Street, Waltham, ChristchurchNo items found. Available1TownhousesEstimated Completion50-88 m\u00b268-137 m\u00b21-311-2.511-1Turn-Key56-60 Grafton Street, Waltham offers one to three-bedroom townhouses on the outskirts of the Central City in Waltham.Available1TownhousesEstimated Completion50-88 m\u00b268-137 m\u00b21-311-2.511-1Turn-Key56-60 Grafton Street, Waltham offers one to three-bedroom townhouses on the outskirts of the Central City in Waltham.Welcome to 56-60 Grafton Street, Waltham, where thoughtful design meets vibrant living! This exclusive property development offers a range of units tailored to your needs and desires, providing a perfect blend of comfort, style, and convenience.Unit 1 at 56-60 Grafton Street is a standout with its prime street interface and dual entry points, offering unparalleled accessibility. This unit features three bedrooms and two bathrooms meticulously arranged to optimise space utilisation. The square layout ensures a balanced and efficient use of every corner, enhancing the overall living experience.The two-bedroom units are ideal for those seeking a cosy yet spacious living space. With thoughtfully planned layouts and generous outdoor areas capturing either the noon or morning sun, these units offer a perfect blend of indoor comfort and outdoor enjoyment. Additionally, one of the two-bed units has the bonus of an internally accessed garage, adding extra convenience to your lifestyle.If privacy and autonomy are priorities for you, the standalone two-bedroom unit with generous outdoor spaces is an excellent find. With no attached neighbours, you can enjoy tranquillity and freedom while relishing in Waltham's vibrant community.The excellent one-bedroom unit provides ample living and dining areas for those desiring a more intimate setting, perfect for relaxation and entertainment. With ample outdoor spaces for gardening or enjoying the sunshine, these units offer a cosy retreat in the heart of the city.Located in the thriving Waltham area, 56-60 Grafton Street offers connectivity to public transport, making commuting to the CBD and other parts of the city a breeze. Whether you're a young professional, a couple, or a small family, our diverse range of units caters to your lifestyle needs, ensuring you find your perfect home in this vibrant community. Take advantage of the opportunity to experience the best urban living at 56-60 Grafton Street.Price range$549,000 - $599,000Capital Growth +%Gross Yield % Availability Enquire About this Property Request a Viewing Request for ContractLocationNearby EssentialsConveniently located near a wide range of amenities \u2014 including shops, restaurants, parks, and excellent schools \u2014 this neighborhood offers an ideal balance of modern urban living, accessibility, and a welcoming community atmosphere.Disclaimer: School zoning information is indicative only and subject to change. Zoning eligibility is determined by schools and may vary over time.56-60 Grafton Street, Waltham, Christchurch1-311-2.511-1Available1TownhousesEstimated CompletionPrice$ 549,000 - $ 599,000Discover the DetailsExplore GalleryNo items found. Investment OverviewView Property Cashflow$ - $Expected Weekly Rent% - %Gross YieldWeekly Cashflow%Capital Growth Rate 20 year averageDisclaimer: The figures shown above are indicative estimates only and are provided for general information purposes. Expected rent, yields, cashflow, and capital growth are not guaranteed and may change based on market conditions, interest rates, costs, and individual circumstances.View Property CashflowInvestment InsightsInvestment Analysis & InsightSold Properties!!! slug is needed to remove the \u2018price\u2019 line from the \u2018Sold Property\u2019 category !!! Unit/AddressUnit100100Request for Contract",
       "frozen_price": false,
       "sha256": "b31254453edcd4588009af74048c284f2affa20020ae329eabb91a7c64971af7",
       "snapshot_sha256": "e3a6f5c7ae09a67c72c19d9b7fc4f15f4480285e67fd1d591a60d8cc084e8ab1",
@@ -13919,7 +13919,7 @@
     {
       "url": "https://www.thepropertyfactory.co.nz/property/43-raymond-street-fairview-downs-hamilton",
       "final_url": "https://www.thepropertyfactory.co.nz/property/43-raymond-street-fairview-downs-hamilton",
-      "checked_at": "2026-12-07T00:15:26.903363+00:00",
+      "checked_at": "2026-12-07T01:30:41.306567+00:00",
       "title": "43 Raymond Street, Fairview Downs, Hamilton",
       "status": "active",
       "category": "investment-picks",
@@ -13983,15 +13983,15 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "cb1c37e4ad3b2bc9ce8842edd377b06d1bbd9f779bc6495195fab0bf5c85b29f",
-      "snapshot_sha256": "ee80bb30cbd15bcd0c27eddcb7568d66d329c7b5eb512f527290f5140263a159",
+      "source_sha256": "a45a2ce833afdd0ccb135973d2dd2116ac916cf4b628ed7642292d05bd5496da",
+      "snapshot_sha256": "d273ab34bde6d1ec59de249e2710e084b23fba26347264f4f7c70e417f156482",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261207T001523Z-investment-picks-complete/listings/43-raymond-street-fairview-downs-hamilton.html"
+      "snapshot": "runs/20261207T012816Z/listings/43-raymond-street-fairview-downs-hamilton.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/lot-476-arbor-green-rolleston",
       "final_url": "https://www.thepropertyfactory.co.nz/property/lot-476-arbor-green-rolleston",
-      "checked_at": "2026-12-06T13:36:37.394653+00:00",
+      "checked_at": "2026-12-07T01:30:43.260951+00:00",
       "title": "Lot 476 Arbor Green, Rolleston",
       "status": "active",
       "category": "current-properties",
@@ -14016,15 +14016,15 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "8f213e409069fa69ddc4435e1f30743ff0f5761cf4439c49a801e7a8b2bbfe23",
-      "snapshot_sha256": "be64d15b02b5c3aa84e3d79aeac2d696446371ef7577badb4883515f033b38b3",
+      "source_sha256": "bd6be42b05835dcda8c16c58f1b828dead4789300605d5175ab138087636dea1",
+      "snapshot_sha256": "b9594966f633e9ddb8cd26cdfbffcffca3803189c42e121912ced2e40ca96642",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261206T133441Z/listings/lot-476-arbor-green-rolleston.html"
+      "snapshot": "runs/20261207T012816Z/listings/lot-476-arbor-green-rolleston.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/lot-955-arbor-green-rolleston",
       "final_url": "https://www.thepropertyfactory.co.nz/property/lot-955-arbor-green-rolleston",
-      "checked_at": "2026-12-06T13:36:37.549163+00:00",
+      "checked_at": "2026-12-07T01:30:43.465359+00:00",
       "title": "Lot 955 Arbor Green, Rolleston",
       "status": "active",
       "category": "current-properties",
@@ -14049,15 +14049,15 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "58ed363baf21273aa9fe58a855fb63ac5247445e8c3295205e9b81f80028a01d",
-      "snapshot_sha256": "a6363911909aed45f437ff8ef6c2aaa2917e950c635b229d9ed598809ac67f2a",
+      "source_sha256": "97ddbd137143dff66839ad1eac016358e8c650e2dcbd650664e33b3b74042e07",
+      "snapshot_sha256": "360f0ffcaa87d402249c1c409cfe872f5547fc21c3ff9b4e07019b1b2e36b729",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261206T133441Z/listings/lot-955-arbor-green-rolleston.html"
+      "snapshot": "runs/20261207T012816Z/listings/lot-955-arbor-green-rolleston.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/114-coronation-road-mangere-bridge-auckland",
       "final_url": "https://www.thepropertyfactory.co.nz/property/114-coronation-road-mangere-bridge-auckland",
-      "checked_at": "2026-12-07T00:15:28.282188+00:00",
+      "checked_at": "2026-12-07T01:30:37.818948+00:00",
       "title": "114 Coronation Road, Mangere Bridge, Auckland",
       "status": "active",
       "category": "investment-picks",
@@ -14141,15 +14141,15 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "148e127dcfe23efabea24fc77a540738632d5db53b82d55f025883e36cbda4f4",
-      "snapshot_sha256": "717f74c3c4d2d0d97ca6626ece8c2c42c2f9f9ceb5c4814521d963721e1438e9",
+      "source_sha256": "bf202a469dadf789c6b97c980eb47a8223d2eb3070d4670902ebc8bc28ddf283",
+      "snapshot_sha256": "279dd264873286b76013b64db1c6769e2f7b013cd0885ab9b92f9ae124154330",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261207T001523Z-investment-picks-complete/listings/114-coronation-road-mangere-bridge-auckland.html"
+      "snapshot": "runs/20261207T012816Z/listings/114-coronation-road-mangere-bridge-auckland.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/2-william-avenue-cole-place-manurewa-auckland",
       "final_url": "https://www.thepropertyfactory.co.nz/property/2-william-avenue-cole-place-manurewa-auckland",
-      "checked_at": "2026-12-06T13:36:34.567568+00:00",
+      "checked_at": "2026-12-07T01:30:39.170562+00:00",
       "title": "2 William Avenue & Cole Place, Manurewa, Auckland",
       "status": "active",
       "category": "current-properties",
@@ -14223,15 +14223,15 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "cb2141509718f87d17a0984700ddf9e2b8629d23922d138ae9d93aa41864eb1d",
-      "snapshot_sha256": "e0e5b820375c81a2ee34ee692e767a3d8498717f50b6add8f0b62d903554e9d6",
+      "source_sha256": "4608e551c4c7aee24ad4662c23b70482e63881f6a19cde8fb538d7d78a910058",
+      "snapshot_sha256": "39f5880bbb6a496673b651eb3ca3dedfcde7515f4997c9dac674d5070b709793",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261206T133441Z/listings/2-william-avenue-cole-place-manurewa-auckland.html"
+      "snapshot": "runs/20261207T012816Z/listings/2-william-avenue-cole-place-manurewa-auckland.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/82-beach-haven-road-beach-haven-auckland",
       "final_url": "https://www.thepropertyfactory.co.nz/property/82-beach-haven-road-beach-haven-auckland",
-      "checked_at": "2026-12-06T13:36:37.001764+00:00",
+      "checked_at": "2026-12-07T01:30:42.392923+00:00",
       "title": "82 Beach Haven Road, Beach Haven, Auckland",
       "status": "active",
       "category": "current-properties",
@@ -14385,15 +14385,15 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "957bd9142aff1563ae4499eaa4d10fd1260e611d6eeb26f4f981d914b2620002",
-      "snapshot_sha256": "b9e1e30dd169a7296448d0a73bb5e431c96632e2db9b67ae69d0e54a6552e61d",
+      "source_sha256": "a2e8f591ccad30374958b81087d30c7b05a86e56e3d9ccca0fcd05653a8a3628",
+      "snapshot_sha256": "c9137440c5943196d909dce2461a89b20ac50ceb4ff90f1d509c855698f66cd7",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261206T133441Z/listings/82-beach-haven-road-beach-haven-auckland.html"
+      "snapshot": "runs/20261207T012816Z/listings/82-beach-haven-road-beach-haven-auckland.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/1-mangahoe-road-mount-wellington-auckland",
       "final_url": "https://www.thepropertyfactory.co.nz/property/1-mangahoe-road-mount-wellington-auckland",
-      "checked_at": "2026-12-06T13:36:33.328238+00:00",
+      "checked_at": "2026-12-07T01:30:36.257521+00:00",
       "title": "1 Mangahoe Road, Mount Wellington, Auckland",
       "status": "active",
       "category": "current-properties",
@@ -14640,15 +14640,15 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "f8b8a4a3ced3f57f2e189d55a7e5150416def97ba207e464974643b6e4a45010",
-      "snapshot_sha256": "f6f1b0ddda770001ec92f4005cae88def2302ead87aec83675b0994686757ad5",
+      "source_sha256": "3650eda691632a14147d1e36834df85fd4c5b0a1d5b7b36ac585febb9332fd63",
+      "snapshot_sha256": "1c2e70755aa556aea5a4448d1c4e9934addd139a6c937f2e55512b95e40b44bf",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261206T133441Z/listings/1-mangahoe-road-mount-wellington-auckland.html"
+      "snapshot": "runs/20261207T012816Z/listings/1-mangahoe-road-mount-wellington-auckland.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/lot-16-aarts-estate-tuakau-auckland",
       "final_url": "https://www.thepropertyfactory.co.nz/property/lot-16-aarts-estate-tuakau-auckland",
-      "checked_at": "2026-12-07T00:15:26.904118+00:00",
+      "checked_at": "2026-12-07T01:30:42.957628+00:00",
       "title": "Lot 16 Aarts Estate, Tuakau, Auckland",
       "status": "active",
       "category": "investment-picks",
@@ -14673,15 +14673,15 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "2e0f150c5f73d5f0b20174bf53b545dea470f9e2b460e242df09bb35b87c0af6",
-      "snapshot_sha256": "d053b6a173bd47481ac7697caa27db7c716031fb7f841e039b032cae379eacef",
+      "source_sha256": "a3612437a8c7ea8f7edc28f97bbd4b2966fd588b6dd2f2e1aedb855cb311853e",
+      "snapshot_sha256": "81b458115b3814f25fc977eab0bc0a16c15a83c48f25db8da258ada1e6b53b8e",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261207T001523Z-investment-picks-complete/listings/lot-16-aarts-estate-tuakau-auckland.html"
+      "snapshot": "runs/20261207T012816Z/listings/lot-16-aarts-estate-tuakau-auckland.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/lot-18-aarts-estate-tuakau-auckland",
       "final_url": "https://www.thepropertyfactory.co.nz/property/lot-18-aarts-estate-tuakau-auckland",
-      "checked_at": "2026-12-07T00:15:27.608809+00:00",
+      "checked_at": "2026-12-07T01:30:43.246515+00:00",
       "title": "Lot 18 Aarts Estate, Tuakau, Auckland",
       "status": "active",
       "category": "investment-picks",
@@ -14706,15 +14706,15 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "1193965484e84e7799f4cfef1dd1fa35f68f4c00c80ad72bf06952b054926ab6",
-      "snapshot_sha256": "dcbaa828404c9745b3ee8faa47435d69626a3c45eaab692e9360535eb9e13f1e",
+      "source_sha256": "e19c21a8082e15237271f1fc7aa9aa48c266e022e6837c07895a0c7c7b553b44",
+      "snapshot_sha256": "a1721f54ef107f8f8ea39f771acf51fd2e4a61581b3c4f6419d661020e555cb9",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261207T001523Z-investment-picks-complete/listings/lot-18-aarts-estate-tuakau-auckland.html"
+      "snapshot": "runs/20261207T012816Z/listings/lot-18-aarts-estate-tuakau-auckland.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/lot-17-aarts-estate-tuakau-auckland",
       "final_url": "https://www.thepropertyfactory.co.nz/property/lot-17-aarts-estate-tuakau-auckland",
-      "checked_at": "2026-12-07T00:15:27.669194+00:00",
+      "checked_at": "2026-12-07T01:30:43.166551+00:00",
       "title": "Lot 17 Aarts Estate, Tuakau, Auckland",
       "status": "active",
       "category": "investment-picks",
@@ -14739,15 +14739,15 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "66a0073b4bb0cdf193baf0f2dfe7a2217b260352aa52b72224f674413083257d",
-      "snapshot_sha256": "e273cc16242282d497c85cf3be16f7fc2010512a238b64b7ac24673ce51e54b1",
+      "source_sha256": "4c40688f02881342886b4c68eb0b6202e717f271be8930df43ff2dba03598d14",
+      "snapshot_sha256": "71e49b1e42fb7b1fa37ab703c9eebd0e1b9acc347df3051c71ee6a6dbf8c3b45",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261207T001523Z-investment-picks-complete/listings/lot-17-aarts-estate-tuakau-auckland.html"
+      "snapshot": "runs/20261207T012816Z/listings/lot-17-aarts-estate-tuakau-auckland.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
       "final_url": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
-      "checked_at": "2026-12-07T00:15:27.715277+00:00",
+      "checked_at": "2026-12-07T01:30:40.163034+00:00",
       "title": "3 Mountain View Drive, Wanaka",
       "status": "active",
       "category": "investment-picks",
@@ -15277,15 +15277,15 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "7b7a77081e15dec768a8eaea1711837db4eb183c7bec9f0b510c37ec6363c24a",
-      "snapshot_sha256": "fda1bc8fc308226f286c72968568383d2475f172d1b5f39c5430b0bf2ca4f959",
+      "source_sha256": "084d90bec71f95e07ae02be53b9f5f07a21e20d2faccfb45cb0f7eccdd14d1fa",
+      "snapshot_sha256": "808bd22fc131ef3ea22de8d3cb6746402f5f7393bc53ffb470e5c13a3fdf55b1",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261207T001523Z-investment-picks-complete/listings/3-mountain-view-drive-wanaka.html"
+      "snapshot": "runs/20261207T012816Z/listings/3-mountain-view-drive-wanaka.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/11-kain-avenue-fenton-park-rotorua",
       "final_url": "https://www.thepropertyfactory.co.nz/property/11-kain-avenue-fenton-park-rotorua",
-      "checked_at": "2026-12-07T00:15:28.030693+00:00",
+      "checked_at": "2026-12-07T01:30:37.407104+00:00",
       "title": "11 Kain Avenue, Fenton Park, Rotorua",
       "status": "active",
       "category": "investment-picks",
@@ -15359,15 +15359,15 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "bf1b5b21714f8b64341b0e57e743553c7af3a782f1dbabfe647fea1b2b4091f3",
-      "snapshot_sha256": "c1fdab5f079261f979a6caa75e046c67c336a0dcde47f9768f51b75fc000f078",
+      "source_sha256": "fbd429581ef09e52d6cba8bf87902c941b6f8d55d302840e7a4c34bb44ab0b12",
+      "snapshot_sha256": "2d50fb28e892d9b49c2c4e633d0fbda3343f88bd5b4797e738506795bc186131",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261207T001523Z-investment-picks-complete/listings/11-kain-avenue-fenton-park-rotorua.html"
+      "snapshot": "runs/20261207T012816Z/listings/11-kain-avenue-fenton-park-rotorua.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/296-shakespeare-street-leamington-cambridge",
       "final_url": "https://www.thepropertyfactory.co.nz/property/296-shakespeare-street-leamington-cambridge",
-      "checked_at": "2026-12-07T00:15:28.189541+00:00",
+      "checked_at": "2026-12-07T01:30:39.953204+00:00",
       "title": "296 Shakespeare Street, Leamington, Cambridge",
       "status": "active",
       "category": "investment-picks",
@@ -15471,15 +15471,15 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "5b39ef8ed789b4dce4a1b3021f829a11726a55e5782e649c6ffebb80b38edb66",
-      "snapshot_sha256": "624ab35e99c539e763f8f5827ab11d0df5aa558eda1914f11c9caf5e021a2a16",
+      "source_sha256": "fc56ca74c610923ffcd1fcc9ee4bb858bc6be7bafecad44bd9becdf637587143",
+      "snapshot_sha256": "a6138557f61e4aedaa0003ed8d7340c180d61985f69d0cb5af752a71d08d17b2",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261207T001523Z-investment-picks-complete/listings/296-shakespeare-street-leamington-cambridge.html"
+      "snapshot": "runs/20261207T012816Z/listings/296-shakespeare-street-leamington-cambridge.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/362-st-asaph-street-christchurch-central-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/362-st-asaph-street-christchurch-central-christchurch",
-      "checked_at": "2026-12-07T00:15:29.243166+00:00",
+      "checked_at": "2026-12-07T01:30:41.024885+00:00",
       "title": "362 St Asaph Street, Christchurch Central, Christchurch",
       "status": "active",
       "category": "investment-picks",
@@ -15613,15 +15613,15 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "0091c06beb2a5879276df9461158cdcc2436b817551da1075574fc59454951a5",
-      "snapshot_sha256": "d01649e0310debe805c36076ea2016b71e4d444b91c9fb67fd41bd91de1908c4",
+      "source_sha256": "08bfaa5f7ec6deac0b15d203a2b8f5618d433bceb9ba17a2f65391beb76c0256",
+      "snapshot_sha256": "5b8826efc5bba7023fea83b3b5899d40478e96e9fbfd799508836253eaa3058d",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261207T001523Z-investment-picks-complete/listings/362-st-asaph-street-christchurch-central-christchurch.html"
+      "snapshot": "runs/20261207T012816Z/listings/362-st-asaph-street-christchurch-central-christchurch.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/47-49-wychbury-street-spreydon-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/47-49-wychbury-street-spreydon-christchurch",
-      "checked_at": "2026-12-07T00:15:29.275044+00:00",
+      "checked_at": "2026-12-07T01:30:41.562099+00:00",
       "title": "47-49 Wychbury Street, Spreydon, Christchurch",
       "status": "active",
       "category": "investment-picks",
@@ -15755,15 +15755,15 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "fdff5199dbf9486f918d99bb9977f604b48cee0f0803ef2d86699ca0ce3e85eb",
-      "snapshot_sha256": "fbc26b21a0ba5a849bb3d99ea7f823091b06d61bbbdc14692833d5ca7167e8b2",
+      "source_sha256": "e70a7b306621ee402e62f43dd967ddd3cd81d36fa9b6c2fa0d36e8a65f3cbe4f",
+      "snapshot_sha256": "ac3773b35b651b772a568d22338460287c86eddb29779ede89fca07dec3f209d",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261207T001523Z-investment-picks-complete/listings/47-49-wychbury-street-spreydon-christchurch.html"
+      "snapshot": "runs/20261207T012816Z/listings/47-49-wychbury-street-spreydon-christchurch.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/2-eversley-street-waimataitai-timaru",
       "final_url": "https://www.thepropertyfactory.co.nz/property/2-eversley-street-waimataitai-timaru",
-      "checked_at": "2026-12-07T00:15:29.816280+00:00",
+      "checked_at": "2026-12-07T01:30:39.021373+00:00",
       "title": "2 Eversley Street, Waimataitai, Timaru",
       "status": "active",
       "category": "investment-picks",
@@ -15832,15 +15832,15 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "c45e498540c9e38df1413859d262bf68472c5fc6c4f656a50900ee4eda820842",
-      "snapshot_sha256": "2dec43c1e0a7b864892a4a39bae39b5a29e968f0a9bb0a9412f4d28207930070",
+      "source_sha256": "dad95d101b952721d98b776b9fb5dfacffac6d048a2ea815a83b16fd14153b80",
+      "snapshot_sha256": "6fec6be496c2a1b1fc52a3da4491e929ea05496572e3066bcea838137ce30d15",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261207T001523Z-investment-picks-complete/listings/2-eversley-street-waimataitai-timaru.html"
+      "snapshot": "runs/20261207T012816Z/listings/2-eversley-street-waimataitai-timaru.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/111-haverstock-road-sandringham-auckland",
       "final_url": "https://www.thepropertyfactory.co.nz/property/111-haverstock-road-sandringham-auckland",
-      "checked_at": "2026-12-07T00:15:29.928933+00:00",
+      "checked_at": "2026-12-07T01:30:37.521030+00:00",
       "title": "111 Haverstock Road, Sandringham, Auckland",
       "status": "active",
       "category": "investment-picks",
@@ -15994,15 +15994,15 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "237e751f7f589f1fe0aa3c132a00c57678dc4d0e0e171c7d43ea59500c06507b",
-      "snapshot_sha256": "7750960081cb01a43726289f102b5bb6392b15fd81e2f7012b63eea4c530b45b",
+      "source_sha256": "c3bf1bca5db4b8641a46f96e8d9d85e037a6c5d203a925d1ed675565f849be39",
+      "snapshot_sha256": "0a003a03cacd7750c15bd8b9c1787309c3e32a7da782dd3e02f5c2d2553cced4",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261207T001523Z-investment-picks-complete/listings/111-haverstock-road-sandringham-auckland.html"
+      "snapshot": "runs/20261207T012816Z/listings/111-haverstock-road-sandringham-auckland.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/6-8-lyndon-place-manurewa-auckland",
       "final_url": "https://www.thepropertyfactory.co.nz/property/6-8-lyndon-place-manurewa-auckland",
-      "checked_at": "2026-12-07T00:15:31.612635+00:00",
+      "checked_at": "2026-12-07T01:30:41.933815+00:00",
       "title": "6 & 8 Lyndon Place, Manurewa, Auckland",
       "status": "active",
       "category": "investment-picks",
@@ -16146,15 +16146,15 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "331fdd826fffa4da11e29d323e2e78e9a5a1ddbc3ceb1499ad5080216bb01521",
-      "snapshot_sha256": "1268e5094906d439c0aa8d5a21a6519fe28ebcb77bab521abd488d05dd2e7f98",
+      "source_sha256": "5a45af83f01ddeb1615caa0ddad27c549ba37fb0ea06406b266d600734a93547",
+      "snapshot_sha256": "96fae02d944c32352a09c6b6698dc0cadb52e5ad9729027d8592041371708446",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261207T001523Z-investment-picks-complete/listings/6-8-lyndon-place-manurewa-auckland.html"
+      "snapshot": "runs/20261207T012816Z/listings/6-8-lyndon-place-manurewa-auckland.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/fitzgerald-lane-lincoln",
       "final_url": "https://www.thepropertyfactory.co.nz/property/fitzgerald-lane-lincoln",
-      "checked_at": "2026-12-07T00:15:31.995100+00:00",
+      "checked_at": "2026-12-07T01:30:42.920805+00:00",
       "title": "Fitzgerald Lane, Lincoln, Christchurch",
       "status": "active",
       "category": "investment-picks",
@@ -17059,15 +17059,15 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "f9be49682253b18a0e66fe7cb824c28ff85e7337bb978a461d649dcb79fb041a",
-      "snapshot_sha256": "4cee9d157f3e2dd40421b231de96582f6ddb8b65bf1127c2abba00716f1c30bf",
+      "source_sha256": "c02417a527a16c37696108a30c4780afbef4006b4bc57eed9c2988db4a72a58e",
+      "snapshot_sha256": "949eafada4afa50575de5cd657c1684e5626dd08f71559d51eba32c2fb50f210",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261207T001523Z-investment-picks-complete/listings/fitzgerald-lane-lincoln.html"
+      "snapshot": "runs/20261207T012816Z/listings/fitzgerald-lane-lincoln.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/118-mcfaddens-road-st-albans-christchurch",
       "final_url": "https://www.thepropertyfactory.co.nz/property/118-mcfaddens-road-st-albans-christchurch",
-      "checked_at": "2026-12-07T00:15:32.326642+00:00",
+      "checked_at": "2026-12-07T01:30:38.019737+00:00",
       "title": "278-280 Cranford Street, St Albans, Christchurch",
       "status": "active",
       "category": "investment-picks",
@@ -17151,15 +17151,15 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "f324ab1d6e8dd40d8fbc05d210eaf10d970a94182c23eed76a150bee73936c58",
-      "snapshot_sha256": "01d146dc5dfe3863f8f1eb56bc3d970d1682a3ff36a77c7feb7e58bab03ba473",
+      "source_sha256": "1763181864a201c33d437454e9a882cf85a8c368ca9f6030c488bf2de5b75dde",
+      "snapshot_sha256": "9ffd90f77f8fc2400b615ebb76749f7222509bad8cd2919731e49b1b7a93bdb7",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261207T001523Z-investment-picks-complete/listings/118-mcfaddens-road-st-albans-christchurch.html"
+      "snapshot": "runs/20261207T012816Z/listings/118-mcfaddens-road-st-albans-christchurch.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/30-seon-place-birkdale-auckland",
       "final_url": "https://www.thepropertyfactory.co.nz/property/30-seon-place-birkdale-auckland",
-      "checked_at": "2026-12-07T00:15:32.565857+00:00",
+      "checked_at": "2026-12-07T01:30:40.244699+00:00",
       "title": "30 Seon Place, Birkdale, Auckland",
       "status": "active",
       "category": "investment-picks",
@@ -17293,15 +17293,15 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "f4224ee8f7386e9420c7919537ab4ae9de0f667ebfaf056278d2967590c143f8",
-      "snapshot_sha256": "abef47352f0edbbdcbc5b0c15dc3ae566c7401dfb38c6844bd625950d861d84d",
+      "source_sha256": "d3cc8dd729a419d86421ae22a9111c0acae32023b5ea53a75c2fb7b335ec9f1b",
+      "snapshot_sha256": "79ddb80af05b58041db3751fa155c970e4a39b0994243a7dce5be0500cd8ca5f",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261207T001523Z-investment-picks-complete/listings/30-seon-place-birkdale-auckland.html"
+      "snapshot": "runs/20261207T012816Z/listings/30-seon-place-birkdale-auckland.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/31-bayfield-road-andersons-bay-dunedin",
       "final_url": "https://www.thepropertyfactory.co.nz/property/31-bayfield-road-andersons-bay-dunedin",
-      "checked_at": "2026-12-07T00:15:33.207174+00:00",
+      "checked_at": "2026-12-07T01:30:40.537584+00:00",
       "title": "31 Bayfield Road, Andersons Bay, Dunedin",
       "status": "active",
       "category": "investment-picks",
@@ -17495,15 +17495,15 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "404af566cb50e7bde60e41b17fcd04949a8d2abf1c84247b4dff616cc9772600",
-      "snapshot_sha256": "70fbafce0efff335e705ba4ad8f923312869417dc5ff0b51e006f4a3b3c835bb",
+      "source_sha256": "3bb68eb54fe044b655c39eb3c285611c672e042784ef9c5898145252373b788b",
+      "snapshot_sha256": "24f9008b899844632bbf76be6c049a1b0e48290a58f964dcaa934581efcfbaa9",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261207T001523Z-investment-picks-complete/listings/31-bayfield-road-andersons-bay-dunedin.html"
+      "snapshot": "runs/20261207T012816Z/listings/31-bayfield-road-andersons-bay-dunedin.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/22-lancaster-road-beach-haven-auckland",
       "final_url": "https://www.thepropertyfactory.co.nz/property/22-lancaster-road-beach-haven-auckland",
-      "checked_at": "2026-12-07T00:15:34.105232+00:00",
+      "checked_at": "2026-12-07T01:30:39.409388+00:00",
       "title": "22 Lancaster Road, Beach Haven, Auckland",
       "status": "active",
       "category": "investment-picks",
@@ -17577,10 +17577,10 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "d4aab446443ece9b68b9c45c3c4f8e8d396272afea00b3f376a1b85371851cce",
-      "snapshot_sha256": "685c8a071616706ba62fd1c294ae9029e0595cf6c635728b9100b6237cd71a22",
+      "source_sha256": "c1a439259ebfdc4786a8d2917b8e96d96a6ab7a2acd868cf45f2b8c7ba51af8b",
+      "snapshot_sha256": "3323e2b4b71e7b39eb2489dc6688f608b1789a35853216b734bbd24b8a066f17",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261207T001523Z-investment-picks-complete/listings/22-lancaster-road-beach-haven-auckland.html"
+      "snapshot": "runs/20261207T012816Z/listings/22-lancaster-road-beach-haven-auckland.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/36-marlow-street-st-kilda-dunedin",
@@ -17687,7 +17687,7 @@
     {
       "url": "https://www.thepropertyfactory.co.nz/property/121-tenby-street-wanaka",
       "final_url": "https://www.thepropertyfactory.co.nz/property/121-tenby-street-wanaka",
-      "checked_at": "2026-12-07T00:32:07.828357+00:00",
+      "checked_at": "2026-12-07T01:30:38.194960+00:00",
       "title": "6/121 Tenby Street, Wanaka",
       "status": "active",
       "category": "current-properties",
@@ -17711,15 +17711,15 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "4df71f5600464bab8ebff07d02dc0d3d9acdcac826bae25bb818a3df60202796",
-      "snapshot_sha256": "82e411a5e3de3df9da6f5d7da3c43719e0f72ffb3d597296ce4c87b09a1790b7",
+      "source_sha256": "535f664d5d99347dfd1ea44a875e72f02258c39a1a26aa933272469199c9fcb7",
+      "snapshot_sha256": "5243d04cac488533fa9c7a43c397d912d8cb9245dcfb5fa761cbfb63a6ddc261",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261207T001523Z-investment-picks-complete/listings/121-tenby-street-wanaka.html"
+      "snapshot": "runs/20261207T012816Z/listings/121-tenby-street-wanaka.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/204-high-street-dunedin-central-dunedin",
       "final_url": "https://www.thepropertyfactory.co.nz/property/204-high-street-dunedin-central-dunedin",
-      "checked_at": "2026-12-07T00:32:07.828734+00:00",
+      "checked_at": "2026-12-07T01:30:39.293296+00:00",
       "title": "204 High Street, Dunedin Central, Dunedin",
       "status": "active",
       "category": "current-properties",
@@ -18093,10 +18093,10 @@
       ],
       "stock_error": null,
       "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
-      "source_sha256": "a5cb3bb333a07f2154740c7d1e14f17e208ad0442674109831427a63f813ec32",
-      "snapshot_sha256": "fb48d3e8421ee77a2350efbf21b21b93fb8e72ce4cf43ec1873824d0cdf9c6aa",
+      "source_sha256": "009e37b8f5ee380aec464a9ffda29dba19a557a4f56009d01c47b29533404b0e",
+      "snapshot_sha256": "c269eba69a9c434f7f755fe4284f431ded5b71c8193fc35422a46ebb479bbfb5",
       "snapshot_redacted": true,
-      "snapshot": "runs/20261207T001523Z-investment-picks-complete/listings/204-high-street-dunedin-central-dunedin.html"
+      "snapshot": "runs/20261207T012816Z/listings/204-high-street-dunedin-central-dunedin.html"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/236-south-road-caversham-dunedin-3c9cd",
@@ -18322,7 +18322,7 @@
       "https://www.thepropertyfactory.co.nz/property/15-picton-avenue-riccarton-christchurch",
       "https://www.thepropertyfactory.co.nz/property/canopy-55-deans-avenue-addington-christchurch"
     ],
-    "46–48 Rosebery Street": [
+    "46\u201348 Rosebery Street": [
       "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
       "https://www.thepropertyfactory.co.nz/property/138-simeon-street-spreydon-christchurch",
       "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch"
@@ -18356,6 +18356,6 @@
   },
   "price_source_policy": "Exact live listing/published stock for the same offered unit or group; source or usage uncertainty is held, never guessed.",
   "scope_note": "Latest 4 Dec instruction: two distinct tasks; current in-use templates and live active properties only. Register records are known mappings, not blanket all-library permission; see active-price-scope.json. Jess column K tags are separate creation requests.",
-  "last_sync_run": "20261206T133441Z",
+  "last_sync_run": "20261207T012816Z",
   "pending_addition_ids": []
 }

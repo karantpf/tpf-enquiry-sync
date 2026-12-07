@@ -1,0 +1,22 @@
+{
+  "cloud": {
+    "id": "Automation_fa809b319f108191aae404bb4694b802",
+    "enabled": true,
+    "next_run": "2026-12-08T02:30:00+13:00",
+    "schedule": "BEGIN:VEVENT\nDTSTART;TZID=Pacific/Auckland:20261204T023000\nRRULE:FREQ=HOURLY;INTERVAL=12\nEND:VEVENT",
+    "environment_selection": "inherited",
+    "environments": [
+      {
+        "environmentConfigId": "da1ec96a-56ab-4b00-8a7d-4d457d60fc88~asenvcfg_1663d62154b0819192e2317d3f4a38e4",
+        "environmentId": "ccarenv_b64_Y2NhcmVudl83NTE1MDM1YTU2MDg4MTkxYjg2NjFmOTliZWVlMzgyMQ",
+        "cwd": "/workspace",
+        "displayName": "tpf-enquiry-sync"
+      }
+    ]
+  },
+  "old_job": {
+    "id": "Automation_7967523a87888191a744b1f31a257cbc",
+    "enabled": false
+  },
+  "checked_at": "2026-12-07T01:40:51.160Z"
+}

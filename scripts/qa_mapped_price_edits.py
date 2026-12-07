@@ -15,7 +15,10 @@ async def main():
    if any(r['id']==id and r.get('modified_time')==saved['modified_time'] for r in results):continue
    results=[r for r in results if r['id']!=id];preview=DIR/f'{id}-preview.html';source=preview if preview.exists() else DIR/f'{id}-saved.html';row={'id':id,'readback_passed':True,'modified_time':saved['modified_time'],'render_source':'Zoho saved-template preview without recipient' if preview.exists() else 'saved HTML'}
    if saved['content_type']=='plain_text':row['plain_text_exact']=True;results.append(row);continue
-   check_saved_links.LEGACY=not saved['name'].startswith('Enquiry - ')
+   # Price-only verification already proves image URLs/bindings unchanged.
+   # Existing approved icons/JPEG delivery/native sources need HTTP/content QA,
+   # not a new Webflow-only design restriction based on the template name.
+   check_saved_links.LEGACY=True
    links=await asyncio.to_thread(check_saved_links.check_file,source,DIR/f'{id}-links.json');row['links_passed']=links['passed']
    # Never execute template scripts, open action links, or resolve a real recipient.
    context=await b.new_context(java_script_enabled=False)

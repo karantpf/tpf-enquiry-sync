@@ -1,0 +1,21 @@
+{
+  "id": "3992739000251809014",
+  "snapshot_commit": "9983e9b8ac7349a67cfaecb8c1410e5cdde8f0a9",
+  "passed": true,
+  "checks": {
+    "server_version_matches": true,
+    "full_body_matches": true,
+    "subject_matches": true,
+    "saved_subject_exact": true,
+    "only_planned_price_changes": true,
+    "native_tokens_preserved": true,
+    "name_preserved": true,
+    "folder_preserved": true,
+    "category_preserved": true,
+    "primary_module_preserved": true,
+    "secondary_module_preserved": true,
+    "content_type_preserved": true,
+    "inline_images_preserved": true,
+    "attachments_preserved": true
+  }
+}

@@ -1,3 +1,5 @@
+Latest price run7December2026 (20261207T012816Z):59eligible full bodies/59asking-price mappings;51current after6verifiedtemplateupdates,7legacy API plans plus1legacy card hold remain blocked;3scope decisions unchanged.46modern enquiry templates/184fields verified. No new/worsened problems;obsolete Hobson gate closed. Broad current-use reconciliation remains incomplete(336records),not a historic body audit. See runs/20261207T012816Z/report.md.
+
 Latest price correction — Karan,7December2026: retain published prices until the unit/lot is explicitly Sold, including Under Contract. Coe Lot47 is Under Contract at$939,000 and the website headline remains$679,000–$939,000; the earlier$939,000→$929,000 alert was an Available-only false positive and is closed. Website is authoritative for matching property/unit/group prices; earlier Available-only discrepancy calculations are historical and must be recomputed.
 
 # Latest run:5December2026

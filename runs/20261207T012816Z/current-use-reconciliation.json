@@ -1,0 +1,2296 @@
+[
+  {
+    "id": "3992739000236454216",
+    "name": "1. CHC First Home Buyer 2026 - Email Confirmation",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000248049534",
+    "name": "1. CHC Investment Evening 2026 - Email Confirmation",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000220818032",
+    "name": "1. CHC Investment Trade Show 2026 - Email Confirmation",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000238591542",
+    "name": "1. New Inquiry - Existing Investor - Call 1 - Follow Up Sequence",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000238591536",
+    "name": "1. New Inquiry - First Home Buyer - Call 1 - Follow Up Sequence",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000238591539",
+    "name": "1. New Inquiry - First Time Investor - Call 1 - Follow Up Sequence",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000238591548",
+    "name": "1. New Inquiry - Generic - Call 1 - Follow Up Sequence",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000238591545",
+    "name": "1. New Inquiry - Owner Occupier - Call 1 - Follow Up Sequence",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000238587090",
+    "name": "1. Re-Engage - Existing Investor - Call 1 - Follow Up Sequence",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000238587080",
+    "name": "1. Re-Engage - First Home Buyer - Call 1 - Follow Up Sequence",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000238587083",
+    "name": "1. Re-Engage - First Time Investor - Call 1 - Follow Up Sequence",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000238587096",
+    "name": "1. Re-Engage - Generic - Call 1 - Follow Up Sequence",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000238587093",
+    "name": "1. Re-Engage - Owner Occupier - Call 1 - Follow Up Sequence",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000248049563",
+    "name": "2. CHC Investment Evening 2026 - Reminder 1",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000238591485",
+    "name": "2. Re-Engage - Existing Investor - Call 2 - Follow Up Sequence",
+    "state": "verified_non_asking_currency",
+    "classification": "no_current_asking_price_financial_or_historical_currency",
+    "server_modified_time": "2026-09-17T17:57:48+12:00",
+    "review_evidence": "currency-role-register.json",
+    "basis": "Complete current body reviewed; hypothetical/historical/loan/deposit/rent amounts are preserved, not live asking prices"
+  },
+  {
+    "id": "3992739000238591514",
+    "name": "2. Re-Engage - First Home Buyer - Call 2 - Follow Up Sequence",
+    "state": "verified_non_asking_currency",
+    "classification": "no_current_asking_price_financial_or_historical_currency",
+    "server_modified_time": "2026-09-17T17:57:46+12:00",
+    "review_evidence": "currency-role-register.json",
+    "basis": "Complete current body reviewed; hypothetical/historical/loan/deposit/rent amounts are preserved, not live asking prices"
+  },
+  {
+    "id": "3992739000238591476",
+    "name": "2. Re-Engage - First Time Investor - Call 2 - Follow Up Sequence",
+    "state": "verified_non_asking_currency",
+    "classification": "no_current_asking_price_financial_or_historical_currency",
+    "server_modified_time": "2026-09-17T17:44:38+12:00",
+    "review_evidence": "currency-role-register.json",
+    "basis": "Complete current body reviewed; hypothetical/historical/loan/deposit/rent amounts are preserved, not live asking prices"
+  },
+  {
+    "id": "3992739000238591496",
+    "name": "2. Re-Engage - Generic - Call 2 - Follow Up Sequence",
+    "state": "verified_non_asking_currency",
+    "classification": "no_current_asking_price_financial_or_historical_currency",
+    "server_modified_time": "2026-09-17T17:44:44+12:00",
+    "review_evidence": "currency-role-register.json",
+    "basis": "Complete current body reviewed; hypothetical/historical/loan/deposit/rent amounts are preserved, not live asking prices"
+  },
+  {
+    "id": "3992739000238591493",
+    "name": "2. Re-Engage - Owner Occupier - Call 2 - Follow Up Sequence",
+    "state": "verified_non_asking_currency",
+    "classification": "no_current_asking_price_financial_or_historical_currency",
+    "server_modified_time": "2026-09-17T17:44:42+12:00",
+    "review_evidence": "currency-role-register.json",
+    "basis": "Complete current body reviewed; hypothetical/historical/loan/deposit/rent amounts are preserved, not live asking prices"
+  },
+  {
+    "id": "3992739000232559038",
+    "name": "2026 Webinar Registered 1 - First Home Buyer",
+    "state": "historical_event_or_non_asking_price_workflow",
+    "basis": "event/build/settlement name; not automatically maintained as a current property offer"
+  },
+  {
+    "id": "3992739000248491514",
+    "name": "21st November Open Homes - Spreydon",
+    "state": "historical_event_or_non_asking_price_workflow",
+    "basis": "event/build/settlement name; not automatically maintained as a current property offer"
+  },
+  {
+    "id": "3992739000248049553",
+    "name": "3. CHC Investment Evening 2026 - Reminder 2",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000238591557",
+    "name": "3. New Inquiry - Existing Investor - Call 3 - Follow Up Sequence",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000238591551",
+    "name": "3. New Inquiry - First Home Buyer - Call 3 - Follow Up Sequence",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000238591554",
+    "name": "3. New Inquiry - First Time Investor - Call 3 - Follow Up Sequence",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000238591563",
+    "name": "3. New Inquiry - Generic - Call 3 - Follow Up Sequence",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000238591560",
+    "name": "3. New Inquiry - Owner Occupier - Call 3 - Follow Up Sequence",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000238591601",
+    "name": "3. Re-Engage - Existing Investor - Call 3 - Follow Up Sequence",
+    "state": "verified_non_asking_currency",
+    "classification": "no_current_asking_price_financial_or_historical_currency",
+    "server_modified_time": "2026-09-17T17:44:50+12:00",
+    "review_evidence": "currency-role-register.json",
+    "basis": "Complete current body reviewed; hypothetical/historical/loan/deposit/rent amounts are preserved, not live asking prices"
+  },
+  {
+    "id": "3992739000238591500",
+    "name": "3. Re-Engage - First Home Buyer - Call 3 - Follow Up Sequence",
+    "state": "verified_non_asking_currency",
+    "classification": "no_current_asking_price_financial_or_historical_currency",
+    "server_modified_time": "2026-09-17T17:44:46+12:00",
+    "review_evidence": "currency-role-register.json",
+    "basis": "Complete current body reviewed; hypothetical/historical/loan/deposit/rent amounts are preserved, not live asking prices"
+  },
+  {
+    "id": "3992739000238591505",
+    "name": "3. Re-Engage - First Time Investor - Call 3 - Follow Up Sequence",
+    "state": "verified_non_asking_currency",
+    "classification": "no_current_asking_price_financial_or_historical_currency",
+    "server_modified_time": "2026-09-17T17:44:48+12:00",
+    "review_evidence": "currency-role-register.json",
+    "basis": "Complete current body reviewed; hypothetical/historical/loan/deposit/rent amounts are preserved, not live asking prices"
+  },
+  {
+    "id": "3992739000238591607",
+    "name": "3. Re-Engage - Generic - Call 3 - Follow Up Sequence",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000238591604",
+    "name": "3. Re-Engage - Owner Occupier - Call 3 - Follow Up Sequence",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000250847339",
+    "name": "382 Colombo Street - Pre-settlement Inspections",
+    "state": "historical_event_or_non_asking_price_workflow",
+    "basis": "event/build/settlement name; not automatically maintained as a current property offer"
+  },
+  {
+    "id": "3992739000238591572",
+    "name": "4. New Inquiry - Existing Investor - Call 4 - Follow Up Sequence",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000238591566",
+    "name": "4. New Inquiry - First Home Buyer - Call 4 - Follow Up Sequence",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000238591569",
+    "name": "4. New Inquiry - First Time Investor - Call 4 - Follow Up Sequence",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000238591578",
+    "name": "4. New Inquiry - Generic - Call 4 - Follow Up Sequence",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000238591575",
+    "name": "4. New Inquiry - Owner Occupier - Call 4 - Follow Up Sequence",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000238591616",
+    "name": "4. Re-Engage - Existing Investor - Call 4 - Follow Up Sequence",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000238591610",
+    "name": "4. Re-Engage - First Home Buyer - Call 4 - Follow Up Sequence",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000238591613",
+    "name": "4. Re-Engage - First Time Investor - Call 4 - Follow Up Sequence",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000238591622",
+    "name": "4. Re-Engage - Generic - Call 4 - Follow Up Sequence",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000238591619",
+    "name": "4. Re-Engage - Owner Occupier - Call 4 - Follow Up Sequence",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000053621294",
+    "name": "5 Percent Yield",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000238591589",
+    "name": "5. New Inquiry - Existing Investor - Call 5 - Follow Up Sequence",
+    "state": "verified_non_asking_currency",
+    "classification": "no_current_asking_price_financial_or_historical_currency",
+    "server_modified_time": "2026-09-17T18:09:31+12:00",
+    "review_evidence": "currency-role-register.json",
+    "basis": "Complete current body reviewed; hypothetical/historical/loan/deposit/rent amounts are preserved, not live asking prices"
+  },
+  {
+    "id": "3992739000238591583",
+    "name": "5. New Inquiry - First Home Buyer - Call 5 - Follow Up Sequence",
+    "state": "verified_non_asking_currency",
+    "classification": "no_current_asking_price_financial_or_historical_currency",
+    "server_modified_time": "2026-09-17T18:09:33+12:00",
+    "review_evidence": "currency-role-register.json",
+    "basis": "Complete current body reviewed; hypothetical/historical/loan/deposit/rent amounts are preserved, not live asking prices"
+  },
+  {
+    "id": "3992739000238591586",
+    "name": "5. New Inquiry - First Time Investor - Call 5 - Follow Up Sequence",
+    "state": "verified_non_asking_currency",
+    "classification": "no_current_asking_price_financial_or_historical_currency",
+    "server_modified_time": "2026-09-17T18:09:35+12:00",
+    "review_evidence": "currency-role-register.json",
+    "basis": "Complete current body reviewed; hypothetical/historical/loan/deposit/rent amounts are preserved, not live asking prices"
+  },
+  {
+    "id": "3992739000238591595",
+    "name": "5. New Inquiry - Generic - Call 5 - Follow Up Sequence",
+    "state": "verified_non_asking_currency",
+    "classification": "no_current_asking_price_financial_or_historical_currency",
+    "server_modified_time": "2026-09-17T18:09:37+12:00",
+    "review_evidence": "currency-role-register.json",
+    "basis": "Complete current body reviewed; hypothetical/historical/loan/deposit/rent amounts are preserved, not live asking prices"
+  },
+  {
+    "id": "3992739000238591592",
+    "name": "5. New Inquiry - Owner Occupier - Call 5 - Follow Up Sequence",
+    "state": "verified_non_asking_currency",
+    "classification": "no_current_asking_price_financial_or_historical_currency",
+    "server_modified_time": "2026-09-17T18:09:39+12:00",
+    "review_evidence": "currency-role-register.json",
+    "basis": "Complete current body reviewed; hypothetical/historical/loan/deposit/rent amounts are preserved, not live asking prices"
+  },
+  {
+    "id": "3992739000238591631",
+    "name": "5. Re-Engage - Existing Investor - Call 5 - Follow Up Sequence",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000238591625",
+    "name": "5. Re-Engage - First Home Buyer - Call 5 - Follow Up Sequence",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000238591628",
+    "name": "5. Re-Engage - First Time Investor - Call 5 - Follow Up Sequence",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000238591637",
+    "name": "5. Re-Engage - Generic - Call 5 - Follow Up Sequence",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000238591634",
+    "name": "5. Re-Engage - Owner Occupier - Call 5 - Follow Up Sequence",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000190027098",
+    "name": "55 Dean Ave, Canopy, Christchurch - Last Premium Apartment",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000238591598",
+    "name": "6. New Inquiry - All Types - Call 6 - Follow Up Sequence",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000238591640",
+    "name": "6. Re-Engage - All Types - Call 6 - Follow Up Sequence",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000234557019",
+    "name": "60 Divison Street - Christchurch",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000010833150",
+    "name": "AML info attached",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000013877039",
+    "name": "AMLHub Reminder",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000062082084",
+    "name": "Andrew Zhang -  Auto Email Follow Up",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000157998263",
+    "name": "April 2025 Webinar Registered 1 - What It Really Costs to Own a Investment",
+    "state": "historical_event_or_non_asking_price_workflow",
+    "basis": "event/build/settlement name; not automatically maintained as a current property offer"
+  },
+  {
+    "id": "3992739000062082142",
+    "name": "Astrid Silva - SP Auto Email Follow Up",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000052632086",
+    "name": "Atomo Snapshot - 670 Main South Road, Islington",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000056875015",
+    "name": "Atomo Snpashot - 17 Oakgrove Drive Rangiora",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000053822011",
+    "name": "Atomo Snpashot - 28 Raukawa Street, Wellington",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [
+      "https://www.thepropertyfactory.co.nz/property/28-raukawa-street-stokes-valley-lower-hutt",
+      "https://www.thepropertyfactory.co.nz/property/28-raukawa-street-stokes-valley-wellington"
+    ],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000055150083",
+    "name": "Atomo Snpashot - Darfield's Estate",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000053835031",
+    "name": "Atomo Snpashot - Jabuka, Glen Eden",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000056650521",
+    "name": "Atomo Snpashot - Kaiapoi and Marshland",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000054546005",
+    "name": "Atomo Snpashot - Lot 657 Ravenswood Woodend",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000055300016",
+    "name": "Atomo Snpashot - McCahon Drive Rangiora",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000056314005",
+    "name": "Atomo Snpashot - Red Hill Road",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000056650134",
+    "name": "Atomo Snpashot - Selwyn District",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000034218950",
+    "name": "Auckland Generic Ads",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000177126400",
+    "name": "August 2025 Webinar Registered 1 - Finance 101",
+    "state": "historical_event_or_non_asking_price_workflow",
+    "basis": "event/build/settlement name; not automatically maintained as a current property offer"
+  },
+  {
+    "id": "3992739000237958851",
+    "name": "Auto SP Follow Up",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219592984",
+    "name": "Cadence - Disqualified/Inactive - First Home Buyer No.14",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219592073",
+    "name": "Cadence - Disqualified/Inactive - Investor No.15",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219592893",
+    "name": "Cadence - Disqualified/Inactive: First Home Buyer No.1",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219592956",
+    "name": "Cadence - Disqualified/Inactive: First Home Buyer No.10",
+    "state": "verified_non_asking_currency",
+    "classification": "no_current_asking_price_financial_or_historical_currency",
+    "server_modified_time": "2026-04-24T14:03:13+12:00",
+    "review_evidence": "currency-role-register.json",
+    "basis": "Complete current body reviewed; hypothetical/historical/loan/deposit/rent amounts are preserved, not live asking prices"
+  },
+  {
+    "id": "3992739000219592963",
+    "name": "Cadence - Disqualified/Inactive: First Home Buyer No.11",
+    "state": "verified_non_asking_currency",
+    "classification": "no_current_asking_price_financial_or_historical_currency",
+    "server_modified_time": "2026-04-24T14:03:33+12:00",
+    "review_evidence": "currency-role-register.json",
+    "basis": "Complete current body reviewed; hypothetical/historical/loan/deposit/rent amounts are preserved, not live asking prices"
+  },
+  {
+    "id": "3992739000219592977",
+    "name": "Cadence - Disqualified/Inactive: First Home Buyer No.13",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219592991",
+    "name": "Cadence - Disqualified/Inactive: First Home Buyer No.15",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219592998",
+    "name": "Cadence - Disqualified/Inactive: First Home Buyer No.16",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219592900",
+    "name": "Cadence - Disqualified/Inactive: First Home Buyer No.2",
+    "state": "verified_non_asking_currency",
+    "classification": "no_current_asking_price_financial_or_historical_currency",
+    "server_modified_time": "2026-04-24T13:58:01+12:00",
+    "review_evidence": "currency-role-register.json",
+    "basis": "Complete current body reviewed; hypothetical/historical/loan/deposit/rent amounts are preserved, not live asking prices"
+  },
+  {
+    "id": "3992739000219592907",
+    "name": "Cadence - Disqualified/Inactive: First Home Buyer No.3",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219592914",
+    "name": "Cadence - Disqualified/Inactive: First Home Buyer No.4",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219592921",
+    "name": "Cadence - Disqualified/Inactive: First Home Buyer No.5",
+    "state": "verified_non_asking_currency",
+    "classification": "no_current_asking_price_financial_or_historical_currency",
+    "server_modified_time": "2026-04-24T14:00:47+12:00",
+    "review_evidence": "currency-role-register.json",
+    "basis": "Complete current body reviewed; hypothetical/historical/loan/deposit/rent amounts are preserved, not live asking prices"
+  },
+  {
+    "id": "3992739000219592928",
+    "name": "Cadence - Disqualified/Inactive: First Home Buyer No.6",
+    "state": "verified_non_asking_currency",
+    "classification": "no_current_asking_price_financial_or_historical_currency",
+    "server_modified_time": "2026-04-24T14:01:32+12:00",
+    "review_evidence": "currency-role-register.json",
+    "basis": "Complete current body reviewed; hypothetical/historical/loan/deposit/rent amounts are preserved, not live asking prices"
+  },
+  {
+    "id": "3992739000219592935",
+    "name": "Cadence - Disqualified/Inactive: First Home Buyer No.7",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219592942",
+    "name": "Cadence - Disqualified/Inactive: First Home Buyer No.8",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219592949",
+    "name": "Cadence - Disqualified/Inactive: First Home Buyer No.9",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219948086",
+    "name": "Cadence - Disqualified/Inactive: Generic No.1",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219948165",
+    "name": "Cadence - Disqualified/Inactive: Generic No.10",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219948172",
+    "name": "Cadence - Disqualified/Inactive: Generic No.11",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219948183",
+    "name": "Cadence - Disqualified/Inactive: Generic No.12",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219948190",
+    "name": "Cadence - Disqualified/Inactive: Generic No.13",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219948197",
+    "name": "Cadence - Disqualified/Inactive: Generic No.14",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219948093",
+    "name": "Cadence - Disqualified/Inactive: Generic No.2",
+    "state": "verified_non_asking_currency",
+    "classification": "no_current_asking_price_financial_or_historical_currency",
+    "server_modified_time": "2026-04-28T14:24:19+12:00",
+    "review_evidence": "currency-role-register.json",
+    "basis": "Complete current body reviewed; hypothetical/historical/loan/deposit/rent amounts are preserved, not live asking prices"
+  },
+  {
+    "id": "3992739000219948100",
+    "name": "Cadence - Disqualified/Inactive: Generic No.3",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219948107",
+    "name": "Cadence - Disqualified/Inactive: Generic No.4",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219948114",
+    "name": "Cadence - Disqualified/Inactive: Generic No.5",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219948121",
+    "name": "Cadence - Disqualified/Inactive: Generic No.6",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219948128",
+    "name": "Cadence - Disqualified/Inactive: Generic No.7",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219948135",
+    "name": "Cadence - Disqualified/Inactive: Generic No.8",
+    "state": "verified_non_asking_currency",
+    "classification": "no_current_asking_price_financial_or_historical_currency",
+    "server_modified_time": "2026-04-28T13:39:58+12:00",
+    "review_evidence": "currency-role-register.json",
+    "basis": "Complete current body reviewed; hypothetical/historical/loan/deposit/rent amounts are preserved, not live asking prices"
+  },
+  {
+    "id": "3992739000219948146",
+    "name": "Cadence - Disqualified/Inactive: Generic No.9",
+    "state": "verified_non_asking_currency",
+    "classification": "no_current_asking_price_financial_or_historical_currency",
+    "server_modified_time": "2026-04-28T14:11:40+12:00",
+    "review_evidence": "currency-role-register.json",
+    "basis": "Complete current body reviewed; hypothetical/historical/loan/deposit/rent amounts are preserved, not live asking prices"
+  },
+  {
+    "id": "3992739000219539957",
+    "name": "Cadence - Disqualified/Inactive: Investor No.1",
+    "state": "verified_non_asking_currency",
+    "classification": "no_current_asking_price_financial_or_historical_currency",
+    "server_modified_time": "2026-05-17T14:49:46+12:00",
+    "review_evidence": "currency-role-register.json",
+    "basis": "Complete current body reviewed; hypothetical/historical/loan/deposit/rent amounts are preserved, not live asking prices"
+  },
+  {
+    "id": "3992739000219592034",
+    "name": "Cadence - Disqualified/Inactive: Investor No.10",
+    "state": "verified_non_asking_currency",
+    "classification": "no_current_asking_price_financial_or_historical_currency",
+    "server_modified_time": "2026-04-24T10:38:28+12:00",
+    "review_evidence": "currency-role-register.json",
+    "basis": "Complete current body reviewed; hypothetical/historical/loan/deposit/rent amounts are preserved, not live asking prices"
+  },
+  {
+    "id": "3992739000219592045",
+    "name": "Cadence - Disqualified/Inactive: Investor No.11",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219592052",
+    "name": "Cadence - Disqualified/Inactive: Investor No.12",
+    "state": "verified_non_asking_currency",
+    "classification": "no_current_asking_price_financial_or_historical_currency",
+    "server_modified_time": "2026-04-24T10:34:56+12:00",
+    "review_evidence": "currency-role-register.json",
+    "basis": "Complete current body reviewed; hypothetical/historical/loan/deposit/rent amounts are preserved, not live asking prices"
+  },
+  {
+    "id": "3992739000219592059",
+    "name": "Cadence - Disqualified/Inactive: Investor No.13",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219592066",
+    "name": "Cadence - Disqualified/Inactive: Investor No.14",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219592084",
+    "name": "Cadence - Disqualified/Inactive: Investor No.16",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219592091",
+    "name": "Cadence - Disqualified/Inactive: Investor No.17",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219539964",
+    "name": "Cadence - Disqualified/Inactive: Investor No.2",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219539971",
+    "name": "Cadence - Disqualified/Inactive: Investor No.3",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219539986",
+    "name": "Cadence - Disqualified/Inactive: Investor No.4",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219539993",
+    "name": "Cadence - Disqualified/Inactive: Investor No.5",
+    "state": "verified_non_asking_currency",
+    "classification": "no_current_asking_price_financial_or_historical_currency",
+    "server_modified_time": "2026-04-24T10:43:16+12:00",
+    "review_evidence": "currency-role-register.json",
+    "basis": "Complete current body reviewed; hypothetical/historical/loan/deposit/rent amounts are preserved, not live asking prices"
+  },
+  {
+    "id": "3992739000219592004",
+    "name": "Cadence - Disqualified/Inactive: Investor No.6",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219592018",
+    "name": "Cadence - Disqualified/Inactive: Investor No.8",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219592025",
+    "name": "Cadence - Disqualified/Inactive: Investor No.9",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219592011",
+    "name": "Cadence - Disqualified/Unqualified: Investor No.7",
+    "state": "verified_non_asking_currency",
+    "classification": "no_current_asking_price_financial_or_historical_currency",
+    "server_modified_time": "2026-04-23T16:12:51+12:00",
+    "review_evidence": "currency-role-register.json",
+    "basis": "Complete current body reviewed; hypothetical/historical/loan/deposit/rent amounts are preserved, not live asking prices"
+  },
+  {
+    "id": "3992739000219539010",
+    "name": "Cadence - Future Buyer: First Home Buyer No.1",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219539017",
+    "name": "Cadence - Future Buyer: First Home Buyer No.2",
+    "state": "verified_non_asking_currency",
+    "classification": "no_current_asking_price_financial_or_historical_currency",
+    "server_modified_time": "2026-04-23T09:32:08+12:00",
+    "review_evidence": "currency-role-register.json",
+    "basis": "Complete current body reviewed; hypothetical/historical/loan/deposit/rent amounts are preserved, not live asking prices"
+  },
+  {
+    "id": "3992739000219539024",
+    "name": "Cadence - Future Buyer: First Home Buyer No.3",
+    "state": "verified_non_asking_currency",
+    "classification": "no_current_asking_price_financial_or_historical_currency",
+    "server_modified_time": "2026-04-23T11:36:56+12:00",
+    "review_evidence": "currency-role-register.json",
+    "basis": "Complete current body reviewed; hypothetical/historical/loan/deposit/rent amounts are preserved, not live asking prices"
+  },
+  {
+    "id": "3992739000219539031",
+    "name": "Cadence - Future Buyer: First Home Buyer No.4",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219539042",
+    "name": "Cadence - Future Buyer: First Home Buyer No.5",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219539053",
+    "name": "Cadence - Future Buyer: First Home Buyer No.6",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219539060",
+    "name": "Cadence - Future Buyer: First Home Buyer No.7",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219539067",
+    "name": "Cadence - Future Buyer: First Home Buyer No.8",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219539074",
+    "name": "Cadence - Future Buyer: First Home Buyer No.9",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219466726",
+    "name": "Cadence - Future Buyer: Generic No.1",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219466733",
+    "name": "Cadence - Future Buyer: Generic No.2",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219466740",
+    "name": "Cadence - Future Buyer: Generic No.3",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219466747",
+    "name": "Cadence - Future Buyer: Generic No.4",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219466754",
+    "name": "Cadence - Future Buyer: Generic No.5",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219466761",
+    "name": "Cadence - Future Buyer: Generic No.6",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219466768",
+    "name": "Cadence - Future Buyer: Generic No.7",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219466775",
+    "name": "Cadence - Future Buyer: Generic No.8",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219466782",
+    "name": "Cadence - Future Buyer: Generic No.9",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219466392",
+    "name": "Cadence - Future Buyer: Investor No.1",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219466401",
+    "name": "Cadence - Future Buyer: Investor No.2",
+    "state": "verified_non_asking_currency",
+    "classification": "no_current_asking_price_financial_or_historical_currency",
+    "server_modified_time": "2026-04-22T14:46:42+12:00",
+    "review_evidence": "currency-role-register.json",
+    "basis": "Complete current body reviewed; hypothetical/historical/loan/deposit/rent amounts are preserved, not live asking prices"
+  },
+  {
+    "id": "3992739000219466408",
+    "name": "Cadence - Future Buyer: Investor No.3",
+    "state": "verified_non_asking_currency",
+    "classification": "no_current_asking_price_financial_or_historical_currency",
+    "server_modified_time": "2026-04-22T14:58:54+12:00",
+    "review_evidence": "currency-role-register.json",
+    "basis": "Complete current body reviewed; hypothetical/historical/loan/deposit/rent amounts are preserved, not live asking prices"
+  },
+  {
+    "id": "3992739000219466415",
+    "name": "Cadence - Future Buyer: Investor No.4",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219466422",
+    "name": "Cadence - Future Buyer: Investor No.5",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219466429",
+    "name": "Cadence - Future Buyer: Investor No.6",
+    "state": "verified_non_asking_currency",
+    "classification": "no_current_asking_price_financial_or_historical_currency",
+    "server_modified_time": "2026-04-22T15:17:14+12:00",
+    "review_evidence": "currency-role-register.json",
+    "basis": "Complete current body reviewed; hypothetical/historical/loan/deposit/rent amounts are preserved, not live asking prices"
+  },
+  {
+    "id": "3992739000219466444",
+    "name": "Cadence - Future Buyer: Investor No.7",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219466451",
+    "name": "Cadence - Future Buyer: Investor No.8",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219466458",
+    "name": "Cadence - Future Buyer: Investor No.9",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219539344",
+    "name": "Cadence - Future Buyer: Owner-Occupier No.1",
+    "state": "verified_non_asking_currency",
+    "classification": "no_current_asking_price_financial_or_historical_currency",
+    "server_modified_time": "2026-04-23T15:23:26+12:00",
+    "review_evidence": "currency-role-register.json",
+    "basis": "Complete current body reviewed; hypothetical/historical/loan/deposit/rent amounts are preserved, not live asking prices"
+  },
+  {
+    "id": "3992739000219539351",
+    "name": "Cadence - Future Buyer: Owner-Occupier No.2",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219539358",
+    "name": "Cadence - Future Buyer: Owner-Occupier No.3",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219539365",
+    "name": "Cadence - Future Buyer: Owner-Occupier No.4",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219539372",
+    "name": "Cadence - Future Buyer: Owner-Occupier No.5",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219539379",
+    "name": "Cadence - Future Buyer: Owner-Occupier No.6",
+    "state": "verified_non_asking_currency",
+    "classification": "no_current_asking_price_financial_or_historical_currency",
+    "server_modified_time": "2026-04-23T12:45:22+12:00",
+    "review_evidence": "currency-role-register.json",
+    "basis": "Complete current body reviewed; hypothetical/historical/loan/deposit/rent amounts are preserved, not live asking prices"
+  },
+  {
+    "id": "3992739000219539386",
+    "name": "Cadence - Future Buyer: Owner-Occupier No.7",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219539393",
+    "name": "Cadence - Future Buyer: Owner-Occupier No.8",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219539400",
+    "name": "Cadence - Future Buyer: Owner-Occupier No.9",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000216986190",
+    "name": "Cadence - No Valid Phone/Mobile No.3",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000216986197",
+    "name": "Cadence - No Valid Phone/Mobile No.4",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000216986176",
+    "name": "Cadence - No Valid Phone/Mobile Number No.1",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000216986183",
+    "name": "Cadence - No Valid Phone/Mobile Number No.2",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000216986169",
+    "name": "Cadence - No Valid Phone/Mobile Number No.5",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000216986026",
+    "name": "Cadence - Unreachable No.1",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000216986033",
+    "name": "Cadence - Unreachable No.2",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000216986045",
+    "name": "Cadence - Unreachable No.3",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000216986060",
+    "name": "Cadence - Unreachable No.4",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000216986074",
+    "name": "Cadence - Unreachable No.5",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000216986067",
+    "name": "Cadence - Unreachable No.6",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000216986081",
+    "name": "Cadence - Unreachable No.7",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000216986088",
+    "name": "Cadence - Unreachable No.8",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000250884008",
+    "name": "CHC Investment Evening 2026 - No Attended Follow Up",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000250884001",
+    "name": "CHC Investment Evening 2026 - Post Event Follow Up",
+    "state": "historical_event_or_non_asking_price_workflow",
+    "basis": "event/build/settlement name; not automatically maintained as a current property offer"
+  },
+  {
+    "id": "3992739000248491535",
+    "name": "CHC Investment Evening 2026 - Previous Investors",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000247762001",
+    "name": "CHC Investment Evening Show 2026 - Sales Team Invite",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219563855",
+    "name": "Cheryl first home buyer intro",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000223994357",
+    "name": "Cheryl NZ buyer - Intro",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000223066350",
+    "name": "Cheryl SG buyer - Intro",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000222730004",
+    "name": "Cheryl SG buyer Hook 1",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000223691140",
+    "name": "Cheryl SG buyer hook 2",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000224812669",
+    "name": "Cheryl SG Buyer Hook 3",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000227347183",
+    "name": "Cheryl SG Buyer Hook 4",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000102029578",
+    "name": "Client Review - Deals",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000008147197",
+    "name": "Confirmation is approaching",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000219016069",
+    "name": "Contact Re-Assignment Warning - 2 Hours",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000030044266",
+    "name": "Contract has been sent for signing",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000099746522",
+    "name": "Contract Is Conditional",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000030044320",
+    "name": "Contract signed and dated",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000099746312",
+    "name": "Contract With Vendor",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000010588148",
+    "name": "Contract with Vendor",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000238286427",
+    "name": "CSC E1 Existing Investor",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000238286404",
+    "name": "CSC E1 First Home Buyer",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000238286422",
+    "name": "CSC E1 First Time Investor",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000238286433",
+    "name": "CSC E1 General",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000238286430",
+    "name": "CSC E1 Owner Occupier",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000238286786",
+    "name": "CSC E2 Day before",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000007994135",
+    "name": "Customer has requested contract",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000099746369",
+    "name": "Deal Lost",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000099746360",
+    "name": "Deal Won",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000030044215",
+    "name": "Due Diligence Instructions for Client",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000033457773",
+    "name": "Due Diligence Instructions for Client - Deals",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000033457765",
+    "name": "Due Diligence period notification - Deals",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000064094031",
+    "name": "Email Failed To Send",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000010588049",
+    "name": "Extension Granted",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000208370123",
+    "name": "Feb 2026 Webinar Registered 1 - The New Way to Find New Builds in NZ",
+    "state": "historical_event_or_non_asking_price_workflow",
+    "basis": "event/build/settlement name; not automatically maintained as a current property offer"
+  },
+  {
+    "id": "3992739000062082171",
+    "name": "Fleur Munro - SP Auto Email Follow Up",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000100112041",
+    "name": "Follow Up - 340 St Asaph Street",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000053468866",
+    "name": "Generic West Auckland",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000154491813",
+    "name": "How can I help",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000013716030",
+    "name": "ICR Delivered",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000013716102",
+    "name": "ICR Request",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000134960561",
+    "name": "Incorrect Phone Number",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000101906248",
+    "name": "Invalid Phone Number",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000174205001",
+    "name": "July 2025 Webinar Registered 1 - How to Build a Property Portfolio",
+    "state": "historical_event_or_non_asking_price_workflow",
+    "basis": "event/build/settlement name; not automatically maintained as a current property offer"
+  },
+  {
+    "id": "3992739000169298274",
+    "name": "June 2025 Webinar Registered 1 - Running The Numbers",
+    "state": "historical_event_or_non_asking_price_workflow",
+    "basis": "event/build/settlement name; not automatically maintained as a current property offer"
+  },
+  {
+    "id": "3992739000062082293",
+    "name": "Kyle Wright - SP Auto Email Follow Up",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000053803646",
+    "name": "Left VM Follow up enquiry - First Home html",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000053803656",
+    "name": "Left VM Follow up enquiry - investor html",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000062082875",
+    "name": "Lorraine Gardiner - SP Auto Email Follow Up",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000224895202",
+    "name": "Lot 49, Arbor Green - Rolleston",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000053299028",
+    "name": "Lower Hutt Generic",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000209579793",
+    "name": "Lyndon Place, Auckland - Marketing Email",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000070436083",
+    "name": "Mass Email Click",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000161648033",
+    "name": "May 2025 Webinar Registered 1 - Riyaan Story",
+    "state": "historical_event_or_non_asking_price_workflow",
+    "basis": "event/build/settlement name; not automatically maintained as a current property offer"
+  },
+  {
+    "id": "3992739000062099200",
+    "name": "Mitchell Podmore - SP Auto Email Follow Up",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000008147059",
+    "name": "New Contract Sent",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000057065011",
+    "name": "NEW STYLE 307-313 Hereford Street",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [
+      "https://www.thepropertyfactory.co.nz/property/307-313-hereford-street-central-city-christchurch",
+      "https://www.thepropertyfactory.co.nz/property/307-313-hereford-street-christchurch-central"
+    ],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000054708028",
+    "name": "NEW STYLE 370 Stokes Valley Road",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000057955214",
+    "name": "NEW STYLE Augustus Park Parnell",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000057065318",
+    "name": "NEW STYLE Elementum Long Bay Auckland",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000053625752",
+    "name": "NEW STYLE Jabuka Glen Eden Snapshot",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000053625499",
+    "name": "NEW STYLE Matai Park Property Snapshot",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000052589099",
+    "name": "NEW STYLE Riverside Stage 3 Property Snapshot",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000192630884",
+    "name": "November 2025 Webinar Registered 1 - Property Market Update",
+    "state": "historical_event_or_non_asking_price_workflow",
+    "basis": "event/build/settlement name; not automatically maintained as a current property offer"
+  },
+  {
+    "id": "3992739000185637103",
+    "name": "October 2025 Webinar Registered 1 - Thrive and TPF $100k Passive Income",
+    "state": "historical_event_or_non_asking_price_workflow",
+    "basis": "event/build/settlement name; not automatically maintained as a current property offer"
+  },
+  {
+    "id": "3992739000222825340",
+    "name": "Open Home - Kilmarnock Street",
+    "state": "historical_event_or_non_asking_price_workflow",
+    "basis": "event/build/settlement name; not automatically maintained as a current property offer"
+  },
+  {
+    "id": "3992739000134960554",
+    "name": "Overseas Number",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000053468892",
+    "name": "Papanui Generic",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000010184037",
+    "name": "Post Settlement Follow-up",
+    "state": "historical_event_or_non_asking_price_workflow",
+    "basis": "event/build/settlement name; not automatically maintained as a current property offer"
+  },
+  {
+    "id": "3992739000010184063",
+    "name": "Project Marketing Updates",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000116688135",
+    "name": "Project Showcase - Chelsea Rise - Email No.1",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000033605291",
+    "name": "Property Call Confirmation Email from SP",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000227077076",
+    "name": "Property Factory  - ICR link_CSC_Cloned Hamish",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000111181119",
+    "name": "Property Factory Introduction email - Affordability Calculator",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000231203028",
+    "name": "Property Factory Website",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000187663013",
+    "name": "Property Investment Evening 2025 CHC - Registered 1",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000174941001",
+    "name": "Property Investment Workshop AKL - Registered 1",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000248023020",
+    "name": "Quick call for Investment Evening",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000133397419",
+    "name": "Re-subscribe to Mailchimp",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000038334028",
+    "name": "Referral - Mortgage Broker",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000062099229",
+    "name": "Ryan Smith - SP Auto Email Follow Up",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000062100033",
+    "name": "Sam McCann - SP Auto Email Follow Up",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000010429037",
+    "name": "Settlement Complete",
+    "state": "historical_event_or_non_asking_price_workflow",
+    "basis": "event/build/settlement name; not automatically maintained as a current property offer"
+  },
+  {
+    "id": "3992739000010184029",
+    "name": "Settlement Day is approaching",
+    "state": "historical_event_or_non_asking_price_workflow",
+    "basis": "event/build/settlement name; not automatically maintained as a current property offer"
+  },
+  {
+    "id": "3992739000010588085",
+    "name": "Settlement Deferred",
+    "state": "historical_event_or_non_asking_price_workflow",
+    "basis": "event/build/settlement name; not automatically maintained as a current property offer"
+  },
+  {
+    "id": "3992739000224677171",
+    "name": "Sg buyers: Why invest in Christchurch",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000251253066",
+    "name": "SG Nurture 02 - Only two passports - Day 3",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000251253069",
+    "name": "SG Nurture 03 - ABSD vs NZ stamp duty - Day 8",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000251253072",
+    "name": "SG Nurture 04 - NZ Australia or UK - Day 14",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000251253075",
+    "name": "SG Nurture 05 - Buyer story - Day 28 - NOT READY needs story",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000251253078",
+    "name": "SG Nurture 06 - What 600k buys - Day 42",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000251253081",
+    "name": "SG Nurture 07 - What you clear in a year - Day 56 - NOT READY 3 numbers",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000251253084",
+    "name": "SG Nurture 08 - Six steps - Day 77",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000251253087",
+    "name": "SG Nurture 09 - What can go wrong - Day 98",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000213344287",
+    "name": "Short-Term Consented Properties - Christchurch",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000247279033",
+    "name": "Short-Term Consented Properties - Christchurch_Cloned",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000030044201",
+    "name": "Signing Instructions for Client",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000032812001",
+    "name": "Snapshot -  30-32 Anzac Road, Browns Bay",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000039114011",
+    "name": "Snapshot - 120 Victoria Street, Wellington",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000033362972",
+    "name": "Snapshot - 150 Tuam Street, Laneways",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000037014001",
+    "name": "Snapshot - 173 Anderson Road, Wanaka",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000048813475",
+    "name": "Snapshot - 176 Hastings Street, Waltham",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000047064695",
+    "name": "Snapshot - 22 Pearce Crescent",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000041657007",
+    "name": "Snapshot - 302-304 Don Buck Road",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000041382003",
+    "name": "Snapshot - 33 Red Hills Road, Massey, Auckland",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000038744301",
+    "name": "Snapshot - 7 Lindores Street, Addington, Christchurch",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000047338035",
+    "name": "Snapshot - 71B Main Road Redcliffs",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000040684739",
+    "name": "Snapshot - 90 Oxford Terrace Epuni",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000033362962",
+    "name": "Snapshot - Armagh Street, Mike Greer",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000053235001",
+    "name": "Snapshot - Auckland Investor Generic",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000053235047",
+    "name": "Snapshot - Christchurch Investor Generic",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000054560151",
+    "name": "Snapshot - Darfield Estates House and Land",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000034247001",
+    "name": "Snapshot - Durham Street, Laurelwood",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000044392597",
+    "name": "Snapshot - Ellerslie Apartments,  Auckland",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000035568010",
+    "name": "Snapshot - Four Kapiti, Paraparaumu",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000035361007",
+    "name": "Snapshot - Heywood Terrace, Laurelwood",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000033362986",
+    "name": "Snapshot - La Residence Du Parc",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000039455099",
+    "name": "Snapshot - National House and Land Packages",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000054546955",
+    "name": "Snapshot - Oaklands Northwood House and Land Investor Generic",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000041911570",
+    "name": "Snapshot - Sugartree Altro Apartments",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000047114035",
+    "name": "Snapshot - The Collective",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000053235027",
+    "name": "Snapshot - Wellington Investor Generic",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000134874259",
+    "name": "Sorry I missed you",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000134960547",
+    "name": "Sorry I missed you 2",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000072658146",
+    "name": "SP Inquiry Auto Email",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000236060001",
+    "name": "Spreydon Properties - Christchurch",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000056453515",
+    "name": "Stage 1 - First Contact - FHB",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000053917083",
+    "name": "Stage 1 - First Contact Email - Investor",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000053940281",
+    "name": "STAGE 1 - New Campaign enquiry - No answer- FHB",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000053940255",
+    "name": "STAGE 1 - New Campaign enquiry - No answer- Investor",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000056453531",
+    "name": "Stage 2 - Requesting Meeting - FHB",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000053917100",
+    "name": "Stage 2 - Requesting Meeting - Investors",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000056453507",
+    "name": "Stage 3 - Adding value  - FHB",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000053917122",
+    "name": "Stage 3 - Adding value  - Investor",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000244276016",
+    "name": "Sumit - Wanaka",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000062100004",
+    "name": "Tanmay Nandurdikar - SP Auto Email Follow Up",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000120550379",
+    "name": "The Property Factory - intro First home buyer",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000131824122",
+    "name": "The Property Factory - Intro Investors",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000106081020",
+    "name": "The Property Factory - Review",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000182578369",
+    "name": "The Request For Contract Email",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000014023106",
+    "name": "Unconditional",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000010184021",
+    "name": "Unconditional - Pre-settlement Inspection Reminder",
+    "state": "historical_event_or_non_asking_price_workflow",
+    "basis": "event/build/settlement name; not automatically maintained as a current property offer"
+  },
+  {
+    "id": "3992739000013877001",
+    "name": "Unconditional Date Passed",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000244657222",
+    "name": "Wanaka Stage 1 - Follow Up Email",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000245732103",
+    "name": "Wanaka Stage 1 - Update",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000244641951",
+    "name": "Wanaka Stage 1 and 2 - Follow Up",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000251253369",
+    "name": "Wanaka Stage 1 and 2 - Follow Up - Singapore",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000246843048",
+    "name": "Wanaka Stage 2 - Owner Occupier and FHB",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000247801653",
+    "name": "Wanaka Stage 2 - update",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  },
+  {
+    "id": "3992739000007941058",
+    "name": "Wholesale Member Sign Up",
+    "state": "identity_reconciliation_pending",
+    "candidate_urls": [],
+    "basis": "No unique exact named-property match; never guessed"
+  }
+]
