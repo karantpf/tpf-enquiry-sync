@@ -5844,14 +5844,14 @@
         }
       ],
       "saved": true,
-      "verified_at": "2026-12-07T13:46:26.749075+00:00",
-      "saved_html": "runs/20261207T133457Z/current-bodies/3992739000243933035.html",
-      "sha256": "77b7138472bd32dd805e6cbfdd791e5990445df277507c2c4f54e4dad9ae6d07",
+      "verified_at": "2026-12-07T23:47:17.079178+00:00",
+      "saved_html": "runs/20261207T234453Z-cashflow-caption/saved.html",
+      "sha256": "ac57d917ca41ef19565317cf9a33639a9e598e97a2bbf6a27b370cacfbd9d3c6",
       "mobile_photo_layout": "full_width_above_details_at_620px",
-      "link_check": "runs/20261207T001523Z-investment-picks-complete/saved-link-checks.json",
+      "link_check": "runs/20261207T234453Z-cashflow-caption/link-checks.json",
       "renders": [
-        "runs/20261207T001523Z-investment-picks-complete/14-whiteleigh-avenue-addington-christchurch-saved-800.png",
-        "runs/20261207T001523Z-investment-picks-complete/14-whiteleigh-avenue-addington-christchurch-saved-375.png"
+        "runs/20261207T234453Z-cashflow-caption/saved-800.png",
+        "runs/20261207T234453Z-cashflow-caption/saved-375.png"
       ],
       "financial_source": "Exact live webpage overview; website authority over PDFs per Karan; historical growth is not a forecast",
       "source_review": "runs/20261207T001523Z-investment-picks-complete/facts.json",
@@ -5869,7 +5869,7 @@
         [
           "Weekly cash flow",
           "\u2212$130",
-          "Estimated weekly shortfall"
+          "Estimated weekly shortfall, assuming 100% borrowing"
         ],
         [
           "Historical capital growth",
@@ -5879,7 +5879,13 @@
       ],
       "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold",
       "current_body_read_run": "20261207T133457Z",
-      "latest_external_version_preserved": true
+      "latest_external_version_preserved": true,
+      "last_cashflow_caption_edit": {
+        "run": "20261207T234453Z-cashflow-caption",
+        "verified_at": "2026-12-07T23:47:17.079178+00:00",
+        "figures_unchanged": true,
+        "caption": "Estimated weekly shortfall, assuming 100% borrowing"
+      }
     },
     {
       "id": "3992739000252299177",

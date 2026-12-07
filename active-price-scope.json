@@ -1639,8 +1639,8 @@
         "associated": false,
         "last_used_time": "2026-10-31T16:40:44+13:00"
       },
-      "current_server_modified_time": "2026-12-07T02:46:25.714Z",
-      "saved_html": "runs/20261207T133457Z/current-bodies/3992739000243933035.html",
+      "current_server_modified_time": "2026-12-07T23:46:24.377Z",
+      "saved_html": "runs/20261207T234453Z-cashflow-caption/saved.html",
       "last_live_evidence": [
         {
           "url": "https://www.thepropertyfactory.co.nz/property/14-whiteleigh-avenue-addington-christchurch",
@@ -1662,7 +1662,13 @@
           "status": "active",
           "checked_at": "2026-12-07T13:35:41.248703+00:00"
         }
-      ]
+      ],
+      "last_cashflow_caption_edit": {
+        "run": "20261207T234453Z-cashflow-caption",
+        "verified_at": "2026-12-07T23:47:17.079178+00:00",
+        "figures_unchanged": true,
+        "caption": "Estimated weekly shortfall, assuming 100% borrowing"
+      }
     },
     {
       "id": "3992739000252299177",
