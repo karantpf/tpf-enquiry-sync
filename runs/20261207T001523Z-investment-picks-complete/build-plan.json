@@ -383,13 +383,13 @@
     "title": "296 Shakespeare Street, Leamington, Cambridge",
     "address": "296 Shakespeare Street",
     "city": "Cambridge",
-    "operation": "update",
-    "id": "3992739000240039457",
-    "name": "296 Shakespeare Street, Cambridge",
+    "operation": "create",
+    "id": null,
+    "name": "Enquiry - 296 Shakespeare Street - Investor",
     "subject": "296 Shakespeare Street, Cambridge | Investment Inquiry.",
     "folder": {
-      "name": "Sales Team Templates",
-      "id": "3992739000099673465"
+      "id": "3992739000110561098",
+      "name": "Dans Folder"
     },
     "prepared": "runs/20261207T001523Z-investment-picks-complete/296-shakespeare-street-leamington-cambridge-prepared.html",
     "hero": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6ab1eb5a5909de0e6d4b038e_01.jpg",
@@ -472,11 +472,9 @@
       ]
     ],
     "completion": "Q4 2027",
-    "holds": [
-      "Existing dedicated investor uses unsupported older editor; approve separate HTML replacement or provide working editor"
-    ],
-    "state": "held_for_approval",
-    "audience_review": "Dedicated investor exact-name matched; general marketing/owner versions retained"
+    "holds": [],
+    "state": "prepared",
+    "audience_review": "No dedicated investor version found; general/owner/stage-specific versions retained"
   },
   {
     "url": "https://www.thepropertyfactory.co.nz/property/114-coronation-road-mangere-bridge-auckland",
@@ -1143,10 +1141,8 @@
       ]
     ],
     "completion": "Q2 2027",
-    "holds": [
-      "Approve JPEG proxy for exact live AVIF photo; original Webflow-only hero constraint"
-    ],
-    "state": "held_for_approval",
+    "holds": [],
+    "state": "prepared",
     "audience_review": "No dedicated investor version found; general/owner/stage-specific versions retained"
   },
   {
@@ -1430,10 +1426,8 @@
       ]
     ],
     "completion": "Q1 2027",
-    "holds": [
-      "Approve JPEG proxy for exact live AVIF photo; original Webflow-only hero constraint"
-    ],
-    "state": "held_for_approval",
+    "holds": [],
+    "state": "prepared",
     "audience_review": "No dedicated investor version found; general/owner/stage-specific versions retained"
   },
   {
@@ -1531,10 +1525,8 @@
       ]
     ],
     "completion": "Q2 2027",
-    "holds": [
-      "Approve JPEG proxy for exact live AVIF photo; original Webflow-only hero constraint"
-    ],
-    "state": "held_for_approval",
+    "holds": [],
+    "state": "prepared",
     "audience_review": "No dedicated investor version found; general/owner/stage-specific versions retained"
   },
   {
@@ -2412,10 +2404,8 @@
       ]
     ],
     "completion": "Q4 2026",
-    "holds": [
-      "Approve JPEG proxy for exact live AVIF photo; original Webflow-only hero constraint"
-    ],
-    "state": "held_for_approval",
+    "holds": [],
+    "state": "prepared",
     "audience_review": "No dedicated investor version found; general/owner/stage-specific versions retained"
   },
   {

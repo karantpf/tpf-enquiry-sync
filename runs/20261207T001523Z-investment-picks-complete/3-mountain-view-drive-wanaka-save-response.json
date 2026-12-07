@@ -1,0 +1,20 @@
+{
+  "status": "success",
+  "headers": {
+    "content-length": "185",
+    "content-type": "application/json;charset=UTF-8"
+  },
+  "data": {
+    "email_templates": [
+      {
+        "code": "SUCCESS",
+        "details": {
+          "id": "3992739000252340148",
+          "rid": "b4db9715-4b85-4ebd-ba0d-00bbffdc822d"
+        },
+        "message": "template created successfully",
+        "status": "success"
+      }
+    ]
+  }
+}

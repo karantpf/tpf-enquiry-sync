@@ -1,0 +1,1 @@
+Karan approved in this conversation: use exact-photo JPEG delivery URLs for St Asaph/Eversley/Haverstock/Cranford; create unsent HTML Shakespeare investor replacement while preserving original3992739000240039457. No sends or route changes.

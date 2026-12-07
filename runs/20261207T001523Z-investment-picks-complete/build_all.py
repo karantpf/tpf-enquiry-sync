@@ -112,7 +112,7 @@ for q in queue['items']:
  t.xpath('//h1')[0].text=a;pp=t.xpath('//h1/following-sibling::p[2]')[0];settext(pp,locality(f)+' · From ');span=etree.SubElement(pp,'span');span.text=money(f['headline_price']['low'])
  hidden=t.xpath('//div[contains(@style,"display: none") or contains(@style,"display:none")]')
  if hidden:settext(hidden[0],a+': compare the published investment figures, layouts and home pricing.')
- h=t.xpath('//a[contains(@href,"utm_content=hero-image")]/img')[0];h.set('src',f['hero']);h.set('alt','Property imagery for '+f['title']+'.')
+ h=t.xpath('//a[contains(@href,"utm_content=hero-image")]/img')[0];h.set('src',f['hero']);h.set('alt','Property imagery for '+f['title'].replace('/',' at ')+'.')
  intro=t.xpath('//p[strong[contains(text(),"43 Raymond Street")]]')[0];settext(intro,'Thanks for your enquiry about ');strong=etree.SubElement(intro,'strong');strong.text=a+'.';strong.tail=' Here’s the property information and published investment overview to help you compare the homes, layouts and figures.'
  vals=[('Expected weekly rent',*metric_value(f,'rent','rent')),('Gross yield',*metric_value(f,'yield','percent')),('Weekly cash flow',*metric_value(f,'cashflow','cashflow')),('Historical capital growth',*metric_value(f,'growth','growth'))]
  for td,values in zip(t.xpath('//td[contains(@class,"investment-col")]'),vals):
@@ -154,7 +154,7 @@ for q in queue['items']:
   specs=compact(beds)+' beds · '+compact(baths)+' baths · '+('Parking options vary by home' if len(parks)>1 else parks[0])
   if g['slug'].startswith('canopy-'):specs='Townhouse, dual-key and apartment configurations · Parking options vary by home'
   for item in row.xpath('.//a[@href]'):item.set('href',track(g['url'],campaign,g['slug'],placement+('-image' if item.xpath('.//img') else '')))
-  img=row.xpath('.//img')[0];img.set('src',g['hero']);img.set('alt','Property imagery for '+g['title']+'.');img.attrib.pop('height',None);namepart=address(g);settext(link,'');parts=namepart.rsplit(' ',1);link.text=parts[0]+' ';tail=etree.SubElement(link,'span',style='white-space:nowrap;');tail.text=parts[1]+'\u00a0→'
+  img=row.xpath('.//img')[0];img.set('src',g['hero']);img.set('alt','Property imagery for '+g['title'].replace('/',' at ')+'.');img.attrib.pop('height',None);namepart=address(g);settext(link,'');parts=namepart.rsplit(' ',1);link.text=parts[0]+' ';tail=etree.SubElement(link,'span',style='white-space:nowrap;');tail.text=parts[1]+'\u00a0→'
   ps=link.getparent().xpath('./p');settext(ps[0],locality(g));settext(ps[1],price(g));settext(ps[2],specs);comparisons.append({'url':g['url'],'slug':g['slug'],'city':city(g),'suburb':locality(g),'photo':g['hero'],'price':price(g),'specs':specs,'image_placement':placement+'-image','text_placement':placement,'price_xpath':'//a[contains(@href,"utm_content='+placement+'&")]/following-sibling::p[2]'})
  for n in t.xpath('//h2'):
   if 'More homes to compare' in n.text_content():settext(n,'More homes to compare'+(' in '+c if all(city(g)==c for g in chosen) else ''))
@@ -166,8 +166,9 @@ for q in queue['items']:
  browse=t.xpath('//a[contains(@href,"utm_content=browse-hamilton")]')[0];routes={'Auckland':'auckland','Christchurch':'christchurch','Hamilton':'hamilton','Dunedin':'dunedin','Wanaka':'wanaka'};route='https://www.thepropertyfactory.co.nz/properties/'+routes[c] if c in routes and all(city(g)==c for g in chosen) else 'https://www.thepropertyfactory.co.nz/properties';browse.set('href',track(route,campaign,slug,'browse-more'));settext(browse,'Explore more '+(c+' homes' if '/properties/' in route else 'homes')+' →')
  content='<!DOCTYPE html>\n'+html.tostring(t,encoding='unicode',method='html');content,_=transform(content);assert 'vardon' not in content.lower() and all(token in content for token in ['${!Contacts.First_Name}','${!Contacts.id}','${!userSignature}','${!Unsubscribe.Default}'])
  file=R/(slug+'-prepared.html');file.write_text(content);holds=[]
- if f.get('photo_proxy_needs_approval'):holds.append('Approve JPEG proxy for exact live AVIF photo; original Webflow-only hero constraint')
- if before and before['content_type']!='html':holds.append('Existing dedicated investor uses unsupported older editor; approve separate HTML replacement or provide working editor')
+ # Exact-photo JPEG delivery approved by Karan in current turn.
+ if before and before['content_type']!='html':
+  subtype='create';selected=None;name='Enquiry - '+a.replace('&','and')+' - Investor';before=None
  item={'url':f['url'],'slug':slug,'title':f['title'],'address':a,'city':c,'operation':subtype,'id':selected,'name':name,'subject':subject,'folder':before['folder'] if before else {'id':'3992739000110561098','name':'Dans Folder'},'prepared':str(file.relative_to(ROOT)),'hero':f['hero'],'headline_price':f['headline_price'],'layouts':layouts,'comparisons':comparisons,'metrics':vals,'completion':f['completion'],'holds':holds,'state':'held_for_approval' if holds else 'prepared','audience_review':'Dedicated investor exact-name matched; general marketing/owner versions retained' if selected else 'No dedicated investor version found; general/owner/stage-specific versions retained'};plan.append(item)
 (R/'build-plan.json').write_text(json.dumps(plan,indent=2,ensure_ascii=False)+'\n')
 print(json.dumps({'prepared':sum(bool(p.get('prepared')) for p in plan),'ready':sum(p['state']=='prepared' for p in plan),'held':[(p['title'],p['holds']) for p in plan if p.get('holds')],'sold_excluded':[p['slug'] for p in plan if p['state']=='excluded_confirmed_sold']},ensure_ascii=False))
