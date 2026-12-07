@@ -1,6 +1,6 @@
 # Price maintenance —20261207T133457Z
 
-59eligible live/in-use templates,59complete bodies covered:36newer versions read in full and23verified current caches reused at normalized server timestamps. Latest subject/HTML-head edits preserved;copy,links and images did not change. All46modern enquiry templates/184asking-price fields match exact live prices. No modern price edits required.
+59eligible live/in-use templates,59complete bodies covered:36newer versions read in full and23verified current caches reused at normalized server timestamps. Latest saved versions,including subject edits,preserved;copy,links and images did not change. All46modern enquiry templates/184asking-price fields match exact live prices. No modern price edits required.
 
 Live Randolph headline changed509k→499k. Its current template3992739000219959636heading/subject already match499k;only the stale509k–529kbody range requires499k. Exact current native snapshot committed before a price-only retry;Zoho returnedNOT_SUPPORTED. Full reread verifies no saved subject/body/attachment/inline-image change. Cloud editor fallback failed before openingZoho. Existing canonical Slack task updated/read back;no third task orDM. All other prior source prices/status/stock and known blockers unchanged. Seven API price plans plus one older-editor Spreydon card hold remain;three unchanged offer-scope decisions preserved. Meadowville is a previously known sold comparison,confirmed by explicit category;empty table independently recorded,never sale proof.
 
