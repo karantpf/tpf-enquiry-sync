@@ -31,7 +31,9 @@ def add(t,replacements,evidence):
   cached=json.loads((ROOT/t['body_cache']).read_text())
   if cached.get('inline_images'):item['expected_native_body_fingerprint']=body_fingerprint(cached)
   plans.append(item)
-for m in json.loads((ROOT/'design-manifests.json').read_text())['templates']:
+manifests=json.loads((ROOT/'design-manifests.json').read_text())['templates']
+manifest_ids={m['id'] for m in manifests}
+for m in manifests:
  t=byid[m['id']]
  if not eligible(t):continue
  if t['body_state']!='current_body_cached':continue
@@ -59,6 +61,7 @@ for m in json.loads((ROOT/'design-manifests.json').read_text())['templates']:
  add(t,replacements,evidence)
 review_path=ROOT/'reviewed-price-locations.json';review_rules=json.loads(review_path.read_text())['templates'] if review_path.exists() else [];review_ids={r['id'] for r in review_rules}
 for rule in review_rules:
+ if rule['id'] in manifest_ids:continue # A verified redesign supersedes its older numeric/location mapping.
  t=byid.get(rule['id'])
  if not t or not eligible(t) or t.get('body_state')!='current_body_cached':continue
  try:
@@ -83,6 +86,7 @@ legacy={
  '3992739000211105171':('44-golf-links-road-shirley-christchurch','$529,000','$539,000','development-wide From price in subject',None),
 }
 for id,(slug,old,new,scope,beds) in legacy.items():
+ if id in manifest_ids:continue # Never run obsolete whole-body price replacements over a redesigned template.
  t=byid[id]
  if id in review_ids:continue
  if not eligible(t):continue

@@ -121,6 +121,9 @@ for q in queue['items']:
  if f.get('cashflow_pdf'):cash.set('href',track(f['cashflow_pdf'],campaign,slug,'property-cashflow'))
  else:cash.set('href',track(f['url'],campaign,slug,'investor-cta'));settext(cash,'Request the investment figures')
  template=t.xpath('//td[contains(@class,"layout-col")]')[0];row=template.getparent();parent=row.getparent();pos=parent.index(row);layouts=group_layouts(f)
+ if len(layouts)>2:
+  grid=parent.getparent() if parent.tag=='tbody' else parent;grid.set('class','layout-grid')
+  style=etree.SubElement(t.xpath('//head')[0],'style');style.text='@media only screen and (max-width:620px){.layout-grid,.layout-grid>tbody,.layout-grid>tbody>tr{display:block!important;width:100%!important;box-sizing:border-box!important}.layout-grid .layout-col>table{width:100%!important}}'
  for oldrow in list(parent):
   if oldrow.xpath('.//td[contains(@class,"layout-col")]'):parent.remove(oldrow)
  for offset in range(0,len(layouts),2):

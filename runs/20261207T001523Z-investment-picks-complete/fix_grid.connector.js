@@ -1,0 +1,12 @@
+async function fixGrids(){
+const repo='/workspace/tpf-enquiry-sync',dir='runs/20261207T001523Z-investment-picks-complete',un=r=>r.structuredContent??JSON.parse(r.content[0].text);
+const run=async cmd=>{let r=await tools.exec_command({cmd,workdir:repo,max_output_tokens:35000});if(r.exit_code!==0)throw Error(r.output);return r.output};
+const put=async(f,s)=>tools.apply_patch('*** Begin Patch\n*** Add File: '+repo+'/'+dir+'/'+f+'\n+'+s.replace(/\n/g,'\n+')+'\n*** End Patch');
+const read=async id=>un(await tools.mcp__codex_apps__zoho_crm_zohomcp_executetool({body:{tool_name:'ZohoCRM_getEmailTemplateById',arguments:{path_variables:{emailTemplateIdentifier:id}}}})).data.email_templates[0];
+const plan=JSON.parse(await run('cat '+dir+'/build-plan.json')).filter(p=>p.layouts?.length>2);
+for(const p of plan){const id=JSON.parse(await run('cat '+dir+'/'+p.slug+'-remote-id.json')).id,fresh=await read(id),previous=JSON.parse(await run('cat '+dir+'/'+p.slug+'-saved.json'));if(fresh.content!==previous.content)throw Error('Drift '+id);
+await put(p.slug+'-grid-before.json',JSON.stringify(fresh,null,2));await put(p.slug+'-grid-before.html',fresh.content);const commit=(await run('git add '+dir+'/'+p.slug+'-grid-before.json '+dir+'/'+p.slug+'-grid-before.html && git commit -qm "Snapshot '+id+' before multi-row mobile grid correction" && git rev-parse HEAD')).trim();
+const content=await run('cat '+p.prepared);const response=un(await tools.mcp__codex_apps__zoho_crm_zohomcp_executetool({body:{tool_name:'ZohoCRM_updateEmailTemplateById',arguments:{path_variables:{emailTemplateIdentifier:id},body:{email_templates:[{content,version_description:'Keep multi-row layout cards full width on mobile; preserve desktop and all approved content'}]}}}}));if(response.status!=='success')throw Error('Save failed '+id);
+const saved=await read(id);for(const k of ['name','subject','folder','primary_module','category','content_type','attachments','inline_images'])if(JSON.stringify(fresh[k])!==JSON.stringify(saved[k]))throw Error('Metadata '+k);
+await put(p.slug+'-saved.json',JSON.stringify(saved,null,2));await put(p.slug+'-saved.html',saved.content);await run('python '+dir+'/verify_saved.py '+p.slug);await put(p.slug+'-grid-verification.json',JSON.stringify({id,snapshot_commit:commit,readback:true,preserved_content:true},null,2));notify({grid_corrected:p.address,id});}
+return {grid_corrected:plan.length};}
