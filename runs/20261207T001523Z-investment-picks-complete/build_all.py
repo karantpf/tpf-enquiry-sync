@@ -95,7 +95,7 @@ for f in facts:
 active=[f for f in facts if f['status']=='active' and f.get('hero') and not f.get('photo_proxy_needs_approval')]
 plan=[]
 for q in queue['items']:
- if q['state']=='saved_verified':continue
+ if q['state']=='saved_verified' and q.get('saved_run')!=str(R.relative_to(ROOT)):continue
  f=byurl[q['url']];slug=f['slug'];target=targets[q['url']]
  if f['status']=='sold_out':plan.append({'url':f['url'],'slug':slug,'state':'excluded_confirmed_sold','evidence':'Explicit sold-properties category/live stock; no promotional template rebuilt'});continue
  if f['status']!='active' or not f['headline_price'].get('low'):raise ValueError('Primary source unavailable '+slug)
