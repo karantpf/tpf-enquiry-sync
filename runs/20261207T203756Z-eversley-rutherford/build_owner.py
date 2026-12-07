@@ -26,7 +26,7 @@ for n in t.xpath('//p'):
  if n.text_content().startswith('These three are a starting point.'):text(n,'These three are a starting point. I can put together a shortlist around your budget, preferred area and priorities.')
 heading=t.xpath('//h2[contains(text(),"Want to talk through the numbers?")]')[0];text(heading,'Tell me what would suit you.')
 reply=t.xpath('//p[strong[contains(text(),"What would you like to understand first?")]]')[0];text(reply,'Reply with your budget, preferred area and must-haves, or ask me for the floor plans and availability at 2 Eversley Street. I’ll help you narrow down the homes that suit you.')
-hero=t.xpath('//a[contains(@href,"utm_content=hero-image")]/img')[0];hero.set('alt','Artist’s impression of the townhouses at 2 Eversley Street, Waimataitai, Timaru.')
+hero=t.xpath('//a[contains(@href,"utm_content=hero-image")]/img')[0];hero.set('alt','Development rendering for 2 Eversley Street, Waimataitai, Timaru.')
 body='<!DOCTYPE html>\n'+html.tostring(t,encoding='unicode',method='html');assert all(x in body for x in ['${!Contacts.First_Name}','${!Contacts.id}','${!userSignature}','${!Unsubscribe.Default}']);assert 'rental appraisal' not in t.text_content().lower() and 'investment shortlist' not in t.text_content().lower()
 (R/'eversley-owner-prepared.html').write_text(body.encode('ascii','xmlcharrefreplace').decode());(R/'eversley-owner-subject.txt').write_text(subject)
 for key,tid in [('eversley-investor','3992739000252299182'),('rutherford-owner','3992739000245432756'),('rutherford-investor','3992739000245432759')]:

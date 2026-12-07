@@ -18221,57 +18221,6 @@
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;7Dec2026 investor batch"
     },
     {
-      "id": "3992739000245432756",
-      "name": "54 Rutherford Street, Chedworth, Hamilton - O/O and FHB",
-      "subject": "54 Rutherford Street, Hamilton \u2014 Brochure & Availability.",
-      "folder": {
-        "name": "Sales Team Templates",
-        "id": "3992739000099673465"
-      },
-      "primary_module": {
-        "api_name": "Contacts",
-        "id": "3992739000000002179"
-      },
-      "category": "static",
-      "modified_time": "2026-12-07T10:45:19+13:00",
-      "content_type": "html",
-      "rid": "999504ec-4ffa-4837-98cc-308650dedcef",
-      "price_check_enabled": false,
-      "body_state": "current_body_cached",
-      "price_scan": {
-        "dynamic_price_merge_fields": [],
-        "property_urls": [
-          "https://www.thepropertyfactory.co.nz/property/54-rutherford-street-chedworth-hamilton"
-        ],
-        "body_amount_contexts": [
-          {
-            "value": "$599,000",
-            "context": "WORTH, HAMILTON Artist\u2019s impression. Refer to each home\u2019s plans and specifications. 54 Rutherford Street Chedworth, Hamilton FROM $599,000 2 bedrooms 1.5\u20132 bathrooms 1 car park Two-storey homes \u00b7 Standalone front-home options Estimated completion: Q4 2027 View these h"
-          },
-          {
-            "value": "$599,000",
-            "context": " first home or looking for a new place in Hamilton, 54 Rutherford Street in Chedworth is worth a look. Two-bedroom homes start at $599,000, with off-street parking and a choice of layouts. Which layout works for you? The front homes are standalone, with a full bathroo"
-          }
-        ],
-        "unmarked_asking_price_contexts": [],
-        "subject_amounts": [],
-        "subject_unmarked_asking_prices": [],
-        "requires_price_mapping": true,
-        "classification": "price_contexts_need_asking_price_scope_review"
-      },
-      "body_cache": "runs/20261206T234935Z-mobile-photos/3992739000245432756-before.json",
-      "price_scope_state": "needs_live_and_use_reconciliation",
-      "active": true,
-      "associated": false,
-      "last_used_time": "2026-12-03T11:27:36+13:00",
-      "discovered_in_current_run": true,
-      "last_subject_update": {
-        "run": "20261206T214146Z-subject-formula",
-        "verified_at": "2026-12-06T21:47:10.291435+00:00",
-        "body_unchanged": true
-      }
-    },
-    {
       "id": "3992739000144435118",
       "name": "54 Wildberry Street - Marketing",
       "subject": "2 Bedrooms, 2 bathroom from $529,000!",
@@ -63976,9 +63925,139 @@
       "associated": false,
       "last_used_time": null,
       "discovered_in_current_run": true
+    },
+    {
+      "id": "3992739000252749042",
+      "name": "Enquiry - 2 Eversley Street - FHB and Owner-Occupier",
+      "subject": "2 Eversley Street, Timaru \u2014 Brochure & Availability.",
+      "modified_time": "2026-12-07T20:48:22.330Z",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "category": "static",
+      "content_type": "html",
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "rid": "d6bf60f6-854c-46ea-9578-f0a5cebd7ccf",
+      "body_cache": "price-cache/3992739000252749042.json",
+      "body_state": "current_body_cached",
+      "price_scan": {
+        "dynamic_price_merge_fields": [],
+        "property_urls": [
+          "https://www.thepropertyfactory.co.nz/property/2-eversley-street-waimataitai-timaru",
+          "https://www.thepropertyfactory.co.nz/property/4-oakridge-street-halswell-christchurch",
+          "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
+          "https://www.thepropertyfactory.co.nz/property/11-kain-avenue-fenton-park-rotorua"
+        ],
+        "body_amount_contexts": [
+          {
+            "value": "$575,000",
+            "context": "Three bedrooms, two bathrooms and an off-street car park in Waimataitai, Timaru. From $575,000. 2 Eversley Street Waimataitai, Timaru \u00b7 From $575,000 Hi ${!Contacts.First_Name}, Thanks for your enquiry about 2 Eversley Stree"
+          },
+          {
+            "value": "$575,000",
+            "context": "oms, two bathrooms and an off-street car park in Waimataitai, Timaru. From $575,000. 2 Eversley Street Waimataitai, Timaru \u00b7 From $575,000 Hi ${!Contacts.First_Name}, Thanks for your enquiry about 2 Eversley Street. Three bedrooms give you room for family, guests or a"
+          },
+          {
+            "value": "$579,000",
+            "context": "et, preferred area and priorities. Click any photo or address to see the full details. 4 Oakridge Street \u2192 Halswell, Christchurch $579,000\u2013$629,000 2 beds \u00b7 1 baths \u00b7 Parking options vary by home 28 Warrington Street \u2192 St Albans, Christchurch $569,000\u2013$589,000 2 beds "
+          },
+          {
+            "value": "$629,000",
+            "context": "rred area and priorities. Click any photo or address to see the full details. 4 Oakridge Street \u2192 Halswell, Christchurch $579,000\u2013$629,000 2 beds \u00b7 1 baths \u00b7 Parking options vary by home 28 Warrington Street \u2192 St Albans, Christchurch $569,000\u2013$589,000 2 beds \u00b7 2 baths"
+          },
+          {
+            "value": "$569,000",
+            "context": "ll, Christchurch $579,000\u2013$629,000 2 beds \u00b7 1 baths \u00b7 Parking options vary by home 28 Warrington Street \u2192 St Albans, Christchurch $569,000\u2013$589,000 2 beds \u00b7 2 baths \u00b7 Parking options vary by home 11 Kain Avenue \u2192 Fenton Park, Rotorua $565,000 2 beds \u00b7 1 baths \u00b7 1 car "
+          },
+          {
+            "value": "$589,000",
+            "context": "tchurch $579,000\u2013$629,000 2 beds \u00b7 1 baths \u00b7 Parking options vary by home 28 Warrington Street \u2192 St Albans, Christchurch $569,000\u2013$589,000 2 beds \u00b7 2 baths \u00b7 Parking options vary by home 11 Kain Avenue \u2192 Fenton Park, Rotorua $565,000 2 beds \u00b7 1 baths \u00b7 1 car park Expl"
+          },
+          {
+            "value": "$565,000",
+            "context": "\u2192 St Albans, Christchurch $569,000\u2013$589,000 2 beds \u00b7 2 baths \u00b7 Parking options vary by home 11 Kain Avenue \u2192 Fenton Park, Rotorua $565,000 2 beds \u00b7 1 baths \u00b7 1 car park Explore more homes \u2192 Tell me what would suit you. Reply with your budget, preferred area and must-h"
+          }
+        ],
+        "unmarked_asking_price_contexts": [],
+        "subject_amounts": [],
+        "subject_unmarked_asking_prices": [],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "price_scope_state": "eligible",
+      "price_check_enabled": true,
+      "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;8Dec2026 requested Eversley/Rutherford buyer and investor versions",
+      "price_audit": {
+        "run_id": "20261207T203756Z-eversley-rutherford",
+        "checked_at": "2026-12-07T20:52:11.881908+00:00",
+        "state": "verified_current",
+        "source_evidence": "runs/20261207T203756Z-eversley-rutherford/live.json"
+      }
+    },
+    {
+      "id": "3992739000245432756",
+      "name": "54 Rutherford Street, Chedworth, Hamilton - O/O and FHB",
+      "subject": "54 Rutherford Street, Hamilton \u2014 Brochure & Availability.",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "category": "static",
+      "modified_time": "2026-12-06T21:45:19.578Z",
+      "content_type": "html",
+      "rid": "999504ec-4ffa-4837-98cc-308650dedcef",
+      "price_check_enabled": true,
+      "body_state": "current_body_cached",
+      "price_scan": {
+        "dynamic_price_merge_fields": [],
+        "property_urls": [
+          "https://www.thepropertyfactory.co.nz/property/54-rutherford-street-chedworth-hamilton"
+        ],
+        "body_amount_contexts": [
+          {
+            "value": "$599,000",
+            "context": "WORTH, HAMILTON Artist\u2019s impression. Refer to each home\u2019s plans and specifications. 54 Rutherford Street Chedworth, Hamilton FROM $599,000 2 bedrooms 1.5\u20132 bathrooms 1 car park Two-storey homes \u00b7 Standalone front-home options Estimated completion: Q4 2027 View these h"
+          },
+          {
+            "value": "$599,000",
+            "context": " first home or looking for a new place in Hamilton, 54 Rutherford Street in Chedworth is worth a look. Two-bedroom homes start at $599,000, with off-street parking and a choice of layouts. Which layout works for you? The front homes are standalone, with a full bathroo"
+          }
+        ],
+        "unmarked_asking_price_contexts": [],
+        "subject_amounts": [],
+        "subject_unmarked_asking_prices": [],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "body_cache": "price-cache/3992739000245432756.json",
+      "price_scope_state": "eligible",
+      "active": true,
+      "associated": false,
+      "last_used_time": "2026-12-03T11:27:36+13:00",
+      "discovered_in_current_run": true,
+      "last_subject_update": {
+        "run": "20261206T214146Z-subject-formula",
+        "verified_at": "2026-12-06T21:47:10.291435+00:00",
+        "body_unchanged": true
+      },
+      "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;8Dec2026 requested Eversley/Rutherford buyer and investor versions",
+      "price_audit": {
+        "run_id": "20261207T203756Z-eversley-rutherford",
+        "checked_at": "2026-12-07T20:52:11.881908+00:00",
+        "state": "verified_current",
+        "source_evidence": "runs/20261207T203756Z-eversley-rutherford/live.json"
+      }
     }
   ],
-  "count": 1783,
+  "count": 1784,
   "module_counts": {
     "Contacts": 1594,
     "Deals": 158,
@@ -63991,12 +64070,12 @@
   "unindexed_body_count": 870,
   "status": "historical_sweep_stopped_current_use_scope_reconciliation_in_progress",
   "old_job_paused": true,
-  "body_indexed_count": 913,
+  "body_indexed_count": 914,
   "price_policy": "live active properties and in-use templates; current-use evidence required; historical cache coverage retained separately",
   "indexed_at": "2026-12-07T13:40:39.067712+00:00",
   "historical_unread_not_current_scope_blocker": true,
-  "eligible_template_count": 59,
-  "known_portfolio_count": 46,
+  "eligible_template_count": 61,
+  "known_portfolio_count": 48,
   "additional_current_use_candidates": 336,
   "reviewed_price_locations": "reviewed-price-locations.json",
   "price_edit_capabilities": "price-edit-capabilities.json"

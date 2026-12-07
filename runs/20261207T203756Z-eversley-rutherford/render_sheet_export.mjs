@@ -1,0 +1,12 @@
+import fs from 'node:fs/promises';
+import {FileBlob,SpreadsheetFile} from '/opt/codex/runtimes/codex-primary-runtime/dependencies/node/node_modules/@oai/artifact-tool/dist/artifact_tool.mjs';
+const root='/workspace/tpf-enquiry-sync/runs/20261207T203756Z-eversley-rutherford';
+const workbook=await SpreadsheetFile.importXlsx(await FileBlob.load('/workspace/attachments/39b27df2-aa3b-4b4d-aa73-479a02ae4945/Upcoming Listings.xlsx'));
+const inspect=await workbook.inspect({kind:'region',sheetId:'Sheet1',range:'B20:L43',maxChars:2500});
+await fs.writeFile(root+'/export-inspection.json',JSON.stringify(inspect,null,2));
+const sheet=workbook.worksheets.getItem('Sheet1');
+const values={maps:Object.fromEntries([23,32,33,35,39,42,43].map(r=>['L'+r,sheet.getRange('L'+r).values])),rutherfordEmail:sheet.getRange('K35').values};
+await fs.writeFile(root+'/export-checkbox-values.json',JSON.stringify(values,null,2));
+const preview=await workbook.render({sheetName:'Sheet1',range:'B20:L43',scale:1,format:'png'});
+await fs.writeFile(root+'/sheet-completion-preview.png',new Uint8Array(await preview.arrayBuffer()));
+console.log(JSON.stringify(values));

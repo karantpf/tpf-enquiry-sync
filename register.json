@@ -4761,6 +4761,50 @@
       "design_status": "approved_batch_saved_verified",
       "mobile_photo_layout": "full_width_above_details_at_620px",
       "price_locations": []
+    },
+    {
+      "id": "3992739000252749042",
+      "name": "Enquiry - 2 Eversley Street - FHB and Owner-Occupier",
+      "subject": "2 Eversley Street, Timaru \u2014 Brochure & Availability.",
+      "folder_id": "3992739000110561098",
+      "category": "static",
+      "content_type": "html",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/2-eversley-street-waimataitai-timaru",
+      "related_urls": [
+        "https://www.thepropertyfactory.co.nz/property/4-oakridge-street-halswell-christchurch",
+        "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
+        "https://www.thepropertyfactory.co.nz/property/11-kain-avenue-fenton-park-rotorua"
+      ],
+      "scope": "listing_enquiry",
+      "audience": "owner/FHB",
+      "route_key": null,
+      "sync_enabled": true,
+      "price_check_enabled": true,
+      "price_scope_state": "eligible",
+      "saved_html": "runs/20261207T203756Z-eversley-rutherford/eversley-owner-saved.html",
+      "current_snapshot": "runs/20261207T203756Z-eversley-rutherford/eversley-owner-saved.html",
+      "current_sha256": "31f828773f704c12a118c408c008170d630074a2f5600e8deb5f59eaa77d2293",
+      "last_verified_at": "2026-12-07T20:52:11.881908+00:00"
+    },
+    {
+      "id": "3992739000245432756",
+      "name": "54 Rutherford Street, Chedworth, Hamilton - O/O and FHB",
+      "subject": "54 Rutherford Street, Hamilton \u2014 Brochure & Availability.",
+      "folder_id": "3992739000099673465",
+      "category": "static",
+      "content_type": "html",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/54-rutherford-street-chedworth-hamilton",
+      "related_urls": [],
+      "scope": "listing_enquiry",
+      "audience": "owner/FHB",
+      "route_key": null,
+      "sync_enabled": true,
+      "price_check_enabled": true,
+      "price_scope_state": "eligible",
+      "saved_html": "runs/20261207T203756Z-eversley-rutherford/rutherford-owner-prepared.html",
+      "current_snapshot": "runs/20261207T203756Z-eversley-rutherford/rutherford-owner-prepared.html",
+      "current_sha256": "d428e4a0dad01b7f20952ea41675555e9699c8f5856d29ad5da869ecdc7965f3",
+      "last_verified_at": "2026-12-07T20:52:11.881908+00:00"
     }
   ],
   "properties": [

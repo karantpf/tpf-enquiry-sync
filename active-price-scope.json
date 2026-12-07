@@ -1,6 +1,6 @@
 {
   "scope": "live active properties and existing templates still in use; no historical library sweep",
-  "updated_at": "2026-12-07T13:46:26.749075+00:00",
+  "updated_at": "2026-12-07T20:52:11.881908+00:00",
   "templates": [
     {
       "id": "3992739000251766044",
@@ -2481,6 +2481,69 @@
           "url": "https://www.thepropertyfactory.co.nz/property/lot-16-aarts-estate-tuakau-auckland",
           "status": "active",
           "checked_at": "2026-12-07T13:35:41.722796+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3992739000252749042",
+      "name": "Enquiry - 2 Eversley Street - FHB and Owner-Occupier",
+      "state": "eligible",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/2-eversley-street-waimataitai-timaru",
+      "related_urls": [
+        "https://www.thepropertyfactory.co.nz/property/4-oakridge-street-halswell-christchurch",
+        "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
+        "https://www.thepropertyfactory.co.nz/property/11-kain-avenue-fenton-park-rotorua"
+      ],
+      "use_evidence": "explicit current enquiry portfolio selected/approved by Karan;8Dec2026 requested Eversley/Rutherford buyer and investor versions",
+      "current_server_modified_time": "2026-12-07T20:48:22.330Z",
+      "saved_html": "runs/20261207T203756Z-eversley-rutherford/eversley-owner-saved.html",
+      "zoho_usage": {
+        "active": null,
+        "associated": null,
+        "last_used_time": null
+      },
+      "last_live_evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/2-eversley-street-waimataitai-timaru",
+          "status": "active",
+          "checked_at": "2026-12-07T20:38:31.716901+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/4-oakridge-street-halswell-christchurch",
+          "status": "active",
+          "checked_at": "2026-12-07T20:41:48.962994+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
+          "status": "active",
+          "checked_at": "2026-12-07T20:41:47.371564+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/11-kain-avenue-fenton-park-rotorua",
+          "status": "active",
+          "checked_at": "2026-12-07T20:41:47.371333+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3992739000245432756",
+      "name": "54 Rutherford Street, Chedworth, Hamilton - O/O and FHB",
+      "state": "eligible",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/54-rutherford-street-chedworth-hamilton",
+      "related_urls": [],
+      "use_evidence": "explicit current enquiry portfolio selected/approved by Karan;8Dec2026 requested Eversley/Rutherford buyer and investor versions",
+      "current_server_modified_time": "2026-12-06T21:45:19.578Z",
+      "saved_html": "runs/20261207T203756Z-eversley-rutherford/rutherford-owner-prepared.html",
+      "zoho_usage": {
+        "active": null,
+        "associated": null,
+        "last_used_time": "2026-12-02T22:27:36.200Z"
+      },
+      "last_live_evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/54-rutherford-street-chedworth-hamilton",
+          "status": "active",
+          "checked_at": "2026-12-07T20:38:31.717284+00:00"
         }
       ]
     }

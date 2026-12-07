@@ -64,7 +64,9 @@
       ],
       "completion_means": "Requested buyer and investor templates saved and available in Zoho; no email sending or automation activation",
       "completed": true,
-      "receipt": "runs/20261207T191841Z-sheet-completion/completion-receipt.json"
+      "receipt": "runs/20261207T191841Z-sheet-completion/completion-receipt.json",
+      "current_cell_verified_at": "2026-12-07T21:08:32.681100+00:00",
+      "current_cell": "K20"
     },
     {
       "cell": "K3",
@@ -126,7 +128,9 @@
       ],
       "completion_means": "Requested buyer and investor templates saved and available in Zoho; no email sending or automation activation",
       "completed": true,
-      "receipt": "runs/20261207T191841Z-sheet-completion/completion-receipt.json"
+      "receipt": "runs/20261207T191841Z-sheet-completion/completion-receipt.json",
+      "current_cell_verified_at": "2026-12-07T21:08:32.681100+00:00",
+      "current_cell": "K21"
     },
     {
       "cell": "K12",
@@ -188,7 +192,9 @@
       ],
       "completion_means": "Requested buyer and investor templates saved and available in Zoho; no email sending or automation activation",
       "completed": true,
-      "receipt": "runs/20261207T191841Z-sheet-completion/completion-receipt.json"
+      "receipt": "runs/20261207T191841Z-sheet-completion/completion-receipt.json",
+      "current_cell_verified_at": "2026-12-07T21:08:32.681100+00:00",
+      "current_cell": "K22"
     },
     {
       "cell": "K13",
@@ -272,7 +278,47 @@
       ],
       "completion_means": "Requested buyer and investor templates saved and available in Zoho; no email sending or automation activation",
       "completed": true,
-      "receipt": "runs/20261207T191841Z-sheet-completion/completion-receipt.json"
+      "receipt": "runs/20261207T191841Z-sheet-completion/completion-receipt.json",
+      "current_cell_verified_at": "2026-12-07T21:08:32.681100+00:00",
+      "current_cell": "K10"
     }
-  ]
+  ],
+  "recent_explicit_requests": {
+    "run": "runs/20261207T203756Z-eversley-rutherford",
+    "templates": [
+      {
+        "key": "eversley-owner",
+        "id": "3992739000252749042",
+        "operation": "created",
+        "zoho_url": "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&action=edit&templateId=3992739000252749042"
+      },
+      {
+        "key": "eversley-investor",
+        "id": "3992739000252299182",
+        "operation": "existing_verified",
+        "zoho_url": "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&action=edit&templateId=3992739000252299182"
+      },
+      {
+        "key": "rutherford-owner",
+        "id": "3992739000245432756",
+        "operation": "existing_verified",
+        "zoho_url": "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&action=edit&templateId=3992739000245432756"
+      },
+      {
+        "key": "rutherford-investor",
+        "id": "3992739000245432759",
+        "operation": "existing_verified",
+        "zoho_url": "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&action=edit&templateId=3992739000245432759"
+      }
+    ],
+    "rutherford": {
+      "cell": "K35",
+      "already_true": true,
+      "action": "Verified; left unchanged"
+    },
+    "eversley": {
+      "cell": null,
+      "action": "No matching row in populated sheet; no row added"
+    }
+  }
 }

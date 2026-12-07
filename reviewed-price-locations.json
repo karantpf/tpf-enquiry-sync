@@ -277,6 +277,25 @@
       ],
       "quotes_are_current_asking_not_rent_or_history": true,
       "editor_capability": "HTML update supported"
+    },
+    {
+      "id": "3992739000245432756",
+      "scope": "Development-wide From price for current unsold two-bedroom Rutherford homes;preserve completion/specs/copy",
+      "reviewed_replacements": [
+        {
+          "field": "content",
+          "before": "$599,000",
+          "current_quote": "$599,000",
+          "count": 2,
+          "source_aggregation": "min"
+        }
+      ],
+      "source": "https://www.thepropertyfactory.co.nz/property/54-rutherford-street-chedworth-hamilton",
+      "editor_capability": "supported html template;exact-price update only",
+      "quotes_are_current_asking_not_rent_or_history": true,
+      "source_filter": {
+        "Status": "unsold (including Under Contract until Sold)"
+      }
     }
   ]
 }

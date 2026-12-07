@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T13:46:26.749075+00:00",
+  "updated_at": "2026-12-07T20:52:11.881908+00:00",
   "templates": [
     {
       "id": "3992739000251792041",
@@ -8814,6 +8814,88 @@
           "Historical figure; not a forecast"
         ]
       ],
+      "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold",
+      "current_body_read_run": "20261207T133457Z",
+      "latest_external_version_preserved": true
+    },
+    {
+      "id": "3992739000252749042",
+      "name": "Enquiry - 2 Eversley Street - FHB and Owner-Occupier",
+      "subject": "2 Eversley Street, Timaru \u2014 Brochure & Availability.",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "category": "static",
+      "audience": "owner/FHB",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/2-eversley-street-waimataitai-timaru",
+      "primary_cta_url": "https://www.thepropertyfactory.co.nz/property/2-eversley-street-waimataitai-timaru",
+      "primary_slug": "2-eversley-street-waimataitai-timaru",
+      "city": "Timaru",
+      "campaign": "2-eversley-street-waimataitai-timaru-owner-enquiry",
+      "header_price": 575000,
+      "header_price_xpath": "//h1/following-sibling::p[1]/span",
+      "hero": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F6909cf2af329db1b34712d1c%2F6a20d8b4c261cbd3307ed18b_2_Eversley_Street_cam01_1_Final_2026-05-28.avif&w=1200&output=jpg&q=90",
+      "layouts": [
+        {
+          "label": "3-bedroom homes",
+          "bathrooms": "2 bathrooms",
+          "parking": "1 car park",
+          "description": "Compare the individual plans and home pricing."
+        }
+      ],
+      "comparisons": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/4-oakridge-street-halswell-christchurch",
+          "slug": "4-oakridge-street-halswell-christchurch",
+          "city": "Christchurch",
+          "suburb": "Halswell, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62b45ffd9dfc377960a_email-4-oakridge-street-halswell-christchurch-5f1a57a0.jpg",
+          "price": "$579,000\u2013$629,000",
+          "specs": "2 beds \u00b7 1 baths \u00b7 Parking options vary by home",
+          "image_placement": "compare-4-oakridge-street-halswell-christchurch-image",
+          "text_placement": "compare-4-oakridge-street-halswell-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-4-oakridge-street-halswell-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:30.300006+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
+          "slug": "28-warrington-street-st-albans-christchurch",
+          "city": "Christchurch",
+          "suburb": "St Albans, Christchurch",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c629f85a95e341abfd51_email-28-warrington-street-st-albans-christchurch-35a426ba.jpg",
+          "price": "$569,000\u2013$589,000",
+          "specs": "2 beds \u00b7 2 baths \u00b7 Parking options vary by home",
+          "image_placement": "compare-28-warrington-street-st-albans-christchurch-image",
+          "text_placement": "compare-28-warrington-street-st-albans-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-28-warrington-street-st-albans-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:30.645766+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/11-kain-avenue-fenton-park-rotorua",
+          "slug": "11-kain-avenue-fenton-park-rotorua",
+          "city": "Rotorua",
+          "suburb": "Fenton Park, Rotorua",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6ab598c1353882066ce16d9a_Render-1-Lower-Res-scaled.jpg",
+          "price": "$565,000",
+          "specs": "2 beds \u00b7 1 baths \u00b7 1 car park",
+          "image_placement": "compare-11-kain-avenue-fenton-park-rotorua-image",
+          "text_placement": "compare-11-kain-avenue-fenton-park-rotorua",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-11-kain-avenue-fenton-park-rotorua&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-07T00:15:28.030693+00:00"
+        }
+      ],
+      "saved": true,
+      "verified_at": "2026-12-07T20:52:11.881908+00:00",
+      "saved_html": "runs/20261207T203756Z-eversley-rutherford/eversley-owner-saved.html",
+      "sha256": "9f4ecf9f9b214ed25979d2068b6953fa5b2fed8987805dd0c9dc9b81dc8dfacd",
+      "mobile_photo_layout": "full_width_above_details_at_620px",
+      "link_check": "runs/20261207T203756Z-eversley-rutherford/saved-link-checks.json",
+      "renders": [
+        "runs/20261207T203756Z-eversley-rutherford/eversley-owner-saved-800.png",
+        "runs/20261207T203756Z-eversley-rutherford/eversley-owner-saved-375.png"
+      ],
+      "source_review": "runs/20261207T203756Z-eversley-rutherford/fact-and-copy-review.json",
       "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold",
       "current_body_read_run": "20261207T133457Z",
       "latest_external_version_preserved": true

@@ -1,0 +1,64 @@
+{
+  "passed": true,
+  "changed_cells": [
+    "L23",
+    "L32",
+    "L33",
+    "L35",
+    "L39",
+    "L42",
+    "L43"
+  ],
+  "all_other_cells_and_native_metadata_preserved": true,
+  "checked_at": "2026-12-07T21:07:28.397Z",
+  "visual_verification": {
+    "method": "Fresh native XLSX export imported with SpreadsheetFile; bounded B20:L43 inspection/render",
+    "preview": "runs/20261207T203756Z-eversley-rutherford/sheet-completion-preview.png",
+    "checkbox_export_limitation": "Preview renders checkbox values as 1/0; native BOOLEAN validation and boolValue=true verified separately through live Sheets API.",
+    "values": {
+      "maps": {
+        "L23": [
+          [
+            true
+          ]
+        ],
+        "L32": [
+          [
+            true
+          ]
+        ],
+        "L33": [
+          [
+            true
+          ]
+        ],
+        "L35": [
+          [
+            true
+          ]
+        ],
+        "L39": [
+          [
+            true
+          ]
+        ],
+        "L42": [
+          [
+            true
+          ]
+        ],
+        "L43": [
+          [
+            true
+          ]
+        ]
+      },
+      "rutherfordEmail": [
+        [
+          true
+        ]
+      ]
+    },
+    "layout_preserved": true
+  }
+}
