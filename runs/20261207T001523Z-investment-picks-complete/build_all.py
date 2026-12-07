@@ -165,7 +165,7 @@ for q in queue['items']:
   if n.tail:n.tail=n.tail.replace('how Raymond Street compares','how '+a+' compares').replace('other Hamilton properties','other properties')
  browse=t.xpath('//a[contains(@href,"utm_content=browse-hamilton")]')[0];routes={'Auckland':'auckland','Christchurch':'christchurch','Hamilton':'hamilton','Dunedin':'dunedin','Wanaka':'wanaka'};route='https://www.thepropertyfactory.co.nz/properties/'+routes[c] if c in routes and all(city(g)==c for g in chosen) else 'https://www.thepropertyfactory.co.nz/properties';browse.set('href',track(route,campaign,slug,'browse-more'));settext(browse,'Explore more '+(c+' homes' if '/properties/' in route else 'homes')+' →')
  content='<!DOCTYPE html>\n'+html.tostring(t,encoding='unicode',method='html');content,_=transform(content);assert 'vardon' not in content.lower() and all(token in content for token in ['${!Contacts.First_Name}','${!Contacts.id}','${!userSignature}','${!Unsubscribe.Default}'])
- file=R/(slug+'-prepared.html');file.write_text(content);holds=[]
+ file=R/(slug+'-prepared.html');file.write_text(content.encode('ascii','xmlcharrefreplace').decode());holds=[]
  # Exact-photo JPEG delivery approved by Karan in current turn.
  if before and before['content_type']!='html':
   subtype='create';selected=None;name='Enquiry - '+a.replace('&','and')+' - Investor';before=None
