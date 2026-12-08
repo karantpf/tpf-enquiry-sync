@@ -1,6 +1,6 @@
 {
   "scope": "live active properties and existing templates still in use; no historical library sweep",
-  "updated_at": "2026-12-08T13:31:35.993781+00:00",
+  "updated_at": "2026-12-08T22:40:25.070001+00:00",
   "templates": [
     {
       "id": "3992739000251766044",
@@ -2550,6 +2550,47 @@
           "url": "https://www.thepropertyfactory.co.nz/property/54-rutherford-street-chedworth-hamilton",
           "status": "active",
           "checked_at": "2026-12-08T13:29:25.187458+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3992739000252983010",
+      "name": "Enquiry - 54 Rutherford Street - FHB and Owner-Occupier",
+      "state": "eligible",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/54-rutherford-street-chedworth-hamilton",
+      "related_urls": [
+        "https://www.thepropertyfactory.co.nz/property/43-raymond-street-fairview-downs-hamilton",
+        "https://www.thepropertyfactory.co.nz/property/68-storey-avenue-forest-lake-hamilton",
+        "https://www.thepropertyfactory.co.nz/property/11-hobson-street-maeroa-hamilton"
+      ],
+      "use_evidence": "explicit current enquiry portfolio selected/approved by Karan;9Dec2026 specific Rutherford FHB/owner enquiry request",
+      "current_server_modified_time": "2026-12-08T22:36:34.280Z",
+      "saved_html": "runs/20261208T222624Z-enquiry-coverage/rutherford-owner-enquiry-saved.html",
+      "zoho_usage": {
+        "active": null,
+        "associated": null,
+        "last_used_time": null
+      },
+      "last_live_evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/54-rutherford-street-chedworth-hamilton",
+          "status": "active",
+          "checked_at": "2026-12-08T22:30:20.015287+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/43-raymond-street-fairview-downs-hamilton",
+          "status": "active",
+          "checked_at": "2026-12-08T22:30:14.830169+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/68-storey-avenue-forest-lake-hamilton",
+          "status": "active",
+          "checked_at": "2026-12-08T22:30:21.283040+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/11-hobson-street-maeroa-hamilton",
+          "status": "active",
+          "checked_at": "2026-12-08T22:29:57.928625+00:00"
         }
       ]
     }

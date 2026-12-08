@@ -320,5 +320,15 @@
       "cell": null,
       "action": "No matching row in populated sheet; no row added"
     }
+  },
+  "latest_enquiry_specific_handoff": {
+    "checked_at": "2026-12-08T22:43:24.534214+00:00",
+    "property": "54 Rutherford Street",
+    "buyer_id": "3992739000252983010",
+    "investor_id": "3992739000245432759",
+    "checkbox_already_true": true,
+    "no_sheet_write": true,
+    "receipt": "runs/20261208T222624Z-enquiry-coverage/sheet-handoff-verification.json",
+    "audit": "runs/20261208T222624Z-enquiry-coverage/report.md"
   }
 }

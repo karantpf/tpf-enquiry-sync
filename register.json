@@ -4904,7 +4904,41 @@
       "saved_html": "runs/20261207T203756Z-eversley-rutherford/rutherford-owner-prepared.html",
       "current_snapshot": "runs/20261207T203756Z-eversley-rutherford/rutherford-owner-prepared.html",
       "current_sha256": "d428e4a0dad01b7f20952ea41675555e9699c8f5856d29ad5da869ecdc7965f3",
-      "last_verified_at": "2026-12-07T20:52:11.881908+00:00"
+      "last_verified_at": "2026-12-07T20:52:11.881908+00:00",
+      "template_purpose": "property_spotlight",
+      "counts_as_enquiry_version": false,
+      "creation_coverage_correction": "General buyer spotlight does not satisfy a dedicated enquiry request; preserved and still price-maintained separately"
+    },
+    {
+      "id": "3992739000252983010",
+      "name": "Enquiry - 54 Rutherford Street - FHB and Owner-Occupier",
+      "subject": "54 Rutherford Street, Hamilton \u2014 Brochure & Availability.",
+      "folder_id": "3992739000110561098",
+      "category": "static",
+      "content_type": "html",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/54-rutherford-street-chedworth-hamilton",
+      "related_urls": [
+        "https://www.thepropertyfactory.co.nz/property/43-raymond-street-fairview-downs-hamilton",
+        "https://www.thepropertyfactory.co.nz/property/68-storey-avenue-forest-lake-hamilton",
+        "https://www.thepropertyfactory.co.nz/property/11-hobson-street-maeroa-hamilton"
+      ],
+      "scope": "listing_enquiry",
+      "audience": "owner/FHB",
+      "template_purpose": "listing_enquiry",
+      "counts_as_enquiry_version": true,
+      "route_key": null,
+      "sync_enabled": true,
+      "price_check_enabled": true,
+      "price_scope_state": "eligible",
+      "design_manifest": "design-manifests.json",
+      "saved_html": "runs/20261208T222624Z-enquiry-coverage/rutherford-owner-enquiry-saved.html",
+      "current_snapshot": "runs/20261208T222624Z-enquiry-coverage/rutherford-owner-enquiry-saved.html",
+      "current_sha256": "94433a8b584fb7b6a07c55e5eb3c6698a27e8afa697f178d25759224fc8c4c77",
+      "last_verified_at": "2026-12-08T22:40:25.070001+00:00",
+      "design_status": "requested_enquiry_saved_verified",
+      "mobile_photo_layout": "full_width_above_details_at_620px",
+      "use_evidence": "explicit current enquiry portfolio selected/approved by Karan;9Dec2026 specific Rutherford FHB/owner enquiry request",
+      "price_locations": []
     }
   ],
   "properties": [

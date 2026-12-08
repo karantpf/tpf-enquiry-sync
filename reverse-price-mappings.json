@@ -571,6 +571,14 @@
         "xpath": null,
         "verified_price": null,
         "state": "verified_current"
+      },
+      {
+        "template_id": "3992739000252983010",
+        "scope": "Exact current live development asking price; non-Sold rows retained until Sold",
+        "xpath": "//h1/following-sibling::p[1]/span",
+        "verified_price": "$599,000",
+        "state": "new_requested_enquiry_saved_verified",
+        "source_evidence": "runs/20261208T222624Z-enquiry-coverage/live.json"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/68-storey-avenue-forest-lake-hamilton": [
@@ -601,6 +609,14 @@
         "xpath": "//a[contains(@href,\"utm_content=compare-storey&\")]/following-sibling::p[2]",
         "verified_price": "$599,000\u2013$699,000",
         "state": "verified_current"
+      },
+      {
+        "template_id": "3992739000252983010",
+        "scope": "Exact current live development asking price; non-Sold rows retained until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-storey&\")]/following-sibling::p[2]",
+        "verified_price": "$599,000\u2013$699,000",
+        "state": "new_requested_enquiry_saved_verified",
+        "source_evidence": "runs/20261208T222624Z-enquiry-coverage/live.json"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/11-hobson-street-maeroa-hamilton": [
@@ -638,6 +654,14 @@
         "xpath": "//a[contains(@href,\"utm_content=compare-11-hobson-street-maeroa-hamilton&\")]/following-sibling::p[2]",
         "verified_price": "$599,000\u2013$629,000",
         "state": "verified_current"
+      },
+      {
+        "template_id": "3992739000252983010",
+        "scope": "Exact current live development asking price; non-Sold rows retained until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-hobson&\")]/following-sibling::p[2]",
+        "verified_price": "$599,000\u2013$629,000",
+        "state": "new_requested_enquiry_saved_verified",
+        "source_evidence": "runs/20261208T222624Z-enquiry-coverage/live.json"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/43-raymond-street-fairview-downs-hamilton": [
@@ -668,6 +692,14 @@
         "xpath": "//a[contains(@href,\"utm_content=compare-raymond&\")]/following-sibling::p[2]",
         "verified_price": "$599,000",
         "state": "verified_current"
+      },
+      {
+        "template_id": "3992739000252983010",
+        "scope": "Exact current live development asking price; non-Sold rows retained until Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-raymond&\")]/following-sibling::p[2]",
+        "verified_price": "$599,000",
+        "state": "new_requested_enquiry_saved_verified",
+        "source_evidence": "runs/20261208T222624Z-enquiry-coverage/live.json"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/44-golf-links-road-shirley-christchurch": [

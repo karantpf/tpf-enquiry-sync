@@ -1,0 +1,26 @@
+{
+  "id": "3992739000252983010",
+  "fields": [
+    {
+      "xpath": "//h1/following-sibling::p[1]/span",
+      "url": "https://www.thepropertyfactory.co.nz/property/54-rutherford-street-chedworth-hamilton",
+      "price": "$599,000"
+    },
+    {
+      "xpath": "//a[contains(@href,\"utm_content=compare-raymond&\")]/following-sibling::p[2]",
+      "url": "https://www.thepropertyfactory.co.nz/property/43-raymond-street-fairview-downs-hamilton",
+      "price": "$599,000"
+    },
+    {
+      "xpath": "//a[contains(@href,\"utm_content=compare-storey&\")]/following-sibling::p[2]",
+      "url": "https://www.thepropertyfactory.co.nz/property/68-storey-avenue-forest-lake-hamilton",
+      "price": "$599,000\u2013$699,000"
+    },
+    {
+      "xpath": "//a[contains(@href,\"utm_content=compare-hobson&\")]/following-sibling::p[2]",
+      "url": "https://www.thepropertyfactory.co.nz/property/11-hobson-street-maeroa-hamilton",
+      "price": "$599,000\u2013$629,000"
+    }
+  ],
+  "price_job_last_run_unchanged": true
+}

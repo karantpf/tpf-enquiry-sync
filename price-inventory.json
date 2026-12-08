@@ -64102,9 +64102,76 @@
         "fresh_current_body_read": false,
         "source_evidence": "runs/20261208T132723Z/live.json"
       }
+    },
+    {
+      "id": "3992739000252983010",
+      "name": "Enquiry - 54 Rutherford Street - FHB and Owner-Occupier",
+      "subject": "54 Rutherford Street, Hamilton \u2014 Brochure & Availability.",
+      "modified_time": "2026-12-08T22:36:34.280Z",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "category": "static",
+      "content_type": "html",
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "rid": "e79d7b30-2dd3-46b3-8b9c-fbd58003fd27",
+      "body_cache": "price-cache/3992739000252983010.json",
+      "body_state": "current_body_cached",
+      "price_scan": {
+        "dynamic_price_merge_fields": [],
+        "property_urls": [
+          "https://www.thepropertyfactory.co.nz/property/54-rutherford-street-chedworth-hamilton",
+          "https://www.thepropertyfactory.co.nz/property/43-raymond-street-fairview-downs-hamilton",
+          "https://www.thepropertyfactory.co.nz/property/68-storey-avenue-forest-lake-hamilton",
+          "https://www.thepropertyfactory.co.nz/property/11-hobson-street-maeroa-hamilton"
+        ],
+        "body_amount_contexts": [
+          {
+            "value": "$599,000",
+            "context": "Two-bedroom homes in Chedworth, Hamilton, from $599,000, with off-street parking and a choice of bathroom layouts. 54 Rutherford Street Chedworth, Hamilton \u00b7 From $599,000 Hi ${!Contact"
+          },
+          {
+            "value": "$599,000",
+            "context": "amilton, from $599,000, with off-street parking and a choice of bathroom layouts. 54 Rutherford Street Chedworth, Hamilton \u00b7 From $599,000 Hi ${!Contacts.First_Name}, Thanks for your enquiry about 54 Rutherford Street. These two-bedroom homes in Chedworth offer off-st"
+          },
+          {
+            "value": "$599,000",
+            "context": "our budget, preferred area and priorities. Click any photo or address to see the full details. 43 Raymond Street \u2192 Fairview Downs $599,000 2 beds \u00b7 1 bath \u00b7 1 off-street car park 68 Storey Avenue \u2192 Forest Lake $599,000\u2013$699,000 2\u20133 beds \u00b7 2 baths 1 off-street car park"
+          },
+          {
+            "value": "$599,000",
+            "context": " full details. 43 Raymond Street \u2192 Fairview Downs $599,000 2 beds \u00b7 1 bath \u00b7 1 off-street car park 68 Storey Avenue \u2192 Forest Lake $599,000\u2013$699,000 2\u20133 beds \u00b7 2 baths 1 off-street car park 11 Hobson Street \u2192 Maeroa $599,000\u2013$629,000 2 beds \u00b7 2 baths \u00b7 1 off-street car"
+          },
+          {
+            "value": "$699,000",
+            "context": "ails. 43 Raymond Street \u2192 Fairview Downs $599,000 2 beds \u00b7 1 bath \u00b7 1 off-street car park 68 Storey Avenue \u2192 Forest Lake $599,000\u2013$699,000 2\u20133 beds \u00b7 2 baths 1 off-street car park 11 Hobson Street \u2192 Maeroa $599,000\u2013$629,000 2 beds \u00b7 2 baths \u00b7 1 off-street car park Exp"
+          },
+          {
+            "value": "$599,000",
+            "context": "reet car park 68 Storey Avenue \u2192 Forest Lake $599,000\u2013$699,000 2\u20133 beds \u00b7 2 baths 1 off-street car park 11 Hobson Street \u2192 Maeroa $599,000\u2013$629,000 2 beds \u00b7 2 baths \u00b7 1 off-street car park Explore more Hamilton homes \u2192 Tell me what would suit you. Reply with your budg"
+          },
+          {
+            "value": "$629,000",
+            "context": "park 68 Storey Avenue \u2192 Forest Lake $599,000\u2013$699,000 2\u20133 beds \u00b7 2 baths 1 off-street car park 11 Hobson Street \u2192 Maeroa $599,000\u2013$629,000 2 beds \u00b7 2 baths \u00b7 1 off-street car park Explore more Hamilton homes \u2192 Tell me what would suit you. Reply with your budget, prefe"
+          }
+        ],
+        "unmarked_asking_price_contexts": [],
+        "subject_amounts": [],
+        "subject_unmarked_asking_prices": [],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "price_scope_state": "eligible",
+      "price_check_enabled": true,
+      "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;9Dec2026 specific Rutherford FHB/owner enquiry request",
+      "discovered_in_current_run": true
     }
   ],
-  "count": 1784,
+  "count": 1785,
   "module_counts": {
     "Contacts": 1594,
     "Deals": 158,
@@ -64121,7 +64188,7 @@
   "price_policy": "live active properties and in-use templates; current-use evidence required; historical cache coverage retained separately",
   "indexed_at": "2026-12-07T13:40:39.067712+00:00",
   "historical_unread_not_current_scope_blocker": true,
-  "eligible_template_count": 61,
+  "eligible_template_count": 62,
   "known_portfolio_count": 48,
   "additional_current_use_candidates": 335,
   "reviewed_price_locations": "reviewed-price-locations.json",
