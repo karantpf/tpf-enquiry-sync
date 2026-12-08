@@ -1339,6 +1339,34 @@
         }
       ],
       "subject_amounts": []
+    },
+    {
+      "id": "3992739000152981238",
+      "name": "Property Factory Introduction email - Kim",
+      "subject": "Hi ${!Contacts.First_Name}, welcome to The Property Factory",
+      "server_modified_time": "2025-03-20T20:44:30.931Z",
+      "reviewed_at": "2026-12-08T01:36:53.111860+00:00",
+      "run_id": "20261208T013124Z",
+      "body_cache": "price-cache/3992739000152981238.json",
+      "classification": "no_current_asking_price_no_currency",
+      "currency_roles": [],
+      "review_basis": "Fresh complete current body and subject reviewed: broker referral / company introduction; no property offer, property URL, dynamic price field or static asking price. Contact/phone numbers and copyright dates are not prices.",
+      "evidence_contexts": [],
+      "subject_amounts": []
+    },
+    {
+      "id": "3992739000241429695",
+      "name": "Referral- Broker Simi sethu",
+      "subject": "Important referral from The Property Factory",
+      "server_modified_time": "2026-10-04T22:07:33.712Z",
+      "reviewed_at": "2026-12-08T01:36:53.111860+00:00",
+      "run_id": "20261208T013124Z",
+      "body_cache": "price-cache/3992739000241429695.json",
+      "classification": "no_current_asking_price_no_currency",
+      "currency_roles": [],
+      "review_basis": "Fresh complete current body and subject reviewed: broker referral / company introduction; no property offer, property URL, dynamic price field or static asking price. Contact/phone numbers and copyright dates are not prices.",
+      "evidence_contexts": [],
+      "subject_amounts": []
     }
   ]
 }

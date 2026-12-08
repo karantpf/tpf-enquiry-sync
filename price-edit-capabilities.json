@@ -16,11 +16,13 @@
     "3992739000219959636",
     "3992739000236088292"
   ],
-  "browser_fallback": "Retried; fails before connection: gaas-browser node_repl sandbox cannot be disabled",
+  "browser_fallback": "Retried this run; fails before connection: gaas-browser node_repl sandbox cannot be disabled",
   "native_inline_image_qa": "saved-template generate preview without record_id yields verified HTTP200 images; compare fresh read-time CID aliases by persisted file_name/file_size; never change image bindings",
   "remediation": "working Zoho UI/editor or compatible API required; preserve existing design/type/attachments, never clone/convert to get around limitation",
   "last_probe_run": "20261207T133457Z",
   "same_legacy_editor_with_additional_availability_hold_ids": [
     "3992739000236088292"
-  ]
+  ],
+  "browser_checked_at": "2026-12-08T01:39:22.270150+00:00",
+  "current_blocked_plan_evidence": "runs/20261208T013124Z/dry-run.json"
 }

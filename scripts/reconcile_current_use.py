@@ -48,7 +48,7 @@ for m in meta:
  if not m.get('active') or not (m.get('associated') or recent):continue
  role=roles.get(m['id'])
  if role and byid[m['id']].get('body_state')=='current_body_cached' and version(role.get('server_modified_time'))==version(m.get('modified_time')) and not byid[m['id']].get('price_scan',{}).get('dynamic_price_merge_fields') and not byid[m['id']].get('price_scan',{}).get('property_urls'):
-  decisions.append({'id':m['id'],'name':m['name'],'state':'verified_non_asking_currency','classification':role['classification'],'server_modified_time':m['modified_time'],'review_evidence':'currency-role-register.json','basis':'Complete current body reviewed; hypothetical/historical/loan/deposit/rent amounts are preserved, not live asking prices'});continue
+  decisions.append({'id':m['id'],'name':m['name'],'state':('verified_no_static_asking_price' if role['classification']=='no_current_asking_price_no_currency' else 'verified_non_asking_currency'),'classification':role['classification'],'server_modified_time':m['modified_time'],'review_evidence':'currency-role-register.json','basis':'Complete current body reviewed; hypothetical/historical/loan/deposit/rent amounts are preserved, not live asking prices'});continue
  if role and version(role.get('server_modified_time'))!=version(m.get('modified_time')):
   decisions.append({'id':m['id'],'name':m['name'],'state':'changed_currency_role_reverification_required','server_modified_time':m['modified_time'],'fetch_full_current_body':True,'basis':'Known current-use template changed; invalidate earlier currency classification and review this body only, not the historical library'});continue
  if re.search(r'open.?home|webinar|\bevent\b|build update|settlement|construction update',m['name'],re.I):

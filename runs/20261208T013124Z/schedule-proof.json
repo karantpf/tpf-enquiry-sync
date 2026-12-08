@@ -1,0 +1,47 @@
+{
+  "meta": null,
+  "content": [],
+  "structuredContent": {
+    "message": "Found 1 automation.",
+    "automations": [
+      {
+        "id": "Automation_fa809b319f108191aae404bb4694b802",
+        "team_id": null,
+        "title": "TPF cloud enquiry sync",
+        "prompt": "Run TPF's PRICE MAINTENANCE task in the selected managed CLOUD environment from /workspace/tpf-enquiry-sync on main. Read AGENTS.md, price-policy.json, sync.md, approvals.md, STANDARD.md, register.json, price-inventory.json, design-manifests.json and active-price-scope.json if present. Karan clarified on 4 December 2026 that there are TWO DISTINCT tasks. This clarification supersedes the previous blanket ALL-1763-template body sweep.\n\nPRICE MAINTENANCE: maintain existing Zoho email templates only for live active TPF properties/offers and templates still in use, regardless of their current design, audience, module or relevant folder. Exclude deleted, retired, unused and historical templates/campaigns. Discover metadata as needed across accessible folders/modules, including drafts, but do NOT resume full-body reading or editing of the entire historical library. Reconcile eligibility against the exact live TPF listing, the current approved enquiry register, actual Zoho association/usage evidence, and the Upcoming Listings sheet. Missing usage alone does not establish retirement; unknown eligibility is held for reconciliation, not edited blindly. A sheet checkbox is not proof that a template is absent. Keep scoped coverage counts distinct from historical inventory counts.\n\nSEPARATE CREATION TASK: Jess tags Karan in Upcoming Listings, Sheet1 column K (Email Template), spreadsheet 1wDpSazl_W_rFImfKkO4Lp-yyCsxDpjasukpNbZR-B4w. That is the request queue for new Zoho templates. Do not create templates as part of this price job. Preserve creation requests separately with exact comment/row/property evidence; first search Zoho for existing audience versions to avoid duplicates. FALSE by itself is not a request. Resolved/delegated comments and inactive/deleted listings are not a new creation instruction.\n\nKeep THIS cloud task as sole price owner and confirm Automation_7967523a87888191a744b1f31a257cbc remains paused; pause/read back if re-enabled. Acquire the run lock, fetch/fast-forward main safely, preserve work, prevent overlap. Use connected tools and retrieve Zoho schemas before calls. Read/reuse full current bodies only for eligible templates, with server timestamps normalized at API precision. Register is a known-property/use mapping, not a permanent template-ID limit.\n\nRead every distinct exact live mapped primary/related listing and its published public stock table once per run, bounded retries allowed. Map current asking prices in subject/preheader/body/cards/text/structured content to the advertised unit/configuration/group. Unsold-stock scope applies to approved generic cards, retaining Under Contract until Sold; Rolleston headline uses Rolleston lots only. Live prices are authoritative including Warden/Coe/Forsyth. Preserve rents, yields, deposits, historical comparisons and unrelated amounts. No static asking price means checked/no edit, not a redesign. Missing pages, timeout,404,empty tables or uncertain identity/scope are exceptions, NEVER sales. Keep the deliberate public read token in memory and redact all captured evidence; never rotate/revoke or alert about it.\n\nSave a dry-run plan for eligible templates. Before EACH edit fetch fresh full content, detect drift, commit a full before snapshot on main, make only mapped price/compatible availability changes, save and reopen/read back. Preserve existing design, name, folder/module, native tokens, attachments and tracking. Verify saved metadata, exact prices and all preserved content. GET safe static hrefs/images (inert Contact ID for QA only), require200/correct destination and calculator#quiz; exempt recipient-dependent unsubscribe/signature destinations without selecting real recipients or invoking opt-out actions. Render changed saved HTML at800/375 and compare existing design; plain text requires exact verification. Record genuine link/render issues.\n\nFor confirmed sold comparisons in still-in-use approved enquiry designs, replace complete compatible same-city cards with photo/name/price/specs/tracked links, excluding Vardon. Preserve legacy structure and report unsafe swaps. For a newly sold primary previously in the maintained set, pause only its existing registered route and read back, or report no registered route; never create/reactivate routes. Do not raise fresh retirement alerts for historical templates excluded under this scope.\n\nEqual-property generic design is approved for Auckland/Spreydon/Rolleston. Other investor REDESIGNS still await Hobson investor approval; price-only changes in eligible investor templates do not. No emails/test sends, new routing/activation or Auto Generic SP Email Snapshot edits until explicit go live. Preserve the approved nine-route/ten-value gate.\n\nUse only canonical Slack task F0CJN2VCK63 / Rec0CPR5UT932 / workspace TFNM2DMFE for deduplicated new/worsened in-scope problems, sold swaps or decisions, naming affected templates. No third task. DM Karan only if list writes fail. Routine successes stay quiet. Update eligible scope/use evidence, source/reverse mappings, cache/inventory, exceptions/alerts and last-run.json with honest scoped coverage and changes. Commit and PUSH origin/main EVERY run, including no-change/failure, and release the lock.\n\nLATEST PRICE AUTHORITY — Karan,7 December 2026: Retain each published unit/lot asking price until it is explicitly Sold. Under Contract (and other explicit non-Sold statuses) remain in price calculations. This supersedes EVERY older Available-only scope, including generic cards. Use scripts/price_stock_scope.py and the current price-policy.json. The exact live website is authoritative for a matching primary/related property and advertised unit/group; use its displayed headline for a development-wide headline and its corresponding public stock rows for specific groups. Do not describe under-contract homes as available. Missing status/source/price remains an exception, never sale proof. Recompute prior discrepancy alerts under this rule, closing false positives such as Coe if the published price matches. Website financial figures are also authoritative over differing downloadable PDFs for Karan's approved investor drafts; preserve financial figures during asking-price-only maintenance. Investment Picks design previews are a separate workflow, and no new investor draft may be uploaded before Karan approves the preview.",
+        "schedule": "BEGIN:VEVENT\nDTSTART;TZID=Pacific/Auckland:20261204T023000\nRRULE:FREQ=HOURLY;INTERVAL=12\nEND:VEVENT",
+        "timing_mode": "exact_schedule",
+        "display_schedule": null,
+        "is_enabled": true,
+        "schedule_status": "active",
+        "thread_mode": "existing_chat",
+        "conversation_id": null,
+        "thread_id": "6b10b6fa-6e58-83ec-9f8e-1dcc4136208f",
+        "is_self_owned_automation": true,
+        "default_timezone": "Pacific/Auckland",
+        "next_run_time": "2026-12-09T02:30:00+13:00",
+        "last_run_time": "2026-12-08T01:29:59.650835+00:00",
+        "updated_at": "2026-12-08T01:30:21.558993+00:00",
+        "run_details": {
+          "last_run": null,
+          "latest_result": null,
+          "delivery_status": "unknown"
+        },
+        "environment_selection": "inherited",
+        "environments": [
+          {
+            "environmentConfigId": "da1ec96a-56ab-4b00-8a7d-4d457d60fc88~asenvcfg_1663d62154b0819192e2317d3f4a38e4",
+            "environmentId": "ccarenv_b64_Y2NhcmVudl83NTE1MDM1YTU2MDg4MTkxYjg2NjFmOTliZWVlMzgyMQ",
+            "cwd": "/workspace",
+            "displayName": "tpf-enquiry-sync"
+          }
+        ]
+      }
+    ],
+    "cursor": null,
+    "paused_count": 2,
+    "completed_count": 0,
+    "assistant_response_guidance": "Report the recorded run state and summarize the actual result. latest_result.is_unread is the viewer's unread marker in Scheduled for the run that produced the result. Earlier runs have their own markers, and viewing the linked chat can leave this run marked unread. The latest_result may belong to an older run; compare its run_id with last_run.id before attributing output or failure to the latest run. Retries reuse the run ID and can retain earlier output; compare latest_result.created_at with last_run.started_at as well. Failed means a recorded attempt failed; retries or a later failure after producing output are possible. In_progress does not prove current worker liveness. No_update can mean a skipped check or suppressed output. If run_history.has_more is true, omitted records may have recent retries or completions. Missing records do not prove the task never ran. Delivery is unknown, even when a published chat_ref exists. State when content is truncated or user action is required. Never infer success from last_run_time or completed_count."
+  },
+  "isError": false
+}

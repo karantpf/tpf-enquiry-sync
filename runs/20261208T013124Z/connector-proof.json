@@ -1,0 +1,129 @@
+{
+  "metadata_pages": [
+    {
+      "page": 1,
+      "view": "all",
+      "count": 200,
+      "info": {
+        "per_page": 200,
+        "count": 200,
+        "page": 1,
+        "more_records": true
+      }
+    },
+    {
+      "page": 2,
+      "view": "all",
+      "count": 200,
+      "info": {
+        "per_page": 200,
+        "count": 200,
+        "page": 2,
+        "more_records": true
+      }
+    },
+    {
+      "page": 3,
+      "view": "all",
+      "count": 200,
+      "info": {
+        "per_page": 200,
+        "count": 200,
+        "page": 3,
+        "more_records": true
+      }
+    },
+    {
+      "page": 4,
+      "view": "all",
+      "count": 200,
+      "info": {
+        "per_page": 200,
+        "count": 200,
+        "page": 4,
+        "more_records": true
+      }
+    },
+    {
+      "page": 5,
+      "view": "all",
+      "count": 200,
+      "info": {
+        "per_page": 200,
+        "count": 200,
+        "page": 5,
+        "more_records": true
+      }
+    },
+    {
+      "page": 6,
+      "view": "all",
+      "count": 200,
+      "info": {
+        "per_page": 200,
+        "count": 200,
+        "page": 6,
+        "more_records": true
+      }
+    },
+    {
+      "page": 7,
+      "view": "all",
+      "count": 200,
+      "info": {
+        "per_page": 200,
+        "count": 200,
+        "page": 7,
+        "more_records": true
+      }
+    },
+    {
+      "page": 8,
+      "view": "all",
+      "count": 200,
+      "info": {
+        "per_page": 200,
+        "count": 200,
+        "page": 8,
+        "more_records": true
+      }
+    },
+    {
+      "page": 9,
+      "view": "all",
+      "count": 177,
+      "info": {
+        "per_page": 200,
+        "count": 177,
+        "page": 9,
+        "more_records": false
+      }
+    },
+    {
+      "page": 1,
+      "view": "draft",
+      "count": 7,
+      "info": {
+        "per_page": 200,
+        "count": 7,
+        "page": 1,
+        "more_records": false
+      }
+    }
+  ],
+  "unrestricted_list": true,
+  "drafts_paginated": true,
+  "schemas_retrieved": [
+    "ZohoCRM_getEmailTemplates",
+    "ZohoCRM_getEmailTemplateById",
+    "ZohoCRM_updateEmailTemplateById"
+  ],
+  "remote_writes": 0,
+  "legacy_editor_retry": {
+    "attempted": true,
+    "result": "Browser initialization failed: the gaas-browser node_repl sandbox cannot be disabled"
+  },
+  "slack_canonical_record_read": true,
+  "slack_notification_sent": false,
+  "reason": "No new/worsened problem signatures"
+}

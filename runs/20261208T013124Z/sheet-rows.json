@@ -1,0 +1,4771 @@
+{
+  "created_time": "2026-10-01T20:56:34.622Z",
+  "modified_time": "2026-12-07T22:50:02.595Z",
+  "spreadsheetId": "1wDpSazl_W_rFImfKkO4Lp-yyCsxDpjasukpNbZR-B4w",
+  "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1wDpSazl_W_rFImfKkO4Lp-yyCsxDpjasukpNbZR-B4w/edit?ouid=115561415802201138123",
+  "properties": {
+    "title": "Upcoming Listings",
+    "locale": "en_US",
+    "timeZone": "Pacific/Auckland"
+  },
+  "sheets": [
+    {
+      "properties": {
+        "sheetId": 0,
+        "title": "Sheet1",
+        "index": 0,
+        "sheetType": "GRID",
+        "gridProperties": {
+          "rowCount": 1026,
+          "columnCount": 33,
+          "frozenRowCount": 1,
+          "frozenColumnCount": 2
+        }
+      },
+      "data": [
+        {
+          "rowData": [
+            {
+              "values": [
+                {
+                  "formattedValue": "Priority",
+                  "userEnteredValue": {
+                    "stringValue": "Priority"
+                  }
+                },
+                {
+                  "formattedValue": "Address",
+                  "userEnteredValue": {
+                    "stringValue": "Address"
+                  }
+                },
+                {
+                  "formattedValue": "City",
+                  "userEnteredValue": {
+                    "stringValue": "City"
+                  }
+                },
+                {
+                  "formattedValue": "Developer",
+                  "userEnteredValue": {
+                    "stringValue": "Developer"
+                  }
+                },
+                {
+                  "formattedValue": "Agency Type",
+                  "userEnteredValue": {
+                    "stringValue": "Agency Type"
+                  }
+                },
+                {
+                  "formattedValue": "Listing Type",
+                  "userEnteredValue": {
+                    "stringValue": "Listing Type"
+                  }
+                },
+                {
+                  "formattedValue": "Notes",
+                  "userEnteredValue": {
+                    "stringValue": "Notes"
+                  }
+                },
+                {
+                  "formattedValue": "Assigned To:",
+                  "userEnteredValue": {
+                    "stringValue": "Assigned To:"
+                  }
+                },
+                {
+                  "formattedValue": "Marketing - TradeMe Listed",
+                  "userEnteredValue": {
+                    "stringValue": "Marketing - TradeMe Listed"
+                  }
+                },
+                {
+                  "formattedValue": "S&P Review",
+                  "userEnteredValue": {
+                    "stringValue": "S&P Review"
+                  }
+                },
+                {
+                  "formattedValue": "Email Template",
+                  "userEnteredValue": {
+                    "stringValue": "Email Template"
+                  }
+                },
+                {
+                  "formattedValue": "Availability Map",
+                  "userEnteredValue": {
+                    "stringValue": "Availability Map"
+                  }
+                },
+                {
+                  "formattedValue": "Airtable",
+                  "userEnteredValue": {
+                    "stringValue": "Airtable"
+                  }
+                },
+                {
+                  "formattedValue": "Website",
+                  "userEnteredValue": {
+                    "stringValue": "Website"
+                  }
+                },
+                {
+                  "formattedValue": "Brochure",
+                  "userEnteredValue": {
+                    "stringValue": "Brochure"
+                  }
+                },
+                {
+                  "formattedValue": "Progress",
+                  "userEnteredValue": {
+                    "stringValue": "Progress"
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {
+                  "formattedValue": "1",
+                  "userEnteredValue": {
+                    "numberValue": 1
+                  }
+                },
+                {
+                  "formattedValue": "88-90 Pembroke Terrace (Pembroke Terraces)",
+                  "userEnteredValue": {
+                    "stringValue": "88-90 Pembroke Terrace (Pembroke Terraces)"
+                  }
+                },
+                {
+                  "formattedValue": "Wanaka",
+                  "userEnteredValue": {
+                    "stringValue": "Wanaka"
+                  }
+                },
+                {
+                  "formattedValue": "DC Living",
+                  "userEnteredValue": {
+                    "stringValue": "DC Living"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "Investment",
+                  "userEnteredValue": {
+                    "stringValue": "Investment"
+                  }
+                },
+                {
+                  "formattedValue": "Dec",
+                  "userEnteredValue": {
+                    "stringValue": "Dec"
+                  }
+                },
+                {
+                  "formattedValue": "Jessica Bielski",
+                  "userEnteredValue": {
+                    "stringValue": "Jessica Bielski"
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "1/5",
+                  "userEnteredValue": {
+                    "numberValue": 46027
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {
+                  "formattedValue": "2",
+                  "userEnteredValue": {
+                    "numberValue": 2
+                  }
+                },
+                {
+                  "formattedValue": "26 Russell Street",
+                  "userEnteredValue": {
+                    "stringValue": "26 Russell Street"
+                  }
+                },
+                {
+                  "formattedValue": "Wanaka",
+                  "userEnteredValue": {
+                    "stringValue": "Wanaka"
+                  }
+                },
+                {
+                  "formattedValue": "Four Avenues",
+                  "userEnteredValue": {
+                    "stringValue": "Four Avenues"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "Investment",
+                  "userEnteredValue": {
+                    "stringValue": "Investment"
+                  }
+                },
+                {
+                  "formattedValue": "Dec",
+                  "userEnteredValue": {
+                    "stringValue": "Dec"
+                  }
+                },
+                {
+                  "formattedValue": "Jessica Bielski",
+                  "userEnteredValue": {
+                    "stringValue": "Jessica Bielski"
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "1/5",
+                  "userEnteredValue": {
+                    "numberValue": 46027
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {
+                  "formattedValue": "3",
+                  "userEnteredValue": {
+                    "numberValue": 3
+                  }
+                },
+                {
+                  "formattedValue": "89 Upton Street",
+                  "userEnteredValue": {
+                    "stringValue": "89 Upton Street"
+                  }
+                },
+                {
+                  "formattedValue": "Wanaka",
+                  "userEnteredValue": {
+                    "stringValue": "Wanaka"
+                  }
+                },
+                {
+                  "formattedValue": "Four Avenues",
+                  "userEnteredValue": {
+                    "stringValue": "Four Avenues"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "Investment",
+                  "userEnteredValue": {
+                    "stringValue": "Investment"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "Jessica Bielski",
+                  "userEnteredValue": {
+                    "stringValue": "Jessica Bielski"
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "1/5",
+                  "userEnteredValue": {
+                    "numberValue": 46027
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {
+                  "formattedValue": "4",
+                  "userEnteredValue": {
+                    "numberValue": 4
+                  }
+                },
+                {
+                  "formattedValue": "Russell Street",
+                  "userEnteredValue": {
+                    "stringValue": "Russell Street"
+                  }
+                },
+                {
+                  "formattedValue": "Wanaka",
+                  "userEnteredValue": {
+                    "stringValue": "Wanaka"
+                  }
+                },
+                {
+                  "formattedValue": "Granda",
+                  "userEnteredValue": {
+                    "stringValue": "Granda"
+                  }
+                },
+                {},
+                {},
+                {
+                  "formattedValue": "tbc waiting for agency agreement  website",
+                  "userEnteredValue": {
+                    "stringValue": "tbc waiting for agency agreement  website"
+                  }
+                },
+                {
+                  "formattedValue": "Jessica Bielski",
+                  "userEnteredValue": {
+                    "stringValue": "Jessica Bielski"
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "0/5",
+                  "userEnteredValue": {
+                    "stringValue": "0/5"
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {
+                  "formattedValue": "5",
+                  "userEnteredValue": {
+                    "numberValue": 5
+                  }
+                },
+                {
+                  "formattedValue": "Ormiston Stock",
+                  "userEnteredValue": {
+                    "stringValue": "Ormiston Stock"
+                  }
+                },
+                {
+                  "formattedValue": "Auckland",
+                  "userEnteredValue": {
+                    "stringValue": "Auckland"
+                  }
+                },
+                {
+                  "formattedValue": "Unispot",
+                  "userEnteredValue": {
+                    "stringValue": "Unispot"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "Investment?",
+                  "userEnteredValue": {
+                    "stringValue": "Investment?"
+                  }
+                },
+                {
+                  "formattedValue": "Flat Bush Work out yields, waiting for marketing budget",
+                  "userEnteredValue": {
+                    "stringValue": "Flat Bush Work out yields, waiting for marketing budget"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "0/5",
+                  "userEnteredValue": {
+                    "stringValue": "0/5"
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {
+                  "formattedValue": "6",
+                  "userEnteredValue": {
+                    "numberValue": 6
+                  }
+                },
+                {
+                  "formattedValue": "32 Fryer Street",
+                  "userEnteredValue": {
+                    "stringValue": "32 Fryer Street"
+                  }
+                },
+                {
+                  "formattedValue": "Queenstown",
+                  "userEnteredValue": {
+                    "stringValue": "Queenstown"
+                  }
+                },
+                {
+                  "formattedValue": "Boutique",
+                  "userEnteredValue": {
+                    "stringValue": "Boutique"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "Current",
+                  "userEnteredValue": {
+                    "stringValue": "Current"
+                  }
+                },
+                {
+                  "formattedValue": "Waiting to see if can list publicly",
+                  "userEnteredValue": {
+                    "stringValue": "Waiting to see if can list publicly"
+                  }
+                },
+                {
+                  "formattedValue": "Jessica Bielski",
+                  "userEnteredValue": {
+                    "stringValue": "Jessica Bielski"
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "0/5",
+                  "userEnteredValue": {
+                    "stringValue": "0/5"
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {
+                  "formattedValue": "7",
+                  "userEnteredValue": {
+                    "numberValue": 7
+                  }
+                },
+                {
+                  "formattedValue": "45 Barbour Street",
+                  "userEnteredValue": {
+                    "stringValue": "45 Barbour Street"
+                  }
+                },
+                {
+                  "formattedValue": "Christchurch",
+                  "userEnteredValue": {
+                    "stringValue": "Christchurch"
+                  }
+                },
+                {
+                  "formattedValue": "Riyaan/ Kim",
+                  "userEnteredValue": {
+                    "stringValue": "Riyaan/ Kim"
+                  }
+                },
+                {},
+                {},
+                {
+                  "formattedValue": "New Year 2027",
+                  "userEnteredValue": {
+                    "stringValue": "New Year 2027"
+                  }
+                },
+                {
+                  "formattedValue": "Jessica Bielski",
+                  "userEnteredValue": {
+                    "stringValue": "Jessica Bielski"
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "0/5",
+                  "userEnteredValue": {
+                    "stringValue": "0/5"
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {
+                  "formattedValue": "8",
+                  "userEnteredValue": {
+                    "numberValue": 8
+                  }
+                },
+                {
+                  "formattedValue": "43 Robins Road",
+                  "userEnteredValue": {
+                    "stringValue": "43 Robins Road"
+                  }
+                },
+                {
+                  "formattedValue": "Queenstown",
+                  "userEnteredValue": {
+                    "stringValue": "Queenstown"
+                  }
+                },
+                {
+                  "formattedValue": "Boutique",
+                  "userEnteredValue": {
+                    "stringValue": "Boutique"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "Current",
+                  "userEnteredValue": {
+                    "stringValue": "Current"
+                  }
+                },
+                {
+                  "formattedValue": "Waiting to see if can list publicly",
+                  "userEnteredValue": {
+                    "stringValue": "Waiting to see if can list publicly"
+                  }
+                },
+                {
+                  "formattedValue": "Jessica Bielski",
+                  "userEnteredValue": {
+                    "stringValue": "Jessica Bielski"
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "0/5",
+                  "userEnteredValue": {
+                    "stringValue": "0/5"
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {
+                  "formattedValue": "9",
+                  "userEnteredValue": {
+                    "numberValue": 9
+                  }
+                },
+                {
+                  "formattedValue": "629 Great South Road",
+                  "userEnteredValue": {
+                    "stringValue": "629 Great South Road"
+                  }
+                },
+                {
+                  "formattedValue": "Auckland",
+                  "userEnteredValue": {
+                    "stringValue": "Auckland"
+                  }
+                },
+                {
+                  "formattedValue": "Unispot",
+                  "userEnteredValue": {
+                    "stringValue": "Unispot"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "Current",
+                  "userEnteredValue": {
+                    "stringValue": "Current"
+                  }
+                },
+                {
+                  "formattedValue": "Otahuhu 499K",
+                  "userEnteredValue": {
+                    "stringValue": "Otahuhu 499K"
+                  }
+                },
+                {
+                  "formattedValue": "Cecilia Antonio",
+                  "userEnteredValue": {
+                    "stringValue": "Cecilia Antonio"
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "4/5",
+                  "userEnteredValue": {
+                    "numberValue": 46117
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {
+                  "formattedValue": "10",
+                  "userEnteredValue": {
+                    "numberValue": 10
+                  }
+                },
+                {
+                  "formattedValue": "Vine Estates, Auckland",
+                  "userEnteredValue": {
+                    "stringValue": "Vine Estates, Auckland"
+                  }
+                },
+                {
+                  "formattedValue": "Auckland",
+                  "userEnteredValue": {
+                    "stringValue": "Auckland"
+                  }
+                },
+                {
+                  "formattedValue": "Gem Scott",
+                  "userEnteredValue": {
+                    "stringValue": "Gem Scott"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "Current",
+                  "userEnteredValue": {
+                    "stringValue": "Current"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "Cecilia Antonio",
+                  "userEnteredValue": {
+                    "stringValue": "Cecilia Antonio"
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "1/5",
+                  "userEnteredValue": {
+                    "numberValue": 46027
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {
+                  "formattedValue": "11",
+                  "userEnteredValue": {
+                    "numberValue": 11
+                  }
+                },
+                {
+                  "formattedValue": "84 Murray Place",
+                  "userEnteredValue": {
+                    "stringValue": "84 Murray Place"
+                  }
+                },
+                {
+                  "formattedValue": "Christchurch",
+                  "userEnteredValue": {
+                    "stringValue": "Christchurch"
+                  }
+                },
+                {
+                  "formattedValue": "South Projects",
+                  "userEnteredValue": {
+                    "stringValue": "South Projects"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "Current",
+                  "userEnteredValue": {
+                    "stringValue": "Current"
+                  }
+                },
+                {
+                  "formattedValue": "84 Murray Place, St Albans, Christchurch",
+                  "userEnteredValue": {
+                    "stringValue": "84 Murray Place, St Albans, Christchurch"
+                  }
+                },
+                {
+                  "formattedValue": "Cecilia Antonio",
+                  "userEnteredValue": {
+                    "stringValue": "Cecilia Antonio"
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "0/5",
+                  "userEnteredValue": {
+                    "stringValue": "0/5"
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {
+                  "formattedValue": "12",
+                  "userEnteredValue": {
+                    "numberValue": 12
+                  }
+                },
+                {
+                  "formattedValue": "111 Settlers Avenue",
+                  "userEnteredValue": {
+                    "stringValue": "111 Settlers Avenue"
+                  }
+                },
+                {
+                  "formattedValue": "Auckland",
+                  "userEnteredValue": {
+                    "stringValue": "Auckland"
+                  }
+                },
+                {
+                  "formattedValue": "Unispot",
+                  "userEnteredValue": {
+                    "stringValue": "Unispot"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "Current",
+                  "userEnteredValue": {
+                    "stringValue": "Current"
+                  }
+                },
+                {
+                  "formattedValue": "Hobsonville - we used to have this",
+                  "userEnteredValue": {
+                    "stringValue": "Hobsonville - we used to have this"
+                  }
+                },
+                {
+                  "formattedValue": "Cecilia Antonio",
+                  "userEnteredValue": {
+                    "stringValue": "Cecilia Antonio"
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "0/5",
+                  "userEnteredValue": {
+                    "stringValue": "0/5"
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {
+                  "formattedValue": "13",
+                  "userEnteredValue": {
+                    "numberValue": 13
+                  }
+                },
+                {
+                  "formattedValue": "2,4 & 6 Jane Marie Lane",
+                  "userEnteredValue": {
+                    "stringValue": "2,4 & 6 Jane Marie Lane"
+                  }
+                },
+                {
+                  "formattedValue": "Christchurch",
+                  "userEnteredValue": {
+                    "stringValue": "Christchurch"
+                  }
+                },
+                {
+                  "formattedValue": "Wolfbrook",
+                  "userEnteredValue": {
+                    "stringValue": "Wolfbrook"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "Current",
+                  "userEnteredValue": {
+                    "stringValue": "Current"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "Cecilia Antonio",
+                  "userEnteredValue": {
+                    "stringValue": "Cecilia Antonio"
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "0/5",
+                  "userEnteredValue": {
+                    "stringValue": "0/5"
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {
+                  "formattedValue": "14",
+                  "userEnteredValue": {
+                    "numberValue": 14
+                  }
+                },
+                {
+                  "formattedValue": "House and Land - Today",
+                  "userEnteredValue": {
+                    "stringValue": "House and Land - Today"
+                  }
+                },
+                {
+                  "formattedValue": "Christchurch",
+                  "userEnteredValue": {
+                    "stringValue": "Christchurch"
+                  }
+                },
+                {
+                  "formattedValue": "Today Homes",
+                  "userEnteredValue": {
+                    "stringValue": "Today Homes"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "Current",
+                  "userEnteredValue": {
+                    "stringValue": "Current"
+                  }
+                },
+                {},
+                {},
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "0/5",
+                  "userEnteredValue": {
+                    "stringValue": "0/5"
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {
+                  "formattedValue": "15",
+                  "userEnteredValue": {
+                    "numberValue": 15
+                  }
+                },
+                {
+                  "formattedValue": "House and Land - Freedom",
+                  "userEnteredValue": {
+                    "stringValue": "House and Land - Freedom"
+                  }
+                },
+                {
+                  "formattedValue": "Christchurch",
+                  "userEnteredValue": {
+                    "stringValue": "Christchurch"
+                  }
+                },
+                {
+                  "formattedValue": "Freedom Built",
+                  "userEnteredValue": {
+                    "stringValue": "Freedom Built"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "Current",
+                  "userEnteredValue": {
+                    "stringValue": "Current"
+                  }
+                },
+                {},
+                {},
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "0/5",
+                  "userEnteredValue": {
+                    "stringValue": "0/5"
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {
+                  "formattedValue": "16",
+                  "userEnteredValue": {
+                    "numberValue": 16
+                  }
+                },
+                {
+                  "formattedValue": "House and Land - Mike Greer",
+                  "userEnteredValue": {
+                    "stringValue": "House and Land - Mike Greer"
+                  }
+                },
+                {
+                  "formattedValue": "Christchurch",
+                  "userEnteredValue": {
+                    "stringValue": "Christchurch"
+                  }
+                },
+                {
+                  "formattedValue": "Mike Greer",
+                  "userEnteredValue": {
+                    "stringValue": "Mike Greer"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "Current",
+                  "userEnteredValue": {
+                    "stringValue": "Current"
+                  }
+                },
+                {},
+                {},
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "0/5",
+                  "userEnteredValue": {
+                    "stringValue": "0/5"
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {
+                  "formattedValue": "17",
+                  "userEnteredValue": {
+                    "numberValue": 17
+                  }
+                },
+                {
+                  "formattedValue": "Ridgeline Rise",
+                  "userEnteredValue": {
+                    "stringValue": "Ridgeline Rise"
+                  }
+                },
+                {
+                  "formattedValue": "Wanaka",
+                  "userEnteredValue": {
+                    "stringValue": "Wanaka"
+                  }
+                },
+                {
+                  "formattedValue": "Wolfbrook",
+                  "userEnteredValue": {
+                    "stringValue": "Wolfbrook"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "Current",
+                  "userEnteredValue": {
+                    "stringValue": "Current"
+                  }
+                },
+                {
+                  "formattedValue": "Sort files, airtable, brochure, webflow Ridgeline Rise, Wanaka",
+                  "userEnteredValue": {
+                    "stringValue": "Sort files, airtable, brochure, webflow Ridgeline Rise, Wanaka"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "0/5",
+                  "userEnteredValue": {
+                    "stringValue": "0/5"
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {
+                  "formattedValue": "18",
+                  "userEnteredValue": {
+                    "numberValue": 18
+                  }
+                },
+                {
+                  "formattedValue": "The Park",
+                  "userEnteredValue": {
+                    "stringValue": "The Park"
+                  }
+                },
+                {
+                  "formattedValue": "Christchurch",
+                  "userEnteredValue": {
+                    "stringValue": "Christchurch"
+                  }
+                },
+                {
+                  "formattedValue": "Wolfbrook",
+                  "userEnteredValue": {
+                    "stringValue": "Wolfbrook"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "Current",
+                  "userEnteredValue": {
+                    "stringValue": "Current"
+                  }
+                },
+                {},
+                {},
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "0/5",
+                  "userEnteredValue": {
+                    "stringValue": "0/5"
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "163 Deans Avenue, Riccarton",
+                  "userEnteredValue": {
+                    "stringValue": "163 Deans Avenue, Riccarton"
+                  }
+                },
+                {
+                  "formattedValue": "Christchurch",
+                  "userEnteredValue": {
+                    "stringValue": "Christchurch"
+                  }
+                },
+                {
+                  "formattedValue": "Wolfbrook",
+                  "userEnteredValue": {
+                    "stringValue": "Wolfbrook"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "Current",
+                  "userEnteredValue": {
+                    "stringValue": "Current"
+                  }
+                },
+                {
+                  "formattedValue": "Sort files, airtable, brochure, webflow 163 Deans Avenue, Riccarton, Christchurch",
+                  "userEnteredValue": {
+                    "stringValue": "Sort files, airtable, brochure, webflow 163 Deans Avenue, Riccarton, Christchurch"
+                  }
+                },
+                {
+                  "formattedValue": "Cecilia Antonio",
+                  "userEnteredValue": {
+                    "stringValue": "Cecilia Antonio"
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "✓ Done",
+                  "userEnteredValue": {
+                    "stringValue": "✓ Done"
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "88 Office Road",
+                  "userEnteredValue": {
+                    "stringValue": "88 Office Road"
+                  }
+                },
+                {
+                  "formattedValue": "Christchurch",
+                  "userEnteredValue": {
+                    "stringValue": "Christchurch"
+                  }
+                },
+                {
+                  "formattedValue": "Wolfbrook",
+                  "userEnteredValue": {
+                    "stringValue": "Wolfbrook"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "Current",
+                  "userEnteredValue": {
+                    "stringValue": "Current"
+                  }
+                },
+                {
+                  "formattedValue": "Sort files, airtable, brochure, webflow 88 Office Road, Merivale, Christchurch",
+                  "userEnteredValue": {
+                    "stringValue": "Sort files, airtable, brochure, webflow 88 Office Road, Merivale, Christchurch"
+                  }
+                },
+                {
+                  "formattedValue": "Cecilia Antonio",
+                  "userEnteredValue": {
+                    "stringValue": "Cecilia Antonio"
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "✓ Done",
+                  "userEnteredValue": {
+                    "stringValue": "✓ Done"
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "1 Mangahoe Road",
+                  "userEnteredValue": {
+                    "stringValue": "1 Mangahoe Road"
+                  }
+                },
+                {
+                  "formattedValue": "Auckland",
+                  "userEnteredValue": {
+                    "stringValue": "Auckland"
+                  }
+                },
+                {
+                  "formattedValue": "Unispot",
+                  "userEnteredValue": {
+                    "stringValue": "Unispot"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "Current",
+                  "userEnteredValue": {
+                    "stringValue": "Current"
+                  }
+                },
+                {
+                  "formattedValue": "Mt Wellington",
+                  "userEnteredValue": {
+                    "stringValue": "Mt Wellington"
+                  }
+                },
+                {
+                  "formattedValue": "Cecilia Antonio",
+                  "userEnteredValue": {
+                    "stringValue": "Cecilia Antonio"
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "✓ Done",
+                  "userEnteredValue": {
+                    "stringValue": "✓ Done"
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": " Stage Two Fitzgerald Lane",
+                  "userEnteredValue": {
+                    "stringValue": " Stage Two Fitzgerald Lane"
+                  }
+                },
+                {
+                  "formattedValue": "Christchurch",
+                  "userEnteredValue": {
+                    "stringValue": "Christchurch"
+                  }
+                },
+                {
+                  "formattedValue": "DC Living",
+                  "userEnteredValue": {
+                    "stringValue": "DC Living"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "Investment",
+                  "userEnteredValue": {
+                    "stringValue": "Investment"
+                  }
+                },
+                {
+                  "formattedValue": "Update existing collateral - ready for 19th November soft launch",
+                  "userEnteredValue": {
+                    "stringValue": "Update existing collateral - ready for 19th November soft launch"
+                  }
+                },
+                {
+                  "formattedValue": "Jessica Bielski",
+                  "userEnteredValue": {
+                    "stringValue": "Jessica Bielski"
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "✓ Done",
+                  "userEnteredValue": {
+                    "stringValue": "✓ Done"
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "245 Grange Road",
+                  "userEnteredValue": {
+                    "stringValue": "245 Grange Road"
+                  }
+                },
+                {
+                  "formattedValue": "Tauranga",
+                  "userEnteredValue": {
+                    "stringValue": "Tauranga"
+                  }
+                },
+                {
+                  "formattedValue": "Wolfbrook",
+                  "userEnteredValue": {
+                    "stringValue": "Wolfbrook"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "Current",
+                  "userEnteredValue": {
+                    "stringValue": "Current"
+                  }
+                },
+                {
+                  "formattedValue": "Sort files, airtable, brochure, webflow",
+                  "userEnteredValue": {
+                    "stringValue": "Sort files, airtable, brochure, webflow"
+                  }
+                },
+                {
+                  "formattedValue": "Cecilia Antonio",
+                  "userEnteredValue": {
+                    "stringValue": "Cecilia Antonio"
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "✓ Done",
+                  "userEnteredValue": {
+                    "stringValue": "✓ Done"
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "Lot 18 - 4 Bed Aarts Estate, Tuakau, Auckland",
+                  "userEnteredValue": {
+                    "stringValue": "Lot 18 - 4 Bed Aarts Estate, Tuakau, Auckland"
+                  }
+                },
+                {
+                  "formattedValue": "Auckland",
+                  "userEnteredValue": {
+                    "stringValue": "Auckland"
+                  }
+                },
+                {
+                  "formattedValue": "GJ Gardner",
+                  "userEnteredValue": {
+                    "stringValue": "GJ Gardner"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "Investment",
+                  "userEnteredValue": {
+                    "stringValue": "Investment"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "Cecilia Antonio",
+                  "userEnteredValue": {
+                    "stringValue": "Cecilia Antonio"
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "✓ Done",
+                  "userEnteredValue": {
+                    "stringValue": "✓ Done"
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "Lot 16 Aarts Estate, Tuakau, Auckland",
+                  "userEnteredValue": {
+                    "stringValue": "Lot 16 Aarts Estate, Tuakau, Auckland"
+                  }
+                },
+                {
+                  "formattedValue": "Auckland",
+                  "userEnteredValue": {
+                    "stringValue": "Auckland"
+                  }
+                },
+                {
+                  "formattedValue": "GJ Gardner",
+                  "userEnteredValue": {
+                    "stringValue": "GJ Gardner"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "Investment",
+                  "userEnteredValue": {
+                    "stringValue": "Investment"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "Cecilia Antonio",
+                  "userEnteredValue": {
+                    "stringValue": "Cecilia Antonio"
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "✓ Done",
+                  "userEnteredValue": {
+                    "stringValue": "✓ Done"
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "68 Storey Avenue",
+                  "userEnteredValue": {
+                    "stringValue": "68 Storey Avenue"
+                  }
+                },
+                {
+                  "formattedValue": "Hamilton",
+                  "userEnteredValue": {
+                    "stringValue": "Hamilton"
+                  }
+                },
+                {
+                  "formattedValue": "Gribbons",
+                  "userEnteredValue": {
+                    "stringValue": "Gribbons"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "Current",
+                  "userEnteredValue": {
+                    "stringValue": "Current"
+                  }
+                },
+                {
+                  "formattedValue": "Files in Drive",
+                  "userEnteredValue": {
+                    "stringValue": "Files in Drive"
+                  }
+                },
+                {
+                  "formattedValue": "Cecilia Antonio",
+                  "userEnteredValue": {
+                    "stringValue": "Cecilia Antonio"
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "✓ Done",
+                  "userEnteredValue": {
+                    "stringValue": "✓ Done"
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "15 Picton Avenue",
+                  "userEnteredValue": {
+                    "stringValue": "15 Picton Avenue"
+                  }
+                },
+                {
+                  "formattedValue": "Christchurch",
+                  "userEnteredValue": {
+                    "stringValue": "Christchurch"
+                  }
+                },
+                {
+                  "formattedValue": "Boutique",
+                  "userEnteredValue": {
+                    "stringValue": "Boutique"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "Current",
+                  "userEnteredValue": {
+                    "stringValue": "Current"
+                  }
+                },
+                {
+                  "formattedValue": "Release Thurs 12th November",
+                  "userEnteredValue": {
+                    "stringValue": "Release Thurs 12th November"
+                  }
+                },
+                {
+                  "formattedValue": "Both ",
+                  "userEnteredValue": {
+                    "stringValue": "Both "
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "✓ Done",
+                  "userEnteredValue": {
+                    "stringValue": "✓ Done"
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "Lot 17 Aarts Estate, Tuakau, Auckland",
+                  "userEnteredValue": {
+                    "stringValue": "Lot 17 Aarts Estate, Tuakau, Auckland"
+                  }
+                },
+                {
+                  "formattedValue": "Auckland",
+                  "userEnteredValue": {
+                    "stringValue": "Auckland"
+                  }
+                },
+                {
+                  "formattedValue": "GJ Gardner",
+                  "userEnteredValue": {
+                    "stringValue": "GJ Gardner"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "Investment",
+                  "userEnteredValue": {
+                    "stringValue": "Investment"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "Cecilia Antonio",
+                  "userEnteredValue": {
+                    "stringValue": "Cecilia Antonio"
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "✓ Done",
+                  "userEnteredValue": {
+                    "stringValue": "✓ Done"
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "11 Cargill Place",
+                  "userEnteredValue": {
+                    "stringValue": "11 Cargill Place"
+                  }
+                },
+                {
+                  "formattedValue": "Christchurch",
+                  "userEnteredValue": {
+                    "stringValue": "Christchurch"
+                  }
+                },
+                {
+                  "formattedValue": "Boutique",
+                  "userEnteredValue": {
+                    "stringValue": "Boutique"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "Current",
+                  "userEnteredValue": {
+                    "stringValue": "Current"
+                  }
+                },
+                {
+                  "formattedValue": "Files ready",
+                  "userEnteredValue": {
+                    "stringValue": "Files ready"
+                  }
+                },
+                {
+                  "formattedValue": "Cecilia Antonio",
+                  "userEnteredValue": {
+                    "stringValue": "Cecilia Antonio"
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "✓ Done",
+                  "userEnteredValue": {
+                    "stringValue": "✓ Done"
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "Lot 964-968 Arbor Green",
+                  "userEnteredValue": {
+                    "stringValue": "Lot 964-968 Arbor Green"
+                  }
+                },
+                {
+                  "formattedValue": "Christchurch",
+                  "userEnteredValue": {
+                    "stringValue": "Christchurch"
+                  }
+                },
+                {
+                  "formattedValue": "Today Homes",
+                  "userEnteredValue": {
+                    "stringValue": "Today Homes"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "Current",
+                  "userEnteredValue": {
+                    "stringValue": "Current"
+                  }
+                },
+                {
+                  "formattedValue": "Lot 964 & Lot 967",
+                  "userEnteredValue": {
+                    "stringValue": "Lot 964 & Lot 967"
+                  }
+                },
+                {
+                  "formattedValue": "Cecilia Antonio",
+                  "userEnteredValue": {
+                    "stringValue": "Cecilia Antonio"
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "✓ Done",
+                  "userEnteredValue": {
+                    "stringValue": "✓ Done"
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "328-330 Armagh Street",
+                  "userEnteredValue": {
+                    "stringValue": "328-330 Armagh Street"
+                  }
+                },
+                {
+                  "formattedValue": "Christchurch",
+                  "userEnteredValue": {
+                    "stringValue": "Christchurch"
+                  }
+                },
+                {
+                  "formattedValue": "Brooksfield",
+                  "userEnteredValue": {
+                    "stringValue": "Brooksfield"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "Current",
+                  "userEnteredValue": {
+                    "stringValue": "Current"
+                  }
+                },
+                {
+                  "formattedValue": "Files in Drive - still needing specs",
+                  "userEnteredValue": {
+                    "stringValue": "Files in Drive - still needing specs"
+                  }
+                },
+                {
+                  "formattedValue": "Cecilia Antonio",
+                  "userEnteredValue": {
+                    "stringValue": "Cecilia Antonio"
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "✓ Done",
+                  "userEnteredValue": {
+                    "stringValue": "✓ Done"
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "3 Mountain View Drive",
+                  "userEnteredValue": {
+                    "stringValue": "3 Mountain View Drive"
+                  }
+                },
+                {
+                  "formattedValue": "Wanaka",
+                  "userEnteredValue": {
+                    "stringValue": "Wanaka"
+                  }
+                },
+                {
+                  "formattedValue": "South Living",
+                  "userEnteredValue": {
+                    "stringValue": "South Living"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "Investment",
+                  "userEnteredValue": {
+                    "stringValue": "Investment"
+                  }
+                },
+                {
+                  "formattedValue": "Pre-Release 22/10 full release after 5th Nov",
+                  "userEnteredValue": {
+                    "stringValue": "Pre-Release 22/10 full release after 5th Nov"
+                  }
+                },
+                {
+                  "formattedValue": "Jessica Bielski",
+                  "userEnteredValue": {
+                    "stringValue": "Jessica Bielski"
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "✓ Done",
+                  "userEnteredValue": {
+                    "stringValue": "✓ Done"
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "83 Vardon Road",
+                  "userEnteredValue": {
+                    "stringValue": "83 Vardon Road"
+                  }
+                },
+                {
+                  "formattedValue": "Hamilton",
+                  "userEnteredValue": {
+                    "stringValue": "Hamilton"
+                  }
+                },
+                {
+                  "formattedValue": "Grafraell",
+                  "userEnteredValue": {
+                    "stringValue": "Grafraell"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "Current",
+                  "userEnteredValue": {
+                    "stringValue": "Current"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "Jessica Bielski",
+                  "userEnteredValue": {
+                    "stringValue": "Jessica Bielski"
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "✓ Done",
+                  "userEnteredValue": {
+                    "stringValue": "✓ Done"
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "54 Rutherford Street",
+                  "userEnteredValue": {
+                    "stringValue": "54 Rutherford Street"
+                  }
+                },
+                {
+                  "formattedValue": "Hamilton",
+                  "userEnteredValue": {
+                    "stringValue": "Hamilton"
+                  }
+                },
+                {
+                  "formattedValue": "Gribbons",
+                  "userEnteredValue": {
+                    "stringValue": "Gribbons"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "Investment",
+                  "userEnteredValue": {
+                    "stringValue": "Investment"
+                  }
+                },
+                {
+                  "formattedValue": "Ready for release 22nd October",
+                  "userEnteredValue": {
+                    "stringValue": "Ready for release 22nd October"
+                  }
+                },
+                {
+                  "formattedValue": "Jessica Bielski",
+                  "userEnteredValue": {
+                    "stringValue": "Jessica Bielski"
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "✓ Done",
+                  "userEnteredValue": {
+                    "stringValue": "✓ Done"
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "22 Colchester Avenue",
+                  "userEnteredValue": {
+                    "stringValue": "22 Colchester Avenue"
+                  }
+                },
+                {
+                  "formattedValue": "Auckland",
+                  "userEnteredValue": {
+                    "stringValue": "Auckland"
+                  }
+                },
+                {
+                  "formattedValue": "Wolfbrook",
+                  "userEnteredValue": {
+                    "stringValue": "Wolfbrook"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "Current",
+                  "userEnteredValue": {
+                    "stringValue": "Current"
+                  }
+                },
+                {
+                  "formattedValue": "Files ready, Airtable done, need TPF Brochure and Listing, files clean up, extract files",
+                  "userEnteredValue": {
+                    "stringValue": "Files ready, Airtable done, need TPF Brochure and Listing, files clean up, extract files"
+                  }
+                },
+                {
+                  "formattedValue": "Cecilia Antonio",
+                  "userEnteredValue": {
+                    "stringValue": "Cecilia Antonio"
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "✓ Done",
+                  "userEnteredValue": {
+                    "stringValue": "✓ Done"
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "584 Worcester Street",
+                  "userEnteredValue": {
+                    "stringValue": "584 Worcester Street"
+                  }
+                },
+                {
+                  "formattedValue": "Christchurch",
+                  "userEnteredValue": {
+                    "stringValue": "Christchurch"
+                  }
+                },
+                {
+                  "formattedValue": "Wolfbrook",
+                  "userEnteredValue": {
+                    "stringValue": "Wolfbrook"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "Current",
+                  "userEnteredValue": {
+                    "stringValue": "Current"
+                  }
+                },
+                {
+                  "formattedValue": "Files ready, Airtable done, need TPF Brochure and Listing, files clean up, extract files",
+                  "userEnteredValue": {
+                    "stringValue": "Files ready, Airtable done, need TPF Brochure and Listing, files clean up, extract files"
+                  }
+                },
+                {
+                  "formattedValue": "Cecilia Antonio",
+                  "userEnteredValue": {
+                    "stringValue": "Cecilia Antonio"
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "✓ Done",
+                  "userEnteredValue": {
+                    "stringValue": "✓ Done"
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "14 Brighton Street",
+                  "userEnteredValue": {
+                    "stringValue": "14 Brighton Street"
+                  }
+                },
+                {
+                  "formattedValue": "Kaikoura",
+                  "userEnteredValue": {
+                    "stringValue": "Kaikoura"
+                  }
+                },
+                {
+                  "formattedValue": "Wolfbrook",
+                  "userEnteredValue": {
+                    "stringValue": "Wolfbrook"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "Current",
+                  "userEnteredValue": {
+                    "stringValue": "Current"
+                  }
+                },
+                {
+                  "formattedValue": "Files ready, Airtable done, need TPF Brochure and Listing, files clean up, extract files",
+                  "userEnteredValue": {
+                    "stringValue": "Files ready, Airtable done, need TPF Brochure and Listing, files clean up, extract files"
+                  }
+                },
+                {
+                  "formattedValue": "Cecilia Antonio",
+                  "userEnteredValue": {
+                    "stringValue": "Cecilia Antonio"
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "✓ Done",
+                  "userEnteredValue": {
+                    "stringValue": "✓ Done"
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "52 Creekside Drive",
+                  "userEnteredValue": {
+                    "stringValue": "52 Creekside Drive"
+                  }
+                },
+                {
+                  "formattedValue": "Christchurch",
+                  "userEnteredValue": {
+                    "stringValue": "Christchurch"
+                  }
+                },
+                {
+                  "formattedValue": "Que Homes",
+                  "userEnteredValue": {
+                    "stringValue": "Que Homes"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "Current",
+                  "userEnteredValue": {
+                    "stringValue": "Current"
+                  }
+                },
+                {
+                  "formattedValue": "Ready for release 29th October - already live on TPF",
+                  "userEnteredValue": {
+                    "stringValue": "Ready for release 29th October - already live on TPF"
+                  }
+                },
+                {
+                  "formattedValue": "Cecilia Antonio",
+                  "userEnteredValue": {
+                    "stringValue": "Cecilia Antonio"
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "✓ Done",
+                  "userEnteredValue": {
+                    "stringValue": "✓ Done"
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "14 Whiteleigh Avenue",
+                  "userEnteredValue": {
+                    "stringValue": "14 Whiteleigh Avenue"
+                  }
+                },
+                {
+                  "formattedValue": "Christchurch",
+                  "userEnteredValue": {
+                    "stringValue": "Christchurch"
+                  }
+                },
+                {
+                  "formattedValue": "Pra",
+                  "userEnteredValue": {
+                    "stringValue": "Pra"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "Investment",
+                  "userEnteredValue": {
+                    "stringValue": "Investment"
+                  }
+                },
+                {
+                  "formattedValue": "Ready for release 22nd October",
+                  "userEnteredValue": {
+                    "stringValue": "Ready for release 22nd October"
+                  }
+                },
+                {
+                  "formattedValue": "Jessica Bielski",
+                  "userEnteredValue": {
+                    "stringValue": "Jessica Bielski"
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "✓ Done",
+                  "userEnteredValue": {
+                    "stringValue": "✓ Done"
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "287 Barbadoes Street",
+                  "userEnteredValue": {
+                    "stringValue": "287 Barbadoes Street"
+                  }
+                },
+                {
+                  "formattedValue": "Christchurch",
+                  "userEnteredValue": {
+                    "stringValue": "Christchurch"
+                  }
+                },
+                {
+                  "formattedValue": "Citrus",
+                  "userEnteredValue": {
+                    "stringValue": "Citrus"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "Current",
+                  "userEnteredValue": {
+                    "stringValue": "Current"
+                  }
+                },
+                {
+                  "formattedValue": "Files ready, Airtable done, need TPF Brochure and Listing",
+                  "userEnteredValue": {
+                    "stringValue": "Files ready, Airtable done, need TPF Brochure and Listing"
+                  }
+                },
+                {
+                  "formattedValue": "Cecilia Antonio",
+                  "userEnteredValue": {
+                    "stringValue": "Cecilia Antonio"
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "✓ Done",
+                  "userEnteredValue": {
+                    "stringValue": "✓ Done"
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "104 North Parade",
+                  "userEnteredValue": {
+                    "stringValue": "104 North Parade"
+                  }
+                },
+                {
+                  "formattedValue": "Christchurch",
+                  "userEnteredValue": {
+                    "stringValue": "Christchurch"
+                  }
+                },
+                {
+                  "formattedValue": "Citrus",
+                  "userEnteredValue": {
+                    "stringValue": "Citrus"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "Current",
+                  "userEnteredValue": {
+                    "stringValue": "Current"
+                  }
+                },
+                {
+                  "formattedValue": "Files ready, Airtable done, need TPF Brochure and Listing",
+                  "userEnteredValue": {
+                    "stringValue": "Files ready, Airtable done, need TPF Brochure and Listing"
+                  }
+                },
+                {
+                  "formattedValue": "Cecilia Antonio",
+                  "userEnteredValue": {
+                    "stringValue": "Cecilia Antonio"
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "✓ Done",
+                  "userEnteredValue": {
+                    "stringValue": "✓ Done"
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "114 Coronation Road",
+                  "userEnteredValue": {
+                    "stringValue": "114 Coronation Road"
+                  }
+                },
+                {
+                  "formattedValue": "Auckland",
+                  "userEnteredValue": {
+                    "stringValue": "Auckland"
+                  }
+                },
+                {
+                  "formattedValue": "Pillar",
+                  "userEnteredValue": {
+                    "stringValue": "Pillar"
+                  }
+                },
+                {},
+                {
+                  "formattedValue": "Investment",
+                  "userEnteredValue": {
+                    "stringValue": "Investment"
+                  }
+                },
+                {
+                  "formattedValue": "Upgrade to Investment, 599K/ 879K 10K c/b 6% yield 2 years",
+                  "userEnteredValue": {
+                    "stringValue": "Upgrade to Investment, 599K/ 879K 10K c/b 6% yield 2 years"
+                  }
+                },
+                {
+                  "formattedValue": "Jessica Bielski",
+                  "userEnteredValue": {
+                    "stringValue": "Jessica Bielski"
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "TRUE",
+                  "userEnteredValue": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "formattedValue": "✓ Done",
+                  "userEnteredValue": {
+                    "stringValue": "✓ Done"
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "formattedValue": "FALSE",
+                  "userEnteredValue": {
+                    "boolValue": false
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
