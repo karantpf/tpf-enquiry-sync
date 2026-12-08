@@ -1,6 +1,7 @@
 {
-  "run_id": "20261208T013124Z",
-  "completed_at": "2026-12-08T01:39:22.270150+00:00",
+  "stock_status_changes": 8,
+  "run_id": "20261208T132723Z",
+  "completed_at": "2026-12-08T13:31:35.993781+00:00",
   "scope": "live active properties and confirmed in-use templates; creation separate; historical sweep stopped",
   "metadata_discovered_including_drafts": 1784,
   "confirmed_eligible_templates": 61,
@@ -13,7 +14,7 @@
   "source_verified_price_mapped_templates": 61,
   "current_static_price_templates_verified": 53,
   "no_static_price_templates_in_maintained_property_scope": 0,
-  "additional_current_use_no_static_price_templates": 2,
+  "additional_current_use_no_static_price_templates": 4,
   "enquiry_portfolio_templates": 47,
   "enquiry_price_fields_verified": 188,
   "additional_currency_templates_reviewed": 33,
@@ -53,7 +54,6 @@
   "generic_fallback_changes": 0,
   "sheet_modified": false,
   "notification": "No new/worsened problems; prior editor, Spreydon and offer-scope holds remain deduplicated",
-  "next_run": "2026-12-09T02:30:00+13:00",
-  "cloud_environment_attached": true,
-  "transient_environment_disconnect": "Recovered before lock and data audit; no partial remote edits"
+  "next_run": "2026-12-09T14:30:00+13:00",
+  "cloud_environment_attached": true
 }

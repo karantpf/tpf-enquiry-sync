@@ -1,0 +1,448 @@
+[
+  {
+    "cell": "K13",
+    "row": 10,
+    "property": "629 Great South Road",
+    "city": "Auckland",
+    "listing_type": "Current",
+    "email_template_done": false,
+    "website_ready": true,
+    "request_text": "@karan@thepropertyfactory.co.nz",
+    "comment_id": "doco.ABsUpEbe3nIjKo-AUgc1jw",
+    "comment_mapping": "unique timestamp/text match between Drive comment and native XLSX threaded-cell reference",
+    "delegated": false,
+    "existing_templates": [
+      {
+        "id": "3992739000251788094",
+        "name": "629 Great South Road - Owner Occupier and FHB - Review",
+        "folder": {
+          "name": "Dans Folder",
+          "id": "3992739000110561098"
+        },
+        "source_url": "https://www.thepropertyfactory.co.nz/property/629-great-south-road-otahuhu-auckland",
+        "source_checked_at": "2026-12-04T07:52:50.753590+00:00",
+        "unit": null,
+        "asking_price": 470000,
+        "checks": {
+          "exact_live_listing": true,
+          "exact_advertised_unit_available": true,
+          "asking_price_matches_live_scope": true,
+          "price_present_in_saved_template": true,
+          "listing_link_present": true,
+          "lot7_and_lot8_prices_present": true
+        },
+        "price_identity_checked": true,
+        "design_changed": false,
+        "new_template_created": false,
+        "review_status": "existing template; existing Review status preserved where present; no claim of complete editorial/design approval"
+      },
+      {
+        "id": "3992739000251995086",
+        "name": "629 Great South Road - Investor - Review",
+        "folder": {
+          "name": "Dans Folder",
+          "id": "3992739000110561098"
+        },
+        "source_url": "https://www.thepropertyfactory.co.nz/property/629-great-south-road-otahuhu-auckland",
+        "source_checked_at": "2026-12-04T07:52:50.753590+00:00",
+        "unit": null,
+        "asking_price": 470000,
+        "checks": {
+          "exact_live_listing": true,
+          "exact_advertised_unit_available": true,
+          "asking_price_matches_live_scope": true,
+          "price_present_in_saved_template": true,
+          "listing_link_present": true,
+          "lot7_and_lot8_prices_present": true
+        },
+        "price_identity_checked": true,
+        "design_changed": false,
+        "new_template_created": false,
+        "review_status": "existing template; existing Review status preserved where present; no claim of complete editorial/design approval"
+      }
+    ],
+    "status": "existing_buyer_and_investor_versions_no_duplicate_created",
+    "checked_in_run": "20261208T132723Z",
+    "current_row_address": "629 Great South Road",
+    "current_email_template_checkbox": true,
+    "current_website_checkbox": "TRUE",
+    "current_comment_state": {
+      "resolved": false,
+      "content": "@karan@thepropertyfactory.co.nz",
+      "anchor": "{\"type\":\"workbook-range\",\"uid\":0,\"range\":\"1109648993\"}",
+      "modifiedTime": "2026-12-03T00:00:25.843Z"
+    },
+    "creation_performed": false,
+    "anchor_unchanged": true,
+    "row_address_unchanged": true,
+    "current_cell": "K10"
+  },
+  {
+    "cell": "K23",
+    "row": 23,
+    "property": " Stage Two Fitzgerald Lane",
+    "city": "Christchurch",
+    "listing_type": "Investment",
+    "email_template_done": true,
+    "website_ready": true,
+    "request_text": "@karan@thepropertyfactory.co.nz we may need a template for this one before release?",
+    "comment_id": "doco.CCHEJ6ikZLDyjFnyVFbRDQ",
+    "comment_mapping": "unique timestamp/text match between Drive comment and native XLSX threaded-cell reference",
+    "delegated": true,
+    "status": "sheet_complete_and_delegated_no_duplicate_creation",
+    "checked_in_run": "20261208T132723Z",
+    "current_row_address": " Stage Two Fitzgerald Lane",
+    "current_email_template_checkbox": true,
+    "current_website_checkbox": "TRUE",
+    "current_comment_state": {
+      "resolved": false,
+      "content": "@karan@thepropertyfactory.co.nz we may need a template for this one before release?",
+      "anchor": "{\"type\":\"workbook-range\",\"uid\":0,\"range\":\"1058593819\"}",
+      "modifiedTime": "2026-11-19T00:16:31.833Z"
+    },
+    "creation_performed": false,
+    "anchor_unchanged": true,
+    "row_address_unchanged": true,
+    "current_cell": "K23"
+  },
+  {
+    "cell": "K24",
+    "row": 24,
+    "property": "245 Grange Road",
+    "city": "Tauranga",
+    "listing_type": "Current",
+    "email_template_done": true,
+    "website_ready": true,
+    "request_text": "@karan@thepropertyfactory.co.nz",
+    "comment_id": "doco.MRUvPoqFovNg_5tZspQyJQ",
+    "comment_mapping": "unique timestamp/text match between Drive comment and native XLSX threaded-cell reference",
+    "delegated": false,
+    "status": "sheet_already_complete_do_not_recreate_from_stale_open_comment",
+    "checked_in_run": "20261208T132723Z",
+    "current_row_address": "245 Grange Road",
+    "current_email_template_checkbox": true,
+    "current_website_checkbox": "TRUE",
+    "current_comment_state": {
+      "resolved": false,
+      "content": "@karan@thepropertyfactory.co.nz",
+      "anchor": "{\"type\":\"workbook-range\",\"uid\":0,\"range\":\"1744079264\"}",
+      "modifiedTime": "2026-11-16T19:13:51.564Z"
+    },
+    "creation_performed": false,
+    "anchor_unchanged": true,
+    "row_address_unchanged": true,
+    "current_cell": "K24"
+  },
+  {
+    "cell": "K29",
+    "row": 29,
+    "property": "Lot 17 Aarts Estate, Tuakau, Auckland",
+    "city": "Auckland",
+    "listing_type": "Investment",
+    "email_template_done": true,
+    "website_ready": true,
+    "request_text": "Ready for template @karan@thepropertyfactory.co.nz",
+    "comment_id": "doco.baD2iyRf3HkXmoNOXjLLXg",
+    "comment_mapping": "unique timestamp/text match between Drive comment and native XLSX threaded-cell reference",
+    "delegated": false,
+    "status": "sheet_already_complete_do_not_recreate_from_stale_open_comment",
+    "checked_in_run": "20261208T132723Z",
+    "current_row_address": "Lot 17 Aarts Estate, Tuakau, Auckland",
+    "current_email_template_checkbox": true,
+    "current_website_checkbox": "TRUE",
+    "current_comment_state": {
+      "resolved": false,
+      "content": "Ready for template @karan@thepropertyfactory.co.nz",
+      "anchor": "{\"type\":\"workbook-range\",\"uid\":0,\"range\":\"804051280\"}",
+      "modifiedTime": "2026-11-05T20:45:25.921Z"
+    },
+    "creation_performed": false,
+    "anchor_unchanged": true,
+    "row_address_unchanged": true,
+    "current_cell": "K29"
+  },
+  {
+    "cell": "K2",
+    "row": 20,
+    "property": "163 Deans Avenue, Riccarton",
+    "city": "Christchurch",
+    "listing_type": "Current",
+    "email_template_done": false,
+    "website_ready": true,
+    "request_text": "@karan@thepropertyfactory.co.nz",
+    "comment_id": "doco.cmWpGhrgJEsUG0dopWM2HA",
+    "comment_mapping": "unique timestamp/text match between Drive comment and native XLSX threaded-cell reference",
+    "delegated": false,
+    "existing_templates": [
+      {
+        "id": "3992739000248534066",
+        "name": "163 Deans Avenue Christchurch - Owner Occupier and FHB",
+        "folder": {
+          "name": "Dans Folder",
+          "id": "3992739000110561098"
+        },
+        "source_url": "https://www.thepropertyfactory.co.nz/property/163-deans-avenue-riccarton-christchurch",
+        "source_checked_at": "2026-12-04T07:57:09.946878+00:00",
+        "unit": "1",
+        "asking_price": 2395000,
+        "checks": {
+          "exact_live_listing": true,
+          "exact_advertised_unit_available": true,
+          "asking_price_matches_live_scope": true,
+          "price_present_in_saved_template": true,
+          "listing_link_present": true
+        },
+        "price_identity_checked": true,
+        "design_changed": false,
+        "new_template_created": false,
+        "review_status": "existing template; existing Review status preserved where present; no claim of complete editorial/design approval"
+      },
+      {
+        "id": "3992739000248517066",
+        "name": "163 Deans Avenue Christchurch - Investor",
+        "folder": {
+          "name": "Dans Folder",
+          "id": "3992739000110561098"
+        },
+        "source_url": "https://www.thepropertyfactory.co.nz/property/163-deans-avenue-riccarton-christchurch",
+        "source_checked_at": "2026-12-04T07:57:09.946878+00:00",
+        "unit": "2",
+        "asking_price": 2195000,
+        "checks": {
+          "exact_live_listing": true,
+          "exact_advertised_unit_available": true,
+          "asking_price_matches_live_scope": true,
+          "price_present_in_saved_template": true,
+          "listing_link_present": true
+        },
+        "price_identity_checked": true,
+        "design_changed": false,
+        "new_template_created": false,
+        "review_status": "existing template; existing Review status preserved where present; no claim of complete editorial/design approval"
+      }
+    ],
+    "status": "existing_buyer_and_investor_versions_no_duplicate_created",
+    "checked_in_run": "20261208T132723Z",
+    "current_row_address": "163 Deans Avenue, Riccarton",
+    "current_email_template_checkbox": true,
+    "current_website_checkbox": "TRUE",
+    "current_comment_state": {
+      "resolved": false,
+      "content": "@karan@thepropertyfactory.co.nz",
+      "anchor": "{\"type\":\"workbook-range\",\"uid\":0,\"range\":\"1526164007\"}",
+      "modifiedTime": "2026-11-17T23:41:08.474Z"
+    },
+    "creation_performed": false,
+    "anchor_unchanged": true,
+    "row_address_unchanged": true,
+    "current_cell": "K20"
+  },
+  {
+    "cell": "K3",
+    "row": 21,
+    "property": "88 Office Road",
+    "city": "Christchurch",
+    "listing_type": "Current",
+    "email_template_done": false,
+    "website_ready": true,
+    "request_text": "@karan@thepropertyfactory.co.nz",
+    "comment_id": "doco.eVSlJd9Qup2wLnV_sufD5Q",
+    "comment_mapping": "unique timestamp/text match between Drive comment and native XLSX threaded-cell reference",
+    "delegated": false,
+    "existing_templates": [
+      {
+        "id": "3992739000249134010",
+        "name": "88 Office Road Merivale - Owner Occupier and FHB",
+        "folder": {
+          "name": "Dans Folder",
+          "id": "3992739000110561098"
+        },
+        "source_url": "https://www.thepropertyfactory.co.nz/property/88-office-road-merivale-christchurch",
+        "source_checked_at": "2026-12-04T07:57:09.947150+00:00",
+        "unit": "2",
+        "asking_price": 1695000,
+        "checks": {
+          "exact_live_listing": true,
+          "exact_advertised_unit_available": true,
+          "asking_price_matches_live_scope": true,
+          "price_present_in_saved_template": true,
+          "listing_link_present": true
+        },
+        "price_identity_checked": true,
+        "design_changed": false,
+        "new_template_created": false,
+        "review_status": "existing template; existing Review status preserved where present; no claim of complete editorial/design approval"
+      },
+      {
+        "id": "3992739000249204003",
+        "name": "88 Office Road Merivale - Investor",
+        "folder": {
+          "name": "Dans Folder",
+          "id": "3992739000110561098"
+        },
+        "source_url": "https://www.thepropertyfactory.co.nz/property/88-office-road-merivale-christchurch",
+        "source_checked_at": "2026-12-04T07:57:09.947150+00:00",
+        "unit": "2",
+        "asking_price": 1695000,
+        "checks": {
+          "exact_live_listing": true,
+          "exact_advertised_unit_available": true,
+          "asking_price_matches_live_scope": true,
+          "price_present_in_saved_template": true,
+          "listing_link_present": true
+        },
+        "price_identity_checked": true,
+        "design_changed": false,
+        "new_template_created": false,
+        "review_status": "existing template; existing Review status preserved where present; no claim of complete editorial/design approval"
+      }
+    ],
+    "status": "existing_buyer_and_investor_versions_no_duplicate_created",
+    "checked_in_run": "20261208T132723Z",
+    "current_row_address": "88 Office Road",
+    "current_email_template_checkbox": true,
+    "current_website_checkbox": "TRUE",
+    "current_comment_state": {
+      "resolved": false,
+      "content": "@karan@thepropertyfactory.co.nz",
+      "anchor": "{\"type\":\"workbook-range\",\"uid\":0,\"range\":\"2063889104\"}",
+      "modifiedTime": "2026-11-19T20:57:23.752Z"
+    },
+    "creation_performed": false,
+    "anchor_unchanged": true,
+    "row_address_unchanged": true,
+    "current_cell": "K21"
+  },
+  {
+    "cell": "K12",
+    "row": 22,
+    "property": "1 Mangahoe Road",
+    "city": "Auckland",
+    "listing_type": "Current",
+    "email_template_done": false,
+    "website_ready": true,
+    "request_text": "@karan@thepropertyfactory.co.nz",
+    "comment_id": "doco.jX32aYqssdS1j76As-zCPQ",
+    "comment_mapping": "unique timestamp/text match between Drive comment and native XLSX threaded-cell reference",
+    "delegated": false,
+    "existing_templates": [
+      {
+        "id": "3992739000251766105",
+        "name": "1 Mangahoe Road - Owner Occupier and FHB - Review",
+        "folder": {
+          "name": "Dans Folder",
+          "id": "3992739000110561098"
+        },
+        "source_url": "https://www.thepropertyfactory.co.nz/property/1-mangahoe-road-mount-wellington-auckland",
+        "source_checked_at": "2026-12-04T07:52:50.753301+00:00",
+        "unit": "62",
+        "asking_price": 855000,
+        "checks": {
+          "exact_live_listing": true,
+          "exact_advertised_unit_available": true,
+          "asking_price_matches_live_scope": true,
+          "price_present_in_saved_template": true,
+          "listing_link_present": true
+        },
+        "price_identity_checked": true,
+        "design_changed": false,
+        "new_template_created": false,
+        "review_status": "existing template; existing Review status preserved where present; no claim of complete editorial/design approval"
+      },
+      {
+        "id": "3992739000251809121",
+        "name": "1 Mangahoe Road - Investor - Review",
+        "folder": {
+          "name": "Dans Folder",
+          "id": "3992739000110561098"
+        },
+        "source_url": "https://www.thepropertyfactory.co.nz/property/1-mangahoe-road-mount-wellington-auckland",
+        "source_checked_at": "2026-12-04T07:52:50.753301+00:00",
+        "unit": "62",
+        "asking_price": 855000,
+        "checks": {
+          "exact_live_listing": true,
+          "exact_advertised_unit_available": true,
+          "asking_price_matches_live_scope": true,
+          "price_present_in_saved_template": true,
+          "listing_link_present": true
+        },
+        "price_identity_checked": true,
+        "design_changed": false,
+        "new_template_created": false,
+        "review_status": "existing template; existing Review status preserved where present; no claim of complete editorial/design approval"
+      }
+    ],
+    "status": "existing_buyer_and_investor_versions_no_duplicate_created",
+    "checked_in_run": "20261208T132723Z",
+    "current_row_address": "1 Mangahoe Road",
+    "current_email_template_checkbox": true,
+    "current_website_checkbox": "TRUE",
+    "current_comment_state": {
+      "resolved": false,
+      "content": "@karan@thepropertyfactory.co.nz",
+      "anchor": "{\"type\":\"workbook-range\",\"uid\":0,\"range\":\"518490283\"}",
+      "modifiedTime": "2026-12-03T00:00:13.176Z"
+    },
+    "creation_performed": false,
+    "anchor_unchanged": true,
+    "row_address_unchanged": true,
+    "current_cell": "K22"
+  },
+  {
+    "cell": "K25",
+    "row": 25,
+    "property": "Lot 18 - 4 Bed Aarts Estate, Tuakau, Auckland",
+    "city": "Auckland",
+    "listing_type": "Investment",
+    "email_template_done": true,
+    "website_ready": true,
+    "request_text": "Ready for template @karan@thepropertyfactory.co.nz",
+    "comment_id": "doco.nm44QZV0cIHGXmWQLl_O0w",
+    "comment_mapping": "unique timestamp/text match between Drive comment and native XLSX threaded-cell reference",
+    "delegated": false,
+    "status": "sheet_already_complete_do_not_recreate_from_stale_open_comment",
+    "checked_in_run": "20261208T132723Z",
+    "current_row_address": "Lot 18 - 4 Bed Aarts Estate, Tuakau, Auckland",
+    "current_email_template_checkbox": true,
+    "current_website_checkbox": "TRUE",
+    "current_comment_state": {
+      "resolved": false,
+      "content": "Ready for template @karan@thepropertyfactory.co.nz",
+      "anchor": "{\"type\":\"workbook-range\",\"uid\":0,\"range\":\"1149723828\"}",
+      "modifiedTime": "2026-11-05T20:45:40.724Z"
+    },
+    "creation_performed": false,
+    "anchor_unchanged": true,
+    "row_address_unchanged": true,
+    "current_cell": "K25"
+  },
+  {
+    "cell": "K28",
+    "row": 28,
+    "property": "15 Picton Avenue",
+    "city": "Christchurch",
+    "listing_type": "Current",
+    "email_template_done": true,
+    "website_ready": true,
+    "request_text": "@karan@thepropertyfactory.co.nz Can you please do an email ready for tomorrow using webflow listing and files in Drive?\n1 total reaction\nKaran Kumar reacted with \ud83d\udc3b at 11/11/2026, 2:05\u202fAM UTC",
+    "comment_id": "doco.vDX8yZS-_8HweP1VaSAr4Q",
+    "comment_mapping": "unique timestamp/text match between Drive comment and native XLSX threaded-cell reference",
+    "delegated": false,
+    "status": "sheet_already_complete_do_not_recreate_from_stale_open_comment",
+    "checked_in_run": "20261208T132723Z",
+    "current_row_address": "15 Picton Avenue",
+    "current_email_template_checkbox": true,
+    "current_website_checkbox": "TRUE",
+    "current_comment_state": {
+      "resolved": false,
+      "content": "@karan@thepropertyfactory.co.nz Can you please do an email ready for tomorrow using webflow listing and files in Drive?",
+      "anchor": "{\"type\":\"workbook-range\",\"uid\":0,\"range\":\"1603685719\"}",
+      "modifiedTime": "2026-11-11T02:05:31.031Z"
+    },
+    "creation_performed": false,
+    "anchor_unchanged": true,
+    "row_address_unchanged": true,
+    "current_cell": "K28"
+  }
+]

@@ -1367,6 +1367,34 @@
       "review_basis": "Fresh complete current body and subject reviewed: broker referral / company introduction; no property offer, property URL, dynamic price field or static asking price. Contact/phone numbers and copyright dates are not prices.",
       "evidence_contexts": [],
       "subject_amounts": []
+    },
+    {
+      "id": "3992739000234207507",
+      "name": "Referral- Broker Gary",
+      "subject": "Important referral from The Property Factory",
+      "server_modified_time": "2026-08-10T01:25:28.841Z",
+      "reviewed_at": "2026-12-08T13:30:45.559602+00:00",
+      "run_id": "20261208T132723Z",
+      "body_cache": "price-cache/3992739000234207507.json",
+      "classification": "no_current_asking_price_no_currency",
+      "currency_roles": [],
+      "review_basis": "Fresh complete current body/subject reviewed: broker referral or generic follow-up. No exact property offer, static asking price or property URL. Phone numbers and copyright dates are not prices.",
+      "evidence_contexts": [],
+      "subject_amounts": []
+    },
+    {
+      "id": "3992739000171355137",
+      "name": "Final Call",
+      "subject": "I missed you again",
+      "server_modified_time": "2025-07-16T01:37:07.893Z",
+      "reviewed_at": "2026-12-08T13:30:45.559602+00:00",
+      "run_id": "20261208T132723Z",
+      "body_cache": "price-cache/3992739000171355137.json",
+      "classification": "no_current_asking_price_no_currency",
+      "currency_roles": [],
+      "review_basis": "Fresh complete current body/subject reviewed: broker referral or generic follow-up. No exact property offer, static asking price or property URL. Phone numbers and copyright dates are not prices.",
+      "evidence_contexts": [],
+      "subject_amounts": []
     }
   ]
 }
