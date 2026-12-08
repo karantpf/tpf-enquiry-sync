@@ -10,7 +10,7 @@ donor=json.loads((R/'current-targets/3992739000245432759.json').read_text());tre
 def text(n,s):
  for c in list(n):n.remove(c)
  n.text=s
-for a in tree.xpath('//a[@href]'):a.set('href',a.get('href').replace('release-54-rutherford-street-chedworth-hamilton-investor','54-rutherford-street-chedworth-hamilton-owner-enquiry').replace('54-rutherford-street-chedworth-hamilton-investor','54-rutherford-street-chedworth-hamilton-owner-enquiry'))
+for a in tree.xpath('//a[@href]'):a.set('href',a.get('href').replace('rutherford-meta-investor-enquiry','rutherford-meta-owner-enquiry').replace('release-54-rutherford-street-chedworth-hamilton-investor','54-rutherford-street-chedworth-hamilton-owner-enquiry').replace('54-rutherford-street-chedworth-hamilton-investor','54-rutherford-street-chedworth-hamilton-owner-enquiry'))
 eyebrow=tree.xpath('//h1/following-sibling::p[1]')[0];assert eyebrow.text_content()=='Investment Pick';eyebrow.getparent().remove(eyebrow)
 subject='54 Rutherford Street, Hamilton — Brochure & Availability.'
 for n in tree.xpath('//title'):text(n,subject)
