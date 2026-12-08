@@ -1,0 +1,17 @@
+{
+  "canonical_list_id": "F0CJN2VCK63",
+  "canonical_record_id": "Rec0CPR5UT932",
+  "alerts": {
+    "dedicated-enquiry-coverage-2026-12-09": {
+      "state": "open_audit_findings",
+      "owner": "Karan",
+      "missing_pick_buyer_versions": 25,
+      "additional_sheet_pairs": 6,
+      "stage_specific_scope_review": "Fitzgerald StageTwo investor enquiry",
+      "task_comment_ts": "1796769827.594959",
+      "report": "deliverables/eversley-rutherford-enquiries/enquiry-coverage-audit.md",
+      "updated_at": "2026-12-08T22:44:17.377122+00:00",
+      "scope": "Creation/enquiry-purpose coverage only; do not re-alert as price discrepancies"
+    }
+  }
+}
