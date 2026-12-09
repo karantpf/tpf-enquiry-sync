@@ -1,5 +1,5 @@
 {
-  "run_id": "20261208T132723Z",
+  "run_id": "20261209T013254Z",
   "properties": {
     "https://www.thepropertyfactory.co.nz/property/6-8-lyndon-place-manurewa-auckland": [
       {
@@ -574,11 +574,10 @@
       },
       {
         "template_id": "3992739000252983010",
-        "scope": "Exact current live development asking price; non-Sold rows retained until Sold",
+        "scope": "Unsold-stock minimum; Rolleston lots only for Rolleston header",
         "xpath": "//h1/following-sibling::p[1]/span",
         "verified_price": "$599,000",
-        "state": "new_requested_enquiry_saved_verified",
-        "source_evidence": "runs/20261208T222624Z-enquiry-coverage/live.json"
+        "state": "verified_current"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/68-storey-avenue-forest-lake-hamilton": [
@@ -612,11 +611,10 @@
       },
       {
         "template_id": "3992739000252983010",
-        "scope": "Exact current live development asking price; non-Sold rows retained until Sold",
+        "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
         "xpath": "//a[contains(@href,\"utm_content=compare-storey&\")]/following-sibling::p[2]",
         "verified_price": "$599,000\u2013$699,000",
-        "state": "new_requested_enquiry_saved_verified",
-        "source_evidence": "runs/20261208T222624Z-enquiry-coverage/live.json"
+        "state": "verified_current"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/11-hobson-street-maeroa-hamilton": [
@@ -657,11 +655,10 @@
       },
       {
         "template_id": "3992739000252983010",
-        "scope": "Exact current live development asking price; non-Sold rows retained until Sold",
+        "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
         "xpath": "//a[contains(@href,\"utm_content=compare-hobson&\")]/following-sibling::p[2]",
         "verified_price": "$599,000\u2013$629,000",
-        "state": "new_requested_enquiry_saved_verified",
-        "source_evidence": "runs/20261208T222624Z-enquiry-coverage/live.json"
+        "state": "verified_current"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/43-raymond-street-fairview-downs-hamilton": [
@@ -695,11 +692,10 @@
       },
       {
         "template_id": "3992739000252983010",
-        "scope": "Exact current live development asking price; non-Sold rows retained until Sold",
+        "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
         "xpath": "//a[contains(@href,\"utm_content=compare-raymond&\")]/following-sibling::p[2]",
         "verified_price": "$599,000",
-        "state": "new_requested_enquiry_saved_verified",
-        "source_evidence": "runs/20261208T222624Z-enquiry-coverage/live.json"
+        "state": "verified_current"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/44-golf-links-road-shirley-christchurch": [
@@ -1127,78 +1123,6 @@
         "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
         "xpath": "//a[contains(@href,\"utm_content=compare-4-oakridge-street-halswell-christchurch&\")]/following-sibling::p[2]",
         "verified_price": "$579,000\u2013$629,000",
-        "state": "verified_current"
-      }
-    ],
-    "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch": [
-      {
-        "template_id": "3992739000251766044",
-        "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
-        "xpath": "//a[contains(@href,\"utm_content=compare-28-warrington-street-st-albans-christchurch&\")]/following-sibling::p[2]",
-        "verified_price": "$569,000\u2013$589,000",
-        "state": "verified_current"
-      },
-      {
-        "template_id": "3992739000251809019",
-        "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
-        "xpath": "//a[contains(@href,\"utm_content=compare-28-warrington-street-st-albans-christchurch&\")]/following-sibling::p[2]",
-        "verified_price": "$569,000\u2013$589,000",
-        "state": "verified_current"
-      },
-      {
-        "template_id": "3992739000251769056",
-        "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
-        "xpath": "//a[contains(@href,\"utm_content=compare-warrington&\")]/following-sibling::p[2]",
-        "verified_price": "$569,000\u2013$589,000",
-        "state": "verified_current"
-      },
-      {
-        "template_id": "3992739000252299177",
-        "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
-        "xpath": "//a[contains(@href,\"utm_content=compare-28-warrington-street-st-albans-christchurch&\")]/following-sibling::p[2]",
-        "verified_price": "$569,000\u2013$589,000",
-        "state": "verified_current"
-      },
-      {
-        "template_id": "3992739000252297310",
-        "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
-        "xpath": "//a[contains(@href,\"utm_content=compare-28-warrington-street-st-albans-christchurch&\")]/following-sibling::p[2]",
-        "verified_price": "$569,000\u2013$589,000",
-        "state": "verified_current"
-      },
-      {
-        "template_id": "3992739000252299182",
-        "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
-        "xpath": "//a[contains(@href,\"utm_content=compare-28-warrington-street-st-albans-christchurch&\")]/following-sibling::p[2]",
-        "verified_price": "$569,000\u2013$589,000",
-        "state": "verified_current"
-      },
-      {
-        "template_id": "3992739000252386167",
-        "scope": "Unsold-stock minimum; Rolleston lots only for Rolleston header",
-        "xpath": "//h1/following-sibling::p[2]/span",
-        "verified_price": "$569,000",
-        "state": "verified_current"
-      },
-      {
-        "template_id": "3992739000252413139",
-        "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
-        "xpath": "//a[contains(@href,\"utm_content=compare-28-warrington-street-st-albans-christchurch&\")]/following-sibling::p[2]",
-        "verified_price": "$569,000\u2013$589,000",
-        "state": "verified_current"
-      },
-      {
-        "template_id": "3992739000252334180",
-        "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
-        "xpath": "//a[contains(@href,\"utm_content=compare-28-warrington-street-st-albans-christchurch&\")]/following-sibling::p[2]",
-        "verified_price": "$569,000\u2013$589,000",
-        "state": "verified_current"
-      },
-      {
-        "template_id": "3992739000252749042",
-        "scope": "all currently unsold published stock rows (Under Contract retained until Sold)",
-        "xpath": "//a[contains(@href,\"utm_content=compare-28-warrington-street-st-albans-christchurch&\")]/following-sibling::p[2]",
-        "verified_price": "$569,000\u2013$589,000",
         "state": "verified_current"
       }
     ],
@@ -1670,6 +1594,108 @@
         "xpath": "//a[contains(@href,\"utm_content=compare-204-high-street-dunedin-central-dunedin&\")]/following-sibling::p[2]",
         "verified_price": "$410,000\u2013$570,000",
         "state": "verified_current"
+      }
+    ],
+    "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch": [
+      {
+        "template_id": "3992739000251769056",
+        "scope": "Exact mapped asking-price location; current source unavailable, never inferred Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-warrington&\")]/following-sibling::p[2]",
+        "verified_price": null,
+        "last_saved_price": "$569,000\u2013$589,000",
+        "last_verified_price": "$569,000\u2013$589,000",
+        "state": "source_unverified_HTTP404",
+        "source_evidence": "runs/20261209T013254Z/live.json"
+      },
+      {
+        "template_id": "3992739000252299177",
+        "scope": "Exact mapped asking-price location; current source unavailable, never inferred Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-28-warrington-street-st-albans-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": null,
+        "last_saved_price": "$569,000\u2013$589,000",
+        "last_verified_price": "$569,000\u2013$589,000",
+        "state": "source_unverified_HTTP404",
+        "source_evidence": "runs/20261209T013254Z/live.json"
+      },
+      {
+        "template_id": "3992739000252297310",
+        "scope": "Exact mapped asking-price location; current source unavailable, never inferred Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-28-warrington-street-st-albans-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": null,
+        "last_saved_price": "$569,000\u2013$589,000",
+        "last_verified_price": "$569,000\u2013$589,000",
+        "state": "source_unverified_HTTP404",
+        "source_evidence": "runs/20261209T013254Z/live.json"
+      },
+      {
+        "template_id": "3992739000252299182",
+        "scope": "Exact mapped asking-price location; current source unavailable, never inferred Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-28-warrington-street-st-albans-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": null,
+        "last_saved_price": "$569,000\u2013$589,000",
+        "last_verified_price": "$569,000\u2013$589,000",
+        "state": "source_unverified_HTTP404",
+        "source_evidence": "runs/20261209T013254Z/live.json"
+      },
+      {
+        "template_id": "3992739000251809019",
+        "scope": "Exact mapped asking-price location; current source unavailable, never inferred Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-28-warrington-street-st-albans-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": null,
+        "last_saved_price": "$569,000\u2013$589,000",
+        "last_verified_price": "$569,000\u2013$589,000",
+        "state": "source_unverified_HTTP404",
+        "source_evidence": "runs/20261209T013254Z/live.json"
+      },
+      {
+        "template_id": "3992739000252386167",
+        "scope": "Exact mapped asking-price location; current source unavailable, never inferred Sold",
+        "xpath": "//h1/following-sibling::p[2]/span",
+        "verified_price": null,
+        "last_saved_price": "$569,000",
+        "last_verified_price": "$569,000",
+        "state": "source_unverified_HTTP404",
+        "source_evidence": "runs/20261209T013254Z/live.json"
+      },
+      {
+        "template_id": "3992739000251766044",
+        "scope": "Exact mapped asking-price location; current source unavailable, never inferred Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-28-warrington-street-st-albans-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": null,
+        "last_saved_price": "$569,000\u2013$589,000",
+        "last_verified_price": "$569,000\u2013$589,000",
+        "state": "source_unverified_HTTP404",
+        "source_evidence": "runs/20261209T013254Z/live.json"
+      },
+      {
+        "template_id": "3992739000252413139",
+        "scope": "Exact mapped asking-price location; current source unavailable, never inferred Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-28-warrington-street-st-albans-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": null,
+        "last_saved_price": "$569,000\u2013$589,000",
+        "last_verified_price": "$569,000\u2013$589,000",
+        "state": "source_unverified_HTTP404",
+        "source_evidence": "runs/20261209T013254Z/live.json"
+      },
+      {
+        "template_id": "3992739000252334180",
+        "scope": "Exact mapped asking-price location; current source unavailable, never inferred Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-28-warrington-street-st-albans-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": null,
+        "last_saved_price": "$569,000\u2013$589,000",
+        "last_verified_price": "$569,000\u2013$589,000",
+        "state": "source_unverified_HTTP404",
+        "source_evidence": "runs/20261209T013254Z/live.json"
+      },
+      {
+        "template_id": "3992739000252749042",
+        "scope": "Exact mapped asking-price location; current source unavailable, never inferred Sold",
+        "xpath": "//a[contains(@href,\"utm_content=compare-28-warrington-street-st-albans-christchurch&\")]/following-sibling::p[2]",
+        "verified_price": null,
+        "last_saved_price": "$569,000\u2013$589,000",
+        "last_verified_price": "$569,000\u2013$589,000",
+        "state": "source_unverified_HTTP404",
+        "source_evidence": "runs/20261209T013254Z/live.json"
       }
     ]
   }

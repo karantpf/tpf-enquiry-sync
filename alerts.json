@@ -46,7 +46,7 @@
       "evidence": "runs/20261207T133457Z/dry-run.json",
       "delivery": "canonical task Description updated/read back",
       "fingerprint": "876e54cf0108233b236d55db380b2d4a7574d5d0522b933e123516a51b342b8a",
-      "last_rechecked_at": "2026-12-08T13:31:35.993781+00:00",
+      "last_rechecked_at": "2026-12-09T01:38:12.140636+00:00",
       "recheck_run": "20261205T133244Z",
       "price_rule": "Live website; Under Contract retained until explicitly Sold",
       "api_price_plans": 7,
@@ -75,7 +75,7 @@
       "first_reported_at": "2026-12-04T13:54:58.642083+00:00",
       "evidence": "runs/20261204T132622Z/scope-holds.json",
       "delivery": "canonical task Description updated/read back",
-      "last_rechecked_at": "2026-12-08T13:31:35.993781+00:00",
+      "last_rechecked_at": "2026-12-09T01:38:12.140636+00:00",
       "recheck_run": "20261205T133244Z"
     },
     "asking-price-scope:3992739000246512026": {
@@ -90,7 +90,7 @@
       "first_reported_at": "2026-12-04T13:54:58.642083+00:00",
       "evidence": "runs/20261204T132622Z/scope-holds.json",
       "delivery": "canonical task Description updated/read back",
-      "last_rechecked_at": "2026-12-08T13:31:35.993781+00:00",
+      "last_rechecked_at": "2026-12-09T01:38:12.140636+00:00",
       "recheck_run": "20261205T133244Z"
     },
     "asking-price-scope:3992739000219556378": {
@@ -105,13 +105,13 @@
       "first_reported_at": "2026-12-04T13:54:58.642083+00:00",
       "evidence": "runs/20261204T132622Z/scope-holds.json",
       "delivery": "canonical task Description updated/read back",
-      "last_rechecked_at": "2026-12-08T13:31:35.993781+00:00",
+      "last_rechecked_at": "2026-12-09T01:38:12.140636+00:00",
       "recheck_run": "20261205T133244Z"
     },
     "legacy-sold-comparison:3992739000236088292:meadowville": {
       "status": "blocked_editor_and_replacement_scope_decision",
       "first_reported_at": "2026-12-06T13:40:42.417501+00:00",
-      "last_rechecked_at": "2026-12-08T13:31:35.993781+00:00",
+      "last_rechecked_at": "2026-12-09T01:38:12.140636+00:00",
       "templates": [
         {
           "id": "3992739000236088292",
@@ -124,11 +124,74 @@
       "price_mapping": "reviewed-multi-property-prices.json",
       "evidence": "runs/20261206T133441Z",
       "delivery": "canonical Slack task Description updated/read back"
+    },
+    "source-unavailable:28-warrington-street-st-albans-christchurch": {
+      "state": "open",
+      "problem": "Exact live listing returns HTTP404 after bounded retries; current source prices unverified; never treated as a sale",
+      "url": "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
+      "first_seen_at": "2026-12-09T01:38:12.140636+00:00",
+      "last_rechecked_at": "2026-12-09T01:38:12.140636+00:00",
+      "run_id": "20261209T013254Z",
+      "templates": [
+        {
+          "id": "3992739000251766044",
+          "name": "Enquiry - 300 and 310 Manchester Street - Investor",
+          "role": "related/comparison"
+        },
+        {
+          "id": "3992739000251769056",
+          "name": "Enquiry - 44 Golf Links Road - FHB and Owner-Occupier",
+          "role": "related/comparison"
+        },
+        {
+          "id": "3992739000251809019",
+          "name": "Enquiry - 4 Oakridge Street - Investor",
+          "role": "related/comparison"
+        },
+        {
+          "id": "3992739000252297310",
+          "name": "Enquiry - 34 Hillier Place - Investor",
+          "role": "related/comparison"
+        },
+        {
+          "id": "3992739000252299177",
+          "name": "Enquiry - 11 Kain Avenue - Investor",
+          "role": "related/comparison"
+        },
+        {
+          "id": "3992739000252299182",
+          "name": "Enquiry - 2 Eversley Street - Investor",
+          "role": "related/comparison"
+        },
+        {
+          "id": "3992739000252334180",
+          "name": "Enquiry - 27-29 Kilmarnock Street - Investor",
+          "role": "related/comparison"
+        },
+        {
+          "id": "3992739000252386167",
+          "name": "Enquiry - 28 Warrington Street - Investor",
+          "role": "primary"
+        },
+        {
+          "id": "3992739000252413139",
+          "name": "Enquiry - Fitzgerald Lane - Investor",
+          "role": "related/comparison"
+        },
+        {
+          "id": "3992739000252749042",
+          "name": "Enquiry - 2 Eversley Street - FHB and Owner-Occupier",
+          "role": "related/comparison"
+        }
+      ],
+      "action_needed": "Restore page or confirm exact replacement canonical listing URL; preserve saved prices and routes meanwhile",
+      "comment_ts": "1796780209.847969",
+      "source_evidence": "runs/20261209T013254Z/live.json"
     }
   },
-  "last_successful_update_at": "2026-12-07T13:46:26.749075+00:00",
+  "last_successful_update_at": "2026-12-09T01:38:12.140636+00:00",
   "delivery_verified": true,
-  "method": "existing canonical Randolph problem updated/read back",
+  "method": "One new source exception comment on the existing canonical task, read back",
   "last_content_hash": "76591ff91fd70aef021a05ff034eba6235562afe90db1cc867e18521f5718a81",
   "closed_by_karan_2026_12_03": [
     "three price holds: live page is source of truth",
@@ -279,7 +342,7 @@
   "historical_global_baseline_alert_retired": true,
   "current_scope_evidence": "active-price-scope.json",
   "creation_reconciliation": "runs/active-scope-2026-12-04/creation-requests.json",
-  "last_scope_run_id": "20261208T132723Z",
+  "last_scope_run_id": "20261209T013254Z",
   "resolved": {
     "false-price-discrepancy:coe-available-only": {
       "reason": "Karan clarified retain Under Contract until Sold; Lot47 is Under Contract at939000; website upper price939000 matches existing template",
@@ -287,9 +350,9 @@
     }
   },
   "last_deduplication_check": {
-    "run_id": "20261208T132723Z",
-    "new_or_worsened_problems": 0,
-    "notification_sent": false,
-    "evidence": "runs/20261208T132723Z/deduplication-proof.json"
+    "run_id": "20261209T013254Z",
+    "new_or_worsened_problems": 1,
+    "notification_sent": true,
+    "evidence": "runs/20261209T013254Z/deduplication-proof.json"
   }
 }

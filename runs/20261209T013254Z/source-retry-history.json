@@ -1,0 +1,29 @@
+[
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/10-12-meadowville-avenue-spreydon-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/10-12-meadowville-avenue-spreydon-christchurch",
+    "checked_at": "2026-12-09T01:34:30.896369+00:00",
+    "title": "10-12 Meadowville Avenue, Spreydon, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": null,
+      "high": null
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "10-12 Meadowville Avenue - Boutique Living",
+    "stock_rows": [],
+    "stock_error": "Published stock table empty; not evidence of sale",
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "9850da88cd5b6180d8c4ecbff7259f125fd0f123d343515699a0b2168c10d6ad",
+    "snapshot_sha256": "5c9b252994cda6364a8b59a6e122088902c1879398c754f3cc6f447796e923e0",
+    "snapshot_redacted": true,
+    "snapshot": "runs/20261209T013254Z/listings/10-12-meadowville-avenue-spreydon-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
+    "checked_at": "2026-12-09T01:34:45.654820+00:00",
+    "status": "exception",
+    "error": "HTTP 404 from source"
+  }
+]

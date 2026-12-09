@@ -1,0 +1,18 @@
+NEW price-source exception — 9 Dec 2026. 28 Warrington Street, St Albans, Christchurch returns HTTP404 after bounded retries, while its exact URL remains in the live TPF sitemap:
+https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch
+
+This blocks current Warrington price verification in10 maintained templates (one primary, nine comparison cards). No price changes, card removal/replacement or route pause were made: a404 is not proof of sale. Last published prices are preserved pending a working exact source.
+
+Affected templates:
+- Enquiry - 300 and 310 Manchester Street - Investor (3992739000251766044) — related/comparison
+- Enquiry - 44 Golf Links Road - FHB and Owner-Occupier (3992739000251769056) — related/comparison
+- Enquiry - 4 Oakridge Street - Investor (3992739000251809019) — related/comparison
+- Enquiry - 34 Hillier Place - Investor (3992739000252297310) — related/comparison
+- Enquiry - 11 Kain Avenue - Investor (3992739000252299177) — related/comparison
+- Enquiry - 2 Eversley Street - Investor (3992739000252299182) — related/comparison
+- Enquiry - 27-29 Kilmarnock Street - Investor (3992739000252334180) — related/comparison
+- Enquiry - 28 Warrington Street - Investor (3992739000252386167) — primary
+- Enquiry - Fitzgerald Lane - Investor (3992739000252413139) — related/comparison
+- Enquiry - 2 Eversley Street - FHB and Owner-Occupier (3992739000252749042) — related/comparison
+
+Decision/action: restore the published page or confirm its replacement canonical listing URL. The sync can then recheck the exact current prices. Other listing sources were checked; seven older-editor price corrections, the legacy Spreydon hold and three offer-scope decisions remain unchanged. No emails, test sends, activation or generic-rule changes. Existing canonical task only; no third task.

@@ -59,5 +59,14 @@ for m in meta:
   if len(k)>=2 and any(w[i:i+len(k)]==k for i in range(len(w)-len(k)+1)):matches.append(u)
  if len(matches)==1:candidates.append({'id':m['id'],'name':m['name'],'primary_candidate':matches[0],'associated':m.get('associated'),'last_used_time':m.get('last_used_time'),'basis':'exact address tokens in template name plus current association/recent actual use','state':'live_and_body_scope_review_required'})
  else:decisions.append({'id':m['id'],'name':m['name'],'state':'identity_reconciliation_pending','candidate_urls':matches,'basis':'No unique exact named-property match; never guessed'})
+# Falling out of the recent-use discovery window is not evidence of retirement.
+# Retain unresolved live-metadata records until their identity/use is reconciled.
+seen={x['id'] for x in candidates+decisions};metabyid={m['id']:m for m in meta};retained=[]
+for previous in active_scope.get('other_current_use_candidates',[]):
+ id=previous['id'];m=metabyid.get(id)
+ if id in seen or id in known or m is None or m.get('active') is False:continue
+ item=dict(previous);item.update(last_used_time=m.get('last_used_time'),associated=m.get('associated'),discovery_window_note='Outside current recent-use discovery window; retained for reconciliation, never inferred retired')
+ decisions.append(item);retained.append({'id':id,'name':m['name'],'reason':item['discovery_window_note']});seen.add(id)
+(RUN/'retained-pending-discovery.json').write_text(json.dumps(retained,indent=2)+'\n')
 (RUN/'current-use-candidates.json').write_text(json.dumps(candidates,indent=2)+'\n');(RUN/'current-use-reconciliation.json').write_text(json.dumps(decisions,indent=2)+'\n')
 print(json.dumps({'metadata':len(meta),'named_property_current_use_candidates':len(candidates),'other_current_use_records':len(decisions),'candidate_properties':len({c['primary_candidate'] for c in candidates})}))
