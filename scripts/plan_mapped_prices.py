@@ -68,7 +68,13 @@ for rule in review_rules:
   p=live[rule['source']];rows=available(p);assert p['status']=='active' and not p.get('stock_error') and rows,'Source not verified'
   vals=[r['Price'] for r in rows];headline=p.get('headline_price',{});quotes={'min':money(headline.get('low') or min(vals)),'max':money(headline.get('high') or max(vals)),'range':rangeprice(p)};original={'content':body(t),'subject':t['subject']};working=dict(original);edits=[]
   for field in rule['reviewed_replacements']:
-   old=field['current_quote'];new=quotes[field['source_aggregation']];value=working[field['field']]
+   old=field['current_quote'];value=working[field['field']]
+   if field.get('source_unit') is not None:
+    matching=[r for r in rows if str(r.get('Unit/Lot','')).strip()==str(field['source_unit']).strip() and (not field.get('source_unit_stage') or str(r.get('Stage','')).strip()==field['source_unit_stage'])]
+    assert len(matching)==1,'Exact source unit/stage missing or ambiguous'
+    new=money(matching[0]['Price'])
+   else:new=quotes[field['source_aggregation']]
+   if old!=new and field.get('requires_copy_review_on_change'):raise ValueError(field['requires_copy_review_on_change'])
    if old==new:assert original[field['field']].count(old)==field['count'],'Quote count changed; re-review'
    elif value.count(old)==field['count']:
     edits.append({'field':field['field'],'before':old,'after':new,'count':field['count']});working[field['field']]=value.replace(old,new)

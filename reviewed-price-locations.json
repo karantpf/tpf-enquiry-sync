@@ -296,6 +296,33 @@
       "source_filter": {
         "Status": "unsold (including Under Contract until Sold)"
       }
+    },
+    {
+      "id": "3992739000253005213",
+      "name": "3 Mountain View Drive - Wanaka -   Last chance to secure Stage 1",
+      "source": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+      "scope": "Exact named StageOne Units25 and1 asking prices, including Under Contract until Sold; never substitute StageTwo3bed1.099m",
+      "editor_capability": "native legacy editor; no edit required/current; preserve format",
+      "reviewed_server_modified_time": "2026-12-09T02:46:30.181Z",
+      "reviewed_replacements": [
+        {
+          "field": "content",
+          "current_quote": "$759,000",
+          "source_aggregation": "unit",
+          "source_unit": "25",
+          "source_unit_stage": "Stage One",
+          "count": 2
+        },
+        {
+          "field": "content",
+          "current_quote": "$1,050,000",
+          "source_aggregation": "unit",
+          "source_unit": "1",
+          "source_unit_stage": "Stage One",
+          "count": 2,
+          "requires_copy_review_on_change": "Body calls this original StageOne price; reconcile that qualifier before a changed number is written"
+        }
+      ]
     }
   ]
 }

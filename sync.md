@@ -26,3 +26,7 @@ Zoho rekeys native inline-image CIDs on each GET. Preserve full native content a
 ## Reviewed non-asking currency
 
 Read currency-role-register.json for reviewed hypothetical calculations, historical purchases, rents and other amounts that are not live asking prices. Reuse a classification only when the complete cached body matches the current server modification timestamp at API precision. A changed body invalidates the classification and requires fresh review; this is never a permanent template/design exclusion. Preserve the original amounts and context evidence. These checked/no-price-edit records are counted separately from live-property templates, no-currency bodies and unresolved currency contexts.
+
+## Exact units and maintained-use evidence
+
+The 30-day actual-use window discovers candidates; it does not automatically expire previously established maintained use. Keep aged evidence visible and reconcile uncertainty without inferring retirement. Explicit inactivity/retirement is separate. Reviewed price fields may specify source_unit and source_unit_stage: match the exact non-Sold row, including Under Contract, instead of a development minimum/maximum. A price-qualified historical/original-offer phrase marked requires_copy_review_on_change remains a hold when its number changes until that qualifier is reconciled. This never authorizes a redesign or unrelated copy edit.

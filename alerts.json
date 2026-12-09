@@ -46,7 +46,7 @@
       "evidence": "runs/20261207T133457Z/dry-run.json",
       "delivery": "canonical task Description updated/read back",
       "fingerprint": "876e54cf0108233b236d55db380b2d4a7574d5d0522b933e123516a51b342b8a",
-      "last_rechecked_at": "2026-12-09T01:38:12.140636+00:00",
+      "last_rechecked_at": "2026-12-09T13:47:08.948696+00:00",
       "recheck_run": "20261205T133244Z",
       "price_rule": "Live website; Under Contract retained until explicitly Sold",
       "api_price_plans": 7,
@@ -75,8 +75,11 @@
       "first_reported_at": "2026-12-04T13:54:58.642083+00:00",
       "evidence": "runs/20261204T132622Z/scope-holds.json",
       "delivery": "canonical task Description updated/read back",
-      "last_rechecked_at": "2026-12-09T01:38:12.140636+00:00",
-      "recheck_run": "20261205T133244Z"
+      "last_rechecked_at": "2026-12-09T13:47:08.948696+00:00",
+      "recheck_run": "20261205T133244Z",
+      "current_template_name": "3 Mountain View Drive - Wanaka VA Tease",
+      "latest_body_review": "runs/20261209T133527Z/scope-hold-bodies/3992739000245699007.json",
+      "scope_still_unresolved": true
     },
     "asking-price-scope:3992739000246512026": {
       "status": "decision_needed",
@@ -90,7 +93,7 @@
       "first_reported_at": "2026-12-04T13:54:58.642083+00:00",
       "evidence": "runs/20261204T132622Z/scope-holds.json",
       "delivery": "canonical task Description updated/read back",
-      "last_rechecked_at": "2026-12-09T01:38:12.140636+00:00",
+      "last_rechecked_at": "2026-12-09T13:47:08.948696+00:00",
       "recheck_run": "20261205T133244Z"
     },
     "asking-price-scope:3992739000219556378": {
@@ -105,13 +108,13 @@
       "first_reported_at": "2026-12-04T13:54:58.642083+00:00",
       "evidence": "runs/20261204T132622Z/scope-holds.json",
       "delivery": "canonical task Description updated/read back",
-      "last_rechecked_at": "2026-12-09T01:38:12.140636+00:00",
+      "last_rechecked_at": "2026-12-09T13:47:08.948696+00:00",
       "recheck_run": "20261205T133244Z"
     },
     "legacy-sold-comparison:3992739000236088292:meadowville": {
       "status": "blocked_editor_and_replacement_scope_decision",
       "first_reported_at": "2026-12-06T13:40:42.417501+00:00",
-      "last_rechecked_at": "2026-12-09T01:38:12.140636+00:00",
+      "last_rechecked_at": "2026-12-09T13:47:08.948696+00:00",
       "templates": [
         {
           "id": "3992739000236088292",
@@ -130,7 +133,7 @@
       "problem": "Exact live listing returns HTTP404 after bounded retries; current source prices unverified; never treated as a sale",
       "url": "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
       "first_seen_at": "2026-12-09T01:38:12.140636+00:00",
-      "last_rechecked_at": "2026-12-09T01:38:12.140636+00:00",
+      "last_rechecked_at": "2026-12-09T13:47:08.948696+00:00",
       "run_id": "20261209T013254Z",
       "templates": [
         {
@@ -186,12 +189,39 @@
       ],
       "action_needed": "Restore page or confirm exact replacement canonical listing URL; preserve saved prices and routes meanwhile",
       "comment_ts": "1796780209.847969",
-      "source_evidence": "runs/20261209T013254Z/live.json"
+      "source_evidence": "runs/20261209T133527Z/live.json"
+    },
+    "copy-review:3992739000253005213:unit-status-and-bathrooms": {
+      "state": "open",
+      "template_id": "3992739000253005213",
+      "template_name": "3 Mountain View Drive - Wanaka -   Last chance to secure Stage 1",
+      "source_url": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+      "first_seen_at": "2026-12-09T13:47:08.948696+00:00",
+      "last_rechecked_at": "2026-12-09T13:47:08.948696+00:00",
+      "price_status": "Exact Unit25 and Unit1 prices match; no price change",
+      "issues": [
+        {
+          "field": "availability wording",
+          "template": "last chance to secure; Unit1 final3bed at1.05m",
+          "live_unit": "1",
+          "live_status": "Under Contract",
+          "action": "Qualify status; do not imply presently available"
+        },
+        {
+          "field": "bathroom specification",
+          "template": "Unit25 with2bathrooms",
+          "live_unit": "25",
+          "live_bathrooms": "2.5 BA",
+          "action": "Correct to sourced2.5bathrooms"
+        }
+      ],
+      "comment_ts": "1796823818.996429",
+      "evidence": "runs/20261209T133527Z/new-current-use-unit-review.json"
     }
   },
-  "last_successful_update_at": "2026-12-09T01:38:12.140636+00:00",
+  "last_successful_update_at": "2026-12-09T13:47:08.948696+00:00",
   "delivery_verified": true,
-  "method": "One new source exception comment on the existing canonical task, read back",
+  "method": "One new current-use factual-copy alert on existing canonical task; existing source/editor alerts deduplicated",
   "last_content_hash": "76591ff91fd70aef021a05ff034eba6235562afe90db1cc867e18521f5718a81",
   "closed_by_karan_2026_12_03": [
     "three price holds: live page is source of truth",
@@ -342,7 +372,7 @@
   "historical_global_baseline_alert_retired": true,
   "current_scope_evidence": "active-price-scope.json",
   "creation_reconciliation": "runs/active-scope-2026-12-04/creation-requests.json",
-  "last_scope_run_id": "20261209T013254Z",
+  "last_scope_run_id": "20261209T133527Z",
   "resolved": {
     "false-price-discrepancy:coe-available-only": {
       "reason": "Karan clarified retain Under Contract until Sold; Lot47 is Under Contract at939000; website upper price939000 matches existing template",

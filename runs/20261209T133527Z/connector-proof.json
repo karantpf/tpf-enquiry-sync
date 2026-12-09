@@ -1,0 +1,151 @@
+{
+  "metadata_pages": [
+    {
+      "query": {
+        "page": 1,
+        "per_page": 200
+      },
+      "count": 200,
+      "info": {
+        "per_page": 200,
+        "count": 200,
+        "page": 1,
+        "more_records": true
+      }
+    },
+    {
+      "query": {
+        "page": 2,
+        "per_page": 200
+      },
+      "count": 200,
+      "info": {
+        "per_page": 200,
+        "count": 200,
+        "page": 2,
+        "more_records": true
+      }
+    },
+    {
+      "query": {
+        "page": 3,
+        "per_page": 200
+      },
+      "count": 200,
+      "info": {
+        "per_page": 200,
+        "count": 200,
+        "page": 3,
+        "more_records": true
+      }
+    },
+    {
+      "query": {
+        "page": 4,
+        "per_page": 200
+      },
+      "count": 200,
+      "info": {
+        "per_page": 200,
+        "count": 200,
+        "page": 4,
+        "more_records": true
+      }
+    },
+    {
+      "query": {
+        "page": 1,
+        "per_page": 200,
+        "view": "draft"
+      },
+      "count": 7,
+      "info": {
+        "per_page": 200,
+        "count": 7,
+        "page": 1,
+        "more_records": false
+      }
+    },
+    {
+      "query": {
+        "page": 5,
+        "per_page": 200
+      },
+      "count": 200,
+      "info": {
+        "per_page": 200,
+        "count": 200,
+        "page": 5,
+        "more_records": true
+      }
+    },
+    {
+      "query": {
+        "page": 6,
+        "per_page": 200
+      },
+      "count": 200,
+      "info": {
+        "per_page": 200,
+        "count": 200,
+        "page": 6,
+        "more_records": true
+      }
+    },
+    {
+      "query": {
+        "page": 7,
+        "per_page": 200
+      },
+      "count": 200,
+      "info": {
+        "per_page": 200,
+        "count": 200,
+        "page": 7,
+        "more_records": true
+      }
+    },
+    {
+      "query": {
+        "page": 8,
+        "per_page": 200
+      },
+      "count": 200,
+      "info": {
+        "per_page": 200,
+        "count": 200,
+        "page": 8,
+        "more_records": true
+      }
+    },
+    {
+      "query": {
+        "page": 9,
+        "per_page": 200
+      },
+      "count": 181,
+      "info": {
+        "per_page": 200,
+        "count": 181,
+        "page": 9,
+        "more_records": false
+      }
+    }
+  ],
+  "unrestricted_list": true,
+  "drafts_paginated": true,
+  "schemas_retrieved": [
+    "ZohoCRM_getEmailTemplates",
+    "ZohoCRM_getEmailTemplateById",
+    "ZohoCRM_updateEmailTemplateById"
+  ],
+  "remote_writes": 0,
+  "fresh_full_eligible_reads": 3,
+  "fresh_scope_hold_reads": 1,
+  "existing_capability_blockers_reused": true,
+  "old_price_job_paused_confirmed": true,
+  "new_current_use_copy_review_template": "3992739000253005213",
+  "slack_canonical_comment_ts": "1796823818.996429",
+  "slack_readback_verified": true,
+  "no_new_tasks": true
+}

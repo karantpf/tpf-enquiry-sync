@@ -20,9 +20,13 @@ for entry in active_scope['templates']:
  used=None
  try:used=datetime.datetime.fromisoformat(t.get('last_used_time') or '')
  except ValueError:pass
- if not selected and not t.get('associated') and (used is None or used<now-datetime.timedelta(days=30)):
+ if not selected and not t.get('associated') and used is None:
   # This is a hold for fresh evidence, never proof of retirement or deletion.
   t.update(price_scope_state='needs_current_use_reconfirmation',price_check_enabled=False);entry['state']='needs_current_use_reconfirmation'
+ # A previously established actual-use timestamp does not expire the maintained set.
+ # Keep aged evidence visible; explicit inactivity/retirement or real uncertainty is separate.
+ if used is not None and used<now-datetime.timedelta(days=30):
+  entry['use_evidence_age_note']='Prior actual use retained;30day window is discovery-only, not a retirement/eligibility expiry rule'
 idx['count']=len(meta);p.write_text(json.dumps(idx,indent=2)+'\n');scope_path.write_text(json.dumps(active_scope,indent=2)+'\n')
 sitemap=RUN/'public-sitemap.xml'
 if not sitemap.exists():sitemap.write_text(get('https://www.thepropertyfactory.co.nz/sitemap.xml')[0])

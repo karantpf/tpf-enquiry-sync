@@ -1,0 +1,55 @@
+{
+  "id": "3992739000253005213",
+  "name": "3 Mountain View Drive - Wanaka -   Last chance to secure Stage 1",
+  "source_url": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+  "current_prices_verified": {
+    "Unit25": 759000,
+    "Unit1": 1050000
+  },
+  "asking_price_occurrences_verified": 4,
+  "StageTwo_three_bed_price_not_substituted": 1099000,
+  "nonprice_issues": [
+    {
+      "field": "availability wording",
+      "template": "last chance to secure; Unit1 final3bed at1.05m",
+      "live_unit": "1",
+      "live_status": "Under Contract",
+      "action": "Qualify status; do not imply presently available"
+    },
+    {
+      "field": "bathroom specification",
+      "template": "Unit25 with2bathrooms",
+      "live_unit": "25",
+      "live_bathrooms": "2.5 BA",
+      "action": "Correct to sourced2.5bathrooms"
+    }
+  ],
+  "remote_edits": false,
+  "scope": "Asking-price-only job; unrelated copy/specs and native editor preserved",
+  "evidence": {
+    "Unit25": {
+      "Status": "Available",
+      "External": 79,
+      "Block": "Block D - Type 2",
+      "Car Park": "1 Car",
+      "Baths": "2.5 BA",
+      "Price": 759000,
+      "Stage": "Stage One",
+      "Beds": "2 BR",
+      "Unit/Lot": "25",
+      "Internal": 78.47
+    },
+    "Unit1": {
+      "Status": "Under Contract",
+      "External": 127,
+      "Block": "Duplex D - Type 2",
+      "Car Park": "1 Gar + 1 Car",
+      "Baths": "2 BA",
+      "Price": 1050000,
+      "Stage": "Stage One",
+      "Beds": "3 BR",
+      "Unit/Lot": "1",
+      "Internal": 126.25
+    }
+  }
+}
