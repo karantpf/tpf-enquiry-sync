@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T13:47:08.948696+00:00",
+  "updated_at": "2026-12-09T19:31:38.150211+00:00",
   "templates": [
     {
       "id": "3992739000251792041",
@@ -4197,37 +4197,77 @@
           ]
         },
         {
-          "slug": "28-warrington-street-st-albans-christchurch",
-          "url": "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
+          "slug": "25-shirley-road-shirley-christchurch",
+          "url": "https://www.thepropertyfactory.co.nz/property/25-shirley-road-shirley-christchurch",
           "city": "Christchurch",
-          "suburb": "St Albans",
-          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c629f85a95e341abfd51_email-28-warrington-street-st-albans-christchurch-35a426ba.jpg",
-          "price": "$569,000\u2013$589,000",
-          "specs": "2 beds \u00b7 2 baths \u00b7 no dedicated park / 1 off-street car park",
-          "image_placement": "compare-warrington-image",
-          "text_placement": "compare-warrington",
-          "price_xpath": "//a[contains(@href,\"utm_content=compare-warrington&\")]/following-sibling::p[2]",
-          "source_checked_at": "2026-12-05T13:34:45.843038+00:00",
+          "suburb": "Shirley",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b187840a97d30c609077a48_6b18782d8fc8b62143d77628_25-shirley-road-shirley-christchurch-thumb.jpeg",
+          "price": "$485,000\u2013$625,000",
+          "specs": "2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park",
+          "image_placement": "compare-shirley-image",
+          "text_placement": "compare-shirley",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-shirley&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-09T19:20:06.634975+00:00",
           "stock_rows": [
             {
               "Car Park": "1 Carpark",
               "Baths": "2 BA",
-              "Price": 589000,
-              "Beds": "2 BR",
-              "Unit/Lot": "3",
-              "Internal": 82.12,
-              "Status": "Available",
-              "External": 71
+              "Price": 625000,
+              "Beds": "3 BR",
+              "Lot": 119,
+              "Unit/Lot": "13",
+              "Internal": 97,
+              "Status": "Available"
             },
             {
-              "Car Park": "No Carpark",
-              "Baths": "2 BA",
-              "Price": 569000,
+              "Car Park": "1 Carpark",
+              "Baths": "1 BA",
+              "Price": 509000,
               "Beds": "2 BR",
+              "Lot": 105,
+              "Unit/Lot": "1",
+              "Internal": 75.5,
+              "Status": "Available"
+            },
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 515000,
+              "Beds": "2 BR",
+              "Lot": 87,
+              "Unit/Lot": "19",
+              "Internal": 77,
+              "Status": "Available"
+            },
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "1 BA",
+              "Price": 485000,
+              "Beds": "2 BR",
+              "Lot": 71,
+              "Unit/Lot": "5",
+              "Internal": 73.5,
+              "Status": "Available"
+            },
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "1 BA",
+              "Price": 505000,
+              "Beds": "2 BR",
+              "Lot": 91,
               "Unit/Lot": "4",
-              "Internal": 82.12,
-              "Status": "Available",
-              "External": 71
+              "Internal": 73.5,
+              "Status": "Available"
+            },
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 535000,
+              "Beds": "2 BR",
+              "Lot": 231,
+              "Unit/Lot": "8",
+              "Internal": 77,
+              "Status": "Available"
             }
           ]
         }
@@ -4235,22 +4275,23 @@
       "campaign": "enquiry-44-golf-links-road-shirley-christchurch-home",
       "generic_price_scope": null,
       "saved": true,
-      "verified_at": "2026-12-07T01:38:02.543902+00:00",
-      "saved_html": "runs/20261209T133527Z/current-bodies/3992739000251769056.html",
-      "sha256": "1f75a15059b57ed91d25b0a90b075ca6798dab4620ac932f78aa0e4c4f6caded",
-      "link_check": "runs/20261207T012816Z/price-edits/3992739000251769056-links.json",
+      "verified_at": "2026-12-09T19:31:38.150211+00:00",
+      "saved_html": "runs/20261210-warrington-shirley/saved/3992739000251769056.html",
+      "sha256": "e2e66971522e093c163abfa7c24ec1420bf285eef11867228dedfc77f420bed2",
+      "link_check": "runs/20261210-warrington-shirley/saved-qa.json",
       "renders": [
-        "runs/20261207T012816Z/price-edits/3992739000251769056-800.png",
-        "runs/20261207T012816Z/price-edits/3992739000251769056-375.png"
+        "runs/20261210-warrington-shirley/saved-3992739000251769056-800.png",
+        "runs/20261210-warrington-shirley/saved-3992739000251769056-375.png"
       ],
       "mso_wrapper_retained": false,
       "mso_properties_retained": false,
       "mobile_photo_layout": "full_width_above_details_at_620px",
       "last_price_check_run": "20261209T133527Z",
       "last_price_checked_at": "2026-12-09T13:47:08.948696+00:00",
-      "last_price_check_state": "source_unverified_404",
+      "last_price_check_state": "replacement_source_verified_other_sources_not_rechecked_this_edit",
       "current_body_read_run": "20261209T133527Z",
-      "latest_external_version_preserved": true
+      "latest_external_version_preserved": true,
+      "last_comparison_swap_run": "20261210-warrington-shirley"
     },
     {
       "key": "rolleston-house-land",
@@ -5976,17 +6017,79 @@
       ],
       "comparisons": [
         {
-          "url": "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
-          "slug": "28-warrington-street-st-albans-christchurch",
+          "slug": "25-shirley-road-shirley-christchurch",
+          "url": "https://www.thepropertyfactory.co.nz/property/25-shirley-road-shirley-christchurch",
           "city": "Christchurch",
-          "suburb": "St Albans, Christchurch",
-          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c629f85a95e341abfd51_email-28-warrington-street-st-albans-christchurch-35a426ba.jpg",
-          "price": "$569,000\u2013$589,000",
-          "specs": "2 beds \u00b7 2 baths \u00b7 Parking options vary by home",
-          "image_placement": "compare-28-warrington-street-st-albans-christchurch-image",
-          "text_placement": "compare-28-warrington-street-st-albans-christchurch",
-          "price_xpath": "//a[contains(@href,\"utm_content=compare-28-warrington-street-st-albans-christchurch&\")]/following-sibling::p[2]",
-          "source_checked_at": "2026-12-07T00:15:30.645766+00:00"
+          "suburb": "Shirley",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b187840a97d30c609077a48_6b18782d8fc8b62143d77628_25-shirley-road-shirley-christchurch-thumb.jpeg",
+          "price": "$485,000\u2013$625,000",
+          "specs": "2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park",
+          "image_placement": "compare-shirley-image",
+          "text_placement": "compare-shirley",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-shirley&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-09T19:20:06.634975+00:00",
+          "stock_rows": [
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 625000,
+              "Beds": "3 BR",
+              "Lot": 119,
+              "Unit/Lot": "13",
+              "Internal": 97,
+              "Status": "Available"
+            },
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "1 BA",
+              "Price": 509000,
+              "Beds": "2 BR",
+              "Lot": 105,
+              "Unit/Lot": "1",
+              "Internal": 75.5,
+              "Status": "Available"
+            },
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 515000,
+              "Beds": "2 BR",
+              "Lot": 87,
+              "Unit/Lot": "19",
+              "Internal": 77,
+              "Status": "Available"
+            },
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "1 BA",
+              "Price": 485000,
+              "Beds": "2 BR",
+              "Lot": 71,
+              "Unit/Lot": "5",
+              "Internal": 73.5,
+              "Status": "Available"
+            },
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "1 BA",
+              "Price": 505000,
+              "Beds": "2 BR",
+              "Lot": 91,
+              "Unit/Lot": "4",
+              "Internal": 73.5,
+              "Status": "Available"
+            },
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 535000,
+              "Beds": "2 BR",
+              "Lot": 231,
+              "Unit/Lot": "8",
+              "Internal": 77,
+              "Status": "Available"
+            }
+          ]
         },
         {
           "url": "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
@@ -6016,14 +6119,14 @@
         }
       ],
       "saved": true,
-      "verified_at": "2026-12-07T13:46:26.749075+00:00",
-      "saved_html": "runs/20261207T133457Z/current-bodies/3992739000252299177.html",
-      "sha256": "788349834c4ba91ddecb599a2d19e9cf4492b8e8a9e542f10f1bd6cacad8a315",
+      "verified_at": "2026-12-09T19:31:38.150211+00:00",
+      "saved_html": "runs/20261210-warrington-shirley/saved/3992739000252299177.html",
+      "sha256": "da93472b355243b55c37d09573d419581e53144fae012a33b5364c2f7ac3b7c2",
       "mobile_photo_layout": "full_width_above_details_at_620px",
-      "link_check": "runs/20261207T001523Z-investment-picks-complete/saved-link-checks.json",
+      "link_check": "runs/20261210-warrington-shirley/saved-qa.json",
       "renders": [
-        "runs/20261207T001523Z-investment-picks-complete/11-kain-avenue-fenton-park-rotorua-saved-800.png",
-        "runs/20261207T001523Z-investment-picks-complete/11-kain-avenue-fenton-park-rotorua-saved-375.png"
+        "runs/20261210-warrington-shirley/saved-3992739000252299177-800.png",
+        "runs/20261210-warrington-shirley/saved-3992739000252299177-375.png"
       ],
       "financial_source": "Exact live webpage overview; website authority over PDFs per Karan; historical growth is not a forecast",
       "source_review": "runs/20261207T001523Z-investment-picks-complete/facts.json",
@@ -6054,7 +6157,8 @@
       "latest_external_version_preserved": true,
       "last_price_check_run": "20261209T133527Z",
       "last_price_checked_at": "2026-12-09T13:47:08.948696+00:00",
-      "last_price_check_state": "source_unverified_404"
+      "last_price_check_state": "replacement_source_verified_other_sources_not_rechecked_this_edit",
+      "last_comparison_swap_run": "20261210-warrington-shirley"
     },
     {
       "id": "3992739000252300184",
@@ -6662,28 +6766,90 @@
           "source_checked_at": "2026-12-07T00:15:28.621551+00:00"
         },
         {
-          "url": "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
-          "slug": "28-warrington-street-st-albans-christchurch",
+          "slug": "25-shirley-road-shirley-christchurch",
+          "url": "https://www.thepropertyfactory.co.nz/property/25-shirley-road-shirley-christchurch",
           "city": "Christchurch",
-          "suburb": "St Albans, Christchurch",
-          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c629f85a95e341abfd51_email-28-warrington-street-st-albans-christchurch-35a426ba.jpg",
-          "price": "$569,000\u2013$589,000",
-          "specs": "2 beds \u00b7 2 baths \u00b7 Parking options vary by home",
-          "image_placement": "compare-28-warrington-street-st-albans-christchurch-image",
-          "text_placement": "compare-28-warrington-street-st-albans-christchurch",
-          "price_xpath": "//a[contains(@href,\"utm_content=compare-28-warrington-street-st-albans-christchurch&\")]/following-sibling::p[2]",
-          "source_checked_at": "2026-12-07T00:15:30.645766+00:00"
+          "suburb": "Shirley",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b187840a97d30c609077a48_6b18782d8fc8b62143d77628_25-shirley-road-shirley-christchurch-thumb.jpeg",
+          "price": "$485,000\u2013$625,000",
+          "specs": "2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park",
+          "image_placement": "compare-shirley-image",
+          "text_placement": "compare-shirley",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-shirley&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-09T19:20:06.634975+00:00",
+          "stock_rows": [
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 625000,
+              "Beds": "3 BR",
+              "Lot": 119,
+              "Unit/Lot": "13",
+              "Internal": 97,
+              "Status": "Available"
+            },
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "1 BA",
+              "Price": 509000,
+              "Beds": "2 BR",
+              "Lot": 105,
+              "Unit/Lot": "1",
+              "Internal": 75.5,
+              "Status": "Available"
+            },
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 515000,
+              "Beds": "2 BR",
+              "Lot": 87,
+              "Unit/Lot": "19",
+              "Internal": 77,
+              "Status": "Available"
+            },
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "1 BA",
+              "Price": 485000,
+              "Beds": "2 BR",
+              "Lot": 71,
+              "Unit/Lot": "5",
+              "Internal": 73.5,
+              "Status": "Available"
+            },
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "1 BA",
+              "Price": 505000,
+              "Beds": "2 BR",
+              "Lot": 91,
+              "Unit/Lot": "4",
+              "Internal": 73.5,
+              "Status": "Available"
+            },
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 535000,
+              "Beds": "2 BR",
+              "Lot": 231,
+              "Unit/Lot": "8",
+              "Internal": 77,
+              "Status": "Available"
+            }
+          ]
         }
       ],
       "saved": true,
-      "verified_at": "2026-12-07T13:46:26.749075+00:00",
-      "saved_html": "runs/20261207T133457Z/current-bodies/3992739000252297310.html",
-      "sha256": "87dbc83f6ec9b784ac3cc24c80cdaea1da63ee4be1fa96d0d0df3101c8c90b1f",
+      "verified_at": "2026-12-09T19:31:38.150211+00:00",
+      "saved_html": "runs/20261210-warrington-shirley/saved/3992739000252297310.html",
+      "sha256": "51f89a03f556712ba71f804cb0939d34b0fba08fdc6d41deb1af1a63aae82aae",
       "mobile_photo_layout": "full_width_above_details_at_620px",
-      "link_check": "runs/20261207T001523Z-investment-picks-complete/saved-link-checks.json",
+      "link_check": "runs/20261210-warrington-shirley/saved-qa.json",
       "renders": [
-        "runs/20261207T001523Z-investment-picks-complete/34-hillier-place-spreydon-christchurch-saved-800.png",
-        "runs/20261207T001523Z-investment-picks-complete/34-hillier-place-spreydon-christchurch-saved-375.png"
+        "runs/20261210-warrington-shirley/saved-3992739000252297310-800.png",
+        "runs/20261210-warrington-shirley/saved-3992739000252297310-375.png"
       ],
       "financial_source": "Exact live webpage overview; website authority over PDFs per Karan; historical growth is not a forecast",
       "source_review": "runs/20261207T001523Z-investment-picks-complete/facts.json",
@@ -6714,7 +6880,8 @@
       "latest_external_version_preserved": true,
       "last_price_check_run": "20261209T133527Z",
       "last_price_checked_at": "2026-12-09T13:47:08.948696+00:00",
-      "last_price_check_state": "source_unverified_404"
+      "last_price_check_state": "replacement_source_verified_other_sources_not_rechecked_this_edit",
+      "last_comparison_swap_run": "20261210-warrington-shirley"
     },
     {
       "id": "3992739000252334175",
@@ -7207,17 +7374,79 @@
           "source_checked_at": "2026-12-07T00:15:30.300006+00:00"
         },
         {
-          "url": "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
-          "slug": "28-warrington-street-st-albans-christchurch",
+          "slug": "25-shirley-road-shirley-christchurch",
+          "url": "https://www.thepropertyfactory.co.nz/property/25-shirley-road-shirley-christchurch",
           "city": "Christchurch",
-          "suburb": "St Albans, Christchurch",
-          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c629f85a95e341abfd51_email-28-warrington-street-st-albans-christchurch-35a426ba.jpg",
-          "price": "$569,000\u2013$589,000",
-          "specs": "2 beds \u00b7 2 baths \u00b7 Parking options vary by home",
-          "image_placement": "compare-28-warrington-street-st-albans-christchurch-image",
-          "text_placement": "compare-28-warrington-street-st-albans-christchurch",
-          "price_xpath": "//a[contains(@href,\"utm_content=compare-28-warrington-street-st-albans-christchurch&\")]/following-sibling::p[2]",
-          "source_checked_at": "2026-12-07T00:15:30.645766+00:00"
+          "suburb": "Shirley",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b187840a97d30c609077a48_6b18782d8fc8b62143d77628_25-shirley-road-shirley-christchurch-thumb.jpeg",
+          "price": "$485,000\u2013$625,000",
+          "specs": "2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park",
+          "image_placement": "compare-shirley-image",
+          "text_placement": "compare-shirley",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-shirley&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-09T19:20:06.634975+00:00",
+          "stock_rows": [
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 625000,
+              "Beds": "3 BR",
+              "Lot": 119,
+              "Unit/Lot": "13",
+              "Internal": 97,
+              "Status": "Available"
+            },
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "1 BA",
+              "Price": 509000,
+              "Beds": "2 BR",
+              "Lot": 105,
+              "Unit/Lot": "1",
+              "Internal": 75.5,
+              "Status": "Available"
+            },
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 515000,
+              "Beds": "2 BR",
+              "Lot": 87,
+              "Unit/Lot": "19",
+              "Internal": 77,
+              "Status": "Available"
+            },
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "1 BA",
+              "Price": 485000,
+              "Beds": "2 BR",
+              "Lot": 71,
+              "Unit/Lot": "5",
+              "Internal": 73.5,
+              "Status": "Available"
+            },
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "1 BA",
+              "Price": 505000,
+              "Beds": "2 BR",
+              "Lot": 91,
+              "Unit/Lot": "4",
+              "Internal": 73.5,
+              "Status": "Available"
+            },
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 535000,
+              "Beds": "2 BR",
+              "Lot": 231,
+              "Unit/Lot": "8",
+              "Internal": 77,
+              "Status": "Available"
+            }
+          ]
         },
         {
           "url": "https://www.thepropertyfactory.co.nz/property/11-kain-avenue-fenton-park-rotorua",
@@ -7234,14 +7463,14 @@
         }
       ],
       "saved": true,
-      "verified_at": "2026-12-07T13:46:26.749075+00:00",
-      "saved_html": "runs/20261207T133457Z/current-bodies/3992739000252299182.html",
-      "sha256": "af75d13615f69b4e3a3e6338705c19b882da51b86d5f67640afed673e82df4de",
+      "verified_at": "2026-12-09T19:31:38.150211+00:00",
+      "saved_html": "runs/20261210-warrington-shirley/saved/3992739000252299182.html",
+      "sha256": "4866ec5ed6ae561b61e4955682c9bc09e36fc1edad9bbc544bcc760fbe7e39b0",
       "mobile_photo_layout": "full_width_above_details_at_620px",
-      "link_check": "runs/20261207T001523Z-investment-picks-complete/saved-link-checks.json",
+      "link_check": "runs/20261210-warrington-shirley/saved-qa.json",
       "renders": [
-        "runs/20261207T001523Z-investment-picks-complete/2-eversley-street-waimataitai-timaru-saved-800.png",
-        "runs/20261207T001523Z-investment-picks-complete/2-eversley-street-waimataitai-timaru-saved-375.png"
+        "runs/20261210-warrington-shirley/saved-3992739000252299182-800.png",
+        "runs/20261210-warrington-shirley/saved-3992739000252299182-375.png"
       ],
       "financial_source": "Exact live webpage overview; website authority over PDFs per Karan; historical growth is not a forecast",
       "source_review": "runs/20261207T001523Z-investment-picks-complete/facts.json",
@@ -7272,7 +7501,8 @@
       "latest_external_version_preserved": true,
       "last_price_check_run": "20261209T133527Z",
       "last_price_checked_at": "2026-12-09T13:47:08.948696+00:00",
-      "last_price_check_state": "source_unverified_404"
+      "last_price_check_state": "replacement_source_verified_other_sources_not_rechecked_this_edit",
+      "last_comparison_swap_run": "20261210-warrington-shirley"
     },
     {
       "id": "3992739000252467109",
@@ -7416,17 +7646,79 @@
       ],
       "comparisons": [
         {
-          "url": "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
-          "slug": "28-warrington-street-st-albans-christchurch",
+          "slug": "25-shirley-road-shirley-christchurch",
+          "url": "https://www.thepropertyfactory.co.nz/property/25-shirley-road-shirley-christchurch",
           "city": "Christchurch",
-          "suburb": "St Albans, Christchurch",
-          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c629f85a95e341abfd51_email-28-warrington-street-st-albans-christchurch-35a426ba.jpg",
-          "price": "$569,000\u2013$589,000",
-          "specs": "2 beds \u00b7 2 baths \u00b7 Parking options vary by home",
-          "image_placement": "compare-28-warrington-street-st-albans-christchurch-image",
-          "text_placement": "compare-28-warrington-street-st-albans-christchurch",
-          "price_xpath": "//a[contains(@href,\"utm_content=compare-28-warrington-street-st-albans-christchurch&\")]/following-sibling::p[2]",
-          "source_checked_at": "2026-12-07T00:15:30.645766+00:00"
+          "suburb": "Shirley",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b187840a97d30c609077a48_6b18782d8fc8b62143d77628_25-shirley-road-shirley-christchurch-thumb.jpeg",
+          "price": "$485,000\u2013$625,000",
+          "specs": "2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park",
+          "image_placement": "compare-shirley-image",
+          "text_placement": "compare-shirley",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-shirley&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-09T19:20:06.634975+00:00",
+          "stock_rows": [
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 625000,
+              "Beds": "3 BR",
+              "Lot": 119,
+              "Unit/Lot": "13",
+              "Internal": 97,
+              "Status": "Available"
+            },
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "1 BA",
+              "Price": 509000,
+              "Beds": "2 BR",
+              "Lot": 105,
+              "Unit/Lot": "1",
+              "Internal": 75.5,
+              "Status": "Available"
+            },
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 515000,
+              "Beds": "2 BR",
+              "Lot": 87,
+              "Unit/Lot": "19",
+              "Internal": 77,
+              "Status": "Available"
+            },
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "1 BA",
+              "Price": 485000,
+              "Beds": "2 BR",
+              "Lot": 71,
+              "Unit/Lot": "5",
+              "Internal": 73.5,
+              "Status": "Available"
+            },
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "1 BA",
+              "Price": 505000,
+              "Beds": "2 BR",
+              "Lot": 91,
+              "Unit/Lot": "4",
+              "Internal": 73.5,
+              "Status": "Available"
+            },
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 535000,
+              "Beds": "2 BR",
+              "Lot": 231,
+              "Unit/Lot": "8",
+              "Internal": 77,
+              "Status": "Available"
+            }
+          ]
         },
         {
           "url": "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
@@ -7456,14 +7748,14 @@
         }
       ],
       "saved": true,
-      "verified_at": "2026-12-07T13:46:26.749075+00:00",
-      "saved_html": "runs/20261207T133457Z/current-bodies/3992739000251809019.html",
-      "sha256": "2c52ea963a38c9ec3f58a24fc7722ead9808192d3797a743d4e0f562e9a0acc0",
+      "verified_at": "2026-12-09T19:31:38.150211+00:00",
+      "saved_html": "runs/20261210-warrington-shirley/saved/3992739000251809019.html",
+      "sha256": "9604cfa075fc0bb473ad874ee872268a609d42225ff31f6422149a9cdc4f68a4",
       "mobile_photo_layout": "full_width_above_details_at_620px",
-      "link_check": "runs/20261207T001523Z-investment-picks-complete/saved-link-checks.json",
+      "link_check": "runs/20261210-warrington-shirley/saved-qa.json",
       "renders": [
-        "runs/20261207T001523Z-investment-picks-complete/4-oakridge-street-halswell-christchurch-saved-800.png",
-        "runs/20261207T001523Z-investment-picks-complete/4-oakridge-street-halswell-christchurch-saved-375.png"
+        "runs/20261210-warrington-shirley/saved-3992739000251809019-800.png",
+        "runs/20261210-warrington-shirley/saved-3992739000251809019-375.png"
       ],
       "financial_source": "Exact live webpage overview; website authority over PDFs per Karan; historical growth is not a forecast",
       "source_review": "runs/20261207T001523Z-investment-picks-complete/facts.json",
@@ -7494,7 +7786,8 @@
       "latest_external_version_preserved": true,
       "last_price_check_run": "20261209T133527Z",
       "last_price_checked_at": "2026-12-09T13:47:08.948696+00:00",
-      "last_price_check_state": "source_unverified_404"
+      "last_price_check_state": "replacement_source_verified_other_sources_not_rechecked_this_edit",
+      "last_comparison_swap_run": "20261210-warrington-shirley"
     },
     {
       "id": "3992739000252386167",
@@ -7602,7 +7895,9 @@
       "latest_external_version_preserved": true,
       "last_price_check_run": "20261209T133527Z",
       "last_price_checked_at": "2026-12-09T13:47:08.948696+00:00",
-      "last_price_check_state": "source_unverified_404"
+      "last_price_check_state": "source_unverified_404",
+      "maintenance_state": "user_confirmed_off_site",
+      "historical_preserved": true
     },
     {
       "id": "3992739000251769061",
@@ -8000,28 +8295,90 @@
           "source_checked_at": "2026-12-07T00:15:30.300006+00:00"
         },
         {
-          "url": "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
-          "slug": "28-warrington-street-st-albans-christchurch",
+          "slug": "25-shirley-road-shirley-christchurch",
+          "url": "https://www.thepropertyfactory.co.nz/property/25-shirley-road-shirley-christchurch",
           "city": "Christchurch",
-          "suburb": "St Albans, Christchurch",
-          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c629f85a95e341abfd51_email-28-warrington-street-st-albans-christchurch-35a426ba.jpg",
-          "price": "$569,000\u2013$589,000",
-          "specs": "2 beds \u00b7 2 baths \u00b7 Parking options vary by home",
-          "image_placement": "compare-28-warrington-street-st-albans-christchurch-image",
-          "text_placement": "compare-28-warrington-street-st-albans-christchurch",
-          "price_xpath": "//a[contains(@href,\"utm_content=compare-28-warrington-street-st-albans-christchurch&\")]/following-sibling::p[2]",
-          "source_checked_at": "2026-12-07T00:15:30.645766+00:00"
+          "suburb": "Shirley",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b187840a97d30c609077a48_6b18782d8fc8b62143d77628_25-shirley-road-shirley-christchurch-thumb.jpeg",
+          "price": "$485,000\u2013$625,000",
+          "specs": "2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park",
+          "image_placement": "compare-shirley-image",
+          "text_placement": "compare-shirley",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-shirley&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-09T19:20:06.634975+00:00",
+          "stock_rows": [
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 625000,
+              "Beds": "3 BR",
+              "Lot": 119,
+              "Unit/Lot": "13",
+              "Internal": 97,
+              "Status": "Available"
+            },
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "1 BA",
+              "Price": 509000,
+              "Beds": "2 BR",
+              "Lot": 105,
+              "Unit/Lot": "1",
+              "Internal": 75.5,
+              "Status": "Available"
+            },
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 515000,
+              "Beds": "2 BR",
+              "Lot": 87,
+              "Unit/Lot": "19",
+              "Internal": 77,
+              "Status": "Available"
+            },
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "1 BA",
+              "Price": 485000,
+              "Beds": "2 BR",
+              "Lot": 71,
+              "Unit/Lot": "5",
+              "Internal": 73.5,
+              "Status": "Available"
+            },
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "1 BA",
+              "Price": 505000,
+              "Beds": "2 BR",
+              "Lot": 91,
+              "Unit/Lot": "4",
+              "Internal": 73.5,
+              "Status": "Available"
+            },
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 535000,
+              "Beds": "2 BR",
+              "Lot": 231,
+              "Unit/Lot": "8",
+              "Internal": 77,
+              "Status": "Available"
+            }
+          ]
         }
       ],
       "saved": true,
-      "verified_at": "2026-12-07T13:46:26.749075+00:00",
-      "saved_html": "runs/20261207T133457Z/current-bodies/3992739000251766044.html",
-      "sha256": "09c4b7f8d801d097669634a986f419bb728b29ee51030e7732278df05e954914",
+      "verified_at": "2026-12-09T19:31:38.150211+00:00",
+      "saved_html": "runs/20261210-warrington-shirley/saved/3992739000251766044.html",
+      "sha256": "551a50e091a5c0a018799698667c5812e90a05ecdf4a5539ff98adaf756a5998",
       "mobile_photo_layout": "full_width_above_details_at_620px",
-      "link_check": "runs/20261207T001523Z-investment-picks-complete/saved-link-checks.json",
+      "link_check": "runs/20261210-warrington-shirley/saved-qa.json",
       "renders": [
-        "runs/20261207T001523Z-investment-picks-complete/300-310-manchester-street-christchurch-central-christchurch-saved-800.png",
-        "runs/20261207T001523Z-investment-picks-complete/300-310-manchester-street-christchurch-central-christchurch-saved-375.png"
+        "runs/20261210-warrington-shirley/saved-3992739000251766044-800.png",
+        "runs/20261210-warrington-shirley/saved-3992739000251766044-375.png"
       ],
       "financial_source": "Exact live webpage overview; website authority over PDFs per Karan; historical growth is not a forecast",
       "source_review": "runs/20261207T001523Z-investment-picks-complete/facts.json",
@@ -8052,7 +8409,8 @@
       "latest_external_version_preserved": true,
       "last_price_check_run": "20261209T133527Z",
       "last_price_checked_at": "2026-12-09T13:47:08.948696+00:00",
-      "last_price_check_state": "source_unverified_404"
+      "last_price_check_state": "replacement_source_verified_other_sources_not_rechecked_this_edit",
+      "last_comparison_swap_run": "20261210-warrington-shirley"
     },
     {
       "id": "3992739000252413139",
@@ -8120,28 +8478,90 @@
           "source_checked_at": "2026-12-07T00:15:28.621551+00:00"
         },
         {
-          "url": "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
-          "slug": "28-warrington-street-st-albans-christchurch",
+          "slug": "25-shirley-road-shirley-christchurch",
+          "url": "https://www.thepropertyfactory.co.nz/property/25-shirley-road-shirley-christchurch",
           "city": "Christchurch",
-          "suburb": "St Albans, Christchurch",
-          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c629f85a95e341abfd51_email-28-warrington-street-st-albans-christchurch-35a426ba.jpg",
-          "price": "$569,000\u2013$589,000",
-          "specs": "2 beds \u00b7 2 baths \u00b7 Parking options vary by home",
-          "image_placement": "compare-28-warrington-street-st-albans-christchurch-image",
-          "text_placement": "compare-28-warrington-street-st-albans-christchurch",
-          "price_xpath": "//a[contains(@href,\"utm_content=compare-28-warrington-street-st-albans-christchurch&\")]/following-sibling::p[2]",
-          "source_checked_at": "2026-12-07T00:15:30.645766+00:00"
+          "suburb": "Shirley",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b187840a97d30c609077a48_6b18782d8fc8b62143d77628_25-shirley-road-shirley-christchurch-thumb.jpeg",
+          "price": "$485,000\u2013$625,000",
+          "specs": "2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park",
+          "image_placement": "compare-shirley-image",
+          "text_placement": "compare-shirley",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-shirley&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-09T19:20:06.634975+00:00",
+          "stock_rows": [
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 625000,
+              "Beds": "3 BR",
+              "Lot": 119,
+              "Unit/Lot": "13",
+              "Internal": 97,
+              "Status": "Available"
+            },
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "1 BA",
+              "Price": 509000,
+              "Beds": "2 BR",
+              "Lot": 105,
+              "Unit/Lot": "1",
+              "Internal": 75.5,
+              "Status": "Available"
+            },
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 515000,
+              "Beds": "2 BR",
+              "Lot": 87,
+              "Unit/Lot": "19",
+              "Internal": 77,
+              "Status": "Available"
+            },
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "1 BA",
+              "Price": 485000,
+              "Beds": "2 BR",
+              "Lot": 71,
+              "Unit/Lot": "5",
+              "Internal": 73.5,
+              "Status": "Available"
+            },
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "1 BA",
+              "Price": 505000,
+              "Beds": "2 BR",
+              "Lot": 91,
+              "Unit/Lot": "4",
+              "Internal": 73.5,
+              "Status": "Available"
+            },
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 535000,
+              "Beds": "2 BR",
+              "Lot": 231,
+              "Unit/Lot": "8",
+              "Internal": 77,
+              "Status": "Available"
+            }
+          ]
         }
       ],
       "saved": true,
-      "verified_at": "2026-12-07T13:46:26.749075+00:00",
-      "saved_html": "runs/20261207T133457Z/current-bodies/3992739000252413139.html",
-      "sha256": "3f3fe1688f6815bf28b3588bf755b1816feac669f19931e70a634b65fdff26a3",
+      "verified_at": "2026-12-09T19:31:38.150211+00:00",
+      "saved_html": "runs/20261210-warrington-shirley/saved/3992739000252413139.html",
+      "sha256": "e3c687616e4c151a1c671d97450aa791e6d50fedc7c414aa31bb299906710c9e",
       "mobile_photo_layout": "full_width_above_details_at_620px",
-      "link_check": "runs/20261207T001523Z-investment-picks-complete/saved-link-checks.json",
+      "link_check": "runs/20261210-warrington-shirley/saved-qa.json",
       "renders": [
-        "runs/20261207T001523Z-investment-picks-complete/fitzgerald-lane-lincoln-saved-800.png",
-        "runs/20261207T001523Z-investment-picks-complete/fitzgerald-lane-lincoln-saved-375.png"
+        "runs/20261210-warrington-shirley/saved-3992739000252413139-800.png",
+        "runs/20261210-warrington-shirley/saved-3992739000252413139-375.png"
       ],
       "financial_source": "Exact live webpage overview; website authority over PDFs per Karan; historical growth is not a forecast",
       "source_review": "runs/20261207T001523Z-investment-picks-complete/facts.json",
@@ -8172,7 +8592,8 @@
       "latest_external_version_preserved": true,
       "last_price_check_run": "20261209T133527Z",
       "last_price_checked_at": "2026-12-09T13:47:08.948696+00:00",
-      "last_price_check_state": "source_unverified_404"
+      "last_price_check_state": "replacement_source_verified_other_sources_not_rechecked_this_edit",
+      "last_comparison_swap_run": "20261210-warrington-shirley"
     },
     {
       "id": "3992739000252334180",
@@ -8234,28 +8655,90 @@
           "source_checked_at": "2026-12-07T00:15:30.300006+00:00"
         },
         {
-          "url": "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
-          "slug": "28-warrington-street-st-albans-christchurch",
+          "slug": "25-shirley-road-shirley-christchurch",
+          "url": "https://www.thepropertyfactory.co.nz/property/25-shirley-road-shirley-christchurch",
           "city": "Christchurch",
-          "suburb": "St Albans, Christchurch",
-          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c629f85a95e341abfd51_email-28-warrington-street-st-albans-christchurch-35a426ba.jpg",
-          "price": "$569,000\u2013$589,000",
-          "specs": "2 beds \u00b7 2 baths \u00b7 Parking options vary by home",
-          "image_placement": "compare-28-warrington-street-st-albans-christchurch-image",
-          "text_placement": "compare-28-warrington-street-st-albans-christchurch",
-          "price_xpath": "//a[contains(@href,\"utm_content=compare-28-warrington-street-st-albans-christchurch&\")]/following-sibling::p[2]",
-          "source_checked_at": "2026-12-07T00:15:30.645766+00:00"
+          "suburb": "Shirley",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b187840a97d30c609077a48_6b18782d8fc8b62143d77628_25-shirley-road-shirley-christchurch-thumb.jpeg",
+          "price": "$485,000\u2013$625,000",
+          "specs": "2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park",
+          "image_placement": "compare-shirley-image",
+          "text_placement": "compare-shirley",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-shirley&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-09T19:20:06.634975+00:00",
+          "stock_rows": [
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 625000,
+              "Beds": "3 BR",
+              "Lot": 119,
+              "Unit/Lot": "13",
+              "Internal": 97,
+              "Status": "Available"
+            },
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "1 BA",
+              "Price": 509000,
+              "Beds": "2 BR",
+              "Lot": 105,
+              "Unit/Lot": "1",
+              "Internal": 75.5,
+              "Status": "Available"
+            },
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 515000,
+              "Beds": "2 BR",
+              "Lot": 87,
+              "Unit/Lot": "19",
+              "Internal": 77,
+              "Status": "Available"
+            },
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "1 BA",
+              "Price": 485000,
+              "Beds": "2 BR",
+              "Lot": 71,
+              "Unit/Lot": "5",
+              "Internal": 73.5,
+              "Status": "Available"
+            },
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "1 BA",
+              "Price": 505000,
+              "Beds": "2 BR",
+              "Lot": 91,
+              "Unit/Lot": "4",
+              "Internal": 73.5,
+              "Status": "Available"
+            },
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 535000,
+              "Beds": "2 BR",
+              "Lot": 231,
+              "Unit/Lot": "8",
+              "Internal": 77,
+              "Status": "Available"
+            }
+          ]
         }
       ],
       "saved": true,
-      "verified_at": "2026-12-07T13:46:26.749075+00:00",
-      "saved_html": "runs/20261207T133457Z/current-bodies/3992739000252334180.html",
-      "sha256": "7f585cdc43259d60aeb7434dbba3d322ee8fe8f22df5a45c2e4d94941acd89ce",
+      "verified_at": "2026-12-09T19:31:38.150211+00:00",
+      "saved_html": "runs/20261210-warrington-shirley/saved/3992739000252334180.html",
+      "sha256": "abf427699be98a3cef1eaa8cec39e4fb56d9de07d3c7d7ae8764df7d4afba464",
       "mobile_photo_layout": "full_width_above_details_at_620px",
-      "link_check": "runs/20261207T001523Z-investment-picks-complete/saved-link-checks.json",
+      "link_check": "runs/20261210-warrington-shirley/saved-qa.json",
       "renders": [
-        "runs/20261207T001523Z-investment-picks-complete/27-29-kilmarnock-street-riccarton-christchurch-saved-800.png",
-        "runs/20261207T001523Z-investment-picks-complete/27-29-kilmarnock-street-riccarton-christchurch-saved-375.png"
+        "runs/20261210-warrington-shirley/saved-3992739000252334180-800.png",
+        "runs/20261210-warrington-shirley/saved-3992739000252334180-375.png"
       ],
       "financial_source": "Exact live webpage overview; website authority over PDFs per Karan; historical growth is not a forecast",
       "source_review": "runs/20261207T001523Z-investment-picks-complete/facts.json",
@@ -8286,7 +8769,8 @@
       "latest_external_version_preserved": true,
       "last_price_check_run": "20261209T133527Z",
       "last_price_checked_at": "2026-12-09T13:47:08.948696+00:00",
-      "last_price_check_state": "source_unverified_404"
+      "last_price_check_state": "replacement_source_verified_other_sources_not_rechecked_this_edit",
+      "last_comparison_swap_run": "20261210-warrington-shirley"
     },
     {
       "id": "3992739000252299187",
@@ -9007,17 +9491,79 @@
           "source_checked_at": "2026-12-07T00:15:30.300006+00:00"
         },
         {
-          "url": "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
-          "slug": "28-warrington-street-st-albans-christchurch",
+          "slug": "25-shirley-road-shirley-christchurch",
+          "url": "https://www.thepropertyfactory.co.nz/property/25-shirley-road-shirley-christchurch",
           "city": "Christchurch",
-          "suburb": "St Albans, Christchurch",
-          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c629f85a95e341abfd51_email-28-warrington-street-st-albans-christchurch-35a426ba.jpg",
-          "price": "$569,000\u2013$589,000",
-          "specs": "2 beds \u00b7 2 baths \u00b7 Parking options vary by home",
-          "image_placement": "compare-28-warrington-street-st-albans-christchurch-image",
-          "text_placement": "compare-28-warrington-street-st-albans-christchurch",
-          "price_xpath": "//a[contains(@href,\"utm_content=compare-28-warrington-street-st-albans-christchurch&\")]/following-sibling::p[2]",
-          "source_checked_at": "2026-12-07T00:15:30.645766+00:00"
+          "suburb": "Shirley",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b187840a97d30c609077a48_6b18782d8fc8b62143d77628_25-shirley-road-shirley-christchurch-thumb.jpeg",
+          "price": "$485,000\u2013$625,000",
+          "specs": "2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park",
+          "image_placement": "compare-shirley-image",
+          "text_placement": "compare-shirley",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-shirley&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-09T19:20:06.634975+00:00",
+          "stock_rows": [
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 625000,
+              "Beds": "3 BR",
+              "Lot": 119,
+              "Unit/Lot": "13",
+              "Internal": 97,
+              "Status": "Available"
+            },
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "1 BA",
+              "Price": 509000,
+              "Beds": "2 BR",
+              "Lot": 105,
+              "Unit/Lot": "1",
+              "Internal": 75.5,
+              "Status": "Available"
+            },
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 515000,
+              "Beds": "2 BR",
+              "Lot": 87,
+              "Unit/Lot": "19",
+              "Internal": 77,
+              "Status": "Available"
+            },
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "1 BA",
+              "Price": 485000,
+              "Beds": "2 BR",
+              "Lot": 71,
+              "Unit/Lot": "5",
+              "Internal": 73.5,
+              "Status": "Available"
+            },
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "1 BA",
+              "Price": 505000,
+              "Beds": "2 BR",
+              "Lot": 91,
+              "Unit/Lot": "4",
+              "Internal": 73.5,
+              "Status": "Available"
+            },
+            {
+              "Car Park": "1 Carpark",
+              "Baths": "2 BA",
+              "Price": 535000,
+              "Beds": "2 BR",
+              "Lot": 231,
+              "Unit/Lot": "8",
+              "Internal": 77,
+              "Status": "Available"
+            }
+          ]
         },
         {
           "url": "https://www.thepropertyfactory.co.nz/property/11-kain-avenue-fenton-park-rotorua",
@@ -9034,14 +9580,14 @@
         }
       ],
       "saved": true,
-      "verified_at": "2026-12-07T20:52:11.881908+00:00",
-      "saved_html": "runs/20261207T203756Z-eversley-rutherford/eversley-owner-saved.html",
-      "sha256": "9f4ecf9f9b214ed25979d2068b6953fa5b2fed8987805dd0c9dc9b81dc8dfacd",
+      "verified_at": "2026-12-09T19:31:38.150211+00:00",
+      "saved_html": "runs/20261210-warrington-shirley/saved/3992739000252749042.html",
+      "sha256": "9c99163b02f0f85005ee1ce0146aac8642d4bfb2b4824faa3a421236010f11ce",
       "mobile_photo_layout": "full_width_above_details_at_620px",
-      "link_check": "runs/20261207T203756Z-eversley-rutherford/saved-link-checks.json",
+      "link_check": "runs/20261210-warrington-shirley/saved-qa.json",
       "renders": [
-        "runs/20261207T203756Z-eversley-rutherford/eversley-owner-saved-800.png",
-        "runs/20261207T203756Z-eversley-rutherford/eversley-owner-saved-375.png"
+        "runs/20261210-warrington-shirley/saved-3992739000252749042-800.png",
+        "runs/20261210-warrington-shirley/saved-3992739000252749042-375.png"
       ],
       "source_review": "runs/20261207T203756Z-eversley-rutherford/fact-and-copy-review.json",
       "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold",
@@ -9049,7 +9595,8 @@
       "latest_external_version_preserved": true,
       "last_price_check_run": "20261209T133527Z",
       "last_price_checked_at": "2026-12-09T13:47:08.948696+00:00",
-      "last_price_check_state": "source_unverified_404"
+      "last_price_check_state": "replacement_source_verified_other_sources_not_rechecked_this_edit",
+      "last_comparison_swap_run": "20261210-warrington-shirley"
     },
     {
       "id": "3992739000252983010",

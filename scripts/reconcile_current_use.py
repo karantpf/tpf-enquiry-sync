@@ -15,6 +15,8 @@ for t in idx['templates']:
  if t['id'] not in current_ids and t.get('price_scope_state')=='eligible':t.update(price_scope_state='not_currently_accessible',price_check_enabled=False)
 for entry in active_scope['templates']:
  t=byid.get(entry['id']);ev=entry.get('use_evidence');selected=isinstance(ev,str) and 'explicit current enquiry portfolio' in ev
+ if t and t.get('maintenance_override',{}).get('state')=='user_confirmed_off_site':
+  t.update(price_scope_state='user_confirmed_off_site',price_check_enabled=False);entry['state']='user_confirmed_off_site';continue
  if not t or entry['id'] not in current_ids:entry['state']='not_currently_accessible';continue
  if t.get('active') is False:t.update(price_scope_state='explicitly_inactive',price_check_enabled=False);entry['state']='explicitly_inactive';continue
  used=None

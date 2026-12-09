@@ -102,7 +102,7 @@
       "related_urls": [
         "https://www.thepropertyfactory.co.nz/property/27-29-kilmarnock-street-riccarton-christchurch",
         "https://www.thepropertyfactory.co.nz/property/4-oakridge-street-halswell-christchurch",
-        "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch"
+        "https://www.thepropertyfactory.co.nz/property/25-shirley-road-shirley-christchurch"
       ],
       "route_key": "300 and 310 Manchester Street",
       "scope": "listing_enquiry",
@@ -141,8 +141,8 @@
           "price_hold": false
         }
       ],
-      "current_snapshot": "runs/20261207T133457Z/current-bodies/3992739000251766044.html",
-      "current_sha256": "09c4b7f8d801d097669634a986f419bb728b29ee51030e7732278df05e954914",
+      "current_snapshot": "runs/20261210-warrington-shirley/saved/3992739000251766044.html",
+      "current_sha256": "551a50e091a5c0a018799698667c5812e90a05ecdf4a5539ff98adaf756a5998",
       "related_links_verified": true,
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:22:56.243509+00:00",
@@ -155,12 +155,13 @@
       "price_scope_state": "eligible",
       "audience": "investor",
       "design_manifest": "design-manifests.json",
-      "saved_html": "runs/20261207T133457Z/current-bodies/3992739000251766044.html",
-      "last_verified_at": "2026-12-07T13:46:26.749075+00:00",
+      "saved_html": "runs/20261210-warrington-shirley/saved/3992739000251766044.html",
+      "last_verified_at": "2026-12-09T19:31:38.150211+00:00",
       "mobile_photo_layout": "full_width_above_details_at_620px",
       "last_price_check_run": "20261209T133527Z",
       "last_price_checked_at": "2026-12-09T13:47:08.948696+00:00",
-      "last_price_check_state": "source_unverified_404"
+      "last_price_check_state": "source_unverified_404",
+      "last_comparison_swap_run": "20261210-warrington-shirley"
     },
     {
       "id": "3992739000251792041",
@@ -1143,7 +1144,7 @@
         "https://www.thepropertyfactory.co.nz/property/4-oakridge-street-halswell-christchurch"
       ],
       "related_urls": [
-        "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
+        "https://www.thepropertyfactory.co.nz/property/25-shirley-road-shirley-christchurch",
         "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
         "https://www.thepropertyfactory.co.nz/property/300-310-manchester-street-christchurch-central-christchurch"
       ],
@@ -1176,8 +1177,8 @@
           "price_hold": false
         }
       ],
-      "current_snapshot": "runs/20261207T133457Z/current-bodies/3992739000251809019.html",
-      "current_sha256": "2c52ea963a38c9ec3f58a24fc7722ead9808192d3797a743d4e0f562e9a0acc0",
+      "current_snapshot": "runs/20261210-warrington-shirley/saved/3992739000251809019.html",
+      "current_sha256": "9604cfa075fc0bb473ad874ee872268a609d42225ff31f6422149a9cdc4f68a4",
       "related_links_verified": true,
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:39.507490+00:00",
@@ -1190,12 +1191,13 @@
       "price_scope_state": "eligible",
       "audience": "investor",
       "design_manifest": "design-manifests.json",
-      "saved_html": "runs/20261207T133457Z/current-bodies/3992739000251809019.html",
-      "last_verified_at": "2026-12-07T13:46:26.749075+00:00",
+      "saved_html": "runs/20261210-warrington-shirley/saved/3992739000251809019.html",
+      "last_verified_at": "2026-12-09T19:31:38.150211+00:00",
       "mobile_photo_layout": "full_width_above_details_at_620px",
       "last_price_check_run": "20261209T133527Z",
       "last_price_checked_at": "2026-12-09T13:47:08.948696+00:00",
-      "last_price_check_state": "source_unverified_404"
+      "last_price_check_state": "source_unverified_404",
+      "last_comparison_swap_run": "20261210-warrington-shirley"
     },
     {
       "id": "3992739000251808032",
@@ -1570,7 +1572,7 @@
       "related_urls": [
         "https://www.thepropertyfactory.co.nz/property/103-warden-street-richmond-christchurch",
         "https://www.thepropertyfactory.co.nz/property/104-north-parade-richmond-christchurch",
-        "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch"
+        "https://www.thepropertyfactory.co.nz/property/25-shirley-road-shirley-christchurch"
       ],
       "route_key": "44 Golf Links Road",
       "scope": "listing_enquiry",
@@ -1602,10 +1604,10 @@
         },
         {
           "kind": "comparison",
-          "url": "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
-          "price": "$569,000\u2013$589,000",
-          "xpath": "//a[contains(@href,\"utm_content=compare-warrington&\")]/following-sibling::p[2]",
-          "scope": "published development price/range"
+          "url": "https://www.thepropertyfactory.co.nz/property/25-shirley-road-shirley-christchurch",
+          "price": "$485,000\u2013$625,000",
+          "xpath": "//a[contains(@href,\"utm_content=compare-shirley&\")]/following-sibling::p[2]",
+          "scope": "published development headline corroborated by unsold stock"
         }
       ],
       "primary_published_price": {
@@ -1638,8 +1640,8 @@
           "price_hold": false
         }
       ],
-      "current_snapshot": "runs/20261209T133527Z/current-bodies/3992739000251769056.html",
-      "current_sha256": "1f75a15059b57ed91d25b0a90b075ca6798dab4620ac932f78aa0e4c4f6caded",
+      "current_snapshot": "runs/20261210-warrington-shirley/saved/3992739000251769056.html",
+      "current_sha256": "e2e66971522e093c163abfa7c24ec1420bf285eef11867228dedfc77f420bed2",
       "related_links_verified": true,
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:38.168742+00:00",
@@ -1651,12 +1653,13 @@
       "exclusion_reason": null,
       "design_changes_authorized": true,
       "price_scope_state": "eligible",
-      "saved_html": "runs/20261209T133527Z/current-bodies/3992739000251769056.html",
-      "last_verified_at": "2026-12-07T01:38:02.543902+00:00",
+      "saved_html": "runs/20261210-warrington-shirley/saved/3992739000251769056.html",
+      "last_verified_at": "2026-12-09T19:31:38.150211+00:00",
       "mobile_photo_layout": "full_width_above_details_at_620px",
       "last_price_check_run": "20261209T133527Z",
       "last_price_checked_at": "2026-12-09T13:47:08.948696+00:00",
-      "last_price_check_state": "source_unverified_404"
+      "last_price_check_state": "source_unverified_404",
+      "last_comparison_swap_run": "20261210-warrington-shirley"
     },
     {
       "id": "3992739000248534066",
@@ -4293,7 +4296,7 @@
       "content_type": "html",
       "primary_url": "https://www.thepropertyfactory.co.nz/property/11-kain-avenue-fenton-park-rotorua",
       "related_urls": [
-        "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
+        "https://www.thepropertyfactory.co.nz/property/25-shirley-road-shirley-christchurch",
         "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
         "https://www.thepropertyfactory.co.nz/property/6-8-lyndon-place-manurewa-auckland"
       ],
@@ -4304,16 +4307,17 @@
       "price_check_enabled": true,
       "price_scope_state": "eligible",
       "design_manifest": "design-manifests.json",
-      "saved_html": "runs/20261207T133457Z/current-bodies/3992739000252299177.html",
-      "current_snapshot": "runs/20261207T133457Z/current-bodies/3992739000252299177.html",
-      "current_sha256": "788349834c4ba91ddecb599a2d19e9cf4492b8e8a9e542f10f1bd6cacad8a315",
-      "last_verified_at": "2026-12-07T13:46:26.749075+00:00",
+      "saved_html": "runs/20261210-warrington-shirley/saved/3992739000252299177.html",
+      "current_snapshot": "runs/20261210-warrington-shirley/saved/3992739000252299177.html",
+      "current_sha256": "da93472b355243b55c37d09573d419581e53144fae012a33b5364c2f7ac3b7c2",
+      "last_verified_at": "2026-12-09T19:31:38.150211+00:00",
       "design_status": "approved_batch_saved_verified",
       "mobile_photo_layout": "full_width_above_details_at_620px",
       "price_locations": [],
       "last_price_check_run": "20261209T133527Z",
       "last_price_checked_at": "2026-12-09T13:47:08.948696+00:00",
-      "last_price_check_state": "source_unverified_404"
+      "last_price_check_state": "source_unverified_404",
+      "last_comparison_swap_run": "20261210-warrington-shirley"
     },
     {
       "id": "3992739000252300184",
@@ -4421,7 +4425,7 @@
       "related_urls": [
         "https://www.thepropertyfactory.co.nz/property/fitzgerald-lane-lincoln",
         "https://www.thepropertyfactory.co.nz/property/60-division-street-riccarton-christchurch",
-        "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch"
+        "https://www.thepropertyfactory.co.nz/property/25-shirley-road-shirley-christchurch"
       ],
       "scope": "listing_enquiry",
       "audience": "investor",
@@ -4430,16 +4434,17 @@
       "price_check_enabled": true,
       "price_scope_state": "eligible",
       "design_manifest": "design-manifests.json",
-      "saved_html": "runs/20261207T133457Z/current-bodies/3992739000252297310.html",
-      "current_snapshot": "runs/20261207T133457Z/current-bodies/3992739000252297310.html",
-      "current_sha256": "87dbc83f6ec9b784ac3cc24c80cdaea1da63ee4be1fa96d0d0df3101c8c90b1f",
-      "last_verified_at": "2026-12-07T13:46:26.749075+00:00",
+      "saved_html": "runs/20261210-warrington-shirley/saved/3992739000252297310.html",
+      "current_snapshot": "runs/20261210-warrington-shirley/saved/3992739000252297310.html",
+      "current_sha256": "51f89a03f556712ba71f804cb0939d34b0fba08fdc6d41deb1af1a63aae82aae",
+      "last_verified_at": "2026-12-09T19:31:38.150211+00:00",
       "design_status": "approved_batch_saved_verified",
       "mobile_photo_layout": "full_width_above_details_at_620px",
       "price_locations": [],
       "last_price_check_run": "20261209T133527Z",
       "last_price_checked_at": "2026-12-09T13:47:08.948696+00:00",
-      "last_price_check_state": "source_unverified_404"
+      "last_price_check_state": "source_unverified_404",
+      "last_comparison_swap_run": "20261210-warrington-shirley"
     },
     {
       "id": "3992739000252334175",
@@ -4575,7 +4580,7 @@
       "primary_url": "https://www.thepropertyfactory.co.nz/property/2-eversley-street-waimataitai-timaru",
       "related_urls": [
         "https://www.thepropertyfactory.co.nz/property/4-oakridge-street-halswell-christchurch",
-        "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
+        "https://www.thepropertyfactory.co.nz/property/25-shirley-road-shirley-christchurch",
         "https://www.thepropertyfactory.co.nz/property/11-kain-avenue-fenton-park-rotorua"
       ],
       "scope": "listing_enquiry",
@@ -4585,16 +4590,17 @@
       "price_check_enabled": true,
       "price_scope_state": "eligible",
       "design_manifest": "design-manifests.json",
-      "saved_html": "runs/20261207T133457Z/current-bodies/3992739000252299182.html",
-      "current_snapshot": "runs/20261207T133457Z/current-bodies/3992739000252299182.html",
-      "current_sha256": "af75d13615f69b4e3a3e6338705c19b882da51b86d5f67640afed673e82df4de",
-      "last_verified_at": "2026-12-07T13:46:26.749075+00:00",
+      "saved_html": "runs/20261210-warrington-shirley/saved/3992739000252299182.html",
+      "current_snapshot": "runs/20261210-warrington-shirley/saved/3992739000252299182.html",
+      "current_sha256": "4866ec5ed6ae561b61e4955682c9bc09e36fc1edad9bbc544bcc760fbe7e39b0",
+      "last_verified_at": "2026-12-09T19:31:38.150211+00:00",
       "design_status": "approved_batch_saved_verified",
       "mobile_photo_layout": "full_width_above_details_at_620px",
       "price_locations": [],
       "last_price_check_run": "20261209T133527Z",
       "last_price_checked_at": "2026-12-09T13:47:08.948696+00:00",
-      "last_price_check_state": "source_unverified_404"
+      "last_price_check_state": "source_unverified_404",
+      "last_comparison_swap_run": "20261210-warrington-shirley"
     },
     {
       "id": "3992739000252467109",
@@ -4643,9 +4649,9 @@
       "scope": "listing_enquiry",
       "audience": "investor",
       "route_key": null,
-      "sync_enabled": true,
-      "price_check_enabled": true,
-      "price_scope_state": "eligible",
+      "sync_enabled": false,
+      "price_check_enabled": false,
+      "price_scope_state": "user_confirmed_off_site",
       "design_manifest": "design-manifests.json",
       "saved_html": "runs/20261207T133457Z/current-bodies/3992739000252386167.html",
       "current_snapshot": "runs/20261207T133457Z/current-bodies/3992739000252386167.html",
@@ -4656,7 +4662,14 @@
       "price_locations": [],
       "last_price_check_run": "20261209T133527Z",
       "last_price_checked_at": "2026-12-09T13:47:08.948696+00:00",
-      "last_price_check_state": "source_unverified_404"
+      "last_price_check_state": "source_unverified_404",
+      "maintenance_override": {
+        "state": "user_confirmed_off_site",
+        "authority": "Karan10December2026 confirmed no longer on website",
+        "standalone_preserved": true,
+        "registered_route": null,
+        "route_action": "none;no registered route"
+      }
     },
     {
       "id": "3992739000252409216",
@@ -4700,7 +4713,7 @@
       "related_urls": [
         "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
         "https://www.thepropertyfactory.co.nz/property/60-division-street-riccarton-christchurch",
-        "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch"
+        "https://www.thepropertyfactory.co.nz/property/25-shirley-road-shirley-christchurch"
       ],
       "scope": "listing_enquiry",
       "audience": "investor",
@@ -4709,16 +4722,17 @@
       "price_check_enabled": true,
       "price_scope_state": "eligible",
       "design_manifest": "design-manifests.json",
-      "saved_html": "runs/20261207T133457Z/current-bodies/3992739000252413139.html",
-      "current_snapshot": "runs/20261207T133457Z/current-bodies/3992739000252413139.html",
-      "current_sha256": "3f3fe1688f6815bf28b3588bf755b1816feac669f19931e70a634b65fdff26a3",
-      "last_verified_at": "2026-12-07T13:46:26.749075+00:00",
+      "saved_html": "runs/20261210-warrington-shirley/saved/3992739000252413139.html",
+      "current_snapshot": "runs/20261210-warrington-shirley/saved/3992739000252413139.html",
+      "current_sha256": "e3c687616e4c151a1c671d97450aa791e6d50fedc7c414aa31bb299906710c9e",
+      "last_verified_at": "2026-12-09T19:31:38.150211+00:00",
       "design_status": "approved_batch_saved_verified",
       "mobile_photo_layout": "full_width_above_details_at_620px",
       "price_locations": [],
       "last_price_check_run": "20261209T133527Z",
       "last_price_checked_at": "2026-12-09T13:47:08.948696+00:00",
-      "last_price_check_state": "source_unverified_404"
+      "last_price_check_state": "source_unverified_404",
+      "last_comparison_swap_run": "20261210-warrington-shirley"
     },
     {
       "id": "3992739000252334180",
@@ -4731,7 +4745,7 @@
       "related_urls": [
         "https://www.thepropertyfactory.co.nz/property/300-310-manchester-street-christchurch-central-christchurch",
         "https://www.thepropertyfactory.co.nz/property/4-oakridge-street-halswell-christchurch",
-        "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch"
+        "https://www.thepropertyfactory.co.nz/property/25-shirley-road-shirley-christchurch"
       ],
       "scope": "listing_enquiry",
       "audience": "investor",
@@ -4740,16 +4754,17 @@
       "price_check_enabled": true,
       "price_scope_state": "eligible",
       "design_manifest": "design-manifests.json",
-      "saved_html": "runs/20261207T133457Z/current-bodies/3992739000252334180.html",
-      "current_snapshot": "runs/20261207T133457Z/current-bodies/3992739000252334180.html",
-      "current_sha256": "7f585cdc43259d60aeb7434dbba3d322ee8fe8f22df5a45c2e4d94941acd89ce",
-      "last_verified_at": "2026-12-07T13:46:26.749075+00:00",
+      "saved_html": "runs/20261210-warrington-shirley/saved/3992739000252334180.html",
+      "current_snapshot": "runs/20261210-warrington-shirley/saved/3992739000252334180.html",
+      "current_sha256": "abf427699be98a3cef1eaa8cec39e4fb56d9de07d3c7d7ae8764df7d4afba464",
+      "last_verified_at": "2026-12-09T19:31:38.150211+00:00",
       "design_status": "approved_batch_saved_verified",
       "mobile_photo_layout": "full_width_above_details_at_620px",
       "price_locations": [],
       "last_price_check_run": "20261209T133527Z",
       "last_price_checked_at": "2026-12-09T13:47:08.948696+00:00",
-      "last_price_check_state": "source_unverified_404"
+      "last_price_check_state": "source_unverified_404",
+      "last_comparison_swap_run": "20261210-warrington-shirley"
     },
     {
       "id": "3992739000252299187",
@@ -4916,7 +4931,7 @@
       "primary_url": "https://www.thepropertyfactory.co.nz/property/2-eversley-street-waimataitai-timaru",
       "related_urls": [
         "https://www.thepropertyfactory.co.nz/property/4-oakridge-street-halswell-christchurch",
-        "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
+        "https://www.thepropertyfactory.co.nz/property/25-shirley-road-shirley-christchurch",
         "https://www.thepropertyfactory.co.nz/property/11-kain-avenue-fenton-park-rotorua"
       ],
       "scope": "listing_enquiry",
@@ -4925,13 +4940,15 @@
       "sync_enabled": true,
       "price_check_enabled": true,
       "price_scope_state": "eligible",
-      "saved_html": "runs/20261207T203756Z-eversley-rutherford/eversley-owner-saved.html",
-      "current_snapshot": "runs/20261207T203756Z-eversley-rutherford/eversley-owner-saved.html",
-      "current_sha256": "31f828773f704c12a118c408c008170d630074a2f5600e8deb5f59eaa77d2293",
-      "last_verified_at": "2026-12-07T20:52:11.881908+00:00",
+      "saved_html": "runs/20261210-warrington-shirley/saved/3992739000252749042.html",
+      "current_snapshot": "runs/20261210-warrington-shirley/saved/3992739000252749042.html",
+      "current_sha256": "9c99163b02f0f85005ee1ce0146aac8642d4bfb2b4824faa3a421236010f11ce",
+      "last_verified_at": "2026-12-09T19:31:38.150211+00:00",
       "last_price_check_run": "20261209T133527Z",
       "last_price_checked_at": "2026-12-09T13:47:08.948696+00:00",
-      "last_price_check_state": "source_unverified_404"
+      "last_price_check_state": "source_unverified_404",
+      "last_comparison_swap_run": "20261210-warrington-shirley",
+      "price_locations": []
     },
     {
       "id": "3992739000245432756",
@@ -6928,8 +6945,10 @@
     {
       "url": "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
       "checked_at": "2026-12-09T13:37:24.586749+00:00",
-      "status": "exception",
-      "error": "HTTP 404 from source"
+      "status": "user_confirmed_off_site",
+      "error": "HTTP 404 from source",
+      "status_authority": "Karan10December2026;not inferredSold",
+      "replacement_url": "https://www.thepropertyfactory.co.nz/property/25-shirley-road-shirley-christchurch"
     },
     {
       "url": "https://www.thepropertyfactory.co.nz/property/287-barbadoes-street-christchurch-central-christchurch",
@@ -18648,13 +18667,255 @@
       "snapshot_sha256": "d308d3d16bad7902b766986830ab42a2c8b3b905a13c12d4bfdf3c9f5054bfe5",
       "snapshot_redacted": true,
       "snapshot": "runs/20261209T133527Z/listings/vines-estate-swanson-auckland.html"
+    },
+    {
+      "url": "https://www.thepropertyfactory.co.nz/property/25-shirley-road-shirley-christchurch",
+      "final_url": "https://www.thepropertyfactory.co.nz/property/25-shirley-road-shirley-christchurch",
+      "checked_at": "2026-12-09T19:20:06.634975+00:00",
+      "title": "25 Shirley Road, Shirley, Christchurch",
+      "status": "active",
+      "category": "current-properties",
+      "headline_price": {
+        "low": 485000,
+        "high": 625000
+      },
+      "price_locator": "exact primary sidebar / published stock rows",
+      "stock_table": "25 Shirley Road - Wolfbrook",
+      "stock_rows": [
+        {
+          "Car Park": "1 Carpark",
+          "Baths": "1 BA",
+          "Price": 575000,
+          "Beds": "2 BR",
+          "Lot": 92,
+          "Unit/Lot": "3",
+          "Internal": 73.5,
+          "Status": "Sold"
+        },
+        {
+          "Car Park": "1 Carpark",
+          "Baths": "2 BA",
+          "Price": 529000,
+          "Beds": "2 BR",
+          "Lot": 90,
+          "Unit/Lot": "22",
+          "Internal": 77,
+          "Status": "Sold"
+        },
+        {
+          "Car Park": "1 Carpark",
+          "Baths": "2 BA",
+          "Price": 625000,
+          "Beds": "3 BR",
+          "Lot": 119,
+          "Unit/Lot": "13",
+          "Internal": 97,
+          "Status": "Available"
+        },
+        {
+          "Car Park": "1 Carpark",
+          "Baths": "2 BA",
+          "Price": 659000,
+          "Beds": "3 BR",
+          "Lot": 99,
+          "Unit/Lot": "11",
+          "Internal": 97,
+          "Status": "Sold"
+        },
+        {
+          "Car Park": "1 Carpark",
+          "Baths": "2 BA",
+          "Price": 575000,
+          "Beds": "2 BR",
+          "Lot": 77,
+          "Unit/Lot": "16",
+          "Internal": 77,
+          "Status": "Sold"
+        },
+        {
+          "Car Park": "1 Carpark",
+          "Baths": "1 BA",
+          "Price": 589000,
+          "Beds": "2 BR",
+          "Lot": 187,
+          "Unit/Lot": "7",
+          "Internal": 73.5,
+          "Status": "Sold"
+        },
+        {
+          "Car Park": "1 Carpark",
+          "Baths": "1 BA",
+          "Price": 499000,
+          "Beds": "2 BR",
+          "Lot": 71,
+          "Unit/Lot": "6",
+          "Internal": 73.5,
+          "Status": "Sold"
+        },
+        {
+          "Car Park": "1 Carpark",
+          "Baths": "1 BA",
+          "Price": 509000,
+          "Beds": "2 BR",
+          "Lot": 105,
+          "Unit/Lot": "1",
+          "Internal": 75.5,
+          "Status": "Available"
+        },
+        {
+          "Car Park": "1 Carpark",
+          "Baths": "2 BA",
+          "Price": 575000,
+          "Beds": "2 BR",
+          "Lot": 77,
+          "Unit/Lot": "17",
+          "Internal": 76.4,
+          "Status": "Sold"
+        },
+        {
+          "Car Park": "1 Carpark",
+          "Baths": "2 BA",
+          "Price": 515000,
+          "Beds": "2 BR",
+          "Lot": 87,
+          "Unit/Lot": "19",
+          "Internal": 77,
+          "Status": "Available"
+        },
+        {
+          "Car Park": "No Carpark",
+          "Baths": "2 BA",
+          "Price": 515000,
+          "Beds": "2 BR",
+          "Lot": 76,
+          "Unit/Lot": "21",
+          "Internal": 76.4,
+          "Status": "Sold"
+        },
+        {
+          "Car Park": "1 Carpark",
+          "Baths": "2 BA",
+          "Price": 659000,
+          "Beds": "3 BR",
+          "Lot": 90,
+          "Unit/Lot": "10",
+          "Internal": 97,
+          "Status": "Sold"
+        },
+        {
+          "Car Park": "1 Carpark",
+          "Baths": "1 BA",
+          "Price": 485000,
+          "Beds": "2 BR",
+          "Lot": 71,
+          "Unit/Lot": "5",
+          "Internal": 73.5,
+          "Status": "Available"
+        },
+        {
+          "Car Park": "1 Carpark",
+          "Baths": "2 BA",
+          "Price": 599000,
+          "Beds": "2 BR",
+          "Lot": 102,
+          "Unit/Lot": "9",
+          "Internal": 76.4,
+          "Status": "Sold"
+        },
+        {
+          "Car Park": "1 Carpark",
+          "Baths": "2 BA",
+          "Price": 589000,
+          "Beds": "2 BR",
+          "Lot": 92,
+          "Unit/Lot": "18",
+          "Internal": 77,
+          "Status": "Sold"
+        },
+        {
+          "Car Park": "1 Carpark",
+          "Baths": "2 BA",
+          "Price": 519000,
+          "Beds": "2 BR",
+          "Lot": 76,
+          "Unit/Lot": "20",
+          "Internal": 77,
+          "Status": "Sold"
+        },
+        {
+          "Car Park": "1 Carpark",
+          "Baths": "2 BA",
+          "Price": 535000,
+          "Beds": "2 BR",
+          "Lot": 77,
+          "Unit/Lot": "15",
+          "Internal": 77,
+          "Status": "Sold"
+        },
+        {
+          "Car Park": "1 Carpark",
+          "Baths": "2 BA",
+          "Price": 589000,
+          "Beds": "2 BR",
+          "Lot": 97,
+          "Unit/Lot": "14",
+          "Internal": 77,
+          "Status": "Sold"
+        },
+        {
+          "Car Park": "1 Carpark",
+          "Baths": "1 BA",
+          "Price": 505000,
+          "Beds": "2 BR",
+          "Lot": 91,
+          "Unit/Lot": "4",
+          "Internal": 73.5,
+          "Status": "Available"
+        },
+        {
+          "Car Park": "1 Carpark",
+          "Baths": "1 BA",
+          "Price": 519000,
+          "Beds": "2 BR",
+          "Lot": 71,
+          "Unit/Lot": "2",
+          "Internal": 73.5,
+          "Status": "Sold"
+        },
+        {
+          "Car Park": "1 Carpark",
+          "Baths": "2 BA",
+          "Price": 659000,
+          "Beds": "3 BR",
+          "Lot": 104,
+          "Unit/Lot": "12",
+          "Internal": 97,
+          "Status": "Sold"
+        },
+        {
+          "Car Park": "1 Carpark",
+          "Baths": "2 BA",
+          "Price": 535000,
+          "Beds": "2 BR",
+          "Lot": 231,
+          "Unit/Lot": "8",
+          "Internal": 77,
+          "Status": "Available"
+        }
+      ],
+      "stock_error": null,
+      "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
+      "source_sha256": "d12a94cf7fd4d0b5e4231333ebbe7ac277ff41c6314a30860bfe6dac56e2aea8",
+      "snapshot_sha256": "c5e639cceb47f535c5b50065141c21b0c1f7f48db4e279ee569da29602638306",
+      "snapshot_redacted": true,
+      "snapshot": "runs/20261210-warrington-shirley/listings/25-shirley-road-shirley-christchurch.html"
     }
   ],
   "related_mapping": {
     "44 Golf Links Road": [
       "https://www.thepropertyfactory.co.nz/property/103-warden-street-richmond-christchurch",
       "https://www.thepropertyfactory.co.nz/property/104-north-parade-richmond-christchurch",
-      "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch"
+      "https://www.thepropertyfactory.co.nz/property/25-shirley-road-shirley-christchurch"
     ],
     "332 Oxford Terrace": [
       "https://www.thepropertyfactory.co.nz/property/300-310-manchester-street-christchurch-central-christchurch",
@@ -18711,5 +18972,16 @@
   "price_source_policy": "Exact live listing/published stock for the same offered unit or group; source or usage uncertainty is held, never guessed.",
   "scope_note": "Latest 4 Dec instruction: two distinct tasks; current in-use templates and live active properties only. Register records are known mappings, not blanket all-library permission; see active-price-scope.json. Jess column K tags are separate creation requests.",
   "last_sync_run": "20261209T133527Z",
-  "pending_addition_ids": []
+  "pending_addition_ids": [],
+  "suggestion_exclusions": [
+    "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch"
+  ],
+  "approved_comparison_replacements": {
+    "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch": {
+      "url": "https://www.thepropertyfactory.co.nz/property/25-shirley-road-shirley-christchurch",
+      "authority": "Karan10December2026",
+      "run_id": "20261210-warrington-shirley"
+    }
+  },
+  "updated_at": "2026-12-09T19:31:38.150211+00:00"
 }

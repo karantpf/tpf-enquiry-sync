@@ -1,64 +1,141 @@
 {
-  "run_id": "20261209T133527Z",
-  "completed_at": "2026-12-09T13:47:08.948696+00:00",
-  "scope": "Live active properties and confirmed in-use templates; creation separate; historical sweep stopped",
-  "metadata_discovered_including_drafts": 1788,
-  "confirmed_eligible_templates": 65,
-  "eligible_body_covered": 65,
-  "eligible_body_versions_match_fresh_metadata": true,
-  "fresh_full_bodies_read": 3,
-  "additional_scope_hold_bodies_refreshed": 1,
-  "fresh_full_body_reads_total": 4,
-  "reused_matching_full_bodies": 62,
-  "newly_eligible_actual_use_templates": 1,
-  "fresh_external_template_versions_preserved": 2,
-  "mapped_asking_price_templates": 65,
-  "source_verified_price_mapped_templates": 55,
-  "current_static_price_templates_verified": 47,
-  "enquiry_portfolio_templates": 50,
-  "enquiry_price_fields_verified": 190,
-  "enquiry_price_fields_unverified": 10,
-  "exact_unit_asking_price_occurrences_verified": 4,
-  "source_unverified_templates": 10,
-  "nonprice_copy_review_holds": 1,
-  "additional_currency_templates_reviewed": 33,
-  "additional_current_use_no_static_price_templates": 4,
-  "source_listings_checked": 54,
-  "source_active_verified": 52,
-  "source_confirmed_sold": 1,
-  "source_exceptions": 2,
-  "price_edits_applied": 0,
-  "template_updates_applied": 0,
-  "api_price_edits_blocked": 7,
-  "api_blocked_ids": [
-    "3992739000188322344",
-    "3992739000191026200",
-    "3992739000203336109",
-    "3992739000206234913",
-    "3992739000211098161",
-    "3992739000216248174",
-    "3992739000219959636"
-  ],
-  "total_price_templates_blocked": 8,
-  "legacy_price_and_availability_templates_held": 1,
-  "offer_scope_holds": 3,
-  "remaining_current_use_reconciliation_records": 335,
-  "other_current_use_reconciliation_complete": false,
-  "historical_body_sweep_resumed": false,
-  "full_library_audit_complete": false,
-  "new_or_worsened_problems": 1,
-  "sold_out_swaps": 0,
-  "slack_alerts_sent": 1,
-  "new_slack_tasks_created": 0,
-  "old_price_job_paused_confirmed": true,
-  "cloud_owner_active": true,
+  "run_id": "20261210-warrington-shirley",
+  "kind": "user_directed_comparison_replacement",
+  "completed_at": "2026-12-09T19:31:38.150211+00:00",
+  "templates_changed": 9,
+  "replacement": {
+    "slug": "25-shirley-road-shirley-christchurch",
+    "url": "https://www.thepropertyfactory.co.nz/property/25-shirley-road-shirley-christchurch",
+    "city": "Christchurch",
+    "suburb": "Shirley",
+    "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b187840a97d30c609077a48_6b18782d8fc8b62143d77628_25-shirley-road-shirley-christchurch-thumb.jpeg",
+    "price": "$485,000\u2013$625,000",
+    "specs": "2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park",
+    "image_placement": "compare-shirley-image",
+    "text_placement": "compare-shirley",
+    "price_xpath": "//a[contains(@href,\"utm_content=compare-shirley&\")]/following-sibling::p[2]",
+    "source_checked_at": "2026-12-09T19:20:06.634975+00:00",
+    "stock_rows": [
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 625000,
+        "Beds": "3 BR",
+        "Lot": 119,
+        "Unit/Lot": "13",
+        "Internal": 97,
+        "Status": "Available"
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 509000,
+        "Beds": "2 BR",
+        "Lot": 105,
+        "Unit/Lot": "1",
+        "Internal": 75.5,
+        "Status": "Available"
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 515000,
+        "Beds": "2 BR",
+        "Lot": 87,
+        "Unit/Lot": "19",
+        "Internal": 77,
+        "Status": "Available"
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 485000,
+        "Beds": "2 BR",
+        "Lot": 71,
+        "Unit/Lot": "5",
+        "Internal": 73.5,
+        "Status": "Available"
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 505000,
+        "Beds": "2 BR",
+        "Lot": 91,
+        "Unit/Lot": "4",
+        "Internal": 73.5,
+        "Status": "Available"
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 535000,
+        "Beds": "2 BR",
+        "Lot": 231,
+        "Unit/Lot": "8",
+        "Internal": 77,
+        "Status": "Available"
+      }
+    ]
+  },
+  "all_saved_readback_preservation_passed": true,
+  "safe_links_images_passed": true,
+  "desktop_mobile_renders": 18,
+  "static_link_image_occurrences_checked": 207,
+  "standalone_off_site_preserved": "3992739000252386167",
+  "registered_route": null,
+  "eligible_template_count_after": 64,
+  "new_full_portfolio_price_audit": false,
+  "prior_scheduled_audit_run": "20261209T133527Z",
+  "notification_policy": "deduplicated canonical Slack task alert on first missing exact listing;never inferSold",
+  "slack_completion_comment_ts": "1796844636.842469",
   "emails_sent": 0,
-  "test_sends": 0,
-  "new_templates_created": 0,
-  "routing_changes": 0,
-  "generic_fallback_changes": 0,
-  "sheet_modified": false,
-  "notification": "New StageOne campaign has correct prices but Unit1 UnderContract/Unit25 bathroom copy issues; prior source/editor/scope holds unchanged",
-  "next_run": "2026-12-10T14:30:00+13:00",
-  "cloud_environment_attached": true
+  "activation_or_generic_rule_changes": 0,
+  "templates": [
+    {
+      "id": "3992739000251766044",
+      "name": "Enquiry - 300 and 310 Manchester Street - Investor",
+      "zoho_url": "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&action=edit&templateId=3992739000251766044"
+    },
+    {
+      "id": "3992739000251769056",
+      "name": "Enquiry - 44 Golf Links Road - FHB and Owner-Occupier",
+      "zoho_url": "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&action=edit&templateId=3992739000251769056"
+    },
+    {
+      "id": "3992739000251809019",
+      "name": "Enquiry - 4 Oakridge Street - Investor",
+      "zoho_url": "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&action=edit&templateId=3992739000251809019"
+    },
+    {
+      "id": "3992739000252297310",
+      "name": "Enquiry - 34 Hillier Place - Investor",
+      "zoho_url": "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&action=edit&templateId=3992739000252297310"
+    },
+    {
+      "id": "3992739000252299177",
+      "name": "Enquiry - 11 Kain Avenue - Investor",
+      "zoho_url": "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&action=edit&templateId=3992739000252299177"
+    },
+    {
+      "id": "3992739000252299182",
+      "name": "Enquiry - 2 Eversley Street - Investor",
+      "zoho_url": "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&action=edit&templateId=3992739000252299182"
+    },
+    {
+      "id": "3992739000252334180",
+      "name": "Enquiry - 27-29 Kilmarnock Street - Investor",
+      "zoho_url": "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&action=edit&templateId=3992739000252334180"
+    },
+    {
+      "id": "3992739000252413139",
+      "name": "Enquiry - Fitzgerald Lane - Investor",
+      "zoho_url": "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&action=edit&templateId=3992739000252413139"
+    },
+    {
+      "id": "3992739000252749042",
+      "name": "Enquiry - 2 Eversley Street - FHB and Owner-Occupier",
+      "zoho_url": "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&action=edit&templateId=3992739000252749042"
+    }
+  ]
 }

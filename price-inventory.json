@@ -37917,7 +37917,7 @@
         "id": "3992739000000002179"
       },
       "category": "static",
-      "modified_time": "2026-12-07T15:38:07+13:00",
+      "modified_time": "2026-12-09T19:27:20.712Z",
       "content_type": "html",
       "rid": "74300d21-66ad-4c60-8475-e90b1140cf23",
       "price_check_enabled": true,
@@ -37928,7 +37928,7 @@
           "https://www.thepropertyfactory.co.nz/property/300-310-manchester-street-christchurch-central-christchurch",
           "https://www.thepropertyfactory.co.nz/property/27-29-kilmarnock-street-riccarton-christchurch",
           "https://www.thepropertyfactory.co.nz/property/4-oakridge-street-halswell-christchurch",
-          "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch"
+          "https://www.thepropertyfactory.co.nz/property/25-shirley-road-shirley-christchurch"
         ],
         "body_amount_contexts": [
           {
@@ -37961,19 +37961,19 @@
           },
           {
             "value": "$579,000",
-            "context": "rton, Christchurch $599,000\u2013$999,000 2\u20133 beds \u00b7 2 baths \u00b7 Parking options vary by home 4 Oakridge Street \u2192 Halswell, Christchurch $579,000\u2013$629,000 2 beds \u00b7 1 baths \u00b7 Parking options vary by home 28 Warrington Street \u2192 St Albans, Christchurch $569,000\u2013$589,000 2 beds "
+            "context": "rton, Christchurch $599,000\u2013$999,000 2\u20133 beds \u00b7 2 baths \u00b7 Parking options vary by home 4 Oakridge Street \u2192 Halswell, Christchurch $579,000\u2013$629,000 2 beds \u00b7 1 baths \u00b7 Parking options vary by home 25 Shirley Road \u2192 Shirley $485,000\u2013$625,000 2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off"
           },
           {
             "value": "$629,000",
-            "context": "istchurch $599,000\u2013$999,000 2\u20133 beds \u00b7 2 baths \u00b7 Parking options vary by home 4 Oakridge Street \u2192 Halswell, Christchurch $579,000\u2013$629,000 2 beds \u00b7 1 baths \u00b7 Parking options vary by home 28 Warrington Street \u2192 St Albans, Christchurch $569,000\u2013$589,000 2 beds \u00b7 2 baths"
+            "context": "istchurch $599,000\u2013$999,000 2\u20133 beds \u00b7 2 baths \u00b7 Parking options vary by home 4 Oakridge Street \u2192 Halswell, Christchurch $579,000\u2013$629,000 2 beds \u00b7 1 baths \u00b7 Parking options vary by home 25 Shirley Road \u2192 Shirley $485,000\u2013$625,000 2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street c"
           },
           {
-            "value": "$569,000",
-            "context": "ll, Christchurch $579,000\u2013$629,000 2 beds \u00b7 1 baths \u00b7 Parking options vary by home 28 Warrington Street \u2192 St Albans, Christchurch $569,000\u2013$589,000 2 beds \u00b7 2 baths \u00b7 Parking options vary by home Explore more Christchurch homes \u2192 Want to talk through the numbers? What"
+            "value": "$485,000",
+            "context": "ridge Street \u2192 Halswell, Christchurch $579,000\u2013$629,000 2 beds \u00b7 1 baths \u00b7 Parking options vary by home 25 Shirley Road \u2192 Shirley $485,000\u2013$625,000 2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park Explore more Christchurch homes \u2192 Want to talk through the numbers? What wo"
           },
           {
-            "value": "$589,000",
-            "context": "tchurch $579,000\u2013$629,000 2 beds \u00b7 1 baths \u00b7 Parking options vary by home 28 Warrington Street \u2192 St Albans, Christchurch $569,000\u2013$589,000 2 beds \u00b7 2 baths \u00b7 Parking options vary by home Explore more Christchurch homes \u2192 Want to talk through the numbers? What would yo"
+            "value": "$625,000",
+            "context": "eet \u2192 Halswell, Christchurch $579,000\u2013$629,000 2 beds \u00b7 1 baths \u00b7 Parking options vary by home 25 Shirley Road \u2192 Shirley $485,000\u2013$625,000 2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park Explore more Christchurch homes \u2192 Want to talk through the numbers? What would you l"
           }
         ],
         "unmarked_asking_price_contexts": [],
@@ -37986,12 +37986,11 @@
       "price_scope_state": "eligible",
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;7Dec2026 complete Investment Picks investor rollout",
       "price_audit": {
-        "run_id": "20261209T133527Z",
-        "checked_at": "2026-12-09T13:47:08.948696+00:00",
-        "state": "source_unverified_404",
-        "body_cache_reused_at_current_server_version": true,
-        "fresh_current_body_read": false,
-        "source_evidence": "runs/20261209T133527Z/live.json"
+        "run_id": "20261210-warrington-shirley",
+        "checked_at": "2026-12-09T19:31:38.150211+00:00",
+        "state": "replacement_source_verified_only",
+        "source_evidence": "runs/20261210-warrington-shirley/shirley-live.json",
+        "note": "Other saved prices preserved; this directed replacement is not a new full-portfolio price audit"
       },
       "active": true,
       "associated": true,
@@ -38001,6 +38000,14 @@
         "run": "20261207T001523Z-investment-picks-complete",
         "verified_at": "2026-12-07T01:13:12.116670+00:00",
         "mobile_full_width_photos": true
+      },
+      "last_comparison_swap": {
+        "run_id": "20261210-warrington-shirley",
+        "verified_at": "2026-12-09T19:31:38.150211+00:00",
+        "source": "https://www.thepropertyfactory.co.nz/property/25-shirley-road-shirley-christchurch",
+        "replacement_price": "$485,000\u2013$625,000",
+        "outside_card_preserved": true,
+        "saved_qa": "runs/20261210-warrington-shirley/saved-qa.json"
       }
     },
     {
@@ -38446,7 +38453,7 @@
         "id": "3992739000000002179"
       },
       "category": "static",
-      "modified_time": "2026-12-07T15:43:01+13:00",
+      "modified_time": "2026-12-09T19:26:56.142Z",
       "content_type": "html",
       "rid": "8b04666c-e5e4-4564-aff4-8b9a51d403a5",
       "price_check_enabled": true,
@@ -38455,7 +38462,7 @@
         "dynamic_price_merge_fields": [],
         "property_urls": [
           "https://www.thepropertyfactory.co.nz/property/4-oakridge-street-halswell-christchurch",
-          "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
+          "https://www.thepropertyfactory.co.nz/property/25-shirley-road-shirley-christchurch",
           "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
           "https://www.thepropertyfactory.co.nz/property/300-310-manchester-street-christchurch-central-christchurch"
         ],
@@ -38481,20 +38488,20 @@
             "context": "w Expected weekly rent $550\u2013$690 Rental appraisal range Gross yield 5.07%\u20135.21% Before ownership costs Weekly cash flow \u2212$130 to \u2212$119 Estimated weekly shortfall Historical capital growth 4.49% Historical figure; not a forecast Rent, yield and cash flow are indica"
           },
           {
-            "value": "$569,000",
-            "context": "preferred area and priorities. Click any photo or address to see the full details. 28 Warrington Street \u2192 St Albans, Christchurch $569,000\u2013$589,000 2 beds \u00b7 2 baths \u00b7 Parking options vary by home 34 Hillier Place \u2192 Spreydon, Christchurch $559,000\u2013$659,000 2 beds \u00b7 1\u20132"
+            "value": "$485,000",
+            "context": " around your budget, preferred area and priorities. Click any photo or address to see the full details. 25 Shirley Road \u2192 Shirley $485,000\u2013$625,000 2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park 34 Hillier Place \u2192 Spreydon, Christchurch $559,000\u2013$659,000 2 beds \u00b7 1\u20132 ba"
           },
           {
-            "value": "$589,000",
-            "context": " area and priorities. Click any photo or address to see the full details. 28 Warrington Street \u2192 St Albans, Christchurch $569,000\u2013$589,000 2 beds \u00b7 2 baths \u00b7 Parking options vary by home 34 Hillier Place \u2192 Spreydon, Christchurch $559,000\u2013$659,000 2 beds \u00b7 1\u20132 baths \u00b7 "
+            "value": "$625,000",
+            "context": "our budget, preferred area and priorities. Click any photo or address to see the full details. 25 Shirley Road \u2192 Shirley $485,000\u2013$625,000 2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park 34 Hillier Place \u2192 Spreydon, Christchurch $559,000\u2013$659,000 2 beds \u00b7 1\u20132 baths \u00b7 Par"
           },
           {
             "value": "$559,000",
-            "context": " Albans, Christchurch $569,000\u2013$589,000 2 beds \u00b7 2 baths \u00b7 Parking options vary by home 34 Hillier Place \u2192 Spreydon, Christchurch $559,000\u2013$659,000 2 beds \u00b7 1\u20132 baths \u00b7 Parking options vary by home 300 & 310 Manchester Street \u2192 Christchurch Central, Christchurch $599,"
+            "context": "5 Shirley Road \u2192 Shirley $485,000\u2013$625,000 2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park 34 Hillier Place \u2192 Spreydon, Christchurch $559,000\u2013$659,000 2 beds \u00b7 1\u20132 baths \u00b7 Parking options vary by home 300 & 310 Manchester Street \u2192 Christchurch Central, Christchurch $599,"
           },
           {
             "value": "$659,000",
-            "context": "Christchurch $569,000\u2013$589,000 2 beds \u00b7 2 baths \u00b7 Parking options vary by home 34 Hillier Place \u2192 Spreydon, Christchurch $559,000\u2013$659,000 2 beds \u00b7 1\u20132 baths \u00b7 Parking options vary by home 300 & 310 Manchester Street \u2192 Christchurch Central, Christchurch $599,000\u2013$1,19"
+            "context": " Road \u2192 Shirley $485,000\u2013$625,000 2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park 34 Hillier Place \u2192 Spreydon, Christchurch $559,000\u2013$659,000 2 beds \u00b7 1\u20132 baths \u00b7 Parking options vary by home 300 & 310 Manchester Street \u2192 Christchurch Central, Christchurch $599,000\u2013$1,19"
           },
           {
             "value": "$599,000",
@@ -38515,12 +38522,11 @@
       "price_scope_state": "eligible",
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;7Dec2026 complete Investment Picks investor rollout",
       "price_audit": {
-        "run_id": "20261209T133527Z",
-        "checked_at": "2026-12-09T13:47:08.948696+00:00",
-        "state": "source_unverified_404",
-        "body_cache_reused_at_current_server_version": true,
-        "fresh_current_body_read": false,
-        "source_evidence": "runs/20261209T133527Z/live.json"
+        "run_id": "20261210-warrington-shirley",
+        "checked_at": "2026-12-09T19:31:38.150211+00:00",
+        "state": "replacement_source_verified_only",
+        "source_evidence": "runs/20261210-warrington-shirley/shirley-live.json",
+        "note": "Other saved prices preserved; this directed replacement is not a new full-portfolio price audit"
       },
       "active": true,
       "associated": true,
@@ -38530,6 +38536,14 @@
         "run": "20261207T001523Z-investment-picks-complete",
         "verified_at": "2026-12-07T01:13:12.116670+00:00",
         "mobile_full_width_photos": true
+      },
+      "last_comparison_swap": {
+        "run_id": "20261210-warrington-shirley",
+        "verified_at": "2026-12-09T19:31:38.150211+00:00",
+        "source": "https://www.thepropertyfactory.co.nz/property/25-shirley-road-shirley-christchurch",
+        "replacement_price": "$485,000\u2013$625,000",
+        "outside_card_preserved": true,
+        "saved_qa": "runs/20261210-warrington-shirley/saved-qa.json"
       }
     },
     {
@@ -38545,7 +38559,7 @@
         "id": "3992739000000002179"
       },
       "category": "static",
-      "modified_time": "2026-12-09T21:52:32+13:00",
+      "modified_time": "2026-12-09T19:23:29.795Z",
       "content_type": "html",
       "rid": "3c695063-5f82-4a64-a093-fcf145bc1161",
       "price_check_enabled": true,
@@ -38556,7 +38570,7 @@
           "https://www.thepropertyfactory.co.nz/property/44-golf-links-road-shirley-christchurch",
           "https://www.thepropertyfactory.co.nz/property/103-warden-street-richmond-christchurch",
           "https://www.thepropertyfactory.co.nz/property/104-north-parade-richmond-christchurch",
-          "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch"
+          "https://www.thepropertyfactory.co.nz/property/25-shirley-road-shirley-christchurch"
         ],
         "body_amount_contexts": [
           {
@@ -38573,19 +38587,19 @@
           },
           {
             "value": "$599,000",
-            "context": " details. 103 Warden Street \u2192 Richmond $499,000\u2013$639,000 2 beds \u00b7 1 bath no dedicated park / 1 garage 104 North Parade \u2192 Richmond $599,000\u2013$659,000 2 beds \u00b7 2 baths 1 off-street car park / 1 garage 28 Warrington Street \u2192 St Albans $569,000\u2013$589,000 2 beds \u00b7 2 baths no"
+            "context": " details. 103 Warden Street \u2192 Richmond $499,000\u2013$639,000 2 beds \u00b7 1 bath no dedicated park / 1 garage 104 North Parade \u2192 Richmond $599,000\u2013$659,000 2 beds \u00b7 2 baths 1 off-street car park / 1 garage 25 Shirley Road \u2192 Shirley $485,000\u2013$625,000 2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 o"
           },
           {
             "value": "$659,000",
-            "context": " 103 Warden Street \u2192 Richmond $499,000\u2013$639,000 2 beds \u00b7 1 bath no dedicated park / 1 garage 104 North Parade \u2192 Richmond $599,000\u2013$659,000 2 beds \u00b7 2 baths 1 off-street car park / 1 garage 28 Warrington Street \u2192 St Albans $569,000\u2013$589,000 2 beds \u00b7 2 baths no dedicate"
+            "context": " 103 Warden Street \u2192 Richmond $499,000\u2013$639,000 2 beds \u00b7 1 bath no dedicated park / 1 garage 104 North Parade \u2192 Richmond $599,000\u2013$659,000 2 beds \u00b7 2 baths 1 off-street car park / 1 garage 25 Shirley Road \u2192 Shirley $485,000\u2013$625,000 2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street"
           },
           {
-            "value": "$569,000",
-            "context": " 104 North Parade \u2192 Richmond $599,000\u2013$659,000 2 beds \u00b7 2 baths 1 off-street car park / 1 garage 28 Warrington Street \u2192 St Albans $569,000\u2013$589,000 2 beds \u00b7 2 baths no dedicated park / 1 off-street car park Explore more Christchurch homes \u2192 Tell me what would suit you"
+            "value": "$485,000",
+            "context": " garage 104 North Parade \u2192 Richmond $599,000\u2013$659,000 2 beds \u00b7 2 baths 1 off-street car park / 1 garage 25 Shirley Road \u2192 Shirley $485,000\u2013$625,000 2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park Explore more Christchurch homes \u2192 Tell me what would suit you. What matters"
           },
           {
-            "value": "$589,000",
-            "context": "h Parade \u2192 Richmond $599,000\u2013$659,000 2 beds \u00b7 2 baths 1 off-street car park / 1 garage 28 Warrington Street \u2192 St Albans $569,000\u2013$589,000 2 beds \u00b7 2 baths no dedicated park / 1 off-street car park Explore more Christchurch homes \u2192 Tell me what would suit you. What ma"
+            "value": "$625,000",
+            "context": "04 North Parade \u2192 Richmond $599,000\u2013$659,000 2 beds \u00b7 2 baths 1 off-street car park / 1 garage 25 Shirley Road \u2192 Shirley $485,000\u2013$625,000 2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park Explore more Christchurch homes \u2192 Tell me what would suit you. What matters most to "
           }
         ],
         "unmarked_asking_price_contexts": [],
@@ -38599,12 +38613,11 @@
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan in this task; route activation is separately gated",
       "metadata_reconciled_from_newer_full_read": true,
       "price_audit": {
-        "run_id": "20261209T133527Z",
-        "checked_at": "2026-12-09T13:47:08.948696+00:00",
-        "state": "source_unverified_404",
-        "body_cache_reused_at_current_server_version": false,
-        "fresh_current_body_read": true,
-        "source_evidence": "runs/20261209T133527Z/live.json"
+        "run_id": "20261210-warrington-shirley",
+        "checked_at": "2026-12-09T19:31:38.150211+00:00",
+        "state": "replacement_source_verified_only",
+        "source_evidence": "runs/20261210-warrington-shirley/shirley-live.json",
+        "note": "Other saved prices preserved; this directed replacement is not a new full-portfolio price audit"
       },
       "active": true,
       "associated": true,
@@ -38615,6 +38628,14 @@
         "verified_at": "2026-12-07T00:07:57.353728+00:00",
         "mobile_full_width_photos": true,
         "prices_preserved": true
+      },
+      "last_comparison_swap": {
+        "run_id": "20261210-warrington-shirley",
+        "verified_at": "2026-12-09T19:31:38.150211+00:00",
+        "source": "https://www.thepropertyfactory.co.nz/property/25-shirley-road-shirley-christchurch",
+        "replacement_price": "$485,000\u2013$625,000",
+        "outside_card_preserved": true,
+        "saved_qa": "runs/20261210-warrington-shirley/saved-qa.json"
       }
     },
     {
@@ -62156,7 +62177,7 @@
       "id": "3992739000252299177",
       "name": "Enquiry - 11 Kain Avenue - Investor",
       "subject": "11 Kain Avenue, Rotorua | Investment Inquiry",
-      "modified_time": "2026-12-07T15:46:14+13:00",
+      "modified_time": "2026-12-09T19:24:51.908Z",
       "folder": {
         "name": "Dans Folder",
         "id": "3992739000110561098"
@@ -62174,7 +62195,7 @@
         "dynamic_price_merge_fields": [],
         "property_urls": [
           "https://www.thepropertyfactory.co.nz/property/11-kain-avenue-fenton-park-rotorua",
-          "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
+          "https://www.thepropertyfactory.co.nz/property/25-shirley-road-shirley-christchurch",
           "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
           "https://www.thepropertyfactory.co.nz/property/6-8-lyndon-place-manurewa-auckland"
         ],
@@ -62196,20 +62217,20 @@
             "context": "estment overview Expected weekly rent $580\u2013$600 Rental appraisal range Gross yield 5.43% Before ownership costs Weekly cash flow \u2212$135 Estimated weekly shortfall Historical capital growth 7.55% Historical figure; not a forecast Rent, yield and cash flow are indica"
           },
           {
-            "value": "$569,000",
-            "context": "preferred area and priorities. Click any photo or address to see the full details. 28 Warrington Street \u2192 St Albans, Christchurch $569,000\u2013$589,000 2 beds \u00b7 2 baths \u00b7 Parking options vary by home 34 Hillier Place \u2192 Spreydon, Christchurch $559,000\u2013$659,000 2 beds \u00b7 1\u20132"
+            "value": "$485,000",
+            "context": " around your budget, preferred area and priorities. Click any photo or address to see the full details. 25 Shirley Road \u2192 Shirley $485,000\u2013$625,000 2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park 34 Hillier Place \u2192 Spreydon, Christchurch $559,000\u2013$659,000 2 beds \u00b7 1\u20132 ba"
           },
           {
-            "value": "$589,000",
-            "context": " area and priorities. Click any photo or address to see the full details. 28 Warrington Street \u2192 St Albans, Christchurch $569,000\u2013$589,000 2 beds \u00b7 2 baths \u00b7 Parking options vary by home 34 Hillier Place \u2192 Spreydon, Christchurch $559,000\u2013$659,000 2 beds \u00b7 1\u20132 baths \u00b7 "
+            "value": "$625,000",
+            "context": "our budget, preferred area and priorities. Click any photo or address to see the full details. 25 Shirley Road \u2192 Shirley $485,000\u2013$625,000 2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park 34 Hillier Place \u2192 Spreydon, Christchurch $559,000\u2013$659,000 2 beds \u00b7 1\u20132 baths \u00b7 Par"
           },
           {
             "value": "$559,000",
-            "context": " Albans, Christchurch $569,000\u2013$589,000 2 beds \u00b7 2 baths \u00b7 Parking options vary by home 34 Hillier Place \u2192 Spreydon, Christchurch $559,000\u2013$659,000 2 beds \u00b7 1\u20132 baths \u00b7 Parking options vary by home 6 & 8 Lyndon Place \u2192 Manurewa, Auckland $559,000\u2013$699,000 2\u20133 beds \u00b7 2"
+            "context": "5 Shirley Road \u2192 Shirley $485,000\u2013$625,000 2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park 34 Hillier Place \u2192 Spreydon, Christchurch $559,000\u2013$659,000 2 beds \u00b7 1\u20132 baths \u00b7 Parking options vary by home 6 & 8 Lyndon Place \u2192 Manurewa, Auckland $559,000\u2013$699,000 2\u20133 beds \u00b7 2"
           },
           {
             "value": "$659,000",
-            "context": "Christchurch $569,000\u2013$589,000 2 beds \u00b7 2 baths \u00b7 Parking options vary by home 34 Hillier Place \u2192 Spreydon, Christchurch $559,000\u2013$659,000 2 beds \u00b7 1\u20132 baths \u00b7 Parking options vary by home 6 & 8 Lyndon Place \u2192 Manurewa, Auckland $559,000\u2013$699,000 2\u20133 beds \u00b7 2\u20132.5 bath"
+            "context": " Road \u2192 Shirley $485,000\u2013$625,000 2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park 34 Hillier Place \u2192 Spreydon, Christchurch $559,000\u2013$659,000 2 beds \u00b7 1\u20132 baths \u00b7 Parking options vary by home 6 & 8 Lyndon Place \u2192 Manurewa, Auckland $559,000\u2013$699,000 2\u20133 beds \u00b7 2\u20132.5 bath"
           },
           {
             "value": "$559,000",
@@ -62230,12 +62251,11 @@
       "price_check_enabled": true,
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;7Dec2026 complete Investment Picks investor rollout",
       "price_audit": {
-        "run_id": "20261209T133527Z",
-        "checked_at": "2026-12-09T13:47:08.948696+00:00",
-        "state": "source_unverified_404",
-        "body_cache_reused_at_current_server_version": true,
-        "fresh_current_body_read": false,
-        "source_evidence": "runs/20261209T133527Z/live.json"
+        "run_id": "20261210-warrington-shirley",
+        "checked_at": "2026-12-09T19:31:38.150211+00:00",
+        "state": "replacement_source_verified_only",
+        "source_evidence": "runs/20261210-warrington-shirley/shirley-live.json",
+        "note": "Other saved prices preserved; this directed replacement is not a new full-portfolio price audit"
       },
       "last_design_update": {
         "run": "20261207T001523Z-investment-picks-complete",
@@ -62245,7 +62265,15 @@
       "active": true,
       "associated": false,
       "last_used_time": null,
-      "discovered_in_current_run": true
+      "discovered_in_current_run": true,
+      "last_comparison_swap": {
+        "run_id": "20261210-warrington-shirley",
+        "verified_at": "2026-12-09T19:31:38.150211+00:00",
+        "source": "https://www.thepropertyfactory.co.nz/property/25-shirley-road-shirley-christchurch",
+        "replacement_price": "$485,000\u2013$625,000",
+        "outside_card_preserved": true,
+        "saved_qa": "runs/20261210-warrington-shirley/saved-qa.json"
+      }
     },
     {
       "id": "3992739000252300184",
@@ -62449,7 +62477,7 @@
       "id": "3992739000252297310",
       "name": "Enquiry - 34 Hillier Place - Investor",
       "subject": "34 Hillier Place, Christchurch | Investment Inquiry",
-      "modified_time": "2026-12-07T15:44:45+13:00",
+      "modified_time": "2026-12-09T19:26:13.298Z",
       "folder": {
         "name": "Dans Folder",
         "id": "3992739000110561098"
@@ -62469,7 +62497,7 @@
           "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
           "https://www.thepropertyfactory.co.nz/property/fitzgerald-lane-lincoln",
           "https://www.thepropertyfactory.co.nz/property/60-division-street-riccarton-christchurch",
-          "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch"
+          "https://www.thepropertyfactory.co.nz/property/25-shirley-road-shirley-christchurch"
         ],
         "body_amount_contexts": [
           {
@@ -62502,19 +62530,19 @@
           },
           {
             "value": "$550,000",
-            "context": "ln, Christchurch $559,000\u2013$769,000 2\u20134 beds \u00b7 2 baths \u00b7 Parking options vary by home 60 Division Street \u2192 Riccarton, Christchurch $550,000\u2013$575,000 2 beds \u00b7 1.5 baths \u00b7 Parking options vary by home 28 Warrington Street \u2192 St Albans, Christchurch $569,000\u2013$589,000 2 bed"
+            "context": "ln, Christchurch $559,000\u2013$769,000 2\u20134 beds \u00b7 2 baths \u00b7 Parking options vary by home 60 Division Street \u2192 Riccarton, Christchurch $550,000\u2013$575,000 2 beds \u00b7 1.5 baths \u00b7 Parking options vary by home 25 Shirley Road \u2192 Shirley $485,000\u2013$625,000 2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 o"
           },
           {
             "value": "$575,000",
-            "context": "tchurch $559,000\u2013$769,000 2\u20134 beds \u00b7 2 baths \u00b7 Parking options vary by home 60 Division Street \u2192 Riccarton, Christchurch $550,000\u2013$575,000 2 beds \u00b7 1.5 baths \u00b7 Parking options vary by home 28 Warrington Street \u2192 St Albans, Christchurch $569,000\u2013$589,000 2 beds \u00b7 2 bat"
+            "context": "tchurch $559,000\u2013$769,000 2\u20134 beds \u00b7 2 baths \u00b7 Parking options vary by home 60 Division Street \u2192 Riccarton, Christchurch $550,000\u2013$575,000 2 beds \u00b7 1.5 baths \u00b7 Parking options vary by home 25 Shirley Road \u2192 Shirley $485,000\u2013$625,000 2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street"
           },
           {
-            "value": "$569,000",
-            "context": ", Christchurch $550,000\u2013$575,000 2 beds \u00b7 1.5 baths \u00b7 Parking options vary by home 28 Warrington Street \u2192 St Albans, Christchurch $569,000\u2013$589,000 2 beds \u00b7 2 baths \u00b7 Parking options vary by home Explore more Christchurch homes \u2192 Want to talk through the numbers? What"
+            "value": "$485,000",
+            "context": "on Street \u2192 Riccarton, Christchurch $550,000\u2013$575,000 2 beds \u00b7 1.5 baths \u00b7 Parking options vary by home 25 Shirley Road \u2192 Shirley $485,000\u2013$625,000 2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park Explore more Christchurch homes \u2192 Want to talk through the numbers? What wo"
           },
           {
-            "value": "$589,000",
-            "context": "hurch $550,000\u2013$575,000 2 beds \u00b7 1.5 baths \u00b7 Parking options vary by home 28 Warrington Street \u2192 St Albans, Christchurch $569,000\u2013$589,000 2 beds \u00b7 2 baths \u00b7 Parking options vary by home Explore more Christchurch homes \u2192 Want to talk through the numbers? What would yo"
+            "value": "$625,000",
+            "context": " \u2192 Riccarton, Christchurch $550,000\u2013$575,000 2 beds \u00b7 1.5 baths \u00b7 Parking options vary by home 25 Shirley Road \u2192 Shirley $485,000\u2013$625,000 2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park Explore more Christchurch homes \u2192 Want to talk through the numbers? What would you l"
           }
         ],
         "unmarked_asking_price_contexts": [],
@@ -62527,12 +62555,11 @@
       "price_check_enabled": true,
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;7Dec2026 complete Investment Picks investor rollout",
       "price_audit": {
-        "run_id": "20261209T133527Z",
-        "checked_at": "2026-12-09T13:47:08.948696+00:00",
-        "state": "source_unverified_404",
-        "body_cache_reused_at_current_server_version": true,
-        "fresh_current_body_read": false,
-        "source_evidence": "runs/20261209T133527Z/live.json"
+        "run_id": "20261210-warrington-shirley",
+        "checked_at": "2026-12-09T19:31:38.150211+00:00",
+        "state": "replacement_source_verified_only",
+        "source_evidence": "runs/20261210-warrington-shirley/shirley-live.json",
+        "note": "Other saved prices preserved; this directed replacement is not a new full-portfolio price audit"
       },
       "last_design_update": {
         "run": "20261207T001523Z-investment-picks-complete",
@@ -62542,7 +62569,15 @@
       "active": true,
       "associated": false,
       "last_used_time": null,
-      "discovered_in_current_run": true
+      "discovered_in_current_run": true,
+      "last_comparison_swap": {
+        "run_id": "20261210-warrington-shirley",
+        "verified_at": "2026-12-09T19:31:38.150211+00:00",
+        "source": "https://www.thepropertyfactory.co.nz/property/25-shirley-road-shirley-christchurch",
+        "replacement_price": "$485,000\u2013$625,000",
+        "outside_card_preserved": true,
+        "saved_qa": "runs/20261210-warrington-shirley/saved-qa.json"
+      }
     },
     {
       "id": "3992739000252334175",
@@ -62924,7 +62959,7 @@
       "id": "3992739000252299182",
       "name": "Enquiry - 2 Eversley Street - Investor",
       "subject": "2 Eversley Street, Timaru | Investment Inquiry",
-      "modified_time": "2026-12-07T15:43:24+13:00",
+      "modified_time": "2026-12-09T19:26:34.401Z",
       "folder": {
         "name": "Dans Folder",
         "id": "3992739000110561098"
@@ -62943,7 +62978,7 @@
         "property_urls": [
           "https://www.thepropertyfactory.co.nz/property/2-eversley-street-waimataitai-timaru",
           "https://www.thepropertyfactory.co.nz/property/4-oakridge-street-halswell-christchurch",
-          "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
+          "https://www.thepropertyfactory.co.nz/property/25-shirley-road-shirley-christchurch",
           "https://www.thepropertyfactory.co.nz/property/11-kain-avenue-fenton-park-rotorua"
         ],
         "body_amount_contexts": [
@@ -62965,23 +63000,23 @@
           },
           {
             "value": "$579,000",
-            "context": "et, preferred area and priorities. Click any photo or address to see the full details. 4 Oakridge Street \u2192 Halswell, Christchurch $579,000\u2013$629,000 2 beds \u00b7 1 baths \u00b7 Parking options vary by home 28 Warrington Street \u2192 St Albans, Christchurch $569,000\u2013$589,000 2 beds "
+            "context": "et, preferred area and priorities. Click any photo or address to see the full details. 4 Oakridge Street \u2192 Halswell, Christchurch $579,000\u2013$629,000 2 beds \u00b7 1 baths \u00b7 Parking options vary by home 25 Shirley Road \u2192 Shirley $485,000\u2013$625,000 2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off"
           },
           {
             "value": "$629,000",
-            "context": "rred area and priorities. Click any photo or address to see the full details. 4 Oakridge Street \u2192 Halswell, Christchurch $579,000\u2013$629,000 2 beds \u00b7 1 baths \u00b7 Parking options vary by home 28 Warrington Street \u2192 St Albans, Christchurch $569,000\u2013$589,000 2 beds \u00b7 2 baths"
+            "context": "rred area and priorities. Click any photo or address to see the full details. 4 Oakridge Street \u2192 Halswell, Christchurch $579,000\u2013$629,000 2 beds \u00b7 1 baths \u00b7 Parking options vary by home 25 Shirley Road \u2192 Shirley $485,000\u2013$625,000 2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street c"
           },
           {
-            "value": "$569,000",
-            "context": "ll, Christchurch $579,000\u2013$629,000 2 beds \u00b7 1 baths \u00b7 Parking options vary by home 28 Warrington Street \u2192 St Albans, Christchurch $569,000\u2013$589,000 2 beds \u00b7 2 baths \u00b7 Parking options vary by home 11 Kain Avenue \u2192 Fenton Park, Rotorua $565,000 2 beds \u00b7 1 baths \u00b7 1 car "
+            "value": "$485,000",
+            "context": "ridge Street \u2192 Halswell, Christchurch $579,000\u2013$629,000 2 beds \u00b7 1 baths \u00b7 Parking options vary by home 25 Shirley Road \u2192 Shirley $485,000\u2013$625,000 2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park 11 Kain Avenue \u2192 Fenton Park, Rotorua $565,000 2 beds \u00b7 1 baths \u00b7 1 car par"
           },
           {
-            "value": "$589,000",
-            "context": "tchurch $579,000\u2013$629,000 2 beds \u00b7 1 baths \u00b7 Parking options vary by home 28 Warrington Street \u2192 St Albans, Christchurch $569,000\u2013$589,000 2 beds \u00b7 2 baths \u00b7 Parking options vary by home 11 Kain Avenue \u2192 Fenton Park, Rotorua $565,000 2 beds \u00b7 1 baths \u00b7 1 car park Expl"
+            "value": "$625,000",
+            "context": "eet \u2192 Halswell, Christchurch $579,000\u2013$629,000 2 beds \u00b7 1 baths \u00b7 Parking options vary by home 25 Shirley Road \u2192 Shirley $485,000\u2013$625,000 2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park 11 Kain Avenue \u2192 Fenton Park, Rotorua $565,000 2 beds \u00b7 1 baths \u00b7 1 car park Explore"
           },
           {
             "value": "$565,000",
-            "context": "\u2192 St Albans, Christchurch $569,000\u2013$589,000 2 beds \u00b7 2 baths \u00b7 Parking options vary by home 11 Kain Avenue \u2192 Fenton Park, Rotorua $565,000 2 beds \u00b7 1 baths \u00b7 1 car park Explore more homes \u2192 Want to talk through the numbers? What would you like to understand first? Jus"
+            "context": "me 25 Shirley Road \u2192 Shirley $485,000\u2013$625,000 2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park 11 Kain Avenue \u2192 Fenton Park, Rotorua $565,000 2 beds \u00b7 1 baths \u00b7 1 car park Explore more homes \u2192 Want to talk through the numbers? What would you like to understand first? Jus"
           }
         ],
         "unmarked_asking_price_contexts": [],
@@ -62994,12 +63029,11 @@
       "price_check_enabled": true,
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;7Dec2026 complete Investment Picks investor rollout",
       "price_audit": {
-        "run_id": "20261209T133527Z",
-        "checked_at": "2026-12-09T13:47:08.948696+00:00",
-        "state": "source_unverified_404",
-        "body_cache_reused_at_current_server_version": true,
-        "fresh_current_body_read": false,
-        "source_evidence": "runs/20261209T133527Z/live.json"
+        "run_id": "20261210-warrington-shirley",
+        "checked_at": "2026-12-09T19:31:38.150211+00:00",
+        "state": "replacement_source_verified_only",
+        "source_evidence": "runs/20261210-warrington-shirley/shirley-live.json",
+        "note": "Other saved prices preserved; this directed replacement is not a new full-portfolio price audit"
       },
       "last_design_update": {
         "run": "20261207T001523Z-investment-picks-complete",
@@ -63009,7 +63043,15 @@
       "active": true,
       "associated": true,
       "last_used_time": null,
-      "discovered_in_current_run": true
+      "discovered_in_current_run": true,
+      "last_comparison_swap": {
+        "run_id": "20261210-warrington-shirley",
+        "verified_at": "2026-12-09T19:31:38.150211+00:00",
+        "source": "https://www.thepropertyfactory.co.nz/property/25-shirley-road-shirley-christchurch",
+        "replacement_price": "$485,000\u2013$625,000",
+        "outside_card_preserved": true,
+        "saved_qa": "runs/20261210-warrington-shirley/saved-qa.json"
+      }
     },
     {
       "id": "3992739000252467109",
@@ -63176,8 +63218,8 @@
         "requires_price_mapping": true,
         "classification": "price_contexts_need_asking_price_scope_review"
       },
-      "price_scope_state": "eligible",
-      "price_check_enabled": true,
+      "price_scope_state": "user_confirmed_off_site",
+      "price_check_enabled": false,
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;7Dec2026 complete Investment Picks investor rollout",
       "price_audit": {
         "run_id": "20261209T133527Z",
@@ -63195,7 +63237,14 @@
       "active": true,
       "associated": false,
       "last_used_time": null,
-      "discovered_in_current_run": true
+      "discovered_in_current_run": true,
+      "maintenance_override": {
+        "state": "user_confirmed_off_site",
+        "authority": "Karan10December2026 confirmed no longer on website",
+        "standalone_preserved": true,
+        "registered_route": null,
+        "route_action": "none;no registered route"
+      }
     },
     {
       "id": "3992739000252409216",
@@ -63296,7 +63345,7 @@
       "id": "3992739000252413139",
       "name": "Enquiry - Fitzgerald Lane - Investor",
       "subject": "Fitzgerald Lane, Christchurch | Investment Inquiry",
-      "modified_time": "2026-12-07T15:37:21+13:00",
+      "modified_time": "2026-12-09T19:27:43.937Z",
       "folder": {
         "name": "Dans Folder",
         "id": "3992739000110561098"
@@ -63316,7 +63365,7 @@
           "https://www.thepropertyfactory.co.nz/property/fitzgerald-lane-lincoln",
           "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
           "https://www.thepropertyfactory.co.nz/property/60-division-street-riccarton-christchurch",
-          "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch"
+          "https://www.thepropertyfactory.co.nz/property/25-shirley-road-shirley-christchurch"
         ],
         "body_amount_contexts": [
           {
@@ -63349,19 +63398,19 @@
           },
           {
             "value": "$550,000",
-            "context": "on, Christchurch $559,000\u2013$659,000 2 beds \u00b7 1\u20132 baths \u00b7 Parking options vary by home 60 Division Street \u2192 Riccarton, Christchurch $550,000\u2013$575,000 2 beds \u00b7 1.5 baths \u00b7 Parking options vary by home 28 Warrington Street \u2192 St Albans, Christchurch $569,000\u2013$589,000 2 bed"
+            "context": "on, Christchurch $559,000\u2013$659,000 2 beds \u00b7 1\u20132 baths \u00b7 Parking options vary by home 60 Division Street \u2192 Riccarton, Christchurch $550,000\u2013$575,000 2 beds \u00b7 1.5 baths \u00b7 Parking options vary by home 25 Shirley Road \u2192 Shirley $485,000\u2013$625,000 2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 o"
           },
           {
             "value": "$575,000",
-            "context": "tchurch $559,000\u2013$659,000 2 beds \u00b7 1\u20132 baths \u00b7 Parking options vary by home 60 Division Street \u2192 Riccarton, Christchurch $550,000\u2013$575,000 2 beds \u00b7 1.5 baths \u00b7 Parking options vary by home 28 Warrington Street \u2192 St Albans, Christchurch $569,000\u2013$589,000 2 beds \u00b7 2 bat"
+            "context": "tchurch $559,000\u2013$659,000 2 beds \u00b7 1\u20132 baths \u00b7 Parking options vary by home 60 Division Street \u2192 Riccarton, Christchurch $550,000\u2013$575,000 2 beds \u00b7 1.5 baths \u00b7 Parking options vary by home 25 Shirley Road \u2192 Shirley $485,000\u2013$625,000 2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street"
           },
           {
-            "value": "$569,000",
-            "context": ", Christchurch $550,000\u2013$575,000 2 beds \u00b7 1.5 baths \u00b7 Parking options vary by home 28 Warrington Street \u2192 St Albans, Christchurch $569,000\u2013$589,000 2 beds \u00b7 2 baths \u00b7 Parking options vary by home Explore more Christchurch homes \u2192 Want to talk through the numbers? What"
+            "value": "$485,000",
+            "context": "on Street \u2192 Riccarton, Christchurch $550,000\u2013$575,000 2 beds \u00b7 1.5 baths \u00b7 Parking options vary by home 25 Shirley Road \u2192 Shirley $485,000\u2013$625,000 2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park Explore more Christchurch homes \u2192 Want to talk through the numbers? What wo"
           },
           {
-            "value": "$589,000",
-            "context": "hurch $550,000\u2013$575,000 2 beds \u00b7 1.5 baths \u00b7 Parking options vary by home 28 Warrington Street \u2192 St Albans, Christchurch $569,000\u2013$589,000 2 beds \u00b7 2 baths \u00b7 Parking options vary by home Explore more Christchurch homes \u2192 Want to talk through the numbers? What would yo"
+            "value": "$625,000",
+            "context": " \u2192 Riccarton, Christchurch $550,000\u2013$575,000 2 beds \u00b7 1.5 baths \u00b7 Parking options vary by home 25 Shirley Road \u2192 Shirley $485,000\u2013$625,000 2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park Explore more Christchurch homes \u2192 Want to talk through the numbers? What would you l"
           }
         ],
         "unmarked_asking_price_contexts": [],
@@ -63374,12 +63423,11 @@
       "price_check_enabled": true,
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;7Dec2026 complete Investment Picks investor rollout",
       "price_audit": {
-        "run_id": "20261209T133527Z",
-        "checked_at": "2026-12-09T13:47:08.948696+00:00",
-        "state": "source_unverified_404",
-        "body_cache_reused_at_current_server_version": true,
-        "fresh_current_body_read": false,
-        "source_evidence": "runs/20261209T133527Z/live.json"
+        "run_id": "20261210-warrington-shirley",
+        "checked_at": "2026-12-09T19:31:38.150211+00:00",
+        "state": "replacement_source_verified_only",
+        "source_evidence": "runs/20261210-warrington-shirley/shirley-live.json",
+        "note": "Other saved prices preserved; this directed replacement is not a new full-portfolio price audit"
       },
       "last_design_update": {
         "run": "20261207T001523Z-investment-picks-complete",
@@ -63389,13 +63437,21 @@
       "active": true,
       "associated": false,
       "last_used_time": null,
-      "discovered_in_current_run": true
+      "discovered_in_current_run": true,
+      "last_comparison_swap": {
+        "run_id": "20261210-warrington-shirley",
+        "verified_at": "2026-12-09T19:31:38.150211+00:00",
+        "source": "https://www.thepropertyfactory.co.nz/property/25-shirley-road-shirley-christchurch",
+        "replacement_price": "$485,000\u2013$625,000",
+        "outside_card_preserved": true,
+        "saved_qa": "runs/20261210-warrington-shirley/saved-qa.json"
+      }
     },
     {
       "id": "3992739000252334180",
       "name": "Enquiry - 27-29 Kilmarnock Street - Investor",
       "subject": "27-29 Kilmarnock Street, Christchurch | Investment Inquiry",
-      "modified_time": "2026-12-07T15:41:43+13:00",
+      "modified_time": "2026-12-09T19:28:06.529Z",
       "folder": {
         "name": "Dans Folder",
         "id": "3992739000110561098"
@@ -63415,7 +63471,7 @@
           "https://www.thepropertyfactory.co.nz/property/27-29-kilmarnock-street-riccarton-christchurch",
           "https://www.thepropertyfactory.co.nz/property/300-310-manchester-street-christchurch-central-christchurch",
           "https://www.thepropertyfactory.co.nz/property/4-oakridge-street-halswell-christchurch",
-          "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch"
+          "https://www.thepropertyfactory.co.nz/property/25-shirley-road-shirley-christchurch"
         ],
         "body_amount_contexts": [
           {
@@ -63448,19 +63504,19 @@
           },
           {
             "value": "$579,000",
-            "context": ", Christchurch $599,000\u2013$1,199,000 2\u20134 beds \u00b7 2\u20133 baths \u00b7 Parking options vary by home 4 Oakridge Street \u2192 Halswell, Christchurch $579,000\u2013$629,000 2 beds \u00b7 1 baths \u00b7 Parking options vary by home 28 Warrington Street \u2192 St Albans, Christchurch $569,000\u2013$589,000 2 beds "
+            "context": ", Christchurch $599,000\u2013$1,199,000 2\u20134 beds \u00b7 2\u20133 baths \u00b7 Parking options vary by home 4 Oakridge Street \u2192 Halswell, Christchurch $579,000\u2013$629,000 2 beds \u00b7 1 baths \u00b7 Parking options vary by home 25 Shirley Road \u2192 Shirley $485,000\u2013$625,000 2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off"
           },
           {
             "value": "$629,000",
-            "context": "hurch $599,000\u2013$1,199,000 2\u20134 beds \u00b7 2\u20133 baths \u00b7 Parking options vary by home 4 Oakridge Street \u2192 Halswell, Christchurch $579,000\u2013$629,000 2 beds \u00b7 1 baths \u00b7 Parking options vary by home 28 Warrington Street \u2192 St Albans, Christchurch $569,000\u2013$589,000 2 beds \u00b7 2 baths"
+            "context": "hurch $599,000\u2013$1,199,000 2\u20134 beds \u00b7 2\u20133 baths \u00b7 Parking options vary by home 4 Oakridge Street \u2192 Halswell, Christchurch $579,000\u2013$629,000 2 beds \u00b7 1 baths \u00b7 Parking options vary by home 25 Shirley Road \u2192 Shirley $485,000\u2013$625,000 2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street c"
           },
           {
-            "value": "$569,000",
-            "context": "ll, Christchurch $579,000\u2013$629,000 2 beds \u00b7 1 baths \u00b7 Parking options vary by home 28 Warrington Street \u2192 St Albans, Christchurch $569,000\u2013$589,000 2 beds \u00b7 2 baths \u00b7 Parking options vary by home Explore more Christchurch homes \u2192 Want to talk through the numbers? What"
+            "value": "$485,000",
+            "context": "ridge Street \u2192 Halswell, Christchurch $579,000\u2013$629,000 2 beds \u00b7 1 baths \u00b7 Parking options vary by home 25 Shirley Road \u2192 Shirley $485,000\u2013$625,000 2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park Explore more Christchurch homes \u2192 Want to talk through the numbers? What wo"
           },
           {
-            "value": "$589,000",
-            "context": "tchurch $579,000\u2013$629,000 2 beds \u00b7 1 baths \u00b7 Parking options vary by home 28 Warrington Street \u2192 St Albans, Christchurch $569,000\u2013$589,000 2 beds \u00b7 2 baths \u00b7 Parking options vary by home Explore more Christchurch homes \u2192 Want to talk through the numbers? What would yo"
+            "value": "$625,000",
+            "context": "eet \u2192 Halswell, Christchurch $579,000\u2013$629,000 2 beds \u00b7 1 baths \u00b7 Parking options vary by home 25 Shirley Road \u2192 Shirley $485,000\u2013$625,000 2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park Explore more Christchurch homes \u2192 Want to talk through the numbers? What would you l"
           }
         ],
         "unmarked_asking_price_contexts": [],
@@ -63473,12 +63529,11 @@
       "price_check_enabled": true,
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;7Dec2026 complete Investment Picks investor rollout",
       "price_audit": {
-        "run_id": "20261209T133527Z",
-        "checked_at": "2026-12-09T13:47:08.948696+00:00",
-        "state": "source_unverified_404",
-        "body_cache_reused_at_current_server_version": true,
-        "fresh_current_body_read": false,
-        "source_evidence": "runs/20261209T133527Z/live.json"
+        "run_id": "20261210-warrington-shirley",
+        "checked_at": "2026-12-09T19:31:38.150211+00:00",
+        "state": "replacement_source_verified_only",
+        "source_evidence": "runs/20261210-warrington-shirley/shirley-live.json",
+        "note": "Other saved prices preserved; this directed replacement is not a new full-portfolio price audit"
       },
       "last_design_update": {
         "run": "20261207T001523Z-investment-picks-complete",
@@ -63488,7 +63543,15 @@
       "active": true,
       "associated": false,
       "last_used_time": null,
-      "discovered_in_current_run": true
+      "discovered_in_current_run": true,
+      "last_comparison_swap": {
+        "run_id": "20261210-warrington-shirley",
+        "verified_at": "2026-12-09T19:31:38.150211+00:00",
+        "source": "https://www.thepropertyfactory.co.nz/property/25-shirley-road-shirley-christchurch",
+        "replacement_price": "$485,000\u2013$625,000",
+        "outside_card_preserved": true,
+        "saved_qa": "runs/20261210-warrington-shirley/saved-qa.json"
+      }
     },
     {
       "id": "3992739000252299187",
@@ -63969,7 +64032,7 @@
       "id": "3992739000252749042",
       "name": "Enquiry - 2 Eversley Street - FHB and Owner-Occupier",
       "subject": "2 Eversley Street, Timaru \u2014 Brochure & Availability.",
-      "modified_time": "2026-12-08T09:48:22+13:00",
+      "modified_time": "2026-12-09T19:28:47.439Z",
       "folder": {
         "name": "Dans Folder",
         "id": "3992739000110561098"
@@ -63988,7 +64051,7 @@
         "property_urls": [
           "https://www.thepropertyfactory.co.nz/property/2-eversley-street-waimataitai-timaru",
           "https://www.thepropertyfactory.co.nz/property/4-oakridge-street-halswell-christchurch",
-          "https://www.thepropertyfactory.co.nz/property/28-warrington-street-st-albans-christchurch",
+          "https://www.thepropertyfactory.co.nz/property/25-shirley-road-shirley-christchurch",
           "https://www.thepropertyfactory.co.nz/property/11-kain-avenue-fenton-park-rotorua"
         ],
         "body_amount_contexts": [
@@ -64002,23 +64065,23 @@
           },
           {
             "value": "$579,000",
-            "context": "et, preferred area and priorities. Click any photo or address to see the full details. 4 Oakridge Street \u2192 Halswell, Christchurch $579,000\u2013$629,000 2 beds \u00b7 1 baths \u00b7 Parking options vary by home 28 Warrington Street \u2192 St Albans, Christchurch $569,000\u2013$589,000 2 beds "
+            "context": "et, preferred area and priorities. Click any photo or address to see the full details. 4 Oakridge Street \u2192 Halswell, Christchurch $579,000\u2013$629,000 2 beds \u00b7 1 baths \u00b7 Parking options vary by home 25 Shirley Road \u2192 Shirley $485,000\u2013$625,000 2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off"
           },
           {
             "value": "$629,000",
-            "context": "rred area and priorities. Click any photo or address to see the full details. 4 Oakridge Street \u2192 Halswell, Christchurch $579,000\u2013$629,000 2 beds \u00b7 1 baths \u00b7 Parking options vary by home 28 Warrington Street \u2192 St Albans, Christchurch $569,000\u2013$589,000 2 beds \u00b7 2 baths"
+            "context": "rred area and priorities. Click any photo or address to see the full details. 4 Oakridge Street \u2192 Halswell, Christchurch $579,000\u2013$629,000 2 beds \u00b7 1 baths \u00b7 Parking options vary by home 25 Shirley Road \u2192 Shirley $485,000\u2013$625,000 2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street c"
           },
           {
-            "value": "$569,000",
-            "context": "ll, Christchurch $579,000\u2013$629,000 2 beds \u00b7 1 baths \u00b7 Parking options vary by home 28 Warrington Street \u2192 St Albans, Christchurch $569,000\u2013$589,000 2 beds \u00b7 2 baths \u00b7 Parking options vary by home 11 Kain Avenue \u2192 Fenton Park, Rotorua $565,000 2 beds \u00b7 1 baths \u00b7 1 car "
+            "value": "$485,000",
+            "context": "ridge Street \u2192 Halswell, Christchurch $579,000\u2013$629,000 2 beds \u00b7 1 baths \u00b7 Parking options vary by home 25 Shirley Road \u2192 Shirley $485,000\u2013$625,000 2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park 11 Kain Avenue \u2192 Fenton Park, Rotorua $565,000 2 beds \u00b7 1 baths \u00b7 1 car par"
           },
           {
-            "value": "$589,000",
-            "context": "tchurch $579,000\u2013$629,000 2 beds \u00b7 1 baths \u00b7 Parking options vary by home 28 Warrington Street \u2192 St Albans, Christchurch $569,000\u2013$589,000 2 beds \u00b7 2 baths \u00b7 Parking options vary by home 11 Kain Avenue \u2192 Fenton Park, Rotorua $565,000 2 beds \u00b7 1 baths \u00b7 1 car park Expl"
+            "value": "$625,000",
+            "context": "eet \u2192 Halswell, Christchurch $579,000\u2013$629,000 2 beds \u00b7 1 baths \u00b7 Parking options vary by home 25 Shirley Road \u2192 Shirley $485,000\u2013$625,000 2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park 11 Kain Avenue \u2192 Fenton Park, Rotorua $565,000 2 beds \u00b7 1 baths \u00b7 1 car park Explore"
           },
           {
             "value": "$565,000",
-            "context": "\u2192 St Albans, Christchurch $569,000\u2013$589,000 2 beds \u00b7 2 baths \u00b7 Parking options vary by home 11 Kain Avenue \u2192 Fenton Park, Rotorua $565,000 2 beds \u00b7 1 baths \u00b7 1 car park Explore more homes \u2192 Tell me what would suit you. Reply with your budget, preferred area and must-h"
+            "context": "me 25 Shirley Road \u2192 Shirley $485,000\u2013$625,000 2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park 11 Kain Avenue \u2192 Fenton Park, Rotorua $565,000 2 beds \u00b7 1 baths \u00b7 1 car park Explore more homes \u2192 Tell me what would suit you. Reply with your budget, preferred area and must-h"
           }
         ],
         "unmarked_asking_price_contexts": [],
@@ -64031,17 +64094,24 @@
       "price_check_enabled": true,
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;8Dec2026 requested Eversley/Rutherford buyer and investor versions",
       "price_audit": {
-        "run_id": "20261209T133527Z",
-        "checked_at": "2026-12-09T13:47:08.948696+00:00",
-        "state": "source_unverified_404",
-        "body_cache_reused_at_current_server_version": true,
-        "fresh_current_body_read": false,
-        "source_evidence": "runs/20261209T133527Z/live.json"
+        "run_id": "20261210-warrington-shirley",
+        "checked_at": "2026-12-09T19:31:38.150211+00:00",
+        "state": "replacement_source_verified_only",
+        "source_evidence": "runs/20261210-warrington-shirley/shirley-live.json",
+        "note": "Other saved prices preserved; this directed replacement is not a new full-portfolio price audit"
       },
       "active": true,
       "associated": true,
       "last_used_time": "2026-12-09T16:47:11+13:00",
-      "discovered_in_current_run": true
+      "discovered_in_current_run": true,
+      "last_comparison_swap": {
+        "run_id": "20261210-warrington-shirley",
+        "verified_at": "2026-12-09T19:31:38.150211+00:00",
+        "source": "https://www.thepropertyfactory.co.nz/property/25-shirley-road-shirley-christchurch",
+        "replacement_price": "$485,000\u2013$625,000",
+        "outside_card_preserved": true,
+        "saved_qa": "runs/20261210-warrington-shirley/saved-qa.json"
+      }
     },
     {
       "id": "3992739000245432756",
@@ -64428,8 +64498,8 @@
   "price_policy": "live active properties and in-use templates; current-use evidence required; historical cache coverage retained separately",
   "indexed_at": "2026-12-07T13:40:39.067712+00:00",
   "historical_unread_not_current_scope_blocker": true,
-  "eligible_template_count": 65,
-  "known_portfolio_count": 48,
+  "eligible_template_count": 64,
+  "known_portfolio_count": 49,
   "additional_current_use_candidates": 335,
   "reviewed_price_locations": "reviewed-price-locations.json",
   "price_edit_capabilities": "price-edit-capabilities.json",

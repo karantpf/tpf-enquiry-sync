@@ -1,3 +1,5 @@
+Missing-listing handoff — Karan,10December2026: notify the canonical Slack task once per new missing listing, with all affected templates and replacement/action needed;404 is never sale proof. Approved28Warrington comparison replacement is25ShirleyRoad. Preserve Warrington standalone template historical/off-site and honor maintenance_override. See sync.md.
+
 Enquiry-purpose correction — Karan,9 December 2026: explicit enquiry requests need audience-specific enquiry replies; an existing general property spotlight is not sufficient. Inspect actual intro and primary link, preserve marketing versions, create only missing enquiries, and record coverage separately from price eligibility. See creation.md and enquiry-coverage.json.
 
 Investor cash-flow caption — Karan,8 December 2026: use “Estimated weekly shortfall, assuming 100% borrowing” for a verified fully borrowed scenario. Preserve published figures and design; never assume another listing has the same borrowing basis. This wording applies going forward. See STANDARD.md and plugin-source/skills/tpf-property-emails/SKILL.md.
