@@ -1,6 +1,6 @@
 {
   "scope": "live active properties and existing templates still in use; no historical library sweep",
-  "updated_at": "2026-12-09T01:38:12.140636+00:00",
+  "updated_at": "2026-12-09T02:31:29.452085+00:00",
   "templates": [
     {
       "id": "3992739000251766044",
@@ -2591,6 +2591,88 @@
           "url": "https://www.thepropertyfactory.co.nz/property/11-hobson-street-maeroa-hamilton",
           "status": "active",
           "checked_at": "2026-12-09T01:34:34.597737+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3992739000252965026",
+      "name": "Enquiry - Vines Estate - FHB and Owner-Occupier",
+      "state": "eligible",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/vines-estate-swanson-auckland",
+      "related_urls": [
+        "https://www.thepropertyfactory.co.nz/property/114-coronation-road-mangere-bridge-auckland",
+        "https://www.thepropertyfactory.co.nz/property/2-william-avenue-cole-place-manurewa-auckland",
+        "https://www.thepropertyfactory.co.nz/property/82-beach-haven-road-beach-haven-auckland"
+      ],
+      "use_evidence": "explicit current enquiry portfolio selected/approved by Karan;9Dec2026 Jess K7 tagged request for Vines Estate, Auckland",
+      "current_server_modified_time": "2026-12-09T02:28:16.397Z",
+      "saved_html": "runs/20261209T021937Z-jess-request/owner-saved.html",
+      "zoho_usage": {
+        "active": null,
+        "associated": null,
+        "last_used_time": null
+      },
+      "last_live_evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/vines-estate-swanson-auckland",
+          "status": "active",
+          "checked_at": "2026-12-09T02:21:27.669649+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/114-coronation-road-mangere-bridge-auckland",
+          "status": "active",
+          "checked_at": "2026-12-09T02:23:04.358958+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/2-william-avenue-cole-place-manurewa-auckland",
+          "status": "active",
+          "checked_at": "2026-12-09T02:23:04.359271+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/82-beach-haven-road-beach-haven-auckland",
+          "status": "active",
+          "checked_at": "2026-12-09T02:23:04.359474+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3992739000252981084",
+      "name": "Enquiry - Vines Estate - Investor",
+      "state": "eligible",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/vines-estate-swanson-auckland",
+      "related_urls": [
+        "https://www.thepropertyfactory.co.nz/property/114-coronation-road-mangere-bridge-auckland",
+        "https://www.thepropertyfactory.co.nz/property/2-william-avenue-cole-place-manurewa-auckland",
+        "https://www.thepropertyfactory.co.nz/property/82-beach-haven-road-beach-haven-auckland"
+      ],
+      "use_evidence": "explicit current enquiry portfolio selected/approved by Karan;9Dec2026 Jess K7 tagged request for Vines Estate, Auckland",
+      "current_server_modified_time": "2026-12-09T02:28:37.216Z",
+      "saved_html": "runs/20261209T021937Z-jess-request/investor-saved.html",
+      "zoho_usage": {
+        "active": null,
+        "associated": null,
+        "last_used_time": null
+      },
+      "last_live_evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/vines-estate-swanson-auckland",
+          "status": "active",
+          "checked_at": "2026-12-09T02:21:27.669649+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/114-coronation-road-mangere-bridge-auckland",
+          "status": "active",
+          "checked_at": "2026-12-09T02:23:04.358958+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/2-william-avenue-cole-place-manurewa-auckland",
+          "status": "active",
+          "checked_at": "2026-12-09T02:23:04.359271+00:00"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/82-beach-haven-road-beach-haven-auckland",
+          "status": "active",
+          "checked_at": "2026-12-09T02:23:04.359474+00:00"
         }
       ]
     }

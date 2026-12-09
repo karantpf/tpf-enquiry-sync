@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T01:38:12.140636+00:00",
+  "updated_at": "2026-12-09T02:31:29.452085+00:00",
   "templates": [
     {
       "id": "3992739000251792041",
@@ -9135,6 +9135,194 @@
       "last_price_check_run": "20261209T013254Z",
       "last_price_checked_at": "2026-12-09T01:38:12.140636+00:00",
       "last_price_check_state": "verified_current"
+    },
+    {
+      "key": "owner",
+      "name": "Enquiry - Vines Estate - FHB and Owner-Occupier",
+      "subject": "Vines Estate, Auckland \u2014 Brochure & Availability.",
+      "preheader": "Completed two- and four-bedroom homes in Swanson, with allocated parking and a choice of layouts.",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/vines-estate-swanson-auckland",
+      "primary_slug": "vines-estate-swanson-auckland",
+      "primary_cta_url": "https://www.thepropertyfactory.co.nz/property/vines-estate-swanson-auckland",
+      "audience": "owner/FHB",
+      "campaign": "vines-estate-swanson-auckland-owner-enquiry",
+      "header_price": 625000,
+      "header_price_xpath": "//h1/following-sibling::p[1]/span",
+      "hero": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b120d61df20688762a3af21_283A4158.jpg",
+      "layouts": [
+        {
+          "beds": 2,
+          "baths": "1.5",
+          "parking": 1,
+          "area": "79\u201388",
+          "copy": "79\u201388m\u00b2 of internal floor area, depending on the home."
+        },
+        {
+          "beds": 4,
+          "baths": "2.5",
+          "parking": 2,
+          "area": "134\u2013135",
+          "copy": "134\u2013135m\u00b2 of internal floor area, depending on the home."
+        }
+      ],
+      "comparisons": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/114-coronation-road-mangere-bridge-auckland",
+          "slug": "114-coronation-road-mangere-bridge-auckland",
+          "city": "Auckland",
+          "suburb": "Mangere Bridge",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08b6cd70d0cb11b10d16d0_6b08b44aaa4360eb8810e877_114-coronation-road-mangere-bridge-auckland-thumb.jpeg",
+          "photo_evidence": "Existing approved Auckland generic exact-property JPEG copy; current live listing image identity retained",
+          "price": "$589,000\u2013$879,000",
+          "specs": "2\u20134 beds \u00b7 1.5\u20133 baths \u00b7 Parking varies by home",
+          "image_placement": "compare-114-coronation-road-mangere-bridge-auckland-image",
+          "text_placement": "compare-114-coronation-road-mangere-bridge-auckland",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-114-coronation-road-mangere-bridge-auckland&\")]/following-sibling::p[2]"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/2-william-avenue-cole-place-manurewa-auckland",
+          "slug": "2-william-avenue-cole-place-manurewa-auckland",
+          "city": "Auckland",
+          "suburb": "Manurewa",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11d4e4626083d026e2664f_email-2-william-avenue-cole-place-manurewa-auckland-c50e6457.jpg",
+          "photo_evidence": "Existing approved Auckland generic exact-property JPEG copy; current live listing image identity retained",
+          "price": "$539,000\u2013$579,000",
+          "specs": "2 beds \u00b7 1.5 baths \u00b7 1 car park",
+          "image_placement": "compare-2-william-avenue-cole-place-manurewa-auckland-image",
+          "text_placement": "compare-2-william-avenue-cole-place-manurewa-auckland",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-2-william-avenue-cole-place-manurewa-auckland&\")]/following-sibling::p[2]"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/82-beach-haven-road-beach-haven-auckland",
+          "slug": "82-beach-haven-road-beach-haven-auckland",
+          "city": "Auckland",
+          "suburb": "Beach Haven",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11d4e45fdc478024aefcd2_email-82-beach-haven-road-beach-haven-auckland-cf61cb5f.jpg",
+          "photo_evidence": "Existing approved Auckland generic exact-property JPEG copy; current live listing image identity retained",
+          "price": "$699,000\u2013$849,000",
+          "specs": "2\u20133 beds \u00b7 2\u20133 baths \u00b7 1 car park",
+          "image_placement": "compare-82-beach-haven-road-beach-haven-auckland-image",
+          "text_placement": "compare-82-beach-haven-road-beach-haven-auckland",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-82-beach-haven-road-beach-haven-auckland&\")]/following-sibling::p[2]"
+        }
+      ],
+      "prepared_html": "runs/20261209T021937Z-jess-request/owner-prepared.html",
+      "financial_figures_published": false,
+      "classification": "current-properties; not labelled Investment Pick",
+      "id": "3992739000252965026",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "category": "static",
+      "content_type": "html",
+      "saved": true,
+      "verified_at": "2026-12-09T02:31:29.452085+00:00",
+      "saved_html": "runs/20261209T021937Z-jess-request/owner-saved.html",
+      "sha256": "b75eb14d153a690ab65fe79f90aad11ae4eaa8b2e9e77f2c40fffddea4df1d26",
+      "mobile_photo_layout": "full_width_above_details_at_620px",
+      "link_check": "runs/20261209T021937Z-jess-request/saved-link-checks.json",
+      "renders": [
+        "runs/20261209T021937Z-jess-request/owner-saved-800.png",
+        "runs/20261209T021937Z-jess-request/owner-saved-375.png"
+      ],
+      "source_review": "runs/20261209T021937Z-jess-request/fact-and-copy-review.json",
+      "purpose": "listing_enquiry",
+      "financial_source": null
+    },
+    {
+      "key": "investor",
+      "name": "Enquiry - Vines Estate - Investor",
+      "subject": "Vines Estate, Auckland | Investment Inquiry.",
+      "preheader": "Explore completed Swanson homes, published layouts and current home pricing at Vines Estate.",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/vines-estate-swanson-auckland",
+      "primary_slug": "vines-estate-swanson-auckland",
+      "primary_cta_url": "https://www.thepropertyfactory.co.nz/property/vines-estate-swanson-auckland",
+      "audience": "investor",
+      "campaign": "vines-estate-swanson-auckland-investor-enquiry",
+      "header_price": 625000,
+      "header_price_xpath": "//h1/following-sibling::p[1]/span",
+      "hero": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b120d61df20688762a3af21_283A4158.jpg",
+      "layouts": [
+        {
+          "beds": 2,
+          "baths": "1.5",
+          "parking": 1,
+          "area": "79\u201388",
+          "copy": "79\u201388m\u00b2 of internal floor area, depending on the home."
+        },
+        {
+          "beds": 4,
+          "baths": "2.5",
+          "parking": 2,
+          "area": "134\u2013135",
+          "copy": "134\u2013135m\u00b2 of internal floor area, depending on the home."
+        }
+      ],
+      "comparisons": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/114-coronation-road-mangere-bridge-auckland",
+          "slug": "114-coronation-road-mangere-bridge-auckland",
+          "city": "Auckland",
+          "suburb": "Mangere Bridge",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08b6cd70d0cb11b10d16d0_6b08b44aaa4360eb8810e877_114-coronation-road-mangere-bridge-auckland-thumb.jpeg",
+          "photo_evidence": "Existing approved Auckland generic exact-property JPEG copy; current live listing image identity retained",
+          "price": "$589,000\u2013$879,000",
+          "specs": "2\u20134 beds \u00b7 1.5\u20133 baths \u00b7 Parking varies by home",
+          "image_placement": "compare-114-coronation-road-mangere-bridge-auckland-image",
+          "text_placement": "compare-114-coronation-road-mangere-bridge-auckland",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-114-coronation-road-mangere-bridge-auckland&\")]/following-sibling::p[2]"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/2-william-avenue-cole-place-manurewa-auckland",
+          "slug": "2-william-avenue-cole-place-manurewa-auckland",
+          "city": "Auckland",
+          "suburb": "Manurewa",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11d4e4626083d026e2664f_email-2-william-avenue-cole-place-manurewa-auckland-c50e6457.jpg",
+          "photo_evidence": "Existing approved Auckland generic exact-property JPEG copy; current live listing image identity retained",
+          "price": "$539,000\u2013$579,000",
+          "specs": "2 beds \u00b7 1.5 baths \u00b7 1 car park",
+          "image_placement": "compare-2-william-avenue-cole-place-manurewa-auckland-image",
+          "text_placement": "compare-2-william-avenue-cole-place-manurewa-auckland",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-2-william-avenue-cole-place-manurewa-auckland&\")]/following-sibling::p[2]"
+        },
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/82-beach-haven-road-beach-haven-auckland",
+          "slug": "82-beach-haven-road-beach-haven-auckland",
+          "city": "Auckland",
+          "suburb": "Beach Haven",
+          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11d4e45fdc478024aefcd2_email-82-beach-haven-road-beach-haven-auckland-cf61cb5f.jpg",
+          "photo_evidence": "Existing approved Auckland generic exact-property JPEG copy; current live listing image identity retained",
+          "price": "$699,000\u2013$849,000",
+          "specs": "2\u20133 beds \u00b7 2\u20133 baths \u00b7 1 car park",
+          "image_placement": "compare-82-beach-haven-road-beach-haven-auckland-image",
+          "text_placement": "compare-82-beach-haven-road-beach-haven-auckland",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-82-beach-haven-road-beach-haven-auckland&\")]/following-sibling::p[2]"
+        }
+      ],
+      "prepared_html": "runs/20261209T021937Z-jess-request/investor-prepared.html",
+      "financial_figures_published": false,
+      "classification": "current-properties; not labelled Investment Pick",
+      "id": "3992739000252981084",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "category": "static",
+      "content_type": "html",
+      "saved": true,
+      "verified_at": "2026-12-09T02:31:29.452085+00:00",
+      "saved_html": "runs/20261209T021937Z-jess-request/investor-saved.html",
+      "sha256": "ee29a5880466d2c672ed5ef58193e046bd6854ae53f2acf190c3a5506effee42",
+      "mobile_photo_layout": "full_width_above_details_at_620px",
+      "link_check": "runs/20261209T021937Z-jess-request/saved-link-checks.json",
+      "renders": [
+        "runs/20261209T021937Z-jess-request/investor-saved-800.png",
+        "runs/20261209T021937Z-jess-request/investor-saved-375.png"
+      ],
+      "source_review": "runs/20261209T021937Z-jess-request/fact-and-copy-review.json",
+      "purpose": "listing_enquiry",
+      "financial_source": "No financial metrics published; request details panel only"
     }
   ],
   "remaining_investor_ids": [

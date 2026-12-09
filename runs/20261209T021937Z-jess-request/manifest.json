@@ -71,7 +71,27 @@
     ],
     "prepared_html": "runs/20261209T021937Z-jess-request/owner-prepared.html",
     "financial_figures_published": false,
-    "classification": "current-properties; not labelled Investment Pick"
+    "classification": "current-properties; not labelled Investment Pick",
+    "id": "3992739000252965026",
+    "folder": {
+      "name": "Dans Folder",
+      "id": "3992739000110561098"
+    },
+    "category": "static",
+    "content_type": "html",
+    "saved": true,
+    "verified_at": "2026-12-09T02:31:29.452085+00:00",
+    "saved_html": "runs/20261209T021937Z-jess-request/owner-saved.html",
+    "sha256": "b75eb14d153a690ab65fe79f90aad11ae4eaa8b2e9e77f2c40fffddea4df1d26",
+    "mobile_photo_layout": "full_width_above_details_at_620px",
+    "link_check": "runs/20261209T021937Z-jess-request/saved-link-checks.json",
+    "renders": [
+      "runs/20261209T021937Z-jess-request/owner-saved-800.png",
+      "runs/20261209T021937Z-jess-request/owner-saved-375.png"
+    ],
+    "source_review": "runs/20261209T021937Z-jess-request/fact-and-copy-review.json",
+    "purpose": "listing_enquiry",
+    "financial_source": null
   },
   {
     "key": "investor",
@@ -145,6 +165,26 @@
     ],
     "prepared_html": "runs/20261209T021937Z-jess-request/investor-prepared.html",
     "financial_figures_published": false,
-    "classification": "current-properties; not labelled Investment Pick"
+    "classification": "current-properties; not labelled Investment Pick",
+    "id": "3992739000252981084",
+    "folder": {
+      "name": "Dans Folder",
+      "id": "3992739000110561098"
+    },
+    "category": "static",
+    "content_type": "html",
+    "saved": true,
+    "verified_at": "2026-12-09T02:31:29.452085+00:00",
+    "saved_html": "runs/20261209T021937Z-jess-request/investor-saved.html",
+    "sha256": "ee29a5880466d2c672ed5ef58193e046bd6854ae53f2acf190c3a5506effee42",
+    "mobile_photo_layout": "full_width_above_details_at_620px",
+    "link_check": "runs/20261209T021937Z-jess-request/saved-link-checks.json",
+    "renders": [
+      "runs/20261209T021937Z-jess-request/investor-saved-800.png",
+      "runs/20261209T021937Z-jess-request/investor-saved-375.png"
+    ],
+    "source_review": "runs/20261209T021937Z-jess-request/fact-and-copy-review.json",
+    "purpose": "listing_enquiry",
+    "financial_source": "No financial metrics published; request details panel only"
   }
 ]

@@ -64190,9 +64190,167 @@
         "fresh_current_body_read": false,
         "source_evidence": "runs/20261209T013254Z/live.json"
       }
+    },
+    {
+      "id": "3992739000253005213",
+      "name": "3 Mountain View Drive - Wanaka - last 3 bed",
+      "subject": "Last 3 bed in s Own a Slice of Wanaka \u2013 An Exceptional Property Opportunity",
+      "modified_time": "2026-12-09T15:14:34+13:00",
+      "folder": {
+        "name": "Bianca's Templates",
+        "id": "3992739000244641377",
+        "rid": "b1192e99-658f-490d-9a3e-4dca7e247e13"
+      },
+      "category": "static",
+      "content_type": "drag_and_drop_json",
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "rid": "0cd7b796-cb36-4ab4-880e-1a3dcd09993e",
+      "active": true,
+      "associated": false,
+      "last_used_time": null,
+      "price_scope_state": "needs_live_and_current_use_reconciliation",
+      "price_check_enabled": false,
+      "body_state": "not_read_under_current_scope"
+    },
+    {
+      "id": "3992739000252965026",
+      "name": "Enquiry - Vines Estate - FHB and Owner-Occupier",
+      "subject": "Vines Estate, Auckland \u2014 Brochure & Availability.",
+      "modified_time": "2026-12-09T02:28:16.397Z",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "category": "static",
+      "content_type": "html",
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "rid": "d94ef63c-1789-47ce-b7bd-69123159b74d",
+      "body_cache": "price-cache/3992739000252965026.json",
+      "body_state": "current_body_cached",
+      "price_scan": {
+        "dynamic_price_merge_fields": [],
+        "property_urls": [
+          "https://www.thepropertyfactory.co.nz/property/vines-estate-swanson-auckland",
+          "https://www.thepropertyfactory.co.nz/property/114-coronation-road-mangere-bridge-auckland",
+          "https://www.thepropertyfactory.co.nz/property/2-william-avenue-cole-place-manurewa-auckland",
+          "https://www.thepropertyfactory.co.nz/property/82-beach-haven-road-beach-haven-auckland"
+        ],
+        "body_amount_contexts": [
+          {
+            "value": "$625,000",
+            "context": "ted two- and four-bedroom homes in Swanson, with allocated parking and a choice of layouts. Vines Estate Swanson, Auckland \u00b7 From $625,000 Hi ${!Contacts.First_Name}, Thanks for your enquiry about Vines Estate. Choose from completed two- and four-bedroom homes in Swan"
+          },
+          {
+            "value": "$589,000",
+            "context": "ur budget, preferred area and home size. Click any photo or address to see the full details. 114 Coronation Road \u2192 Mangere Bridge $589,000\u2013$879,000 2\u20134 beds \u00b7 1.5\u20133 baths \u00b7 Parking varies by home 2 William Avenue & Cole Place \u2192 Manurewa $539,000\u2013$579,000 2 beds \u00b7 1.5 "
+          },
+          {
+            "value": "$879,000",
+            "context": ", preferred area and home size. Click any photo or address to see the full details. 114 Coronation Road \u2192 Mangere Bridge $589,000\u2013$879,000 2\u20134 beds \u00b7 1.5\u20133 baths \u00b7 Parking varies by home 2 William Avenue & Cole Place \u2192 Manurewa $539,000\u2013$579,000 2 beds \u00b7 1.5 baths \u00b7 1"
+          },
+          {
+            "value": "$539,000",
+            "context": " Road \u2192 Mangere Bridge $589,000\u2013$879,000 2\u20134 beds \u00b7 1.5\u20133 baths \u00b7 Parking varies by home 2 William Avenue & Cole Place \u2192 Manurewa $539,000\u2013$579,000 2 beds \u00b7 1.5 baths \u00b7 1 car park 82 Beach Haven Road \u2192 Beach Haven $699,000\u2013$849,000 2\u20133 beds \u00b7 2\u20133 baths \u00b7 1 car park Ex"
+          },
+          {
+            "value": "$579,000",
+            "context": "angere Bridge $589,000\u2013$879,000 2\u20134 beds \u00b7 1.5\u20133 baths \u00b7 Parking varies by home 2 William Avenue & Cole Place \u2192 Manurewa $539,000\u2013$579,000 2 beds \u00b7 1.5 baths \u00b7 1 car park 82 Beach Haven Road \u2192 Beach Haven $699,000\u2013$849,000 2\u20133 beds \u00b7 2\u20133 baths \u00b7 1 car park Explore mor"
+          },
+          {
+            "value": "$699,000",
+            "context": "home 2 William Avenue & Cole Place \u2192 Manurewa $539,000\u2013$579,000 2 beds \u00b7 1.5 baths \u00b7 1 car park 82 Beach Haven Road \u2192 Beach Haven $699,000\u2013$849,000 2\u20133 beds \u00b7 2\u20133 baths \u00b7 1 car park Explore more Auckland homes \u2192 Tell me what would suit you. Reply with your budget, pre"
+          },
+          {
+            "value": "$849,000",
+            "context": "lliam Avenue & Cole Place \u2192 Manurewa $539,000\u2013$579,000 2 beds \u00b7 1.5 baths \u00b7 1 car park 82 Beach Haven Road \u2192 Beach Haven $699,000\u2013$849,000 2\u20133 beds \u00b7 2\u20133 baths \u00b7 1 car park Explore more Auckland homes \u2192 Tell me what would suit you. Reply with your budget, preferred ho"
+          }
+        ],
+        "unmarked_asking_price_contexts": [],
+        "subject_amounts": [],
+        "subject_unmarked_asking_prices": [],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "price_scope_state": "eligible",
+      "price_check_enabled": true,
+      "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;9Dec2026 Jess K7 tagged request for Vines Estate, Auckland",
+      "discovered_in_current_run": true
+    },
+    {
+      "id": "3992739000252981084",
+      "name": "Enquiry - Vines Estate - Investor",
+      "subject": "Vines Estate, Auckland | Investment Inquiry.",
+      "modified_time": "2026-12-09T02:28:37.216Z",
+      "folder": {
+        "name": "Dans Folder",
+        "id": "3992739000110561098"
+      },
+      "category": "static",
+      "content_type": "html",
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "rid": "60aa8f51-95bd-419c-b2d4-e543d1ed1dbc",
+      "body_cache": "price-cache/3992739000252981084.json",
+      "body_state": "current_body_cached",
+      "price_scan": {
+        "dynamic_price_merge_fields": [],
+        "property_urls": [
+          "https://www.thepropertyfactory.co.nz/property/vines-estate-swanson-auckland",
+          "https://www.thepropertyfactory.co.nz/property/114-coronation-road-mangere-bridge-auckland",
+          "https://www.thepropertyfactory.co.nz/property/2-william-avenue-cole-place-manurewa-auckland",
+          "https://www.thepropertyfactory.co.nz/property/82-beach-haven-road-beach-haven-auckland"
+        ],
+        "body_amount_contexts": [
+          {
+            "value": "$625,000",
+            "context": "ed Swanson homes, published layouts and current home pricing at Vines Estate. For investors Vines Estate Swanson, Auckland \u00b7 From $625,000 Hi ${!Contacts.First_Name}, Thanks for your enquiry about Vines Estate. Here are the plans and current property details for these"
+          },
+          {
+            "value": "$589,000",
+            "context": "ur budget, preferred area and home size. Click any photo or address to see the full details. 114 Coronation Road \u2192 Mangere Bridge $589,000\u2013$879,000 2\u20134 beds \u00b7 1.5\u20133 baths \u00b7 Parking varies by home 2 William Avenue & Cole Place \u2192 Manurewa $539,000\u2013$579,000 2 beds \u00b7 1.5 "
+          },
+          {
+            "value": "$879,000",
+            "context": ", preferred area and home size. Click any photo or address to see the full details. 114 Coronation Road \u2192 Mangere Bridge $589,000\u2013$879,000 2\u20134 beds \u00b7 1.5\u20133 baths \u00b7 Parking varies by home 2 William Avenue & Cole Place \u2192 Manurewa $539,000\u2013$579,000 2 beds \u00b7 1.5 baths \u00b7 1"
+          },
+          {
+            "value": "$539,000",
+            "context": " Road \u2192 Mangere Bridge $589,000\u2013$879,000 2\u20134 beds \u00b7 1.5\u20133 baths \u00b7 Parking varies by home 2 William Avenue & Cole Place \u2192 Manurewa $539,000\u2013$579,000 2 beds \u00b7 1.5 baths \u00b7 1 car park 82 Beach Haven Road \u2192 Beach Haven $699,000\u2013$849,000 2\u20133 beds \u00b7 2\u20133 baths \u00b7 1 car park Ex"
+          },
+          {
+            "value": "$579,000",
+            "context": "angere Bridge $589,000\u2013$879,000 2\u20134 beds \u00b7 1.5\u20133 baths \u00b7 Parking varies by home 2 William Avenue & Cole Place \u2192 Manurewa $539,000\u2013$579,000 2 beds \u00b7 1.5 baths \u00b7 1 car park 82 Beach Haven Road \u2192 Beach Haven $699,000\u2013$849,000 2\u20133 beds \u00b7 2\u20133 baths \u00b7 1 car park Explore mor"
+          },
+          {
+            "value": "$699,000",
+            "context": "home 2 William Avenue & Cole Place \u2192 Manurewa $539,000\u2013$579,000 2 beds \u00b7 1.5 baths \u00b7 1 car park 82 Beach Haven Road \u2192 Beach Haven $699,000\u2013$849,000 2\u20133 beds \u00b7 2\u20133 baths \u00b7 1 car park Explore more Auckland homes \u2192 Want to talk through the details? Reply with your budget"
+          },
+          {
+            "value": "$849,000",
+            "context": "lliam Avenue & Cole Place \u2192 Manurewa $539,000\u2013$579,000 2 beds \u00b7 1.5 baths \u00b7 1 car park 82 Beach Haven Road \u2192 Beach Haven $699,000\u2013$849,000 2\u20133 beds \u00b7 2\u20133 baths \u00b7 1 car park Explore more Auckland homes \u2192 Want to talk through the details? Reply with your budget, preferr"
+          }
+        ],
+        "unmarked_asking_price_contexts": [],
+        "subject_amounts": [],
+        "subject_unmarked_asking_prices": [],
+        "requires_price_mapping": true,
+        "classification": "price_contexts_need_asking_price_scope_review"
+      },
+      "price_scope_state": "eligible",
+      "price_check_enabled": true,
+      "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;9Dec2026 Jess K7 tagged request for Vines Estate, Auckland",
+      "discovered_in_current_run": true
     }
   ],
-  "count": 1785,
+  "count": 1788,
   "module_counts": {
     "Contacts": 1594,
     "Deals": 158,
@@ -64209,7 +64367,7 @@
   "price_policy": "live active properties and in-use templates; current-use evidence required; historical cache coverage retained separately",
   "indexed_at": "2026-12-07T13:40:39.067712+00:00",
   "historical_unread_not_current_scope_blocker": true,
-  "eligible_template_count": 62,
+  "eligible_template_count": 64,
   "known_portfolio_count": 48,
   "additional_current_use_candidates": 335,
   "reviewed_price_locations": "reviewed-price-locations.json",

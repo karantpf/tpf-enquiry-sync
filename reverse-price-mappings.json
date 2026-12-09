@@ -154,6 +154,22 @@
         "xpath": "//a[contains(@href,\"utm_content=compare-114-coronation-road-mangere-bridge-auckland&\")]/following-sibling::p[2]",
         "verified_price": "$589,000\u2013$879,000",
         "state": "verified_current"
+      },
+      {
+        "template_id": "3992739000252965026",
+        "scope": "Exact published live development headline/range; non-Sold rows retained until Sold; individual unpriced home quotes are not invented",
+        "xpath": "//a[contains(@href,\"utm_content=compare-114-coronation-road-mangere-bridge-auckland&\")]/following-sibling::p[2]",
+        "verified_price": "$589,000\u2013$879,000",
+        "state": "new_requested_enquiry_saved_verified",
+        "source_evidence": "runs/20261209T021937Z-jess-request/live.json"
+      },
+      {
+        "template_id": "3992739000252981084",
+        "scope": "Exact published live development headline/range; non-Sold rows retained until Sold; individual unpriced home quotes are not invented",
+        "xpath": "//a[contains(@href,\"utm_content=compare-114-coronation-road-mangere-bridge-auckland&\")]/following-sibling::p[2]",
+        "verified_price": "$589,000\u2013$879,000",
+        "state": "new_requested_enquiry_saved_verified",
+        "source_evidence": "runs/20261209T021937Z-jess-request/live.json"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/29-berry-street-st-albans-christchurch": [
@@ -1333,6 +1349,22 @@
         "xpath": "//h1/following-sibling::p[1]/span",
         "verified_price": "$539,000",
         "state": "verified_current"
+      },
+      {
+        "template_id": "3992739000252965026",
+        "scope": "Exact published live development headline/range; non-Sold rows retained until Sold; individual unpriced home quotes are not invented",
+        "xpath": "//a[contains(@href,\"utm_content=compare-2-william-avenue-cole-place-manurewa-auckland&\")]/following-sibling::p[2]",
+        "verified_price": "$539,000\u2013$579,000",
+        "state": "new_requested_enquiry_saved_verified",
+        "source_evidence": "runs/20261209T021937Z-jess-request/live.json"
+      },
+      {
+        "template_id": "3992739000252981084",
+        "scope": "Exact published live development headline/range; non-Sold rows retained until Sold; individual unpriced home quotes are not invented",
+        "xpath": "//a[contains(@href,\"utm_content=compare-2-william-avenue-cole-place-manurewa-auckland&\")]/following-sibling::p[2]",
+        "verified_price": "$539,000\u2013$579,000",
+        "state": "new_requested_enquiry_saved_verified",
+        "source_evidence": "runs/20261209T021937Z-jess-request/live.json"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/82-beach-haven-road-beach-haven-auckland": [
@@ -1349,6 +1381,22 @@
         "xpath": "//h1/following-sibling::p[1]/span",
         "verified_price": "$539,000",
         "state": "verified_current"
+      },
+      {
+        "template_id": "3992739000252965026",
+        "scope": "Exact published live development headline/range; non-Sold rows retained until Sold; individual unpriced home quotes are not invented",
+        "xpath": "//a[contains(@href,\"utm_content=compare-82-beach-haven-road-beach-haven-auckland&\")]/following-sibling::p[2]",
+        "verified_price": "$699,000\u2013$849,000",
+        "state": "new_requested_enquiry_saved_verified",
+        "source_evidence": "runs/20261209T021937Z-jess-request/live.json"
+      },
+      {
+        "template_id": "3992739000252981084",
+        "scope": "Exact published live development headline/range; non-Sold rows retained until Sold; individual unpriced home quotes are not invented",
+        "xpath": "//a[contains(@href,\"utm_content=compare-82-beach-haven-road-beach-haven-auckland&\")]/following-sibling::p[2]",
+        "verified_price": "$699,000\u2013$849,000",
+        "state": "new_requested_enquiry_saved_verified",
+        "source_evidence": "runs/20261209T021937Z-jess-request/live.json"
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/lot-476-arbor-green-rolleston": [
@@ -1696,6 +1744,24 @@
         "last_verified_price": "$569,000\u2013$589,000",
         "state": "source_unverified_HTTP404",
         "source_evidence": "runs/20261209T013254Z/live.json"
+      }
+    ],
+    "https://www.thepropertyfactory.co.nz/property/vines-estate-swanson-auckland": [
+      {
+        "template_id": "3992739000252965026",
+        "scope": "Exact published live development headline/range; non-Sold rows retained until Sold; individual unpriced home quotes are not invented",
+        "xpath": "//h1/following-sibling::p[1]/span",
+        "verified_price": "$625,000",
+        "state": "new_requested_enquiry_saved_verified",
+        "source_evidence": "runs/20261209T021937Z-jess-request/live.json"
+      },
+      {
+        "template_id": "3992739000252981084",
+        "scope": "Exact published live development headline/range; non-Sold rows retained until Sold; individual unpriced home quotes are not invented",
+        "xpath": "//h1/following-sibling::p[1]/span",
+        "verified_price": "$625,000",
+        "state": "new_requested_enquiry_saved_verified",
+        "source_evidence": "runs/20261209T021937Z-jess-request/live.json"
       }
     ]
   }

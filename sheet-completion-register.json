@@ -281,6 +281,39 @@
       "receipt": "runs/20261207T191841Z-sheet-completion/completion-receipt.json",
       "current_cell_verified_at": "2026-12-07T21:08:32.681100+00:00",
       "current_cell": "K10"
+    },
+    {
+      "cell": "K7",
+      "row": 7,
+      "property": "Vine Estates, Auckland",
+      "canonical_property": "Vines Estate, Swanson, Auckland",
+      "city": "Auckland",
+      "comment_id": "doco.ZI25MX0vXAXRU281h1bxFg",
+      "templates": [
+        {
+          "audience": "owner/FHB",
+          "id": "3992739000252965026",
+          "name": "Enquiry - Vines Estate - FHB and Owner-Occupier",
+          "subject": "Vines Estate, Auckland \u2014 Brochure & Availability.",
+          "folder": "Dans Folder",
+          "zoho_url": "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&action=edit&templateId=3992739000252965026",
+          "source_url": "https://www.thepropertyfactory.co.nz/property/vines-estate-swanson-auckland",
+          "saved_readback_verified": true
+        },
+        {
+          "audience": "investor",
+          "id": "3992739000252981084",
+          "name": "Enquiry - Vines Estate - Investor",
+          "subject": "Vines Estate, Auckland | Investment Inquiry.",
+          "folder": "Dans Folder",
+          "zoho_url": "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&action=edit&templateId=3992739000252981084",
+          "source_url": "https://www.thepropertyfactory.co.nz/property/vines-estate-swanson-auckland",
+          "saved_readback_verified": true
+        }
+      ],
+      "completion_means": "Requested buyer and investor dedicated enquiries saved/read-back/source/links/mobile verified; unsent",
+      "completed": true,
+      "receipt": "runs/20261209T021937Z-jess-request/sheet-verification.json"
     }
   ],
   "recent_explicit_requests": {

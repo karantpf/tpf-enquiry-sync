@@ -1,0 +1,95 @@
+{
+  "verified": true,
+  "our_target": "K7",
+  "before": false,
+  "after": true,
+  "native_boolean_validation_and_format_preserved": true,
+  "request_field_mask": "userEnteredValue",
+  "our_write_scope": "Sheet1 row7 columnK only",
+  "concurrent_change": {
+    "cell": "G9",
+    "observation": "Notes and a Drive-folder chip were added outside our target between reads. Our single-cell request did not write G9; the newer values/chips were preserved.",
+    "before": {
+      "formattedValue": "Hobsonville - we used to have this",
+      "userEnteredValue": {
+        "stringValue": "Hobsonville - we used to have this"
+      },
+      "effectiveValue": {
+        "stringValue": "Hobsonville - we used to have this"
+      },
+      "userEnteredFormat": {
+        "borders": {
+          "left": {
+            "style": "SOLID",
+            "width": 1
+          },
+          "right": {
+            "style": "SOLID",
+            "width": 1
+          }
+        },
+        "horizontalAlignment": "LEFT",
+        "wrapStrategy": "WRAP"
+      }
+    },
+    "after": {
+      "formattedValue": "Hobsonville - we used to have this 111 Settlers Avenue, Hobsonville, Auckland",
+      "userEnteredValue": {
+        "stringValue": "Hobsonville - we used to have this 111 Settlers Avenue, Hobsonville, Auckland"
+      },
+      "effectiveValue": {
+        "stringValue": "Hobsonville - we used to have this 111 Settlers Avenue, Hobsonville, Auckland"
+      },
+      "userEnteredFormat": {
+        "borders": {
+          "left": {
+            "style": "SOLID",
+            "width": 1
+          },
+          "right": {
+            "style": "SOLID",
+            "width": 1
+          }
+        },
+        "horizontalAlignment": "LEFT",
+        "wrapStrategy": "WRAP"
+      },
+      "chipRuns": [
+        {
+          "startIndex": 35,
+          "chip": {
+            "richLinkProperties": {
+              "uri": "https://drive.google.com/open?id=1sCZ9KlIimC9VsI0ITImGeO0dsqcYDKiQ&usp=drive_fs",
+              "mimeType": "application/vnd.google-apps.folder"
+            }
+          }
+        },
+        {
+          "startIndex": 77
+        }
+      ]
+    }
+  },
+  "template_ids": [
+    "3992739000252965026",
+    "3992739000252981084"
+  ],
+  "all_other_cells_except_documented_concurrent_G9_unchanged": true,
+  "visual_verification": {
+    "method": "Fresh native XLSX export imported with SpreadsheetFile; bounded B1:L10 render and inspection",
+    "native_checkbox_bool_and_validation_verified_separately": true,
+    "preview": "runs/20261209T021937Z-jess-request/sheet-completion-preview.png",
+    "export_value": {
+      "VinesEmailTemplate": [
+        [
+          true
+        ]
+      ],
+      "VinesAvailabilityMap": [
+        [
+          false
+        ]
+      ]
+    }
+  }
+}

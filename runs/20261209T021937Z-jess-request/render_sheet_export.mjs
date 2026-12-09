@@ -1,0 +1,12 @@
+import fs from 'node:fs/promises';
+import {FileBlob,SpreadsheetFile} from '/opt/codex/runtimes/codex-primary-runtime/dependencies/node/node_modules/@oai/artifact-tool/dist/artifact_tool.mjs';
+const root='/workspace/tpf-enquiry-sync/runs/20261209T021937Z-jess-request';
+const workbook=await SpreadsheetFile.importXlsx(await FileBlob.load('/workspace/attachments/dc5e61cd-34fe-4c10-930a-a2e89cd8179b/Upcoming Listings.xlsx'));
+const inspect=await workbook.inspect({kind:'region',sheetId:'Sheet1',range:'B1:L10',maxChars:2500});
+await fs.writeFile(root+'/export-inspection.json',JSON.stringify(inspect,null,2));
+const sheet=workbook.worksheets.getItem('Sheet1');
+const values={VinesEmailTemplate:sheet.getRange('K7').values,VinesAvailabilityMap:sheet.getRange('L7').values};
+await fs.writeFile(root+'/export-checkbox-values.json',JSON.stringify(values,null,2));
+const preview=await workbook.render({sheetName:'Sheet1',range:'B1:L10',scale:1,format:'png'});
+await fs.writeFile(root+'/sheet-completion-preview.png',new Uint8Array(await preview.arrayBuffer()));
+console.log(JSON.stringify(values));
