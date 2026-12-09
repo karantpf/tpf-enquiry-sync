@@ -40,3 +40,12 @@ Karan confirmed28WarringtonStreet is no longer on the website and explicitly app
 ## Alert recipients — Karan,10 December2026
 
 Send each new/worsened issue,missing-listing alert,comparison swap or decision-needed notice to the existing Jonathan–Karan shared Slack DM D0BEDN27RV2 in workspace TFNM2DMFE. Mention both <@U01FGBW8CG2> (Jonathan Glass) and <@U0BEDN1UV4L> (Karan). Retain canonical task F0CJN2VCK63/Rec0CPR5UT932 for audit/deduplication and link it in the DM. This explicit instruction supersedes all older task-only and DM-only-on-list-failure delivery restrictions. No new channel/task. Deduplicate DM and task delivery separately;persist message timestamps/links and read back successful delivery. Retry only failed destinations;record/report delivery failure instead of claiming notification. Routine no-change runs stay quiet. No email/send/activation gates change. Current recipient and setup-delivery evidence is in alerts.json notification_delivery.
+
+## Replacement review tables
+
+Replacement review tables — Karan,10December2026: every applied replacement AND possible replacement alert/report must include every affected template in a table: template/property name,audience/version,Zoho edit link,primary/comparison section,existing → proposed/applied property with live listing links,reason and status. Clearly distinguish needs decision/source unverified/approved pending edit/saved verified;no replacement selected if unverified. Include the table in Jonathan–Karan DM,canonical task alert and user report. Missing page is not Sold;routine no-change runs quiet.
+
+| Template | Audience/version | Zoho review | Section | Existing → replacement (live listing links) | Reason/status |
+|---|---|---|---|---|---|
+
+Use one row per affected template. Link the exact saved template ID. Do not label a proposed swap completed until save/read-back and QA pass.

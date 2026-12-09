@@ -81,3 +81,5 @@ Investment Picks full batch — Karan,7December2026: continue the rest and notif
 10December2026 — Karan confirmed28WarringtonStreet is no longer on the live site; approved replacing its comparison cards with https://www.thepropertyfactory.co.nz/property/25-shirley-road-shirley-christchurch and asked for future missing-listing notifications. Complete row swap permitted; no sends,activation,routes,generic-rule edits. Standalone Warrington preserved historical/off-site.
 
 10December2026 — Karan explicitly requested template-sync notifications to both Jonathan and Karan. Verified existing shared DM D0BEDN27RV2 and exact Slack IDs;use both native mentions,retain canonical task audit/deduplication. Existing automation prompt updated without schedule change.
+
+10December2026 — Karan requested the affected-template review table in every future property replacement notification and when a property may need replacement;include direct Zoho links and clearly mark pending versus completed changes.

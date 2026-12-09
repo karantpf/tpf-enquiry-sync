@@ -413,6 +413,28 @@
     "setup_message_ts": "1796847258.393069",
     "setup_message_url": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1796847258393069",
     "setup_message_readback_verified": true,
-    "automation_prompt_readback_verified": true
+    "automation_prompt_readback_verified": true,
+    "replacement_review_table": {
+      "required_for": [
+        "possible replacement",
+        "approved pending replacement",
+        "completed replacement"
+      ],
+      "columns": [
+        "Template/property name",
+        "Audience/version",
+        "Zoho edit link",
+        "Primary/comparison section",
+        "Existing \u2192 proposed/applied property with live links",
+        "Reason/status"
+      ],
+      "all_affected_templates": true,
+      "destinations": [
+        "Jonathan\u2013Karan shared DM",
+        "canonical task alert",
+        "user-facing replacement report"
+      ],
+      "suggested_and_completed_distinguished": true
+    }
   }
 }
