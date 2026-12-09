@@ -388,5 +388,31 @@
     "new_or_worsened_problems": 1,
     "notification_sent": true,
     "evidence": "runs/20261209T013254Z/deduplication-proof.json"
+  },
+  "notification_delivery": {
+    "authority": "Karan10December2026 explicitly requested Jonathan and Karan",
+    "workspace_id": "TFNM2DMFE",
+    "channel_id": "D0BEDN27RV2",
+    "conversation_type": "existing shared Jonathan\u2013Karan DM",
+    "recipients": [
+      {
+        "name": "Jonathan Glass",
+        "user_id": "U01FGBW8CG2"
+      },
+      {
+        "name": "Karan",
+        "user_id": "U0BEDN1UV4L"
+      }
+    ],
+    "native_mentions": "<@U01FGBW8CG2> <@U0BEDN1UV4L>",
+    "canonical_task_retained": true,
+    "task_comments_only_superseded": true,
+    "routine_successes_quiet": true,
+    "independent_delivery_deduplication": true,
+    "confirmed_at": "2026-12-09T20:14:38.066478+00:00",
+    "setup_message_ts": "1796847258.393069",
+    "setup_message_url": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1796847258393069",
+    "setup_message_readback_verified": true,
+    "automation_prompt_readback_verified": true
   }
 }

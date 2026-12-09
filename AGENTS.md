@@ -1,3 +1,5 @@
+Alert recipients — Karan,10December2026: notify JonathanGlass U01FGBW8CG2 AND Karan U0BEDN1UV4L in existing shared Slack DM D0BEDN27RV2 with both native mentions;keep canonical task as audit. This supersedes older task-only/DM-fallback-only instructions. No new channel/task,routine no-change runs quiet. See alerts.json notification_delivery and sync.md.
+
 Missing-listing handoff — Karan,10December2026: notify the canonical Slack task once per new missing listing, with all affected templates and replacement/action needed;404 is never sale proof. Approved28Warrington comparison replacement is25ShirleyRoad. Preserve Warrington standalone template historical/off-site and honor maintenance_override. See sync.md.
 
 Enquiry-purpose correction — Karan,9 December 2026: explicit enquiry requests need audience-specific enquiry replies; an existing general property spotlight is not sufficient. Inspect actual intro and primary link, preserve marketing versions, create only missing enquiries, and record coverage separately from price eligibility. See creation.md and enquiry-coverage.json.
