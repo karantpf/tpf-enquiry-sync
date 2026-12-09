@@ -15,7 +15,7 @@ for f in sorted((R/'before').glob('*.json')):
  # Locate inner table by nearest preceding table start and its own closing table.
  idx=s.index(old);start=s.rfind('<table',0,idx);end=s.index('</table>',idx)+len('</table>');block=s[start:end];t=html.fromstring(block)
  assert 'compare-stack' in t.get('class','') and len(t.xpath('.//a[contains(@href,$s)]',s=old))==2
- for el in t.xpath('.//a[contains(@href,$s)]',s=old):el.set('href',el.get('href').replace(old,new).replace('compare-warrington','compare-shirley'))
+ for el in t.xpath('.//a[contains(@href,$s)]',s=old):el.set('href',el.get('href').replace(old,new).replace('compare-warrington','compare-shirley').replace('compare-'+new,'compare-shirley'))
  img=t.xpath('.//img')[0];img.set('src',photo);img.set('alt','25 Shirley Road, Shirley, Christchurch')
  copy=t.xpath('.//td[contains(@class,"compare-copy")]')[0];name=copy.xpath('./a')[0]
  for c in list(name):name.remove(c)
