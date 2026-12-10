@@ -1,0 +1,98 @@
+{
+  "id": "3992739000249922001",
+  "name": "3 Mountain View Drive - Personal Email Template 2",
+  "body_version": "2026-12-09T20:42:34.276Z",
+  "source": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+  "actual_use": "2026-12-10T09:46:30+13:00",
+  "asking_price_occurrences": 10,
+  "verified_asking_price_occurrences": 9,
+  "unresolved_asking_price_occurrences": 1,
+  "verified_checks": [
+    {
+      "unit": "25",
+      "xpath": "/html/body/div/div/div/font/div[16]/table/tbody/tr[2]/td[2]",
+      "quote": "$759,000",
+      "source_price": 759000,
+      "source_stage": "Stage One",
+      "source_status": "Available",
+      "passed": true
+    },
+    {
+      "unit": "32",
+      "xpath": "/html/body/div/div/div/font/div[16]/table/tbody/tr[3]/td[2]",
+      "quote": "$769,000",
+      "source_price": 769000,
+      "source_stage": "Stage Two",
+      "source_status": "Reserved",
+      "passed": true
+    },
+    {
+      "unit": "61",
+      "xpath": "/html/body/div/div/div/font/div[16]/table/tbody/tr[4]/td[2]",
+      "quote": "$1,099,000",
+      "source_price": 1099000,
+      "source_stage": "Stage Two",
+      "source_status": "Available",
+      "passed": true
+    },
+    {
+      "unit": "62",
+      "xpath": "/html/body/div/div/div/font/div[16]/table/tbody/tr[5]/td[2]",
+      "quote": "$1,099,000",
+      "source_price": 1099000,
+      "source_stage": "Stage Two",
+      "source_status": "Available",
+      "passed": true
+    },
+    {
+      "field": "subject",
+      "scope": "named StageOne Unit25",
+      "quote": "$759,000",
+      "passed": true
+    },
+    {
+      "field": "content",
+      "scope": "development-wide range",
+      "quote": "$759,000 \u2013 $1,099,000",
+      "price_occurrences": 2,
+      "passed": true
+    },
+    {
+      "field": "content",
+      "scope": "intro named Unit25",
+      "quote": "$759,000",
+      "passed": true
+    },
+    {
+      "field": "content",
+      "scope": "StageTwo3BR group",
+      "quote": "$1,099,000",
+      "source_units": [
+        "61",
+        "62",
+        "63",
+        "65",
+        "66",
+        "64"
+      ],
+      "passed": true
+    }
+  ],
+  "unresolved": [
+    {
+      "quote": "$779,000",
+      "context": "the corner units in Stage2",
+      "reason": "Published stock rows corroborate779000 forStageTwo2BR units31,33,50,54,57 but do not identify corner position; intended group not safely established",
+      "possible_units_at_quoted_price": [
+        "50",
+        "54",
+        "57",
+        "31",
+        "33"
+      ],
+      "action": "Confirm exact intended StageTwo corner unit/group; do not substitute development minimum769000 or infer corner position from external area"
+    }
+  ],
+  "remote_edit": false,
+  "checked_at": "2026-12-10T01:39:40.706821+00:00"
+}
