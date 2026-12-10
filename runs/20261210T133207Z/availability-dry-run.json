@@ -1,0 +1,42 @@
+{
+  "id": "3992739000249922001",
+  "name": "3 Mountain View Drive - Personal Email Template 2",
+  "source": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+  "source_unit": {
+    "Status": "Reserved",
+    "External": 79,
+    "Block": "Block D - Type 2",
+    "Car Park": "1 Car",
+    "Baths": "2.5 BA",
+    "Price": 759000,
+    "Stage": "Stage One",
+    "Beds": "2 BR",
+    "Unit/Lot": "25",
+    "Internal": 78.47
+  },
+  "before_modified_time": "2026-12-09T20:42:34.276Z",
+  "changes": [
+    {
+      "before": "<tr style=\"box-sizing: border-box; margin: 0px; padding: 0px\"><td style=\"box-sizing: border-box; margin: 0px; padding: 4px 10px; border: 1px solid rgb(229, 231, 235); font-size: 12px; font-weight: 600\">25</td><td style=\"box-sizing: border-box; margin: 0px; padding: 4px 10px; border: 1px solid rgb(229, 231, 235); font-size: 12px\">$759,000</td><td style=\"box-sizing: border-box; margin: 0px; padding: 4px 10px; border: 1px solid rgb(229, 231, 235); font-size: 12px\">2 BR</td><td style=\"box-sizing: border-box; margin: 0px; padding: 4px 10px; border: 1px solid rgb(229, 231, 235); font-size: 12px\">2.5 BA</td><td style=\"box-sizing: border-box; margin: 0px; padding: 4px 10px; border: 1px solid rgb(229, 231, 235); font-size: 12px\">1 Car</td><td style=\"box-sizing: border-box; margin: 0px; padding: 4px 10px; border: 1px solid rgb(229, 231, 235); font-size: 12px\">78m\u00b2</td><td style=\"box-sizing: border-box; margin: 0px; padding: 4px 10px; border: 1px solid rgb(229, 231, 235); font-size: 12px; color: rgb(5, 150, 105)\">Available</td></tr>",
+      "after": "<tr style=\"box-sizing: border-box; margin: 0px; padding: 0px\"><td style=\"box-sizing: border-box; margin: 0px; padding: 4px 10px; border: 1px solid rgb(229, 231, 235); font-size: 12px; font-weight: 600\">25</td><td style=\"box-sizing: border-box; margin: 0px; padding: 4px 10px; border: 1px solid rgb(229, 231, 235); font-size: 12px\">$759,000</td><td style=\"box-sizing: border-box; margin: 0px; padding: 4px 10px; border: 1px solid rgb(229, 231, 235); font-size: 12px\">2 BR</td><td style=\"box-sizing: border-box; margin: 0px; padding: 4px 10px; border: 1px solid rgb(229, 231, 235); font-size: 12px\">2.5 BA</td><td style=\"box-sizing: border-box; margin: 0px; padding: 4px 10px; border: 1px solid rgb(229, 231, 235); font-size: 12px\">1 Car</td><td style=\"box-sizing: border-box; margin: 0px; padding: 4px 10px; border: 1px solid rgb(229, 231, 235); font-size: 12px\">78m\u00b2</td><td style=\"box-sizing: border-box; margin: 0px; padding: 4px 10px; border: 1px solid rgb(229, 231, 235); font-size: 12px; color: rgb(5, 150, 105)\">Reserved</td></tr>"
+    },
+    {
+      "before": "We're down to the last Stage 1 home: Unit 25, a two-bedroom at $759,000.",
+      "after": "Unit 25, the two-bedroom Stage 1 home at $759,000, is now reserved."
+    },
+    {
+      "before": "For comparison, the corner units in Stage 2 are $779,000, so this is the last chance to get a corner home at Stage 1 pricing.",
+      "after": "For comparison, the corner units in Stage 2 are $779,000."
+    },
+    {
+      "before": "If you'd like to secure Unit 25 or one of the Stage 2 homes, you can request a contract ",
+      "after": "If you're interested in Unit 25 (currently reserved) or one of the Stage 2 homes, you can request a contract "
+    },
+    {
+      "before": "My pick of what\u2019s available:",
+      "after": "Selected homes and current status:"
+    }
+  ],
+  "all_prices_tokens_links_preserved": true,
+  "purpose": "Compatible factual availability correction only;corner asking-price mapping remains held"
+}
