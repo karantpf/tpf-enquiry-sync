@@ -1,0 +1,75 @@
+{
+  "file": "runs/20261210T133207Z/availability-edits/3992739000249922001-saved.html",
+  "checked_at": "2026-12-10T13:38:19.296334+00:00",
+  "passed": true,
+  "href_occurrences": 5,
+  "image_occurrences": 1,
+  "results": [
+    {
+      "kind": "href",
+      "url": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+      "title": "3 Mountain View Drive, Wanaka | The Property Factory",
+      "h1": "3 Mountain View Drive, Wanaka",
+      "fragment_verified": null,
+      "status": 200,
+      "final_url": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "href",
+      "url": "https://www.thepropertyfactory.co.nz/request-for-contract",
+      "title": "Reserve Your Property | The Property Factory",
+      "h1": "",
+      "fragment_verified": null,
+      "status": 200,
+      "final_url": "https://www.thepropertyfactory.co.nz/request-for-contract",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "href",
+      "url": "https://thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+      "title": "3 Mountain View Drive, Wanaka | The Property Factory",
+      "h1": "3 Mountain View Drive, Wanaka",
+      "fragment_verified": null,
+      "status": 200,
+      "final_url": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "href",
+      "url": "https://thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+      "title": "3 Mountain View Drive, Wanaka | The Property Factory",
+      "h1": "3 Mountain View Drive, Wanaka",
+      "fragment_verified": null,
+      "status": 200,
+      "final_url": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "href",
+      "url": "https://drive.google.com/open?id=1olLImrgh3U42lsgPziL6jjL5npBo7wSw&usp=drive_fs",
+      "passed": true,
+      "attempts": 2,
+      "status": 200,
+      "final_url": "https://drive.google.com/drive/folders/1olLImrgh3U42lsgPziL6jjL5npBo7wSw?usp=drive_fs",
+      "title": "2. Brochure - Google Drive",
+      "verified": "GoogleDrive canonical redirect preserves exact published folder ID",
+      "original_strict_path_error": "Unexpected landing path /drive/folders/1olLImrgh3U42lsgPziL6jjL5npBo7wSw"
+    },
+    {
+      "kind": "image",
+      "url": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6ae3b8263f23138dd9ea535f_The%20Listings%20Factory%20-%20Thumbnail%20Image%20(7).jpg",
+      "width": 2048,
+      "height": 1152,
+      "mime": "image/jpeg",
+      "status": 200,
+      "final_url": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6ae3b8263f23138dd9ea535f_The%20Listings%20Factory%20-%20Thumbnail%20Image%20(7).jpg",
+      "passed": true,
+      "attempts": 1
+    }
+  ]
+}

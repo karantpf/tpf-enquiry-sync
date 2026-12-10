@@ -1,0 +1,80 @@
+[
+  {
+    "property": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+    "unit": "25",
+    "before": {
+      "Status": "Available",
+      "External": 79,
+      "Block": "Block D - Type 2",
+      "Car Park": "1 Car",
+      "Baths": "2.5 BA",
+      "Price": 759000,
+      "Stage": "Stage One",
+      "Beds": "2 BR",
+      "Unit/Lot": "25",
+      "Internal": 78.47
+    },
+    "after": {
+      "Status": "Reserved",
+      "External": 79,
+      "Block": "Block D - Type 2",
+      "Car Park": "1 Car",
+      "Baths": "2.5 BA",
+      "Price": 759000,
+      "Stage": "Stage One",
+      "Beds": "2 BR",
+      "Unit/Lot": "25",
+      "Internal": 78.47
+    }
+  },
+  {
+    "property": "https://www.thepropertyfactory.co.nz/property/52-creekside-drive-halswell-christchurch",
+    "unit": "14",
+    "before": {
+      "Status": "Available",
+      "Beds": "3 BR",
+      "Lot": 246,
+      "Unit/Lot": "14",
+      "Internal": 131,
+      "Car Park": "1 Gar",
+      "Baths": "2 BA",
+      "Price": 735000
+    },
+    "after": {
+      "Status": "Under Contract",
+      "Beds": "3 BR",
+      "Lot": 246,
+      "Unit/Lot": "14",
+      "Internal": 131,
+      "Car Park": "1 Gar",
+      "Baths": "2 BA",
+      "Price": 735000
+    }
+  },
+  {
+    "property": "https://www.thepropertyfactory.co.nz/property/fitzgerald-lane-lincoln",
+    "unit": "S1 - 18",
+    "before": {
+      "Baths": "2 BA",
+      "Lot": 66,
+      "Unit/Lot": "S1 - 18",
+      "Internal": 80.73,
+      "Status": "Under Contract",
+      "Car Park": "1 Carpark",
+      "Price": 559000,
+      "Stage": "Stage One",
+      "Beds": "2 BR"
+    },
+    "after": {
+      "Baths": "2 BA",
+      "Lot": 66,
+      "Unit/Lot": "S1 - 18",
+      "Internal": 80.73,
+      "Status": "Available",
+      "Car Park": "1 Carpark",
+      "Price": 559000,
+      "Stage": "Stage One",
+      "Beds": "2 BR"
+    }
+  }
+]

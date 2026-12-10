@@ -46,7 +46,7 @@
       "evidence": "runs/20261207T133457Z/dry-run.json",
       "delivery": "canonical task Description updated/read back",
       "fingerprint": "876e54cf0108233b236d55db380b2d4a7574d5d0522b933e123516a51b342b8a",
-      "last_rechecked_at": "2026-12-10T01:41:59.067927+00:00",
+      "last_rechecked_at": "2026-12-10T13:42:19.432668+00:00",
       "recheck_run": "20261205T133244Z",
       "price_rule": "Live website; Under Contract retained until explicitly Sold",
       "api_price_plans": 7,
@@ -75,7 +75,7 @@
       "first_reported_at": "2026-12-04T13:54:58.642083+00:00",
       "evidence": "runs/20261204T132622Z/scope-holds.json",
       "delivery": "canonical task Description updated/read back",
-      "last_rechecked_at": "2026-12-10T01:41:59.067927+00:00",
+      "last_rechecked_at": "2026-12-10T13:42:19.432668+00:00",
       "recheck_run": "20261205T133244Z",
       "current_template_name": "3 Mountain View Drive - Wanaka VA Tease",
       "latest_body_review": "runs/20261209T133527Z/scope-hold-bodies/3992739000245699007.json",
@@ -93,7 +93,7 @@
       "first_reported_at": "2026-12-04T13:54:58.642083+00:00",
       "evidence": "runs/20261204T132622Z/scope-holds.json",
       "delivery": "canonical task Description updated/read back",
-      "last_rechecked_at": "2026-12-10T01:41:59.067927+00:00",
+      "last_rechecked_at": "2026-12-10T13:42:19.432668+00:00",
       "recheck_run": "20261205T133244Z"
     },
     "asking-price-scope:3992739000219556378": {
@@ -108,13 +108,13 @@
       "first_reported_at": "2026-12-04T13:54:58.642083+00:00",
       "evidence": "runs/20261204T132622Z/scope-holds.json",
       "delivery": "canonical task Description updated/read back",
-      "last_rechecked_at": "2026-12-10T01:41:59.067927+00:00",
+      "last_rechecked_at": "2026-12-10T13:42:19.432668+00:00",
       "recheck_run": "20261205T133244Z"
     },
     "legacy-sold-comparison:3992739000236088292:meadowville": {
       "status": "blocked_editor_and_replacement_scope_decision",
       "first_reported_at": "2026-12-06T13:40:42.417501+00:00",
-      "last_rechecked_at": "2026-12-10T01:41:59.067927+00:00",
+      "last_rechecked_at": "2026-12-10T13:42:19.432668+00:00",
       "templates": [
         {
           "id": "3992739000236088292",
@@ -134,7 +134,7 @@
       "template_name": "3 Mountain View Drive - Wanaka -   Last chance to secure Stage 1",
       "source_url": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
       "first_seen_at": "2026-12-09T13:47:08.948696+00:00",
-      "last_rechecked_at": "2026-12-10T01:41:59.067927+00:00",
+      "last_rechecked_at": "2026-12-10T13:42:19.432668+00:00",
       "price_status": "Exact Unit25 and Unit1 prices match; no price change",
       "issues": [
         {
@@ -153,7 +153,9 @@
         }
       ],
       "comment_ts": "1796823818.996429",
-      "evidence": "runs/20261209T133527Z/new-current-use-unit-review.json"
+      "evidence": "runs/20261209T133527Z/new-current-use-unit-review.json",
+      "latest_worsening": "Unit25nowReserved;last-chance-to-secure wording also needs qualification",
+      "latest_worsening_comment_ts": "1796910027.891739"
     },
     "asking-price-scope:3992739000249922001": {
       "state": "open",
@@ -161,7 +163,7 @@
       "template_name": "3 Mountain View Drive - Personal Email Template 2",
       "source_url": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
       "first_seen_at": "2026-12-10T01:41:59.067927+00:00",
-      "last_rechecked_at": "2026-12-10T01:41:59.067927+00:00",
+      "last_rechecked_at": "2026-12-10T13:42:19.432668+00:00",
       "problem": "Published stock rows corroborate779000 forStageTwo2BR units31,33,50,54,57 but do not identify corner position; intended group not safely established",
       "action_needed": "Confirm exact intended StageTwo corner unit/group; do not substitute development minimum769000 or infer corner position from external area",
       "verified_price_occurrences": 9,
@@ -171,12 +173,53 @@
       "dm_message_url": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1796866814809599",
       "task_delivery_verified": true,
       "dm_delivery_verified": true,
-      "evidence": "runs/20261210T013532Z/new-current-use-scope-review.json"
+      "evidence": "runs/20261210T133207Z/personal-price-scope-review.json",
+      "latest_body_version": "2026-12-10T13:37:47.329Z"
+    },
+    "availability:3-mountain-view-drive-wanaka:unit25:reserved": {
+      "state": "partially_resolved",
+      "property": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+      "unit": "25",
+      "current_status": "Reserved",
+      "price": 759000,
+      "first_seen_at": "2026-12-10T13:42:19.432668+00:00",
+      "last_rechecked_at": "2026-12-10T13:42:19.432668+00:00",
+      "templates": [
+        {
+          "id": "3992739000249922001",
+          "name": "3 Mountain View Drive - Personal Email Template 2",
+          "status": "availability_saved_and_readback_verified",
+          "qa": "existing mobile overflow553pxat375 remains"
+        },
+        {
+          "id": "3992739000253005213",
+          "name": "3 Mountain View Drive - Wanaka -   Last chance to secure Stage 1",
+          "status": "old native campaign last-chance availability wording requires review;preserved"
+        }
+      ],
+      "comment_ts": "1796910027.891739",
+      "dm_message_ts": "1796910031.556659",
+      "dm_message_url": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1796910031556659",
+      "task_delivery_verified": true,
+      "dm_delivery_verified": true,
+      "evidence": "runs/20261210T133207Z/availability-dry-run.json"
+    },
+    "mobile-layout:3992739000249922001": {
+      "state": "open",
+      "template_id": "3992739000249922001",
+      "template_name": "3 Mountain View Drive - Personal Email Template 2",
+      "problem": "Pre-existing hero/table make375pxrender scroll553px;before/after identical overflow",
+      "first_seen_at": "2026-12-10T13:42:19.432668+00:00",
+      "last_rechecked_at": "2026-12-10T13:42:19.432668+00:00",
+      "comment_ts": "1796910027.891739",
+      "dm_message_ts": "1796910031.556659",
+      "dm_message_url": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1796910031556659",
+      "evidence": "runs/20261210T133207Z/availability-edits/3992739000249922001-verification.json"
     }
   },
-  "last_successful_update_at": "2026-12-10T01:41:59.067927+00:00",
+  "last_successful_update_at": "2026-12-10T13:42:19.432668+00:00",
   "delivery_verified": true,
-  "method": "One new exact-group scope decision on canonical task and Jonathan\u2013Karan DM; both read back; existing holds not re-alerted",
+  "method": "One short combined new availability/mobile alert in canonical task and Jonathan\u2013Karan DM;both read back;unchanged corner-group/price holds not repeated",
   "last_content_hash": "76591ff91fd70aef021a05ff034eba6235562afe90db1cc867e18521f5718a81",
   "closed_by_karan_2026_12_03": [
     "three price holds: live page is source of truth",
@@ -394,7 +437,7 @@
   "historical_global_baseline_alert_retired": true,
   "current_scope_evidence": "active-price-scope.json",
   "creation_reconciliation": "runs/active-scope-2026-12-04/creation-requests.json",
-  "last_scope_run_id": "20261210T013532Z",
+  "last_scope_run_id": "20261210T133207Z",
   "resolved": {
     "false-price-discrepancy:coe-available-only": {
       "reason": "Karan clarified retain Under Contract until Sold; Lot47 is Under Contract at939000; website upper price939000 matches existing template",

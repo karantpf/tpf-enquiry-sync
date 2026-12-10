@@ -323,6 +323,23 @@
           "requires_copy_review_on_change": "Body calls this original StageOne price; reconcile that qualifier before a changed number is written"
         }
       ]
+    },
+    {
+      "id": "3992739000253316030",
+      "scope": "Exact named Unit18,current asking price;do not use development minimum629000",
+      "source": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
+      "editor_capability": "native existing editor;no write needed this run;do not convert or clone",
+      "quotes_are_current_asking_not_rent_or_history": true,
+      "reviewed_replacements": [
+        {
+          "field": "content",
+          "current_quote": "$779,000",
+          "before": "$779,000",
+          "count": 1,
+          "source_unit": "18",
+          "source_aggregation": "unit"
+        }
+      ]
     }
   ]
 }

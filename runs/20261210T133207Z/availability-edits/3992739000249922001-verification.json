@@ -1,0 +1,42 @@
+{
+  "saved_dom_equals_planned": true,
+  "metadata_preserved": true,
+  "prices_preserved": true,
+  "tokens_preserved": true,
+  "hrefs_preserved": true,
+  "unit25_reserved": true,
+  "links_passed": true,
+  "renders": [
+    {
+      "width": 800,
+      "scroll": 800,
+      "broken": [],
+      "path": "runs/20261210T133207Z/availability-edits/3992739000249922001-800.png",
+      "passed": true
+    },
+    {
+      "width": 375,
+      "scroll": 553,
+      "broken": [],
+      "path": "runs/20261210T133207Z/availability-edits/3992739000249922001-375.png",
+      "passed": false
+    }
+  ],
+  "passed": false,
+  "baseline_renders": [
+    {
+      "width": 800,
+      "scroll": 800,
+      "broken": []
+    },
+    {
+      "width": 375,
+      "scroll": 553,
+      "broken": []
+    }
+  ],
+  "mobile_overflow_preexisting_unchanged": true,
+  "content_preservation_passed": true,
+  "new_render_regression": false,
+  "remaining_qa_issue": "Pre-existing375pxhorizontal overflow553px;wide native hero/table;design preserved in availability-only edit"
+}
