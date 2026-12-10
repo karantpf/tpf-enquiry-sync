@@ -10024,6 +10024,16 @@
         "links_verified": true,
         "mobile_qa": "pre-existing553pxoverflowat375;no regression",
         "evidence": "runs/20261210T133207Z/availability-edits/3992739000249922001-verification.json"
+      },
+      "remote_edit_hold": {
+        "state": "user_keep_as_is",
+        "authority": "Karan explicitly confirmed in chat11December2026;Jonathan thread replies read back",
+        "applies_to": "all automatic remote edits for these two MountainView templates;continue read-only checks",
+        "do_not_undo_already_saved_reserved_wording": true,
+        "release": "further explicit Karan instruction",
+        "source_thread": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1796910031556659",
+        "reply_ts": "1796924415.977689",
+        "recorded_at": "2026-12-10T19:33:40.328284+00:00"
       }
     },
     {
@@ -64373,6 +64383,16 @@
         "body_cache_reused_at_current_server_version": true,
         "fresh_current_body_read": false,
         "source_evidence": "runs/20261210T133207Z/live.json"
+      },
+      "remote_edit_hold": {
+        "state": "user_keep_as_is",
+        "authority": "Karan explicitly confirmed in chat11December2026;Jonathan thread replies read back",
+        "applies_to": "all automatic remote edits for these two MountainView templates;continue read-only checks",
+        "do_not_undo_already_saved_reserved_wording": true,
+        "release": "further explicit Karan instruction",
+        "source_thread": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1796910031556659",
+        "reply_ts": "1796924415.977689",
+        "recorded_at": "2026-12-10T19:33:40.328284+00:00"
       }
     },
     {

@@ -2728,7 +2728,17 @@
           "status": "active",
           "checked_at": "2026-12-10T13:34:10.557660+00:00"
         }
-      ]
+      ],
+      "remote_edit_hold": {
+        "state": "user_keep_as_is",
+        "authority": "Karan explicitly confirmed in chat11December2026;Jonathan thread replies read back",
+        "applies_to": "all automatic remote edits for these two MountainView templates;continue read-only checks",
+        "do_not_undo_already_saved_reserved_wording": true,
+        "release": "further explicit Karan instruction",
+        "source_thread": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1796910031556659",
+        "reply_ts": "1796924415.977689",
+        "recorded_at": "2026-12-10T19:33:40.328284+00:00"
+      }
     },
     {
       "id": "3992739000253316030",
@@ -5258,7 +5268,18 @@
       "verified_price_occurrences": 9,
       "unresolved_price_occurrences": 1,
       "decision": "Confirm exact intended StageTwo corner unit/group; do not substitute development minimum769000 or infer corner position from external area",
-      "last_availability_update": "runs/20261210T133207Z/availability-dry-run.json"
+      "last_availability_update": "runs/20261210T133207Z/availability-dry-run.json",
+      "decision_state": "deferred_keep_as_is",
+      "remote_edit_hold": {
+        "state": "user_keep_as_is",
+        "authority": "Karan explicitly confirmed in chat11December2026;Jonathan thread replies read back",
+        "applies_to": "all automatic remote edits for these two MountainView templates;continue read-only checks",
+        "do_not_undo_already_saved_reserved_wording": true,
+        "release": "further explicit Karan instruction",
+        "source_thread": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1796910031556659",
+        "reply_ts": "1796924415.977689",
+        "recorded_at": "2026-12-10T19:33:40.328284+00:00"
+      }
     }
   ],
   "other_current_use_verified_non_asking": [

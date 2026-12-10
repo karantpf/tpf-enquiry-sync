@@ -5102,7 +5102,17 @@
       "nonprice_copy_review": "runs/20261209T133527Z/new-current-use-unit-review.json",
       "last_price_check_run": "20261210T133207Z",
       "last_price_checked_at": "2026-12-10T13:42:19.432668+00:00",
-      "last_price_check_state": "verified_current_asking_prices_copy_review_needed"
+      "last_price_check_state": "verified_current_asking_prices_copy_review_needed",
+      "remote_edit_hold": {
+        "state": "user_keep_as_is",
+        "authority": "Karan explicitly confirmed in chat11December2026;Jonathan thread replies read back",
+        "applies_to": "all automatic remote edits for these two MountainView templates;continue read-only checks",
+        "do_not_undo_already_saved_reserved_wording": true,
+        "release": "further explicit Karan instruction",
+        "source_thread": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1796910031556659",
+        "reply_ts": "1796924415.977689",
+        "recorded_at": "2026-12-10T19:33:40.328284+00:00"
+      }
     },
     {
       "id": "3992739000253316030",

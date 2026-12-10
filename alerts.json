@@ -127,94 +127,6 @@
       "price_mapping": "reviewed-multi-property-prices.json",
       "evidence": "runs/20261206T133441Z",
       "delivery": "canonical Slack task Description updated/read back"
-    },
-    "copy-review:3992739000253005213:unit-status-and-bathrooms": {
-      "state": "open",
-      "template_id": "3992739000253005213",
-      "template_name": "3 Mountain View Drive - Wanaka -   Last chance to secure Stage 1",
-      "source_url": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
-      "first_seen_at": "2026-12-09T13:47:08.948696+00:00",
-      "last_rechecked_at": "2026-12-10T13:42:19.432668+00:00",
-      "price_status": "Exact Unit25 and Unit1 prices match; no price change",
-      "issues": [
-        {
-          "field": "availability wording",
-          "template": "last chance to secure; Unit1 final3bed at1.05m",
-          "live_unit": "1",
-          "live_status": "Under Contract",
-          "action": "Qualify status; do not imply presently available"
-        },
-        {
-          "field": "bathroom specification",
-          "template": "Unit25 with2bathrooms",
-          "live_unit": "25",
-          "live_bathrooms": "2.5 BA",
-          "action": "Correct to sourced2.5bathrooms"
-        }
-      ],
-      "comment_ts": "1796823818.996429",
-      "evidence": "runs/20261209T133527Z/new-current-use-unit-review.json",
-      "latest_worsening": "Unit25nowReserved;last-chance-to-secure wording also needs qualification",
-      "latest_worsening_comment_ts": "1796910027.891739"
-    },
-    "asking-price-scope:3992739000249922001": {
-      "state": "open",
-      "template_id": "3992739000249922001",
-      "template_name": "3 Mountain View Drive - Personal Email Template 2",
-      "source_url": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
-      "first_seen_at": "2026-12-10T01:41:59.067927+00:00",
-      "last_rechecked_at": "2026-12-10T13:42:19.432668+00:00",
-      "problem": "Published stock rows corroborate779000 forStageTwo2BR units31,33,50,54,57 but do not identify corner position; intended group not safely established",
-      "action_needed": "Confirm exact intended StageTwo corner unit/group; do not substitute development minimum769000 or infer corner position from external area",
-      "verified_price_occurrences": 9,
-      "held_price_occurrences": 1,
-      "comment_ts": "1796866810.612769",
-      "dm_message_ts": "1796866814.809599",
-      "dm_message_url": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1796866814809599",
-      "task_delivery_verified": true,
-      "dm_delivery_verified": true,
-      "evidence": "runs/20261210T133207Z/personal-price-scope-review.json",
-      "latest_body_version": "2026-12-10T13:37:47.329Z"
-    },
-    "availability:3-mountain-view-drive-wanaka:unit25:reserved": {
-      "state": "partially_resolved",
-      "property": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
-      "unit": "25",
-      "current_status": "Reserved",
-      "price": 759000,
-      "first_seen_at": "2026-12-10T13:42:19.432668+00:00",
-      "last_rechecked_at": "2026-12-10T13:42:19.432668+00:00",
-      "templates": [
-        {
-          "id": "3992739000249922001",
-          "name": "3 Mountain View Drive - Personal Email Template 2",
-          "status": "availability_saved_and_readback_verified",
-          "qa": "existing mobile overflow553pxat375 remains"
-        },
-        {
-          "id": "3992739000253005213",
-          "name": "3 Mountain View Drive - Wanaka -   Last chance to secure Stage 1",
-          "status": "old native campaign last-chance availability wording requires review;preserved"
-        }
-      ],
-      "comment_ts": "1796910027.891739",
-      "dm_message_ts": "1796910031.556659",
-      "dm_message_url": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1796910031556659",
-      "task_delivery_verified": true,
-      "dm_delivery_verified": true,
-      "evidence": "runs/20261210T133207Z/availability-dry-run.json"
-    },
-    "mobile-layout:3992739000249922001": {
-      "state": "open",
-      "template_id": "3992739000249922001",
-      "template_name": "3 Mountain View Drive - Personal Email Template 2",
-      "problem": "Pre-existing hero/table make375pxrender scroll553px;before/after identical overflow",
-      "first_seen_at": "2026-12-10T13:42:19.432668+00:00",
-      "last_rechecked_at": "2026-12-10T13:42:19.432668+00:00",
-      "comment_ts": "1796910027.891739",
-      "dm_message_ts": "1796910031.556659",
-      "dm_message_url": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1796910031556659",
-      "evidence": "runs/20261210T133207Z/availability-edits/3992739000249922001-verification.json"
     }
   },
   "last_successful_update_at": "2026-12-10T13:42:19.432668+00:00",
@@ -431,6 +343,142 @@
       "resolution": "Nine comparison cards replaced by25Shirley;standaloneWarrington historical preserved,no registered route",
       "resolution_run": "20261210-warrington-shirley",
       "resolution_comment_ts": "1796844636.842469"
+    },
+    "copy-review:3992739000253005213:unit-status-and-bathrooms": {
+      "state": "accepted_or_deferred_keep_as_is",
+      "template_id": "3992739000253005213",
+      "template_name": "3 Mountain View Drive - Wanaka -   Last chance to secure Stage 1",
+      "source_url": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+      "first_seen_at": "2026-12-09T13:47:08.948696+00:00",
+      "last_rechecked_at": "2026-12-10T13:42:19.432668+00:00",
+      "price_status": "Exact Unit25 and Unit1 prices match; no price change",
+      "issues": [
+        {
+          "field": "availability wording",
+          "template": "last chance to secure; Unit1 final3bed at1.05m",
+          "live_unit": "1",
+          "live_status": "Under Contract",
+          "action": "Qualify status; do not imply presently available"
+        },
+        {
+          "field": "bathroom specification",
+          "template": "Unit25 with2bathrooms",
+          "live_unit": "25",
+          "live_bathrooms": "2.5 BA",
+          "action": "Correct to sourced2.5bathrooms"
+        }
+      ],
+      "comment_ts": "1796823818.996429",
+      "evidence": "runs/20261209T133527Z/new-current-use-unit-review.json",
+      "latest_worsening": "Unit25nowReserved;last-chance-to-secure wording also needs qualification",
+      "latest_worsening_comment_ts": "1796910027.891739",
+      "decision_at": "2026-12-10T19:33:40.328284+00:00",
+      "decision": {
+        "state": "user_keep_as_is",
+        "authority": "Karan explicitly confirmed in chat11December2026;Jonathan thread replies read back",
+        "applies_to": "all automatic remote edits for these two MountainView templates;continue read-only checks",
+        "do_not_undo_already_saved_reserved_wording": true,
+        "release": "further explicit Karan instruction",
+        "source_thread": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1796910031556659",
+        "reply_ts": "1796924415.977689",
+        "recorded_at": "2026-12-10T19:33:40.328284+00:00"
+      },
+      "not_factually_resolved": true
+    },
+    "asking-price-scope:3992739000249922001": {
+      "state": "accepted_or_deferred_keep_as_is",
+      "template_id": "3992739000249922001",
+      "template_name": "3 Mountain View Drive - Personal Email Template 2",
+      "source_url": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+      "first_seen_at": "2026-12-10T01:41:59.067927+00:00",
+      "last_rechecked_at": "2026-12-10T13:42:19.432668+00:00",
+      "problem": "Published stock rows corroborate779000 forStageTwo2BR units31,33,50,54,57 but do not identify corner position; intended group not safely established",
+      "action_needed": "Confirm exact intended StageTwo corner unit/group; do not substitute development minimum769000 or infer corner position from external area",
+      "verified_price_occurrences": 9,
+      "held_price_occurrences": 1,
+      "comment_ts": "1796866810.612769",
+      "dm_message_ts": "1796866814.809599",
+      "dm_message_url": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1796866814809599",
+      "task_delivery_verified": true,
+      "dm_delivery_verified": true,
+      "evidence": "runs/20261210T133207Z/personal-price-scope-review.json",
+      "latest_body_version": "2026-12-10T13:37:47.329Z",
+      "decision_at": "2026-12-10T19:33:40.328284+00:00",
+      "decision": {
+        "state": "user_keep_as_is",
+        "authority": "Karan explicitly confirmed in chat11December2026;Jonathan thread replies read back",
+        "applies_to": "all automatic remote edits for these two MountainView templates;continue read-only checks",
+        "do_not_undo_already_saved_reserved_wording": true,
+        "release": "further explicit Karan instruction",
+        "source_thread": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1796910031556659",
+        "reply_ts": "1796924415.977689",
+        "recorded_at": "2026-12-10T19:33:40.328284+00:00"
+      },
+      "not_factually_resolved": true
+    },
+    "availability:3-mountain-view-drive-wanaka:unit25:reserved": {
+      "state": "accepted_or_deferred_keep_as_is",
+      "property": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+      "unit": "25",
+      "current_status": "Reserved",
+      "price": 759000,
+      "first_seen_at": "2026-12-10T13:42:19.432668+00:00",
+      "last_rechecked_at": "2026-12-10T13:42:19.432668+00:00",
+      "templates": [
+        {
+          "id": "3992739000249922001",
+          "name": "3 Mountain View Drive - Personal Email Template 2",
+          "status": "availability_saved_and_readback_verified",
+          "qa": "existing mobile overflow553pxat375 remains"
+        },
+        {
+          "id": "3992739000253005213",
+          "name": "3 Mountain View Drive - Wanaka -   Last chance to secure Stage 1",
+          "status": "old native campaign last-chance availability wording requires review;preserved"
+        }
+      ],
+      "comment_ts": "1796910027.891739",
+      "dm_message_ts": "1796910031.556659",
+      "dm_message_url": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1796910031556659",
+      "task_delivery_verified": true,
+      "dm_delivery_verified": true,
+      "evidence": "runs/20261210T133207Z/availability-dry-run.json",
+      "decision_at": "2026-12-10T19:33:40.328284+00:00",
+      "decision": {
+        "state": "user_keep_as_is",
+        "authority": "Karan explicitly confirmed in chat11December2026;Jonathan thread replies read back",
+        "applies_to": "all automatic remote edits for these two MountainView templates;continue read-only checks",
+        "do_not_undo_already_saved_reserved_wording": true,
+        "release": "further explicit Karan instruction",
+        "source_thread": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1796910031556659",
+        "reply_ts": "1796924415.977689",
+        "recorded_at": "2026-12-10T19:33:40.328284+00:00"
+      },
+      "not_factually_resolved": true
+    },
+    "mobile-layout:3992739000249922001": {
+      "state": "accepted_or_deferred_keep_as_is",
+      "template_id": "3992739000249922001",
+      "template_name": "3 Mountain View Drive - Personal Email Template 2",
+      "problem": "Pre-existing hero/table make375pxrender scroll553px;before/after identical overflow",
+      "first_seen_at": "2026-12-10T13:42:19.432668+00:00",
+      "last_rechecked_at": "2026-12-10T13:42:19.432668+00:00",
+      "comment_ts": "1796910027.891739",
+      "dm_message_ts": "1796910031.556659",
+      "dm_message_url": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1796910031556659",
+      "evidence": "runs/20261210T133207Z/availability-edits/3992739000249922001-verification.json",
+      "decision_at": "2026-12-10T19:33:40.328284+00:00",
+      "decision": {
+        "state": "user_keep_as_is",
+        "authority": "Karan explicitly confirmed in chat11December2026;Jonathan thread replies read back",
+        "applies_to": "all automatic remote edits for these two MountainView templates;continue read-only checks",
+        "do_not_undo_already_saved_reserved_wording": true,
+        "release": "further explicit Karan instruction",
+        "source_thread": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1796910031556659",
+        "reply_ts": "1796924415.977689",
+        "recorded_at": "2026-12-10T19:33:40.328284+00:00"
+      },
+      "not_factually_resolved": true
     }
   },
   "latest_scope_authority": "Karan,4Dec: creation from Jess tags; price maintenance only live active and in-use templates",
@@ -509,5 +557,28 @@
       "technical_evidence": "repository only unless material to decision",
       "repost_unchanged_alert_for_rewording": false
     }
+  },
+  "slack_reply_processing": {
+    "required_before_edits_or_notifications": true,
+    "mode": "per scheduled run;not realtime",
+    "tracked_threads": [
+      {
+        "channel_id": "D0BEDN27RV2",
+        "parent_ts": "1796910031.556659",
+        "last_processed_reply_ts": "1796924415.977689",
+        "author": "Jonathan Glass",
+        "reply": "Please keep as is :)",
+        "confirmed_by_user_in_chat": true
+      },
+      {
+        "channel_id": "D0BEDN27RV2",
+        "parent_ts": "1796866814.809599",
+        "reply": "Leave this for now and no make any changes",
+        "confirmed_by_user_in_chat": true,
+        "exact_reply_ts": "not captured in concise read;fetch on next check"
+      }
+    ],
+    "recorded_at": "2026-12-10T19:33:40.328284+00:00",
+    "do_not_repeat_accepted_deferred_alerts": true
   }
 }

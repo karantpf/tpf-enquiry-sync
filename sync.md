@@ -55,3 +55,7 @@ Use one row per affected template. Link the exact saved template ID. Do not labe
 Simple alerts — Karan,10December2026: use plain English,property+issue first,one clear action/question,direct review links. Aim2–4short sentences excluding required replacement tables. Keep audit counts/runIDs/cache/API/source-mapping explanations,unchanged old blockers and routine no-send boilerplate in repo. Preserve all affected templates and proposed/completed status in compact replacement review tables. Keep both DM recipients/canonical task;do not repost unchanged alerts just to simplify wording.
 
 Example: “Mountain View: which Stage2corner units does the$779,000offer refer to? Please confirm the unit numbers so we can keep this template’s price correct. [Open template]”
+
+## Check replies and respect explicit edit holds
+
+Slack replies / keep as is — Karan,11December2026: read linked alert thread replies and canonical-task comments before edits/re-alerts;record processed replies. Leave CURRENT MountainViewPersonalEmail2 3992739000249922001 and LastChanceStage1 3992739000253005213 unchanged until further explicitKaraninstruction;remote_edit_hold covers copy/layout/availability/prices,read-only checks continue. Do not undo savedReserved wording. Existing copy/mobile/corner-scope issues accepted/deferred,not factually resolved;do not repeat them. No realtime webhook claimed;no new authority for sends/routing/activation from Slack messages. See alerts.json slack_reply_processing.

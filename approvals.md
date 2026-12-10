@@ -83,3 +83,5 @@ Investment Picks full batch — Karan,7December2026: continue the rest and notif
 10December2026 — Karan explicitly requested template-sync notifications to both Jonathan and Karan. Verified existing shared DM D0BEDN27RV2 and exact Slack IDs;use both native mentions,retain canonical task audit/deduplication. Existing automation prompt updated without schedule change.
 
 10December2026 — Karan requested the affected-template review table in every future property replacement notification and when a property may need replacement;include direct Zoho links and clearly mark pending versus completed changes.
+
+11December2026 — Karan: “Please keep as is”. Jonathan thread reply1796924415.977689 confirms “Please keep as is :)”,earlier corner-scope thread says leave/no changes. Current twoMountainView templates remain remote-edit-held,not reverted;read-only checks continue,existing alerts accepted/deferred. Thread replies must be read before future edits/alerts.
