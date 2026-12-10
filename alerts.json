@@ -453,6 +453,18 @@
         "user-facing replacement report"
       ],
       "suggested_and_completed_distinguished": true
+    },
+    "message_style": {
+      "plain_english": true,
+      "target_sentences_excluding_required_table": "2\u20134",
+      "order": [
+        "property and issue/change",
+        "one action/question if needed",
+        "direct review links",
+        "compact affected-template table for possible/applied replacements"
+      ],
+      "technical_evidence": "repository only unless material to decision",
+      "repost_unchanged_alert_for_rewording": false
     }
   }
 }
