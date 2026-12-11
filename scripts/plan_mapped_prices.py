@@ -30,6 +30,7 @@ def add(t,replacements,evidence):
   item={'id':t['id'],'name':t['name'],'content_type':t['content_type'],'expected_modified_time':t['modified_time'],'expected_body_sha256':hashlib.sha256(content.encode()).hexdigest(),'expected_subject':subject,'replacements':replacements,'evidence':evidence}
   cached=json.loads((ROOT/t['body_cache']).read_text())
   if cached.get('inline_images'):item['expected_native_body_fingerprint']=body_fingerprint(cached)
+  if t.get('remote_edit_hold'):item['remote_edit_hold']=t['remote_edit_hold']
   plans.append(item)
 manifests=json.loads((ROOT/'design-manifests.json').read_text())['templates']
 manifest_ids={m['id'] for m in manifests}
@@ -68,16 +69,20 @@ for rule in review_rules:
   p=live[rule['source']];rows=available(p);assert p['status']=='active' and not p.get('stock_error') and rows,'Source not verified'
   vals=[r['Price'] for r in rows];headline=p.get('headline_price',{});quotes={'min':money(headline.get('low') or min(vals)),'max':money(headline.get('high') or max(vals)),'range':rangeprice(p)};original={'content':body(t),'subject':t['subject']};working=dict(original);edits=[]
   for field in rule['reviewed_replacements']:
-   old=field['current_quote'];value=working[field['field']]
+   old=field['current_quote'];value=working[field['field']];field_rows=[r for r in rows if not field.get('source_stage') or str(r.get('Stage','')).strip()==field['source_stage']]
+   assert field_rows,'Exact source stage has no unsold priced rows'
    if field.get('source_unit') is not None:
-    matching=[r for r in rows if str(r.get('Unit/Lot','')).strip()==str(field['source_unit']).strip() and (not field.get('source_unit_stage') or str(r.get('Stage','')).strip()==field['source_unit_stage'])]
+    matching=[r for r in field_rows if str(r.get('Unit/Lot','')).strip()==str(field['source_unit']).strip() and (not field.get('source_unit_stage') or str(r.get('Stage','')).strip()==field['source_unit_stage'])]
     assert len(matching)==1,'Exact source unit/stage missing or ambiguous'
     new=money(matching[0]['Price'])
+   elif field.get('source_stage'):
+    fv=[r['Price'] for r in field_rows];fq={'min':money(min(fv)),'max':money(max(fv)),'range':money(min(fv))+('–'+money(max(fv)) if min(fv)!=max(fv) else '')};new=fq[field['source_aggregation']]
    else:new=quotes[field['source_aggregation']]
+   old_match=field.get('context_prefix','')+old+field.get('context_suffix','');new_match=field.get('context_prefix','')+new+field.get('context_suffix','')
    if old!=new and field.get('requires_copy_review_on_change'):raise ValueError(field['requires_copy_review_on_change'])
-   if old==new:assert original[field['field']].count(old)==field['count'],'Quote count changed; re-review'
-   elif value.count(old)==field['count']:
-    edits.append({'field':field['field'],'before':old,'after':new,'count':field['count']});working[field['field']]=value.replace(old,new)
+   if old==new:assert original[field['field']].count(old_match)==field['count'],'Quote count changed; re-review'
+   elif value.count(old_match)==field['count']:
+    edits.append({'field':field['field'],'before':old_match,'after':new_match,'count':field['count']});working[field['field']]=value.replace(old_match,new_match)
    else:raise AssertionError('Reviewed quote/count drift; re-map exact price location')
   add(t,edits,[{'url':p['url'],'scope':rule['scope'],'source_checked_at':p['checked_at'],'stock_rows':rows}])
   if edits and rule.get('editor_capability','').startswith('blocked'):plans[-1]['known_api_write_blocker']='NOT_SUPPORTED; see price-edit-capabilities.json'

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "3992739000249922001",
+    "name": "3 Mountain View Drive - Personal Email Template 2",
+    "state": "asking_price_scope_hold",
+    "reason": "Published stock rows corroborate779000 forStageTwo2BR units31,33,50,54,57 but do not identify corner position; intended group not safely established",
+    "body_version": "2026-12-10T13:37:47.329Z",
+    "last_checked_at": "2026-12-10T13:42:19.432668+00:00",
+    "evidence": "runs/20261210T133207Z/personal-price-scope-review.json",
+    "source": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+    "verified_price_occurrences": 9,
+    "unresolved_price_occurrences": 1,
+    "decision": "Confirm exact intended StageTwo corner unit/group; do not substitute development minimum769000 or infer corner position from external area",
+    "last_availability_update": "runs/20261210T133207Z/availability-dry-run.json",
+    "decision_state": "deferred_keep_as_is",
+    "remote_edit_hold": {
+      "state": "user_keep_as_is",
+      "authority": "Karan explicitly confirmed in chat11December2026;Jonathan thread replies read back",
+      "applies_to": "all automatic remote edits for these two MountainView templates;continue read-only checks",
+      "do_not_undo_already_saved_reserved_wording": true,
+      "release": "further explicit Karan instruction",
+      "source_thread": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1796910031556659",
+      "reply_ts": "1796924415.977689",
+      "recorded_at": "2026-12-10T19:33:40.328284+00:00"
+    }
+  }
+]

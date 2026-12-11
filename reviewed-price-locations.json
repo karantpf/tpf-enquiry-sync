@@ -340,6 +340,71 @@
           "source_aggregation": "unit"
         }
       ]
+    },
+    {
+      "id": "3992739000249922001",
+      "scope": "StageTwo introduction only usesStageTwo unsold minimum;development header includesallstages;four namedunit prices stay exact. User keep-as-is edit hold retained.",
+      "source": "https://www.thepropertyfactory.co.nz/property/fitzgerald-lane-lincoln",
+      "editor_capability": "HTML;user explicitly holds all remote edits pending furtherKaraninstruction",
+      "quotes_are_current_asking_not_rent_or_history": true,
+      "reviewed_replacements": [
+        {
+          "field": "content",
+          "current_quote": "$559,000",
+          "before": "$559,000",
+          "context_prefix": "priced from ",
+          "context_suffix": ".",
+          "count": 1,
+          "source_stage": "Stage Two",
+          "source_aggregation": "min"
+        },
+        {
+          "field": "content",
+          "current_quote": "$559,000",
+          "context_prefix": "\u2022 Price range: ",
+          "count": 1,
+          "source_aggregation": "min"
+        },
+        {
+          "field": "content",
+          "current_quote": "$769,000",
+          "context_prefix": " \u2013 ",
+          "count": 1,
+          "source_aggregation": "max"
+        },
+        {
+          "field": "content",
+          "current_quote": "$559,000",
+          "context_prefix": "<tr><td style=\"border: 1px solid rgb(229, 231, 235); padding: 4px 10px; font-weight: 600\">S1 - 18</td><td style=\"border: 1px solid rgb(229, 231, 235); padding: 4px 10px\">",
+          "count": 1,
+          "source_unit": "S1 - 18",
+          "source_aggregation": "unit"
+        },
+        {
+          "field": "content",
+          "current_quote": "$679,000",
+          "context_prefix": "<tr><td style=\"border: 1px solid rgb(229, 231, 235); padding: 4px 10px; font-weight: 600\">S2 - 26</td><td style=\"border: 1px solid rgb(229, 231, 235); padding: 4px 10px\">",
+          "count": 1,
+          "source_unit": "S2 - 26",
+          "source_aggregation": "unit"
+        },
+        {
+          "field": "content",
+          "current_quote": "$769,000",
+          "context_prefix": "<tr><td style=\"border: 1px solid rgb(229, 231, 235); padding: 4px 10px; font-weight: 600\">S2 - 30</td><td style=\"border: 1px solid rgb(229, 231, 235); padding: 4px 10px\">",
+          "count": 1,
+          "source_unit": "S2 - 30",
+          "source_aggregation": "unit"
+        },
+        {
+          "field": "content",
+          "current_quote": "$569,000",
+          "context_prefix": "<tr><td style=\"border: 1px solid rgb(229, 231, 235); padding: 4px 10px; font-weight: 600\">S2 - 50</td><td style=\"border: 1px solid rgb(229, 231, 235); padding: 4px 10px\">",
+          "count": 1,
+          "source_unit": "S2 - 50",
+          "source_aggregation": "unit"
+        }
+      ]
     }
   ]
 }

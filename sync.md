@@ -59,3 +59,9 @@ Example: “Mountain View: which Stage2corner units does the$779,000offer refer 
 ## Check replies and respect explicit edit holds
 
 Slack replies / keep as is — Karan,11December2026: read linked alert thread replies and canonical-task comments before edits/re-alerts;record processed replies. Leave CURRENT MountainViewPersonalEmail2 3992739000249922001 and LastChanceStage1 3992739000253005213 unchanged until further explicitKaraninstruction;remote_edit_hold covers copy/layout/availability/prices,read-only checks continue. Do not undo savedReserved wording. Existing copy/mobile/corner-scope issues accepted/deferred,not factually resolved;do not repeat them. No realtime webhook claimed;no new authority for sends/routing/activation from Slack messages. See alerts.json slack_reply_processing.
+
+## Exact stage quotations and contextual price edits
+
+Reviewed fields may specify source_stage to compute only that exact unsold stage’s minimum/maximum,including UnderContract untilSold;never borrow the development-wide headline for a stage-specific claim. Optional context_prefix/context_suffix isolate one literal occurrence when the same number appears in a header or named-unit card. Preserve all other occurrences. The planner attaches remote_edit_hold to every affected plan;the connector helper checks both that flag and fresh inventory holds before any remote action. Explicit keep-as-is holds block edits even when prices differ.
+
+11December2026: template3992739000249922001 was externally repurposed fromMountainViewPersonalEmail2 toFitzgeraldLane1. Preserve its currentname/body,never restore oldcachedMountainView content. Its StageTwo intro559000should569000;development range559000–769000 andfour named-unit prices are correct. User edit hold retained pendingKaraninstruction. OldMountainViewcorner-price scope is obsolete for the newbody,not factually resolved.

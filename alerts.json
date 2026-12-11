@@ -46,7 +46,7 @@
       "evidence": "runs/20261207T133457Z/dry-run.json",
       "delivery": "canonical task Description updated/read back",
       "fingerprint": "876e54cf0108233b236d55db380b2d4a7574d5d0522b933e123516a51b342b8a",
-      "last_rechecked_at": "2026-12-10T13:42:19.432668+00:00",
+      "last_rechecked_at": "2026-12-11T01:35:04.430241+00:00",
       "recheck_run": "20261205T133244Z",
       "price_rule": "Live website; Under Contract retained until explicitly Sold",
       "api_price_plans": 7,
@@ -75,7 +75,7 @@
       "first_reported_at": "2026-12-04T13:54:58.642083+00:00",
       "evidence": "runs/20261204T132622Z/scope-holds.json",
       "delivery": "canonical task Description updated/read back",
-      "last_rechecked_at": "2026-12-10T13:42:19.432668+00:00",
+      "last_rechecked_at": "2026-12-11T01:35:04.430241+00:00",
       "recheck_run": "20261205T133244Z",
       "current_template_name": "3 Mountain View Drive - Wanaka VA Tease",
       "latest_body_review": "runs/20261209T133527Z/scope-hold-bodies/3992739000245699007.json",
@@ -93,7 +93,7 @@
       "first_reported_at": "2026-12-04T13:54:58.642083+00:00",
       "evidence": "runs/20261204T132622Z/scope-holds.json",
       "delivery": "canonical task Description updated/read back",
-      "last_rechecked_at": "2026-12-10T13:42:19.432668+00:00",
+      "last_rechecked_at": "2026-12-11T01:35:04.430241+00:00",
       "recheck_run": "20261205T133244Z"
     },
     "asking-price-scope:3992739000219556378": {
@@ -108,13 +108,13 @@
       "first_reported_at": "2026-12-04T13:54:58.642083+00:00",
       "evidence": "runs/20261204T132622Z/scope-holds.json",
       "delivery": "canonical task Description updated/read back",
-      "last_rechecked_at": "2026-12-10T13:42:19.432668+00:00",
+      "last_rechecked_at": "2026-12-11T01:35:04.430241+00:00",
       "recheck_run": "20261205T133244Z"
     },
     "legacy-sold-comparison:3992739000236088292:meadowville": {
       "status": "blocked_editor_and_replacement_scope_decision",
       "first_reported_at": "2026-12-06T13:40:42.417501+00:00",
-      "last_rechecked_at": "2026-12-10T13:42:19.432668+00:00",
+      "last_rechecked_at": "2026-12-11T01:35:04.430241+00:00",
       "templates": [
         {
           "id": "3992739000236088292",
@@ -127,11 +127,38 @@
       "price_mapping": "reviewed-multi-property-prices.json",
       "evidence": "runs/20261206T133441Z",
       "delivery": "canonical Slack task Description updated/read back"
+    },
+    "price-difference:3992739000249922001:fitzgerald-stage-two-intro": {
+      "state": "user_keep_as_is_decision_needed",
+      "template_id": "3992739000249922001",
+      "template_name": "Fitzgerald Lane 1",
+      "property": "https://www.thepropertyfactory.co.nz/property/fitzgerald-lane-lincoln",
+      "before": "$559,000 StageTwo",
+      "verified_current": "$569,000 StageTwo",
+      "first_seen_at": "2026-12-11T01:35:04.430241+00:00",
+      "last_rechecked_at": "2026-12-11T01:35:04.430241+00:00",
+      "remote_edit_hold": {
+        "state": "user_keep_as_is",
+        "authority": "Karan explicitly confirmed in chat11December2026;Jonathan thread replies read back",
+        "applies_to": "all automatic remote edits for these two MountainView templates;continue read-only checks",
+        "do_not_undo_already_saved_reserved_wording": true,
+        "release": "further explicit Karan instruction",
+        "source_thread": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1796910031556659",
+        "reply_ts": "1796924415.977689",
+        "recorded_at": "2026-12-10T19:33:40.328284+00:00"
+      },
+      "decision": "May we correct only the StageTwo introductory line?CurrentIDremainsheld.",
+      "comment_ts": "1796952770.203819",
+      "dm_message_ts": "1796952774.203599",
+      "dm_message_url": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1796952774203599",
+      "task_delivery_verified": true,
+      "dm_delivery_verified": true,
+      "evidence": "runs/20261211T012735Z/fitzgerald-stage-price-review.json"
     }
   },
-  "last_successful_update_at": "2026-12-10T13:42:19.432668+00:00",
+  "last_successful_update_at": "2026-12-11T01:35:04.430241+00:00",
   "delivery_verified": true,
-  "method": "One short combined new availability/mobile alert in canonical task and Jonathan\u2013Karan DM;both read back;unchanged corner-group/price holds not repeated",
+  "method": "One short new FitzgeraldStageTwo price decision in canonical task+sharedDM;bothreadback;keep-as-is repliesprocessed andoldissuesnotrealerted",
   "last_content_hash": "76591ff91fd70aef021a05ff034eba6235562afe90db1cc867e18521f5718a81",
   "closed_by_karan_2026_12_03": [
     "three price holds: live page is source of truth",
@@ -485,7 +512,7 @@
   "historical_global_baseline_alert_retired": true,
   "current_scope_evidence": "active-price-scope.json",
   "creation_reconciliation": "runs/active-scope-2026-12-04/creation-requests.json",
-  "last_scope_run_id": "20261210T133207Z",
+  "last_scope_run_id": "20261211T012735Z",
   "resolved": {
     "false-price-discrepancy:coe-available-only": {
       "reason": "Karan clarified retain Under Contract until Sold; Lot47 is Under Contract at939000; website upper price939000 matches existing template",
@@ -575,10 +602,15 @@
         "parent_ts": "1796866814.809599",
         "reply": "Leave this for now and no make any changes",
         "confirmed_by_user_in_chat": true,
-        "exact_reply_ts": "not captured in concise read;fetch on next check"
+        "exact_reply_ts": "1796868203.319539",
+        "last_processed_reply_ts": "1796868203.319539"
       }
     ],
     "recorded_at": "2026-12-10T19:33:40.328284+00:00",
-    "do_not_repeat_accepted_deferred_alerts": true
+    "do_not_repeat_accepted_deferred_alerts": true,
+    "last_checked_at": "2026-12-11T01:35:04.430241+00:00",
+    "checked_in_run": "20261211T012735Z",
+    "latest_record_comment_check": "runs/20261211T012735Z/slack-task-comments.json",
+    "last_decisions_reconfirmed": "Both keep-as-is replies unchanged;no new authorization.Closed/deferred oldcopy/layout/corner questions not repeated."
   }
 }

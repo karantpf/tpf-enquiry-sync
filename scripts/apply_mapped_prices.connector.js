@@ -9,6 +9,8 @@ async function applyMappedPrices(ids,runId='all-template-price-scope'){
  const result=[];
  for(const id of ids){
   if(!/^\d+$/.test(id))throw Error('Invalid ID');const p=plan.planned_template_updates.find(p=>p.id===id);if(!p)throw Error('No reviewed plan '+id);
+  const currentHolds=JSON.parse(await run("python - <<'PY'\nimport json\nx=json.load(open('price-inventory.json'));print(json.dumps([t['id'] for t in x['templates'] if t.get('remote_edit_hold')]))\nPY"));
+  if(p.remote_edit_hold||currentHolds.includes(id)){const blocked={id,blocked:'Explicit user keep-as-is remote edit hold; further Karan instruction required'};result.push(blocked);text(blocked);continue;}
   const d=await read(id),body=d.mail_content||d.content;
   await put(dir+'/price-edits/'+id+'-before.json',JSON.stringify(d,null,2));
   await put(dir+'/price-edits/'+id+'-before.html',body);
