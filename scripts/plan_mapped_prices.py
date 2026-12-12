@@ -70,14 +70,24 @@ for rule in review_rules:
   vals=[r['Price'] for r in rows];headline=p.get('headline_price',{});quotes={'min':money(headline.get('low') or min(vals)),'max':money(headline.get('high') or max(vals)),'range':rangeprice(p)};original={'content':body(t),'subject':t['subject']};working=dict(original);edits=[]
   for field in rule['reviewed_replacements']:
    old=field['current_quote'];value=working[field['field']];field_rows=[r for r in rows if not field.get('source_stage') or str(r.get('Stage','')).strip()==field['source_stage']]
-   assert field_rows,'Exact source stage has no unsold priced rows'
+   if field.get('source_units') is not None:field_rows=[r for r in field_rows if str(r.get('Unit/Lot',r.get('Lot Number',''))).strip() in [str(x) for x in field['source_units']]]
+   for key,source_key in [('source_beds','Beds'),('source_baths','Baths')]:
+    if field.get(key) is not None:
+     wanted=field[key] if isinstance(field[key],list) else [field[key]]
+     field_rows=[r for r in field_rows if re.search(r'\d+(?:\.\d+)?',str(r.get(source_key,''))) and float(re.search(r'\d+(?:\.\d+)?',str(r.get(source_key,''))).group()) in [float(x) for x in wanted]]
+   assert field_rows,'Exact source stage/unit/configuration group has no unsold priced rows'
    if field.get('source_unit') is not None:
     matching=[r for r in field_rows if str(r.get('Unit/Lot','')).strip()==str(field['source_unit']).strip() and (not field.get('source_unit_stage') or str(r.get('Stage','')).strip()==field['source_unit_stage'])]
     assert len(matching)==1,'Exact source unit/stage missing or ambiguous'
     new=money(matching[0]['Price'])
-   elif field.get('source_stage'):
+   elif any(field.get(k) is not None for k in ['source_stage','source_units','source_beds','source_baths']):
     fv=[r['Price'] for r in field_rows];fq={'min':money(min(fv)),'max':money(max(fv)),'range':money(min(fv))+('–'+money(max(fv)) if min(fv)!=max(fv) else '')};new=fq[field['source_aggregation']]
    else:new=quotes[field['source_aggregation']]
+   if field.get('quote_format') in ['k','K']:
+    def short_quote(m):
+     amount=int(m[1].replace(',',''));return '$'+str(amount//1000)+field['quote_format'] if amount%1000==0 else m[0]
+    new=re.sub(r'\$([\d,]+)',short_quote,new)
+   if field.get('range_separator') is not None:new=new.replace('–',field['range_separator'])
    old_match=field.get('context_prefix','')+old+field.get('context_suffix','');new_match=field.get('context_prefix','')+new+field.get('context_suffix','')
    if old!=new and field.get('requires_copy_review_on_change'):raise ValueError(field['requires_copy_review_on_change'])
    if old==new:assert original[field['field']].count(old_match)==field['count'],'Quote count changed; re-review'

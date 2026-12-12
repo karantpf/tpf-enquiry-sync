@@ -1,0 +1,1015 @@
+[
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/100-peterborough-street-christchurch-central-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/100-peterborough-street-christchurch-central-christchurch",
+    "checked_at": "2026-12-12T13:32:36.145369+00:00",
+    "title": "100 Peterborough Street, Christchurch Central, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 619000,
+      "high": 1050000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "100 Peterborough - Greers",
+    "stock_rows": [],
+    "stock_error": "HTTP 403 from source",
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "812bb64cd98467da00a111338b1183db5ee4683acbb93670da6aa745d5cff0ce",
+    "snapshot_sha256": "ddbed053ec5097fa459ed444c40b751933b0292219480105868117d3be31fd2f",
+    "snapshot_redacted": true,
+    "snapshot": "runs/20261212T132748Z/listings/100-peterborough-street-christchurch-central-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/11-cargill-place-richmond-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/11-cargill-place-richmond-christchurch",
+    "checked_at": "2026-12-12T13:32:36.145804+00:00",
+    "title": "11 Cargill Place, Richmond, Christchurch",
+    "status": "active",
+    "category": "current-properties",
+    "headline_price": {
+      "low": 539000,
+      "high": null
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "11 Cargill Street - Boutique",
+    "stock_rows": [
+      {
+        "Car Park": "1 Car",
+        "Beds": "2 BR",
+        "Unit/Lot": "1",
+        "Internal": 84,
+        "Status": "Sold",
+        "Baths": "2 BA",
+        "Price": 569000
+      },
+      {
+        "Car Park": "1 Gar",
+        "Beds": "2 BR",
+        "Unit/Lot": "5",
+        "Internal": 108.4,
+        "Status": "Sold",
+        "Baths": "2 BA",
+        "Price": 559000
+      },
+      {
+        "Car Park": "1 Car",
+        "Beds": "2 BR",
+        "Unit/Lot": "4",
+        "Internal": 84,
+        "Status": "Under Contract",
+        "Baths": "2 BA",
+        "Price": 539000
+      },
+      {
+        "Car Park": "1 Car",
+        "Beds": "2 BR",
+        "Unit/Lot": "2",
+        "Internal": 84,
+        "Status": "Under Contract",
+        "Baths": "2 BA",
+        "Price": 539000
+      },
+      {
+        "Car Park": "1 Car",
+        "Beds": "2 BR",
+        "Unit/Lot": "3",
+        "Internal": 84,
+        "Status": "Under Contract",
+        "Baths": "2 BA",
+        "Price": 539000
+      }
+    ],
+    "stock_error": null,
+    "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
+    "source_sha256": "a39da2c659a44149b7f055ea1b38eabff80b216834a934e0e8dcad4ebb5c1267",
+    "snapshot_sha256": "b101e04e8e743173c6664464c3f422ca57968d833774e1fee859ebf9fb07bc02",
+    "snapshot_redacted": true,
+    "snapshot": "runs/20261212T132748Z/listings/11-cargill-place-richmond-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/15-cargill-place-richmond-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/15-cargill-place-richmond-christchurch",
+    "checked_at": "2026-12-12T13:32:36.147325+00:00",
+    "title": "15 Cargill Place, Richmond, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": null,
+      "high": null
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "15 Cargill Place- Boutique Living",
+    "stock_rows": [
+      {
+        "Internal": 83.5,
+        "Status": "Sold",
+        "Beds": "2 BR",
+        "Lot": 86,
+        "Unit/Lot": "1",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 549000
+      },
+      {
+        "Internal": 84.5,
+        "Status": "Sold",
+        "Beds": "2 BR",
+        "Lot": 75,
+        "Unit/Lot": "2",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 569000
+      },
+      {
+        "Internal": 84,
+        "Status": "Sold",
+        "Beds": "2 BR",
+        "Lot": 121,
+        "Unit/Lot": "5",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 579000
+      },
+      {
+        "Internal": 110,
+        "Status": "Sold",
+        "Beds": "2 BR",
+        "Lot": 119,
+        "Unit/Lot": "4",
+        "Car Park": "1 Garage",
+        "Baths": "2 BA",
+        "Price": 639000
+      },
+      {
+        "Internal": 84,
+        "Status": "Sold",
+        "Beds": "2 BR",
+        "Lot": 90,
+        "Unit/Lot": "3",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 579000
+      }
+    ],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "36eb582e4cb6d9dff137fe4255a6416e0a175c91782ec692b540188804b8ba80",
+    "snapshot_sha256": "735bfcd8bcbf01ca5e57dca3a54d5b2233ad71e52336616f879e98635c42af95",
+    "snapshot_redacted": true,
+    "snapshot": "runs/20261212T132748Z/listings/15-cargill-place-richmond-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/22-fitzherbert-road-wainuiomata-lower-hutt-653c1",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/22-fitzherbert-road-wainuiomata-lower-hutt-653c1",
+    "checked_at": "2026-12-12T13:32:37.403955+00:00",
+    "title": "22 Fitzherbert Road, Wainuiomata, Lower Hutt",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 569000,
+      "high": 679000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "22 Fitzherbert Road, Wainuiomata, Lower Hutt",
+    "stock_rows": [],
+    "stock_error": "HTTP 403 from source",
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "65427b3dba8c033a5f2d654b62fcafce9a0db99cafcadd9fbf9961b77c62e43b",
+    "snapshot_sha256": "d8ffd32abec840dcf67dd5cd8699a37ee09745e829e7f7cfeafbc35d6352c812",
+    "snapshot_redacted": true,
+    "snapshot": "runs/20261212T132748Z/listings/22-fitzherbert-road-wainuiomata-lower-hutt-653c1.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/240-stokes-valley-road-stokes-valley-lower-hutt",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/240-stokes-valley-road-stokes-valley-lower-hutt",
+    "checked_at": "2026-12-12T13:32:37.448111+00:00",
+    "title": "240 Stokes Valley Road, Stokes Valley, Lower Hutt",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": null,
+      "high": null
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "",
+    "stock_rows": [],
+    "stock_error": "Published stock table identifier or read credential missing; not evidence of sale",
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "fa3292ce2994dff12bb481c5b552f9b8aef74677c590e73d2c1c95622d2557b2",
+    "snapshot_sha256": "3c02a82c854343149a96c45f6bb6bc4942739d02a97b0c49c20ddf03549d1721",
+    "snapshot_redacted": true,
+    "snapshot": "runs/20261212T132748Z/listings/240-stokes-valley-road-stokes-valley-lower-hutt.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/245-grange-road-otumoetai-tauranga",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/245-grange-road-otumoetai-tauranga",
+    "checked_at": "2026-12-12T13:32:38.915726+00:00",
+    "title": "245 Grange Road, Otumoetai, Tauranga",
+    "status": "active",
+    "category": "current-properties",
+    "headline_price": {
+      "low": 699000,
+      "high": 789000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "245 Grange Road - Wolfbrook",
+    "stock_rows": [
+      {
+        "Lot": 81,
+        "Unit/Lot": "2",
+        "Price": 739000,
+        "Beds": "2 BR",
+        "Internal": 82.48,
+        "Status": "Available",
+        "Car Park": "1 Car",
+        "Baths": "2 BA"
+      },
+      {
+        "Lot": 59,
+        "Unit/Lot": "5",
+        "Price": 699000,
+        "Beds": "2 BR",
+        "Internal": 71.67,
+        "Status": "Available",
+        "Car Park": "1 Car",
+        "Baths": "2 BA"
+      },
+      {
+        "Lot": 100,
+        "Unit/Lot": "3",
+        "Price": 789000,
+        "Beds": "2 BR",
+        "Internal": 83.19,
+        "Status": "Available",
+        "Car Park": "1 Car",
+        "Baths": "2 BA"
+      },
+      {
+        "Lot": 80,
+        "Unit/Lot": "4",
+        "Price": 719000,
+        "Beds": "2 BR",
+        "Internal": 72.47,
+        "Status": "Available",
+        "Car Park": "1 Car",
+        "Baths": "2 BA"
+      },
+      {
+        "Lot": 81,
+        "Unit/Lot": "7",
+        "Price": 719000,
+        "Beds": "2 BR",
+        "Internal": 72.49,
+        "Status": "Available",
+        "Car Park": "1 Car",
+        "Baths": "2 BA"
+      },
+      {
+        "Lot": 89,
+        "Unit/Lot": "1",
+        "Price": 759000,
+        "Beds": "2 BR",
+        "Internal": 82.48,
+        "Status": "Available",
+        "Car Park": "1 Car",
+        "Baths": "2 BA"
+      },
+      {
+        "Lot": 59,
+        "Unit/Lot": "6",
+        "Price": 699000,
+        "Beds": "2 BR",
+        "Internal": 71.67,
+        "Status": "Available",
+        "Car Park": "1 Car",
+        "Baths": "2 BA"
+      }
+    ],
+    "stock_error": null,
+    "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
+    "source_sha256": "af30a88fa80a4af8574f607461568bc37172a500ea6f5f339297ac58c29bc637",
+    "snapshot_sha256": "2647e03754c83894adb5e98c6dcc588cfa54415dee078608f59a75690cbfd8d9",
+    "snapshot_redacted": true,
+    "snapshot": "runs/20261212T132748Z/listings/245-grange-road-otumoetai-tauranga.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/25-cornwall-street-st-albans-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/25-cornwall-street-st-albans-christchurch",
+    "checked_at": "2026-12-12T13:32:39.931744+00:00",
+    "title": "25 Cornwall Street, St Albans, Christchurch",
+    "status": "active",
+    "category": "current-properties",
+    "headline_price": {
+      "low": 649000,
+      "high": 899000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "25 Cornwall Street - MGroup",
+    "stock_rows": [
+      {
+        "Car Park": "1 Garage",
+        "Baths": "2 BA",
+        "Unit/Lot": "2",
+        "Short-Term Consent": "No",
+        "Internal": 129,
+        "Status": "Available",
+        "External": 146,
+        "Price": 849000,
+        "Beds": "3 BR"
+      },
+      {
+        "Car Park": "1 Garage",
+        "Baths": "2 BA",
+        "Unit/Lot": "5",
+        "Short-Term Consent": "Yes",
+        "Internal": 129,
+        "Status": "Available",
+        "External": 140,
+        "Price": 899000,
+        "Beds": "3 BR"
+      },
+      {
+        "Car Park": "1 Garage",
+        "Baths": "2 BA",
+        "Unit/Lot": "10",
+        "Short-Term Consent": "No",
+        "Internal": 129,
+        "Status": "Available",
+        "External": 157,
+        "Price": 899000,
+        "Beds": "3 BR"
+      },
+      {
+        "Car Park": "1 Garage",
+        "Baths": "2 BA",
+        "Unit/Lot": "1",
+        "Short-Term Consent": "No",
+        "Internal": 129,
+        "Status": "Available",
+        "External": 166,
+        "Price": 899000,
+        "Beds": "3 BR"
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Unit/Lot": "11",
+        "Short-Term Consent": "Yes",
+        "Internal": 98,
+        "Status": "Sold",
+        "External": 117,
+        "Beds": "3 BR"
+      },
+      {
+        "Car Park": "1 Garage",
+        "Baths": "2 BA",
+        "Unit/Lot": "8",
+        "Short-Term Consent": "No",
+        "Internal": 129,
+        "Status": "Available",
+        "External": 134,
+        "Price": 869000,
+        "Beds": "3 BR"
+      },
+      {
+        "Car Park": "1 Garage",
+        "Baths": "2 BA",
+        "Unit/Lot": "7",
+        "Short-Term Consent": "No",
+        "Internal": 129,
+        "Status": "Available",
+        "External": 134,
+        "Price": 869000,
+        "Beds": "3 BR"
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Unit/Lot": "12",
+        "Short-Term Consent": "Yes",
+        "Internal": 74,
+        "Status": "Available",
+        "External": 66,
+        "Price": 649000,
+        "Beds": "2 BR"
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Unit/Lot": "14",
+        "Short-Term Consent": "Yes",
+        "Internal": 74,
+        "Status": "Sold",
+        "External": 175,
+        "Beds": "2 BR"
+      },
+      {
+        "Car Park": "1 Garage",
+        "Baths": "2 BA",
+        "Unit/Lot": "6",
+        "Short-Term Consent": "No",
+        "Internal": 129,
+        "Status": "Available",
+        "External": 162,
+        "Price": 899000,
+        "Beds": "3 BR"
+      },
+      {
+        "Car Park": "1 Garage",
+        "Baths": "2 BA",
+        "Unit/Lot": "4",
+        "Short-Term Consent": "Yes",
+        "Internal": 129,
+        "Status": "Available",
+        "External": 146,
+        "Price": 849000,
+        "Beds": "3 BR"
+      },
+      {
+        "Car Park": "1 Garage",
+        "Baths": "2 BA",
+        "Unit/Lot": "9",
+        "Short-Term Consent": "No",
+        "Internal": 129,
+        "Status": "Available",
+        "External": 135,
+        "Price": 869000,
+        "Beds": "3 BR"
+      },
+      {
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Unit/Lot": "13",
+        "Short-Term Consent": "Yes",
+        "Internal": 74,
+        "Status": "Available",
+        "External": 71,
+        "Price": 649000,
+        "Beds": "2 BR"
+      },
+      {
+        "Car Park": "1 Garage",
+        "Baths": "2 BA",
+        "Unit/Lot": "3",
+        "Short-Term Consent": "No",
+        "Internal": 129,
+        "Status": "Available",
+        "External": 146,
+        "Price": 849000,
+        "Beds": "3 BR"
+      }
+    ],
+    "stock_error": null,
+    "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
+    "source_sha256": "5432752b80f2051f503022526ec8426349814ac0d5064a59c3dbb22b9d009008",
+    "snapshot_sha256": "55f7289d805860b62cdb1c41ce27fd38f36a2531f75fbc25b9b58ab92ac510b1",
+    "snapshot_redacted": true,
+    "snapshot": "runs/20261212T132748Z/listings/25-cornwall-street-st-albans-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/25-tranent-road-mangere-auckland",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/25-tranent-road-mangere-auckland",
+    "checked_at": "2026-12-12T13:32:40.117150+00:00",
+    "title": "25 Tranent Road, Mangere, Auckland",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 619000,
+      "high": 749000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "25 Tranent Road - Wolfbrook",
+    "stock_rows": [],
+    "stock_error": "HTTP 403 from source",
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "6088c15e22fba4a5b39879ed56fed6979ff6bb043634b738628c08ad1f72e0d1",
+    "snapshot_sha256": "0e141232acde58d69600dbe21a74b7b8b52a9c5d8baff7f23095e664af028de8",
+    "snapshot_redacted": true,
+    "snapshot": "runs/20261212T132748Z/listings/25-tranent-road-mangere-auckland.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/27-kipling-street-addington",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/27-kipling-street-addington",
+    "checked_at": "2026-12-12T13:32:40.822248+00:00",
+    "title": "27 Kipling Street, Addington",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": null,
+      "high": null
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "",
+    "stock_rows": [],
+    "stock_error": "Published stock table identifier or read credential missing; not evidence of sale",
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "d7117523195182db95b4d3b5609f99be54cf9f9e06a34e1e9c28637495d107d4",
+    "snapshot_sha256": "c268f6fc11d3542bca9884ddfb55a3a223f91a8378a32b9ea6a476379311a8ca",
+    "snapshot_redacted": true,
+    "snapshot": "runs/20261212T132748Z/listings/27-kipling-street-addington.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/27-red-hill-road",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/27-red-hill-road",
+    "checked_at": "2026-12-12T13:32:42.078099+00:00",
+    "title": "27 Red Hill Road",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": null,
+      "high": null
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "",
+    "stock_rows": [],
+    "stock_error": "Published stock table identifier or read credential missing; not evidence of sale",
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "c73c51fa9b9ee49a920aedcac4839a261d50bff119b9d0bbd60b17401699fffe",
+    "snapshot_sha256": "97c17b020c7d4fca37df8d1354f0df3834313b803920f1917c17219eae3e3f46",
+    "snapshot_redacted": true,
+    "snapshot": "runs/20261212T132748Z/listings/27-red-hill-road.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/291-293-hereford-street-christchurch-central-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/291-293-hereford-street-christchurch-central-christchurch",
+    "checked_at": "2026-12-12T13:32:42.102108+00:00",
+    "title": "291-293 Hereford Street, Christchurch Central, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 569000,
+      "high": 589000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "291-293 Hereford Street - Mike Greer",
+    "stock_rows": [
+      {
+        "Car Park": "No Carpark",
+        "Beds": "2 BR",
+        "Lot": 111,
+        "Unit/Lot": "1",
+        "Internal": 70,
+        "Status": "Sold",
+        "Baths": "1 BA",
+        "Price": 589000
+      },
+      {
+        "Car Park": "No Carpark",
+        "Beds": "2 BR",
+        "Lot": 83,
+        "Unit/Lot": "8",
+        "Internal": 72,
+        "Status": "Sold",
+        "Baths": "1 BA",
+        "Price": 569000
+      },
+      {
+        "Car Park": "No Carpark",
+        "Beds": "2 BR",
+        "Lot": 86,
+        "Unit/Lot": "4",
+        "Internal": 72,
+        "Status": "Sold",
+        "Baths": "1 BA",
+        "Price": 569000
+      },
+      {
+        "Car Park": "No Carpark",
+        "Beds": "2 BR",
+        "Lot": 83,
+        "Unit/Lot": "5",
+        "Internal": 70,
+        "Status": "Sold",
+        "Baths": "1 BA",
+        "Price": 569000
+      },
+      {
+        "Car Park": "No Carpark",
+        "Beds": "2 BR",
+        "Lot": 132,
+        "Unit/Lot": "11",
+        "Internal": 70,
+        "Status": "Sold",
+        "Baths": "1 BA",
+        "Price": 589000
+      },
+      {
+        "Car Park": "No Carpark",
+        "Beds": "2 BR",
+        "Lot": 78,
+        "Unit/Lot": "2",
+        "Internal": 70,
+        "Status": "Sold",
+        "Baths": "1 BA",
+        "Price": 569000
+      },
+      {
+        "Car Park": "No Carpark",
+        "Beds": "2 BR",
+        "Lot": 83,
+        "Unit/Lot": "10",
+        "Internal": 72,
+        "Status": "Sold",
+        "Baths": "1 BA",
+        "Price": 569000
+      },
+      {
+        "Car Park": "No Carpark",
+        "Beds": "2 BR",
+        "Lot": 83,
+        "Unit/Lot": "7",
+        "Internal": 70,
+        "Status": "Sold",
+        "Baths": "1 BA",
+        "Price": 569000
+      },
+      {
+        "Car Park": "No Carpark",
+        "Beds": "2 BR",
+        "Lot": 83,
+        "Unit/Lot": "6",
+        "Internal": 72,
+        "Status": "Sold",
+        "Baths": "1 BA",
+        "Price": 569000
+      },
+      {
+        "Car Park": "No Carpark",
+        "Beds": "2 BR",
+        "Lot": 83,
+        "Unit/Lot": "9",
+        "Internal": 70,
+        "Status": "Sold",
+        "Baths": "1 BA",
+        "Price": 569000
+      },
+      {
+        "Car Park": "No Carpark",
+        "Beds": "2 BR",
+        "Lot": 111,
+        "Unit/Lot": "3",
+        "Internal": 70,
+        "Status": "Sold",
+        "Baths": "1 BA",
+        "Price": 579000
+      }
+    ],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "663228763deb70203b368829c1166b2a7d863f4c37be0da6322f7ca1ab18b550",
+    "snapshot_sha256": "b1670e898d472901ff12c0c4a7245bf32fbcdd28acefe69afc99dd133179b9cf",
+    "snapshot_redacted": true,
+    "snapshot": "runs/20261212T132748Z/listings/291-293-hereford-street-christchurch-central-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/305-armagh-street-chch-17x-townhouses",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/305-armagh-street-chch-17x-townhouses",
+    "checked_at": "2026-12-12T13:32:42.520846+00:00",
+    "title": "305 Armagh Street-Chch (17x Townhouses)",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": null,
+      "high": null
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "",
+    "stock_rows": [],
+    "stock_error": "Published stock table identifier or read credential missing; not evidence of sale",
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "4c3a4e2385846a96378ece33a2c30a7fbb5967c3e1daf1ab5a136b584c0c8330",
+    "snapshot_sha256": "aa8036ddebfb2fc7bab0cbd9c80e06dfe15470cb23e689980305a41d2f0ac5a2",
+    "snapshot_redacted": true,
+    "snapshot": "runs/20261212T132748Z/listings/305-armagh-street-chch-17x-townhouses.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/31-edmonds-st-woolston-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/31-edmonds-st-woolston-christchurch",
+    "checked_at": "2026-12-12T13:32:43.446722+00:00",
+    "title": "31 Edmonds St, Woolston, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": null,
+      "high": null
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "",
+    "stock_rows": [],
+    "stock_error": "Published stock table identifier or read credential missing; not evidence of sale",
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "40d97820403375ac6141a24dd7ff0105f70da95721a34c4b31900531df0cf84e",
+    "snapshot_sha256": "449cb50f6a2c96b84d4e447d4dab145174ef3d5022169bf04ad7ab741865a1b5",
+    "snapshot_redacted": true,
+    "snapshot": "runs/20261212T132748Z/listings/31-edmonds-st-woolston-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/317-lincoln-road-addington-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/317-lincoln-road-addington-christchurch",
+    "checked_at": "2026-12-12T13:32:43.518012+00:00",
+    "title": "317 Lincoln Road, Addington, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": null,
+      "high": null
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "",
+    "stock_rows": [],
+    "stock_error": "Published stock table identifier or read credential missing; not evidence of sale",
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "9789d7bd93f121b8329af2cd1939f03947230f3bbf21c26fef42aeef456e2ede",
+    "snapshot_sha256": "e9cc051e3304c046178f996e10aa6da098dba0ce919a087548d467d3605821a2",
+    "snapshot_redacted": true,
+    "snapshot": "runs/20261212T132748Z/listings/317-lincoln-road-addington-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/37-heywood-terrace-richmond",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/37-heywood-terrace-richmond",
+    "checked_at": "2026-12-12T13:32:43.547834+00:00",
+    "title": "37 Heywood Terrace, Richmond",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": null,
+      "high": null
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "",
+    "stock_rows": [],
+    "stock_error": "Published stock table identifier or read credential missing; not evidence of sale",
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "ca04a43290da5d60bb5a3026aa8c92fbb810ec67468c8a8c8051281f7c327181",
+    "snapshot_sha256": "cb4b1a2be87709855e48946b97f606b6c5ce873a183ef91c7220acd4e585909d",
+    "snapshot_redacted": true,
+    "snapshot": "runs/20261212T132748Z/listings/37-heywood-terrace-richmond.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/41-horseshoe-lake-road-shirley-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/41-horseshoe-lake-road-shirley-christchurch",
+    "checked_at": "2026-12-12T13:32:43.695405+00:00",
+    "title": "41 Horseshoe Lake Road, Shirley, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 519000,
+      "high": 549000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "41 Horseshoe Lake Road - Shirley",
+    "stock_rows": [],
+    "stock_error": "HTTP 403 from source",
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "bfc07a9722a276dc153635c36b9c3f82be97de47af0c0c84575c476b7f5ee863",
+    "snapshot_sha256": "5c78b47f3310cfdd309a4609cd6d2cae158ad6f1a42db6c318bd1d5f10b3c7e0",
+    "snapshot_redacted": true,
+    "snapshot": "runs/20261212T132748Z/listings/41-horseshoe-lake-road-shirley-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/5-reading-street-riccarton-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/5-reading-street-riccarton-christchurch",
+    "checked_at": "2026-12-12T13:32:43.861291+00:00",
+    "title": "5 Reading Street, Riccarton, Christchurch",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": null,
+      "high": null
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "",
+    "stock_rows": [],
+    "stock_error": "Published stock table identifier or read credential missing; not evidence of sale",
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "82d213f2abb1894e582a732d192a1b803796f104759b3151ee67c0110ffc62e9",
+    "snapshot_sha256": "6ba8c8e7d5d75efd2e15779f2058075d60ec67d98a067553e549413d07613d07",
+    "snapshot_redacted": true,
+    "snapshot": "runs/20261212T132748Z/listings/5-reading-street-riccarton-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/584-worcester-street-linwood-christchurch",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/584-worcester-street-linwood-christchurch",
+    "checked_at": "2026-12-12T13:32:44.048095+00:00",
+    "title": "584 Worcester Street, Linwood, Christchurch",
+    "status": "active",
+    "category": "current-properties",
+    "headline_price": {
+      "low": 475000,
+      "high": 485000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "584 Worcester Street - Wolfbrook",
+    "stock_rows": [
+      {
+        "Unit/Lot": "6",
+        "Internal": 73.5,
+        "Status": "Available",
+        "Beds": "2 BR",
+        "Lot": 93,
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 485000
+      },
+      {
+        "Unit/Lot": "3",
+        "Internal": 72.6,
+        "Status": "Available",
+        "Beds": "2 BR",
+        "Lot": 71,
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 475000
+      },
+      {
+        "Unit/Lot": "2",
+        "Internal": 75.1,
+        "Status": "Sold",
+        "Beds": "2 BR",
+        "Lot": 104,
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 499000
+      },
+      {
+        "Unit/Lot": "1",
+        "Internal": 75.9,
+        "Status": "Sold",
+        "Beds": "2 BR",
+        "Lot": 104,
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 509000
+      },
+      {
+        "Unit/Lot": "4",
+        "Internal": 73.9,
+        "Status": "Sold",
+        "Beds": "2 BR",
+        "Lot": 71,
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 489000
+      },
+      {
+        "Unit/Lot": "5",
+        "Internal": 72.6,
+        "Status": "Sold",
+        "Beds": "2 BR",
+        "Lot": 71,
+        "Car Park": "1 Carpark",
+        "Baths": "1 BA",
+        "Price": 489000
+      }
+    ],
+    "stock_error": null,
+    "sale_status_evidence": "No explicit sold-out evidence; never inferred from absence",
+    "source_sha256": "a204ad0d023e8e7947d21f53f65050d1a0e9377010b12eae934173172896b8b7",
+    "snapshot_sha256": "64ac30b134d936f3269411c141edc68c6ae18d05842efbe372c540fd01ae58d9",
+    "snapshot_redacted": true,
+    "snapshot": "runs/20261212T132748Z/listings/584-worcester-street-linwood-christchurch.html"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/hyde-lane-11-courtenay-place-te-aro-wellington",
+    "final_url": "https://www.thepropertyfactory.co.nz/property/hyde-lane-11-courtenay-place-te-aro-wellington",
+    "checked_at": "2026-12-12T13:32:44.050753+00:00",
+    "title": "Hyde Lane, 11 Courtenay Place, Te Aro, Wellington",
+    "status": "sold_out",
+    "category": "sold-properties",
+    "headline_price": {
+      "low": 608000,
+      "high": 1980000
+    },
+    "price_locator": "exact primary sidebar / published stock rows",
+    "stock_table": "Hyde Lane, 11 Courtenay Place, Te Aro - Thames Pacific",
+    "stock_rows": [
+      {
+        "Beds": "Studio",
+        "Level": [
+          "2"
+        ],
+        "Unit/Lot": "202",
+        "Baths": "1 BA",
+        "Price": 468000,
+        "Type": [
+          "Type B"
+        ],
+        "Int. sqm": 30,
+        "Status": "Available",
+        "Car Park": "No Carpark"
+      },
+      {
+        "Beds": "Studio",
+        "Level": [
+          "10"
+        ],
+        "Unit/Lot": "1002",
+        "Baths": "1 BA",
+        "Price": 568000,
+        "Type": [
+          "Type B"
+        ],
+        "Int. sqm": 30,
+        "Status": "Available",
+        "Car Park": "No Carpark"
+      },
+      {
+        "Beds": "1 Bedroom",
+        "Level": [
+          "9"
+        ],
+        "Unit/Lot": "4",
+        "Baths": "1 BA",
+        "Price": 648000,
+        "Type": [
+          "Type D"
+        ],
+        "Int. sqm": 46,
+        "Status": "Sold",
+        "Car Park": "No Carpark"
+      },
+      {
+        "Beds": "2 Bedroom + Study",
+        "Level": [
+          "11"
+        ],
+        "Unit/Lot": "1105",
+        "Baths": "2 BA",
+        "Price": 1275000,
+        "Type": [
+          "Penthouse E"
+        ],
+        "Int. sqm": 96,
+        "Status": "Sold",
+        "Car Park": "No Carpark"
+      },
+      {
+        "Beds": "2 Bedroom",
+        "Level": [
+          "12"
+        ],
+        "Unit/Lot": "1206",
+        "Baths": "2 BA",
+        "Price": 1383000,
+        "Type": [
+          "Penthouse J"
+        ],
+        "Int. sqm": 102,
+        "Status": "Under Contract",
+        "Car Park": "No Carpark"
+      },
+      {
+        "Beds": "2 Bedroom + Study",
+        "Level": [
+          "12"
+        ],
+        "Unit/Lot": "1205",
+        "Baths": "2 BA",
+        "Price": 1383000,
+        "Type": [
+          "Penthouse E"
+        ],
+        "Int. sqm": 96,
+        "Status": "Reserved",
+        "Car Park": "No Carpark"
+      },
+      {
+        "Beds": "2 Bedroom",
+        "Level": [
+          "12"
+        ],
+        "Unit/Lot": "1204",
+        "Baths": "2 BA",
+        "Price": 1688000,
+        "Type": [
+          "Penthouse I"
+        ],
+        "Int. sqm": 104,
+        "Status": "Available",
+        "Car Park": "No Carpark"
+      },
+      {
+        "Beds": "2 Bedroom",
+        "Level": [
+          "12"
+        ],
+        "Unit/Lot": "3",
+        "Baths": "2 BA",
+        "Price": 1980000,
+        "Type": [
+          "Penthouse I"
+        ],
+        "Int. sqm": 104,
+        "Status": "Sold",
+        "Car Park": "No Carpark"
+      }
+    ],
+    "stock_error": null,
+    "sale_status_evidence": "primary category sold-properties or every nonempty published stock row explicitly Sold",
+    "source_sha256": "889edcb8a0440d605d8932cea0e945347d375512abadbf82f55980a0745c08eb",
+    "snapshot_sha256": "ea4302b4d19796db0eeebff9d84034cc27410eda3783c3a48e0cfaf0482197b6",
+    "snapshot_redacted": true,
+    "snapshot": "runs/20261212T132748Z/listings/hyde-lane-11-courtenay-place-te-aro-wellington.html"
+  }
+]

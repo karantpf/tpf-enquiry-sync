@@ -52,6 +52,9 @@ for m in meta:
  except ValueError:pass
  recent=used is not None and now-datetime.timedelta(days=30)<=used<=now+datetime.timedelta(minutes=5)
  if not m.get('active') or not (m.get('associated') or recent):continue
+ prior_scope=byid[m['id']].get('scope_review_exclusion')
+ if prior_scope and version(prior_scope.get('reviewed_server_modified_time'))==version(m.get('modified_time')) and version(prior_scope.get('reviewed_last_used_time'))==version(m.get('last_used_time')) and prior_scope.get('reviewed_associated')==m.get('associated') and prior_scope.get('reviewed_active')==m.get('active'):
+  decisions.append({'id':m['id'],'name':m['name'],'state':prior_scope['state'],'basis':prior_scope['basis'],'source_url':prior_scope['source_url'],'review_evidence':'price-inventory.json scope_review_exclusion','recheck_on':'template version/new usage/association/activity change'});continue
  role=roles.get(m['id'])
  if role and byid[m['id']].get('body_state')=='current_body_cached' and version(role.get('server_modified_time'))==version(m.get('modified_time')) and not byid[m['id']].get('price_scan',{}).get('dynamic_price_merge_fields') and not byid[m['id']].get('price_scan',{}).get('property_urls'):
   decisions.append({'id':m['id'],'name':m['name'],'state':('verified_no_static_asking_price' if role['classification']=='no_current_asking_price_no_currency' else 'verified_non_asking_currency'),'classification':role['classification'],'server_modified_time':m['modified_time'],'review_evidence':'currency-role-register.json','basis':'Complete current body reviewed; hypothetical/historical/loan/deposit/rent amounts are preserved, not live asking prices'});continue

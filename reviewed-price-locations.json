@@ -405,6 +405,629 @@
           "source_aggregation": "unit"
         }
       ]
+    },
+    {
+      "id": "3992739000249035025",
+      "scope": "StageTwo only;configuration-specific layout card ranges",
+      "source": "https://www.thepropertyfactory.co.nz/property/fitzgerald-lane-lincoln",
+      "editor_capability": "HTML current native design",
+      "quotes_are_current_asking_not_rent_or_history": true,
+      "reviewed_replacements": [
+        {
+          "field": "content",
+          "current_quote": "$569,000",
+          "source_aggregation": "min",
+          "count": 1,
+          "context_prefix": "s from ",
+          "source_stage": "Stage Two"
+        },
+        {
+          "field": "content",
+          "current_quote": "$569,000",
+          "source_aggregation": "min",
+          "count": 1,
+          "context_prefix": ")\">",
+          "source_stage": "Stage Two"
+        },
+        {
+          "field": "content",
+          "current_quote": "$569,000",
+          "source_aggregation": "min",
+          "count": 1,
+          "context_prefix": ", from ",
+          "source_stage": "Stage Two"
+        },
+        {
+          "field": "content",
+          "current_quote": "$569,000",
+          "source_aggregation": "min",
+          "count": 1,
+          "context_prefix": "p\">",
+          "source_stage": "Stage Two",
+          "source_beds": 2
+        },
+        {
+          "field": "content",
+          "current_quote": "$579,000",
+          "source_aggregation": "max",
+          "count": 1,
+          "context_prefix": "\u2013",
+          "source_stage": "Stage Two",
+          "source_beds": 2
+        },
+        {
+          "field": "content",
+          "current_quote": "$679,000",
+          "source_aggregation": "min",
+          "count": 1,
+          "context_prefix": ">",
+          "source_stage": "Stage Two",
+          "source_beds": 3
+        },
+        {
+          "field": "content",
+          "current_quote": "$689,000",
+          "source_aggregation": "max",
+          "count": 1,
+          "context_prefix": "\u2013",
+          "source_stage": "Stage Two",
+          "source_beds": 3
+        },
+        {
+          "field": "content",
+          "current_quote": "$739,000",
+          "source_aggregation": "min",
+          "count": 1,
+          "context_prefix": ">",
+          "source_stage": "Stage Two",
+          "source_beds": 4
+        },
+        {
+          "field": "content",
+          "current_quote": "$769,000",
+          "source_aggregation": "max",
+          "count": 1,
+          "context_prefix": "\u2013",
+          "source_stage": "Stage Two",
+          "source_beds": 4
+        }
+      ],
+      "reviewed_server_modified_time": "2026-11-25T22:34:07.652Z",
+      "review_evidence": "runs/20261212T132748Z/additional-live-candidate-review.json"
+    },
+    {
+      "id": "3992739000248248002",
+      "scope": "Featured Homes1\u20133 only,not development699000minimum",
+      "source": "https://www.thepropertyfactory.co.nz/property/245-grange-road-otumoetai-tauranga",
+      "editor_capability": "HTML current native design",
+      "quotes_are_current_asking_not_rent_or_history": true,
+      "reviewed_replacements": [
+        {
+          "field": "content",
+          "current_quote": "$739,000",
+          "source_aggregation": "min",
+          "count": 2,
+          "source_units": [
+            "1",
+            "2",
+            "3"
+          ]
+        },
+        {
+          "field": "subject",
+          "current_quote": "$739,000",
+          "source_aggregation": "min",
+          "count": 1,
+          "source_units": [
+            "1",
+            "2",
+            "3"
+          ]
+        }
+      ],
+      "reviewed_server_modified_time": "2026-12-12T13:40:52.765Z",
+      "review_evidence": "runs/20261212T132748Z/additional-live-candidate-review.json"
+    },
+    {
+      "id": "3992739000245432550",
+      "scope": "Same exact live property and offered configurations;under-contract prices retained untilSold;non-asking amounts preserved",
+      "source": "https://www.thepropertyfactory.co.nz/property/52-creekside-drive-halswell-christchurch",
+      "editor_capability": "HTML current native design",
+      "quotes_are_current_asking_not_rent_or_history": true,
+      "reviewed_replacements": [
+        {
+          "field": "content",
+          "current_quote": "$735,000",
+          "source_aggregation": "min",
+          "count": 1,
+          "source_beds": 3
+        },
+        {
+          "field": "subject",
+          "current_quote": "$735,000",
+          "source_aggregation": "min",
+          "count": 1,
+          "source_beds": 3
+        }
+      ],
+      "reviewed_server_modified_time": "2026-11-14T02:17:55.362Z",
+      "review_evidence": "runs/20261212T132748Z/additional-live-candidate-review.json"
+    },
+    {
+      "id": "3992739000247740096",
+      "scope": "Same exact live property and offered configurations;under-contract prices retained untilSold;non-asking amounts preserved",
+      "source": "https://www.thepropertyfactory.co.nz/property/68-storey-avenue-forest-lake-hamilton",
+      "editor_capability": "HTML current native design",
+      "quotes_are_current_asking_not_rent_or_history": true,
+      "reviewed_replacements": [
+        {
+          "field": "content",
+          "current_quote": "$599,000",
+          "source_aggregation": "min",
+          "count": 1,
+          "context_prefix": ">"
+        },
+        {
+          "field": "content",
+          "current_quote": "$699,000",
+          "source_aggregation": "max",
+          "count": 1,
+          "context_prefix": "-"
+        },
+        {
+          "field": "content",
+          "current_quote": "$599,000",
+          "source_aggregation": "min",
+          "count": 1,
+          "context_prefix": " ",
+          "source_beds": 2
+        },
+        {
+          "field": "content",
+          "current_quote": "$699,000",
+          "source_aggregation": "min",
+          "count": 1,
+          "context_prefix": " ",
+          "source_beds": 3
+        },
+        {
+          "field": "subject",
+          "current_quote": "$599,000",
+          "source_aggregation": "min",
+          "count": 1
+        },
+        {
+          "field": "subject",
+          "current_quote": "$699,000",
+          "source_aggregation": "max",
+          "count": 1
+        }
+      ],
+      "reviewed_server_modified_time": "2026-11-12T02:17:08.606Z",
+      "review_evidence": "runs/20261212T132748Z/additional-live-candidate-review.json"
+    },
+    {
+      "id": "3992739000247833101",
+      "scope": "Same exact live property and offered configurations;under-contract prices retained untilSold;non-asking amounts preserved",
+      "source": "https://www.thepropertyfactory.co.nz/property/68-storey-avenue-forest-lake-hamilton",
+      "editor_capability": "HTML current native design",
+      "quotes_are_current_asking_not_rent_or_history": true,
+      "reviewed_replacements": [
+        {
+          "field": "content",
+          "current_quote": "$599,000",
+          "source_aggregation": "min",
+          "count": 1,
+          "context_prefix": ">"
+        },
+        {
+          "field": "content",
+          "current_quote": "$699,000",
+          "source_aggregation": "max",
+          "count": 1,
+          "context_prefix": "- "
+        },
+        {
+          "field": "content",
+          "current_quote": "$599,000",
+          "source_aggregation": "min",
+          "count": 1,
+          "context_prefix": " ",
+          "source_beds": 2
+        },
+        {
+          "field": "content",
+          "current_quote": "$699,000",
+          "source_aggregation": "min",
+          "count": 1,
+          "context_prefix": "t ",
+          "source_beds": 3
+        },
+        {
+          "field": "subject",
+          "current_quote": "$599,000",
+          "source_aggregation": "min",
+          "count": 1
+        },
+        {
+          "field": "subject",
+          "current_quote": "$699,000",
+          "source_aggregation": "max",
+          "count": 1
+        }
+      ],
+      "reviewed_server_modified_time": "2026-11-12T02:16:20.136Z",
+      "review_evidence": "runs/20261212T132748Z/additional-live-candidate-review.json"
+    },
+    {
+      "id": "3992739000247811316",
+      "scope": "Three-bedroom group only,not two-bedroom development639000minimum",
+      "source": "https://www.thepropertyfactory.co.nz/property/15-picton-avenue-riccarton-christchurch",
+      "editor_capability": "HTML current native design",
+      "quotes_are_current_asking_not_rent_or_history": true,
+      "reviewed_replacements": [
+        {
+          "field": "content",
+          "current_quote": "$819,000",
+          "source_aggregation": "min",
+          "count": 3,
+          "source_beds": 3,
+          "source_baths": 3
+        },
+        {
+          "field": "subject",
+          "current_quote": "$819,000",
+          "source_aggregation": "min",
+          "count": 1,
+          "source_beds": 3,
+          "source_baths": 3
+        }
+      ],
+      "reviewed_server_modified_time": "2026-11-11T23:00:56.365Z",
+      "review_evidence": "runs/20261212T132748Z/additional-live-candidate-review.json"
+    },
+    {
+      "id": "3992739000247811275",
+      "scope": "Three-bedroom group only,not two-bedroom development639000minimum",
+      "source": "https://www.thepropertyfactory.co.nz/property/15-picton-avenue-riccarton-christchurch",
+      "editor_capability": "HTML current native design",
+      "quotes_are_current_asking_not_rent_or_history": true,
+      "reviewed_replacements": [
+        {
+          "field": "content",
+          "current_quote": "$819,000",
+          "source_aggregation": "min",
+          "count": 3,
+          "source_beds": 3
+        }
+      ],
+      "reviewed_server_modified_time": "2026-11-11T22:46:20.318Z",
+      "review_evidence": "runs/20261212T132748Z/additional-live-candidate-review.json"
+    },
+    {
+      "id": "3992739000247231385",
+      "scope": "Same exact live property and offered configurations;under-contract prices retained untilSold;non-asking amounts preserved",
+      "source": "https://www.thepropertyfactory.co.nz/property/11-cargill-place-richmond-christchurch",
+      "editor_capability": "HTML current native design",
+      "quotes_are_current_asking_not_rent_or_history": true,
+      "reviewed_replacements": [
+        {
+          "field": "content",
+          "current_quote": "$539,000",
+          "source_aggregation": "min",
+          "count": 2,
+          "source_beds": 2
+        },
+        {
+          "field": "subject",
+          "current_quote": "$539,000",
+          "source_aggregation": "min",
+          "count": 1,
+          "source_beds": 2
+        }
+      ],
+      "reviewed_server_modified_time": "2026-11-09T03:03:19.929Z",
+      "review_evidence": "runs/20261212T132748Z/additional-live-candidate-review.json"
+    },
+    {
+      "id": "3992739000247110168",
+      "scope": "Same exact live property and offered configurations;under-contract prices retained untilSold;non-asking amounts preserved",
+      "source": "https://www.thepropertyfactory.co.nz/property/lot-16-aarts-estate-tuakau-auckland",
+      "editor_capability": "HTML current native design",
+      "quotes_are_current_asking_not_rent_or_history": true,
+      "reviewed_replacements": [
+        {
+          "field": "content",
+          "current_quote": "$866,000",
+          "source_aggregation": "min",
+          "count": 3
+        }
+      ],
+      "reviewed_server_modified_time": "2026-11-09T02:40:52.793Z",
+      "review_evidence": "runs/20261212T132748Z/additional-live-candidate-review.json"
+    },
+    {
+      "id": "3992739000246875047",
+      "scope": "Same exact live property and offered configurations;under-contract prices retained untilSold;non-asking amounts preserved",
+      "source": "https://www.thepropertyfactory.co.nz/property/lot-17-aarts-estate-tuakau-auckland",
+      "editor_capability": "HTML current native design",
+      "quotes_are_current_asking_not_rent_or_history": true,
+      "reviewed_replacements": [
+        {
+          "field": "content",
+          "current_quote": "$824,000",
+          "source_aggregation": "min",
+          "count": 3
+        }
+      ],
+      "reviewed_server_modified_time": "2026-11-05T22:47:35.660Z",
+      "review_evidence": "runs/20261212T132748Z/additional-live-candidate-review.json"
+    },
+    {
+      "id": "3992739000245432682",
+      "scope": "Same exact live property and offered configurations;under-contract prices retained untilSold;non-asking amounts preserved",
+      "source": "https://www.thepropertyfactory.co.nz/property/584-worcester-street-linwood-christchurch",
+      "editor_capability": "HTML current native design",
+      "quotes_are_current_asking_not_rent_or_history": true,
+      "reviewed_replacements": [
+        {
+          "field": "content",
+          "current_quote": "$475,000",
+          "source_aggregation": "min",
+          "count": 2,
+          "source_beds": 2
+        },
+        {
+          "field": "subject",
+          "current_quote": "$475k",
+          "quote_format": "k",
+          "source_aggregation": "min",
+          "count": 1,
+          "source_beds": 2
+        }
+      ],
+      "reviewed_server_modified_time": "2026-12-12T13:41:27.441Z",
+      "review_evidence": "runs/20261212T132748Z/additional-live-candidate-review.json"
+    },
+    {
+      "id": "3992739000243933044",
+      "scope": "Same exact live property and offered configurations;under-contract prices retained untilSold;non-asking amounts preserved",
+      "source": "https://www.thepropertyfactory.co.nz/property/287-barbadoes-street-christchurch-central-christchurch",
+      "editor_capability": "HTML current native design",
+      "quotes_are_current_asking_not_rent_or_history": true,
+      "reviewed_replacements": [
+        {
+          "field": "content",
+          "current_quote": "$679,000",
+          "source_aggregation": "min",
+          "count": 2,
+          "source_beds": 2
+        },
+        {
+          "field": "subject",
+          "current_quote": "$679,000",
+          "source_aggregation": "min",
+          "count": 1,
+          "source_beds": 2
+        }
+      ],
+      "reviewed_server_modified_time": "2026-10-19T04:50:55.379Z",
+      "review_evidence": "runs/20261212T132748Z/additional-live-candidate-review.json"
+    },
+    {
+      "id": "3992739000243933041",
+      "scope": "Same exact live property and offered configurations;under-contract prices retained untilSold;non-asking amounts preserved",
+      "source": "https://www.thepropertyfactory.co.nz/property/104-north-parade-richmond-christchurch",
+      "editor_capability": "HTML current native design",
+      "quotes_are_current_asking_not_rent_or_history": true,
+      "reviewed_replacements": [
+        {
+          "field": "content",
+          "current_quote": "$599,000",
+          "source_aggregation": "min",
+          "count": 2,
+          "source_beds": 2
+        },
+        {
+          "field": "subject",
+          "current_quote": "$599,000",
+          "source_aggregation": "min",
+          "count": 1,
+          "source_beds": 2
+        }
+      ],
+      "reviewed_server_modified_time": "2026-10-19T04:49:09.103Z",
+      "review_evidence": "runs/20261212T132748Z/additional-live-candidate-review.json"
+    },
+    {
+      "id": "3992739000241204552",
+      "scope": "Same exact live property and offered configurations;under-contract prices retained untilSold;non-asking amounts preserved",
+      "source": "https://www.thepropertyfactory.co.nz/property/11-kain-avenue-fenton-park-rotorua",
+      "editor_capability": "Existing native editor;no conversion or clone permitted;capability to be verified if correction needed",
+      "quotes_are_current_asking_not_rent_or_history": true,
+      "reviewed_replacements": [
+        {
+          "field": "content",
+          "current_quote": "$565,000",
+          "source_aggregation": "min",
+          "count": 1,
+          "source_beds": 2
+        }
+      ],
+      "reviewed_server_modified_time": "2026-10-01T03:38:36.526Z",
+      "review_evidence": "runs/20261212T132748Z/additional-live-candidate-review.json"
+    },
+    {
+      "id": "3992739000240039457",
+      "scope": "Same exact live property and offered configurations;under-contract prices retained untilSold;non-asking amounts preserved",
+      "source": "https://www.thepropertyfactory.co.nz/property/296-shakespeare-street-leamington-cambridge",
+      "editor_capability": "Existing native editor;no conversion or clone permitted;capability to be verified if correction needed",
+      "quotes_are_current_asking_not_rent_or_history": true,
+      "reviewed_replacements": [
+        {
+          "field": "content",
+          "current_quote": "$629,000",
+          "source_aggregation": "min",
+          "count": 1
+        },
+        {
+          "field": "content",
+          "current_quote": "$769,000",
+          "source_aggregation": "max",
+          "count": 1
+        }
+      ],
+      "reviewed_server_modified_time": "2026-09-24T23:03:10.746Z",
+      "review_evidence": "runs/20261212T132748Z/additional-live-candidate-review.json"
+    },
+    {
+      "id": "3992739000230631001",
+      "scope": "Same exact live property and offered configurations;under-contract prices retained untilSold;non-asking amounts preserved",
+      "source": "https://www.thepropertyfactory.co.nz/property/29-berry-street-st-albans-christchurch",
+      "editor_capability": "Existing native editor;no conversion or clone permitted;capability to be verified if correction needed",
+      "quotes_are_current_asking_not_rent_or_history": true,
+      "reviewed_replacements": [
+        {
+          "field": "content",
+          "current_quote": "$435,000",
+          "source_aggregation": "min",
+          "count": 1,
+          "source_beds": 1
+        },
+        {
+          "field": "subject",
+          "current_quote": "$435k",
+          "quote_format": "k",
+          "source_aggregation": "min",
+          "count": 1,
+          "source_beds": 1
+        }
+      ],
+      "reviewed_server_modified_time": "2026-07-22T02:18:29.762Z",
+      "review_evidence": "runs/20261212T132748Z/additional-live-candidate-review.json"
+    },
+    {
+      "id": "3992739000228627024",
+      "scope": "Same exact live property and offered configurations;under-contract prices retained untilSold;non-asking amounts preserved",
+      "source": "https://www.thepropertyfactory.co.nz/property/25-cornwall-street-st-albans-christchurch",
+      "editor_capability": "Existing native editor;no conversion or clone permitted;capability to be verified if correction needed",
+      "quotes_are_current_asking_not_rent_or_history": true,
+      "reviewed_replacements": [
+        {
+          "field": "content",
+          "current_quote": "$649k",
+          "source_aggregation": "min",
+          "count": 1,
+          "quote_format": "k"
+        },
+        {
+          "field": "content",
+          "current_quote": "$899k",
+          "source_aggregation": "max",
+          "count": 1,
+          "quote_format": "k"
+        }
+      ],
+      "reviewed_server_modified_time": "2026-07-02T04:51:55.934Z",
+      "review_evidence": "runs/20261212T132748Z/additional-live-candidate-review.json"
+    },
+    {
+      "id": "3992739000206266031",
+      "scope": "Same exact live property and offered configurations;under-contract prices retained untilSold;non-asking amounts preserved",
+      "source": "https://www.thepropertyfactory.co.nz/property/fitzgerald-lane-lincoln",
+      "editor_capability": "blocked NOT_SUPPORTED; fresh full-native save attempted 20261212T132748Z, no remote change; browser unavailable",
+      "quotes_are_current_asking_not_rent_or_history": true,
+      "reviewed_replacements": [
+        {
+          "field": "content",
+          "current_quote": "$559,000",
+          "source_aggregation": "min",
+          "count": 2,
+          "source_beds": 2
+        },
+        {
+          "field": "content",
+          "current_quote": "$669,000",
+          "source_aggregation": "min",
+          "count": 1,
+          "source_beds": 3
+        },
+        {
+          "field": "subject",
+          "current_quote": "$559,000",
+          "source_aggregation": "min",
+          "count": 1
+        }
+      ],
+      "reviewed_server_modified_time": "2026-06-19T01:27:47.641Z",
+      "review_evidence": "runs/20261212T132748Z/additional-live-candidate-review.json"
+    },
+    {
+      "id": "3992739000226104018",
+      "scope": "Same exact live property and offered configurations;under-contract prices retained untilSold;non-asking amounts preserved",
+      "source": "https://www.thepropertyfactory.co.nz/property/2-eversley-street-waimataitai-timaru",
+      "editor_capability": "Existing native editor;no conversion or clone permitted;capability to be verified if correction needed",
+      "quotes_are_current_asking_not_rent_or_history": true,
+      "reviewed_replacements": [
+        {
+          "field": "content",
+          "current_quote": "$575,000",
+          "source_aggregation": "min",
+          "count": 2,
+          "source_beds": 3
+        },
+        {
+          "field": "subject",
+          "current_quote": "$575k",
+          "quote_format": "k",
+          "source_aggregation": "min",
+          "count": 1,
+          "source_beds": 3
+        }
+      ],
+      "reviewed_server_modified_time": "2026-06-10T21:45:35.493Z",
+      "review_evidence": "runs/20261212T132748Z/additional-live-candidate-review.json"
+    },
+    {
+      "id": "3992739000222582317",
+      "scope": "Same exact live property and offered configurations;under-contract prices retained untilSold;non-asking amounts preserved",
+      "source": "https://www.thepropertyfactory.co.nz/property/111-haverstock-road-sandringham-auckland",
+      "editor_capability": "Existing native editor;no conversion or clone permitted;capability to be verified if correction needed",
+      "quotes_are_current_asking_not_rent_or_history": true,
+      "reviewed_replacements": [
+        {
+          "field": "content",
+          "current_quote": "$799,000",
+          "source_aggregation": "min",
+          "count": 2
+        },
+        {
+          "field": "subject",
+          "current_quote": "$799K",
+          "quote_format": "K",
+          "source_aggregation": "min",
+          "count": 1
+        }
+      ],
+      "reviewed_server_modified_time": "2026-05-14T02:14:16.809Z",
+      "review_evidence": "runs/20261212T132748Z/additional-live-candidate-review.json"
+    },
+    {
+      "id": "3992739000202950699",
+      "scope": "Same exact live property and offered configurations;under-contract prices retained untilSold;non-asking amounts preserved",
+      "source": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
+      "editor_capability": "blocked NOT_SUPPORTED; fresh full-native save attempted 20261212T132748Z, no remote change; browser unavailable",
+      "quotes_are_current_asking_not_rent_or_history": true,
+      "reviewed_replacements": [
+        {
+          "field": "content",
+          "current_quote": "$639,000",
+          "source_aggregation": "min",
+          "count": 1
+        }
+      ],
+      "reviewed_server_modified_time": "2026-01-13T23:52:00.173Z",
+      "review_evidence": "runs/20261212T132748Z/additional-live-candidate-review.json"
     }
   ]
 }

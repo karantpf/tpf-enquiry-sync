@@ -1395,6 +1395,24 @@
       "review_basis": "Fresh complete current body/subject reviewed: broker referral or generic follow-up. No exact property offer, static asking price or property URL. Phone numbers and copyright dates are not prices.",
       "evidence_contexts": [],
       "subject_amounts": []
+    },
+    {
+      "id": "3992739000250628051",
+      "name": "Insurance - 332 Oxford Terrace",
+      "classification": "no_current_asking_price_no_currency",
+      "server_modified_time": "2026-11-25T22:20:31.381Z",
+      "reviewed_at": "2026-12-12T13:39:26.135507+00:00",
+      "basis": "Post-settlement insurance/code-compliance administration,not a current asking-price offer;complete current body has no static currency",
+      "review_evidence": "runs/20261212T132748Z/additional-live-candidate-review.json"
+    },
+    {
+      "id": "3992739000250222036",
+      "name": "Code Compliance Certificate - 332 Oxford Terrace",
+      "classification": "no_current_asking_price_no_currency",
+      "server_modified_time": "2026-11-24T00:53:46.409Z",
+      "reviewed_at": "2026-12-12T13:39:26.135507+00:00",
+      "basis": "Post-settlement insurance/code-compliance administration,not a current asking-price offer;complete current body has no static currency",
+      "review_evidence": "runs/20261212T132748Z/additional-live-candidate-review.json"
     }
   ]
 }

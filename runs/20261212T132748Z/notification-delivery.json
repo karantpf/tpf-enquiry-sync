@@ -1,0 +1,34 @@
+{
+  "task": {
+    "list_id": "F0CJN2VCK63",
+    "record_id": "Rec0CPR5UT932",
+    "comment_ts": "1797083790.856549",
+    "readback_verified": true
+  },
+  "dm": {
+    "channel_id": "D0BEDN27RV2",
+    "message_ts": "1797083796.268509",
+    "url": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1797083796268509",
+    "readback_verified": true
+  },
+  "message": "<@U01FGBW8CG2> <@U0BEDN1UV4L> Grange Road and Worcester Street prices are updated. The older Fitzgerald and Oxford emails still need the price corrections below—I couldn’t save them. Is Mountain View (Kim) for Stage 1 only? Grange’s existing interior photo also needs a quick visual check.\n\n| Template | Price / action | Status |\n|---|---|---|\n| [Grange — FHB/owner](https://crm.zoho.com/crm/org689609262/settings/templates?type=email&action=edit&templateId=3992739000248248002) | $759,000 → $739,000 (Homes 1–3) | Price saved; photo check pending |\n| [Worcester — FHB/owner](https://crm.zoho.com/crm/org689609262/settings/templates?type=email&action=edit&templateId=3992739000245432682) | $489,000 → $475,000 | Saved and verified |\n| [Fitzgerald — older marketing email](https://crm.zoho.com/crm/org689609262/settings/templates?type=email&action=edit&templateId=3992739000206266031) | 3-bedroom $669,000 → $679,000 | Not saved; manual correction needed |\n| [Oxford — Kim](https://crm.zoho.com/crm/org689609262/settings/templates?type=email&action=edit&templateId=3992739000202950699) | $639,000 → $629,000 | Not saved; manual correction needed |\n| [Mountain View — Kim](https://crm.zoho.com/crm/org689609262/settings/templates?type=email&action=edit&templateId=3992739000244447001) | Confirm Stage 1 only | Unchanged; needs decision |\n\n[Tracking task](https://thepropertyfactory.slack.com/lists/TFNM2DMFE/F0CJN2VCK63?record_id=Rec0CPR5UT932)",
+  "dm_readback": {
+    "status": "fulfilled",
+    "value": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"owner_id\": \"U0BEDN1UV4L\", \"owner_name\": \"Karan Kumar\", \"messages\": \"Channel: DM (D0BEDN27RV2)\\n\\nKaran <karan@thepropertyfactory.co.nz>: [2026-12-13 02:56:36 NZDT]\\n> <@U01FGBW8CG2|Jonathan Glass> <@U0BEDN1UV4L|Karan> Grange Road and Worcester Street prices are updated. The older Fitzgerald and Oxford emails still need the price corrections below—I couldn’t save them. Is Mountain View (Kim) for Stage 1 only? Grange’s existing interior photo also needs a quick visual check.\\n>\\n>\\n>\\n> | Template | Price / action | Status |\\n> | --- | --- | --- |\\n> | <https://crm.zoho.com/crm/org689609262/settings/templates?type=email&action=edit&templateId=3992739000248248002\\\\|Grange — FHB/owner> | $759,000 → $739,000 (Homes 1–3) | Price saved; photo check pending |\\n> | <https://crm.zoho.com/crm/org689609262/settings/templates?type=email&action=edit&templateId=3992739000245432682\\\\|Worcester — FHB/owner> | $489,000 → $475,000 | Saved and verified |\\n> | <https://crm.zoho.com/crm/org689609262/settings/templates?type=email&action=edit&templateId=3992739000206266031\\\\|Fitzgerald — older marketing email> | 3-bedroom $669,000 → $679,000 | Not saved; manual correction needed |\\n> | <https://crm.zoho.com/crm/org689609262/settings/templates?type=email&action=edit&templateId=3992739000202950699\\\\|Oxford — Kim> | $639,000 → $629,000 | Not saved; manual correction needed |\\n> | <https://crm.zoho.com/crm/org689609262/settings/templates?type=email&action=edit&templateId=3992739000244447001\\\\|Mountain View — Kim> | Confirm Stage 1 only | Unchanged; needs decision |\\n>\\n> <https://thepropertyfactory.slack.com/lists/TFNM2DMFE/F0CJN2VCK63?record_id=Rec0CPR5UT932|Tracking task>\\n> *Sent using* <@U0CFJB0LG2C|ChatGPT>\", \"pagination_info\": \"There are more messages available. To view the next page, use cursor: `bmV4dF90czoxNzk2OTUyNzc0MjAzNTk5`\\n\"}"
+        }
+      ],
+      "structuredContent": {
+        "owner_id": "U0BEDN1UV4L",
+        "owner_name": "Karan Kumar",
+        "messages": "Channel: DM (D0BEDN27RV2)\n\nKaran <karan@thepropertyfactory.co.nz>: [2026-12-13 02:56:36 NZDT]\n> <@U01FGBW8CG2|Jonathan Glass> <@U0BEDN1UV4L|Karan> Grange Road and Worcester Street prices are updated. The older Fitzgerald and Oxford emails still need the price corrections below—I couldn’t save them. Is Mountain View (Kim) for Stage 1 only? Grange’s existing interior photo also needs a quick visual check.\n>\n>\n>\n> | Template | Price / action | Status |\n> | --- | --- | --- |\n> | <https://crm.zoho.com/crm/org689609262/settings/templates?type=email&action=edit&templateId=3992739000248248002\\|Grange — FHB/owner> | $759,000 → $739,000 (Homes 1–3) | Price saved; photo check pending |\n> | <https://crm.zoho.com/crm/org689609262/settings/templates?type=email&action=edit&templateId=3992739000245432682\\|Worcester — FHB/owner> | $489,000 → $475,000 | Saved and verified |\n> | <https://crm.zoho.com/crm/org689609262/settings/templates?type=email&action=edit&templateId=3992739000206266031\\|Fitzgerald — older marketing email> | 3-bedroom $669,000 → $679,000 | Not saved; manual correction needed |\n> | <https://crm.zoho.com/crm/org689609262/settings/templates?type=email&action=edit&templateId=3992739000202950699\\|Oxford — Kim> | $639,000 → $629,000 | Not saved; manual correction needed |\n> | <https://crm.zoho.com/crm/org689609262/settings/templates?type=email&action=edit&templateId=3992739000244447001\\|Mountain View — Kim> | Confirm Stage 1 only | Unchanged; needs decision |\n>\n> <https://thepropertyfactory.slack.com/lists/TFNM2DMFE/F0CJN2VCK63?record_id=Rec0CPR5UT932|Tracking task>\n> *Sent using* <@U0CFJB0LG2C|ChatGPT>",
+        "pagination_info": "There are more messages available. To view the next page, use cursor: `bmV4dF90czoxNzk2OTUyNzc0MjAzNTk5`\n"
+      },
+      "isError": false
+    }
+  },
+  "independent_deduplication": true
+}

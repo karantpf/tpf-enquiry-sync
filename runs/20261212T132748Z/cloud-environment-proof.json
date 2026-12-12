@@ -1,0 +1,38 @@
+{
+  "environment_id": "ccarenv_b64_Y2NhcmVudl83NTE1MDM1YTU2MDg4MTkxYjg2NjFmOTliZWVlMzgyMQ",
+  "source_config_id": "1b1cab678ef8701aca51ecd2774277b52344bba880888c2fbd9bc26987d4202b~cecfg_c3dc2f892a448190bc52a0f1a45287a6",
+  "source_config_version_id": "1b1cab678ef8701aca51ecd2774277b52344bba880888c2fbd9bc26987d4202b~cecfgver_6b10b50865108190a444432740f558a6",
+  "spec_revision": "1",
+  "observed_spec_revision": "1",
+  "observations_current": true,
+  "provider": "cloud",
+  "desired_phase": "running",
+  "observed_phase": "running",
+  "failure": null,
+  "connectivity": "connected",
+  "repository_access": "default",
+  "network_policy": {
+    "mode": "unrestricted",
+    "state": "enforced"
+  },
+  "capabilities": [
+    {
+      "remote_desktop": {
+        "enabled": true,
+        "state": "unknown",
+        "description": "This environment supports a shared desktop and browser. In on-demand mode, use the desktop's NodeREPL js tool for your first action if it is available. A valid call such as js({\"code\":\"1 + 1\"}) starts the runtime. Connecting an authorized desktop viewer also starts it. Tool discovery and status polling leave it idle. To show the desktop in the Codex side panel, call open_in_codex with the cloud-desktop target if offered."
+      }
+    }
+  ],
+  "secrets": [],
+  "runtime_variables": [],
+  "outbound_identities": [],
+  "latest_published_config_version_id": "1b1cab678ef8701aca51ecd2774277b52344bba880888c2fbd9bc26987d4202b~cecfgver_6b10b50865108190a444432740f558a6",
+  "portals": [
+    {
+      "port": 22,
+      "protocol": "ssh"
+    }
+  ],
+  "network_diagnostics": null
+}

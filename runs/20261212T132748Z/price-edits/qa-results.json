@@ -1,0 +1,48 @@
+[
+  {
+    "id": "3992739000245432682",
+    "readback_passed": true,
+    "modified_time": "2026-12-12T13:41:27.441Z",
+    "render_source": "saved HTML",
+    "links_passed": true,
+    "renders": [
+      {
+        "width": 800,
+        "scroll": 800,
+        "broken": [],
+        "screenshot": "3992739000245432682-800.png"
+      },
+      {
+        "width": 375,
+        "scroll": 375,
+        "broken": [],
+        "screenshot": "3992739000245432682-375.png"
+      }
+    ]
+  },
+  {
+    "id": "3992739000248248002",
+    "readback_passed": true,
+    "modified_time": "2026-12-12T13:40:52.765Z",
+    "render_source": "saved HTML",
+    "links_passed": false,
+    "renders": [
+      {
+        "width": 800,
+        "scroll": 800,
+        "broken": [
+          "https://wolfbrook.co.nz/media/emxbm4km/245-grange_unit-1-living_final.jpg?mode=crop&width=1200&upscale=false&quality=80"
+        ],
+        "screenshot": "3992739000248248002-800.png"
+      },
+      {
+        "width": 375,
+        "scroll": 375,
+        "broken": [
+          "https://wolfbrook.co.nz/media/emxbm4km/245-grange_unit-1-living_final.jpg?mode=crop&width=1200&upscale=false&quality=80"
+        ],
+        "screenshot": "3992739000248248002-375.png"
+      }
+    ]
+  }
+]

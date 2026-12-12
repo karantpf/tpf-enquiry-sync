@@ -4,7 +4,9 @@
   "legacy_editor_update": "NOT_SUPPORTED",
   "direct_probe_ids": [
     "3992739000237759036",
-    "3992739000203336109"
+    "3992739000203336109",
+    "3992739000206266031",
+    "3992739000202950699"
   ],
   "affected_ids": [
     "3992739000188322344",
@@ -14,16 +16,22 @@
     "3992739000211098161",
     "3992739000216248174",
     "3992739000219959636",
-    "3992739000236088292"
+    "3992739000236088292",
+    "3992739000206266031",
+    "3992739000202950699"
   ],
-  "browser_fallback": "Retried this run; fails before connection: gaas-browser node_repl sandbox cannot be disabled",
+  "browser_fallback": "Cloud browser initialization failed before opening a page: gaas-browser node_repl sandbox cannot be disabled",
   "native_inline_image_qa": "saved-template generate preview without record_id yields verified HTTP200 images; compare fresh read-time CID aliases by persisted file_name/file_size; never change image bindings",
   "remediation": "working Zoho UI/editor or compatible API required; preserve existing design/type/attachments, never clone/convert to get around limitation",
-  "last_probe_run": "20261207T133457Z",
+  "last_probe_run": "20261212T132748Z",
   "same_legacy_editor_with_additional_availability_hold_ids": [
     "3992739000236088292"
   ],
-  "browser_checked_at": "2026-12-08T01:39:22.270150+00:00",
-  "current_blocked_plan_evidence": "runs/20261212T012609Z/dry-run.json",
-  "last_known_capability_result_reused_in_run": "20261212T012609Z"
+  "browser_checked_at": "2026-12-12T13:56:07.625529+00:00",
+  "current_blocked_plan_evidence": "runs/20261212T132748Z/dry-run.json",
+  "last_known_capability_result_reused_in_run": "20261212T132748Z",
+  "fresh_failed_saves": [
+    "3992739000206266031",
+    "3992739000202950699"
+  ]
 }

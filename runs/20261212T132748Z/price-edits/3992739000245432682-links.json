@@ -1,0 +1,92 @@
+{
+  "file": "runs/20261212T132748Z/price-edits/3992739000245432682-saved.html",
+  "checked_at": "2026-12-12T13:42:21.545149+00:00",
+  "passed": true,
+  "href_occurrences": 5,
+  "image_occurrences": 2,
+  "results": [
+    {
+      "kind": "href",
+      "url": "https://www.thepropertyfactory.co.nz/?utm_source=zoho&utm_medium=email&utm_campaign=release-584-worcester-street-linwood-christchurch-home&utm_content=header-logo&pf_prop=584-worcester-street-linwood-christchurch&pf_cid=${!Contacts.id}",
+      "title": "New Zealand's Largest Range of New Build Homes | The Property Factory",
+      "h1": "Find The Right New-Build Property For\u00a0You",
+      "fragment_verified": null,
+      "status": 200,
+      "final_url": "https://www.thepropertyfactory.co.nz/?utm_source=zoho&utm_medium=email&utm_campaign=release-584-worcester-street-linwood-christchurch-home&utm_content=header-logo&pf_prop=584-worcester-street-linwood-christchurch&pf_cid=TPF_LINK_CHECK",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "href",
+      "url": "https://www.thepropertyfactory.co.nz/property/584-worcester-street-linwood-christchurch?utm_source=zoho&utm_medium=email&utm_campaign=release-584-worcester-street-linwood-christchurch-home&utm_content=hero-image&pf_prop=584-worcester-street-linwood-christchurch&pf_cid=${!Contacts.id}",
+      "title": "584 Worcester Street, Linwood, Christchurch | The Property Factory",
+      "h1": "584 Worcester Street, Linwood, Christchurch",
+      "fragment_verified": null,
+      "status": 200,
+      "final_url": "https://www.thepropertyfactory.co.nz/property/584-worcester-street-linwood-christchurch?utm_source=zoho&utm_medium=email&utm_campaign=release-584-worcester-street-linwood-christchurch-home&utm_content=hero-image&pf_prop=584-worcester-street-linwood-christchurch&pf_cid=TPF_LINK_CHECK",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "href",
+      "url": "https://www.thepropertyfactory.co.nz/property/584-worcester-street-linwood-christchurch?utm_source=zoho&utm_medium=email&utm_campaign=release-584-worcester-street-linwood-christchurch-home&utm_content=hero-cta&pf_prop=584-worcester-street-linwood-christchurch&pf_cid=${!Contacts.id}",
+      "title": "584 Worcester Street, Linwood, Christchurch | The Property Factory",
+      "h1": "584 Worcester Street, Linwood, Christchurch",
+      "fragment_verified": null,
+      "status": 200,
+      "final_url": "https://www.thepropertyfactory.co.nz/property/584-worcester-street-linwood-christchurch?utm_source=zoho&utm_medium=email&utm_campaign=release-584-worcester-street-linwood-christchurch-home&utm_content=hero-cta&pf_prop=584-worcester-street-linwood-christchurch&pf_cid=TPF_LINK_CHECK",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "href",
+      "url": "https://www.thepropertyfactory.co.nz/properties?utm_source=zoho&utm_medium=email&utm_campaign=release-584-worcester-street-linwood-christchurch-home&utm_content=escape-hatch&pf_prop=584-worcester-street-linwood-christchurch&pf_cid=${!Contacts.id}",
+      "title": "New Build Properties for Sale in NZ | The Property Factory",
+      "h1": "Explore All Our Current Listings",
+      "fragment_verified": null,
+      "status": 200,
+      "final_url": "https://www.thepropertyfactory.co.nz/properties?utm_source=zoho&utm_medium=email&utm_campaign=release-584-worcester-street-linwood-christchurch-home&utm_content=escape-hatch&pf_prop=584-worcester-street-linwood-christchurch&pf_cid=TPF_LINK_CHECK",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "href",
+      "url": "https://www.thepropertyfactory.co.nz/calculator?utm_source=zoho&utm_medium=email&utm_campaign=release-584-worcester-street-linwood-christchurch-home&utm_content=quiz-cta&pf_prop=584-worcester-street-linwood-christchurch&pf_cid=${!Contacts.id}#quiz",
+      "title": "Property Investment Calculator NZ | The Property Factory",
+      "h1": "Learn, Grow, and Invest Smarter",
+      "fragment_verified": "quiz",
+      "status": 200,
+      "final_url": "https://www.thepropertyfactory.co.nz/calculator?utm_source=zoho&utm_medium=email&utm_campaign=release-584-worcester-street-linwood-christchurch-home&utm_content=quiz-cta&pf_prop=584-worcester-street-linwood-christchurch&pf_cid=TPF_LINK_CHECK",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "exempt",
+      "url": "${!Unsubscribe.Default}",
+      "status": "native_merge_destination",
+      "verified": "Recipient/action destination preserved; never requested"
+    },
+    {
+      "kind": "image",
+      "url": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/690ca72f10738f8b2cea7577_57c86536d7e7a4eea4ef7c2db808075f_logo.png",
+      "width": 220,
+      "height": 80,
+      "mime": "image/png",
+      "status": 200,
+      "final_url": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/690ca72f10738f8b2cea7577_57c86536d7e7a4eea4ef7c2db808075f_logo.png",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "image",
+      "url": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6acdb2d5eddaa4e1244221c5_584%20Worcester%20Street_Street%20View_Final.jpg",
+      "width": 2560,
+      "height": 1829,
+      "mime": "image/jpeg",
+      "status": 200,
+      "final_url": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6acdb2d5eddaa4e1244221c5_584%20Worcester%20Street_Street%20View_Final.jpg",
+      "passed": true,
+      "attempts": 1
+    }
+  ]
+}
