@@ -1,0 +1,9 @@
+# Scoped price maintenance — 20261212T012609Z
+
+Routine no-change run. No new/worsened problem,swap or decision. No Slack alert/comment or Zoho edit. Read three linked Slack threads and canonical-task comments before any action: no Fitzgerald reply or approval; both prior keep-as-is replies unchanged. Existing explicit edit holds remain; accepted/deferred copy,mobile and old corner-scope issues not repeated. Fitzgerald StageTwo intro559000→569000 remains user-held and already alerted,not resent.
+
+66 maintained templates with complete bodies matching fresh server modification timestamps at published precision; all66caches reused,zero fresh full-body reads. All49modern enquiries and196asking-price fields match live sources.57templates have correct asking prices;7known older-editor corrections,1legacy Spreydon price/availability hold and1user-held Fitzgerald correction remain unchanged.3other ambiguous offer scopes and335broader reconciliation records remain incomplete;33reviewed non-asking-currency and4no-price current-version reviews separate. No historical full-body sweep.
+
+54exact live pages/public stocktables:53active,1previously confirmed sold Meadowville,with its empty-table exception kept separate from sale evidence. No transport failure,retry or newly missing source. Fitzgerald unitS2-27 changedAvailable→UnderContract,price unchanged;retain non-Sold prices. All9held price-plan signatures match previous run. No newly sold-out development,comparison replacement or primary route pause. Warrington off-site override retained.
+
+Ten existing Jess sheet-request records reconciled,no comment changes/new creation requests,no sheet writes or new templates. Old price job freshly confirmed paused. No remote edit,so changed-template link/render QA not applicable. No emails/tests,activation,new routes or generic fallback edits. All evidence and last-run state committed/pushed on main;routine result quiet.
