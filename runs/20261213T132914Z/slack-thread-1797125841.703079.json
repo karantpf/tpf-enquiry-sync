@@ -1,0 +1,55 @@
+{
+  "slack_data": {
+    "schema_version": 1,
+    "channel_id": "D0BEDN27RV2",
+    "message_ts": "1797125841.703079",
+    "ok": true,
+    "messages": [
+      {
+        "ts": "1797125841.703079",
+        "user": "U0BEDN1UV4L",
+        "bot_id": "",
+        "text": "<@U01FGBW8CG2> <@U0BEDN1UV4L> 114 Coronation Road: the buyer email says six homes are available, but the website shows four available; both four-bedroom homes are under contract. Its asking prices are correct—please review the availability wording before using it.\n\n<https://crm.zoho.com/crm/org689609262/settings/templates?type=email&amp;action=edit&amp;templateId=3992739000241939047|Open buyer template> · <https://www.thepropertyfactory.co.nz/property/114-coronation-road-mangere-bridge-auckland|Live listing> · <https://thepropertyfactory.slack.com/lists/TFNM2DMFE/F0CJN2VCK63?record_id=Rec0CPR5UT932|Task> *Sent using* <@U0CFJB0LG2C>",
+        "thread_ts": "1797125841.703079",
+        "reactions": [],
+        "edited": null,
+        "attachment_context": "",
+        "app_id": "A097V82EGG2",
+        "team": "TFNM2DMFE",
+        "team_id": null,
+        "subtype": null,
+        "bot_profile": null,
+        "files": [],
+        "message_reference": "slack:D0BEDN27RV2:1797125841.703079:1797125841.703079"
+      },
+      {
+        "ts": "1797126035.992749",
+        "user": "U01FGBW8CG2",
+        "bot_id": "",
+        "text": "Please update",
+        "thread_ts": "1797125841.703079",
+        "reactions": [],
+        "edited": null,
+        "attachment_context": "",
+        "app_id": null,
+        "team": "TFNM2DMFE",
+        "team_id": null,
+        "subtype": null,
+        "bot_profile": null,
+        "files": [],
+        "is_unread": true,
+        "message_reference": "slack:D0BEDN27RV2:1797125841.703079:1797126035.992749"
+      }
+    ],
+    "has_more": false,
+    "response_metadata": {
+      "next_cursor": ""
+    },
+    "thread_read_state": {
+      "last_read": "1797125841.703079",
+      "has_unread_replies": true
+    }
+  },
+  "owner_id": "U0BEDN1UV4L",
+  "owner_name": "Karan Kumar"
+}

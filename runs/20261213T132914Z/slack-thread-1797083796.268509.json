@@ -1,0 +1,55 @@
+{
+  "slack_data": {
+    "schema_version": 1,
+    "channel_id": "D0BEDN27RV2",
+    "message_ts": "1797083796.268509",
+    "ok": true,
+    "messages": [
+      {
+        "ts": "1797083796.268509",
+        "user": "U0BEDN1UV4L",
+        "bot_id": "",
+        "text": "<@U01FGBW8CG2> <@U0BEDN1UV4L> Grange Road and Worcester Street prices are updated. The older Fitzgerald and Oxford emails still need the price corrections below—I couldn’t save them. Is Mountain View (Kim) for Stage 1 only? Grange’s existing interior photo also needs a quick visual check.\n\n <https://thepropertyfactory.slack.com/lists/TFNM2DMFE/F0CJN2VCK63?record_id=Rec0CPR5UT932|Tracking task> *Sent using* <@U0CFJB0LG2C>, with interactive elements",
+        "thread_ts": "1797083796.268509",
+        "reactions": [],
+        "edited": null,
+        "attachment_context": "",
+        "app_id": "A097V82EGG2",
+        "team": "TFNM2DMFE",
+        "team_id": null,
+        "subtype": null,
+        "bot_profile": null,
+        "files": [],
+        "message_reference": "slack:D0BEDN27RV2:1797083796.268509:1797083796.268509"
+      },
+      {
+        "ts": "1797126022.901909",
+        "user": "U01FGBW8CG2",
+        "bot_id": "",
+        "text": "Please only update Grange - FHB/ower and Worcester - FHB/owner",
+        "thread_ts": "1797083796.268509",
+        "reactions": [],
+        "edited": null,
+        "attachment_context": "",
+        "app_id": null,
+        "team": "TFNM2DMFE",
+        "team_id": null,
+        "subtype": null,
+        "bot_profile": null,
+        "files": [],
+        "is_unread": true,
+        "message_reference": "slack:D0BEDN27RV2:1797083796.268509:1797126022.901909"
+      }
+    ],
+    "has_more": false,
+    "response_metadata": {
+      "next_cursor": ""
+    },
+    "thread_read_state": {
+      "last_read": "1797083796.268509",
+      "has_unread_replies": true
+    }
+  },
+  "owner_id": "U0BEDN1UV4L",
+  "owner_name": "Karan Kumar"
+}

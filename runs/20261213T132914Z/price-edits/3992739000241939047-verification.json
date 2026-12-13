@@ -1,0 +1,23 @@
+{
+  "id": "3992739000241939047",
+  "passed": true,
+  "checks": {
+    "only_approved_availability_changes": true,
+    "asking_prices_preserved": true,
+    "subject_preserved": true,
+    "native_tokens_preserved": true,
+    "inline_images_preserved": true,
+    "attachments_preserved": true,
+    "id_preserved": true,
+    "name_preserved": true,
+    "folder_preserved": true,
+    "category_preserved": true,
+    "primary_module_preserved": true,
+    "secondary_module_preserved": true,
+    "content_type_preserved": true,
+    "old_availability_claims_removed": true,
+    "correct_available_and_under_contract_groups": true
+  },
+  "scope": "approved compatible availabilityonly;noaskingpricechange",
+  "snapshot_commit": "192bcd2"
+}
