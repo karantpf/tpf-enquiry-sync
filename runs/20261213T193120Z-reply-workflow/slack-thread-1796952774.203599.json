@@ -1,0 +1,55 @@
+{
+  "slack_data": {
+    "schema_version": 1,
+    "channel_id": "D0BEDN27RV2",
+    "message_ts": "1796952774.203599",
+    "ok": true,
+    "messages": [
+      {
+        "ts": "1796952774.203599",
+        "user": "U0BEDN1UV4L",
+        "bot_id": "",
+        "text": "<@U01FGBW8CG2> <@U0BEDN1UV4L>\n\n*Fitzgerald Lane 1* says Stage 2 starts at *$559,000*, but the live Stage 2 prices start at *$569,000*. This is the former Mountain View personal template, still covered by your keep-as-is instruction, so I haven’t edited it. Shall I correct just that line?\n\n<https://crm.zoho.com/crm/org689609262/settings/templates?type=email&amp;action=edit&amp;templateId=3992739000249922001|Open template> · <https://www.thepropertyfactory.co.nz/property/fitzgerald-lane-lincoln|Live listing> · <https://thepropertyfactory.slack.com/lists/TFNM2DMFE/F0CJN2VCK63?record_id=Rec0CPR5UT932|Task> *Sent using* <@U0CFJB0LG2C>",
+        "thread_ts": "1796952774.203599",
+        "reactions": [],
+        "edited": null,
+        "attachment_context": "",
+        "app_id": "A097V82EGG2",
+        "team": "TFNM2DMFE",
+        "team_id": null,
+        "subtype": null,
+        "bot_profile": null,
+        "files": [],
+        "message_reference": "slack:D0BEDN27RV2:1796952774.203599:1796952774.203599"
+      },
+      {
+        "ts": "1797125970.565859",
+        "user": "U01FGBW8CG2",
+        "bot_id": "",
+        "text": "Please leave as is",
+        "thread_ts": "1796952774.203599",
+        "reactions": [],
+        "edited": null,
+        "attachment_context": "",
+        "app_id": null,
+        "team": "TFNM2DMFE",
+        "team_id": null,
+        "subtype": null,
+        "bot_profile": null,
+        "files": [],
+        "is_unread": true,
+        "message_reference": "slack:D0BEDN27RV2:1796952774.203599:1797125970.565859"
+      }
+    ],
+    "has_more": false,
+    "response_metadata": {
+      "next_cursor": ""
+    },
+    "thread_read_state": {
+      "last_read": "1797125970.565858",
+      "has_unread_replies": true
+    }
+  },
+  "owner_id": "U0BEDN1UV4L",
+  "owner_name": "Karan Kumar"
+}

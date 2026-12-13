@@ -702,7 +702,7 @@
   },
   "slack_reply_processing": {
     "required_before_edits_or_notifications": true,
-    "mode": "per scheduled run;not realtime",
+    "mode": "hourly background polling;price audit twice daily;not realtime",
     "tracked_threads": [
       {
         "channel_id": "D0BEDN27RV2",
@@ -751,7 +751,7 @@
     ],
     "recorded_at": "2026-12-10T19:33:40.328284+00:00",
     "do_not_repeat_accepted_deferred_alerts": true,
-    "last_checked_at": "2026-12-13T13:35:43.454283+00:00",
+    "last_checked_at": "2026-12-13T19:33:17.501535+00:00",
     "checked_in_run": "20261213T132914Z",
     "latest_record_comment_check": "runs/20261213T132914Z/slack-task-comments.json",
     "last_decisions_reconfirmed": "5threads read. Jonathan reconfirmed Fitzgerald leave-as-is;restrict earlier batch to Grange/Worcester;approved Coronation availability edit now saved/verified. No sends/routing authority.",
@@ -768,8 +768,83 @@
         "reply_ts": "1797126035.992749",
         "decision": "Coronationbuyercompatibleavailabilitycopyupdateapproved"
       }
-    ]
+    ],
+    "manual_review_run": "20261213T193120Z-reply-workflow",
+    "workflow": "reply-workflow.md",
+    "verify_author_ids": [
+      "U01FGBW8CG2",
+      "U0BEDN1UV4L"
+    ],
+    "deduplicate_by": "channel,parent,reply_ts,text_hash;not provider unread marker",
+    "action_authority": "Karan14December2026 requested checking Jonathan replies and acting within existing template-maintenance scope"
   },
   "last_routine_check_at": "2026-12-13T13:35:43.454283+00:00",
-  "last_run_notification": "one approved Coronation availability correction completed/read back;accepted/deferred issues not repeated"
+  "last_run_notification": "one approved Coronation availability correction completed/read back;accepted/deferred issues not repeated",
+  "processed_slack_replies": {
+    "D0BEDN27RV2:1796910031.556659:1796924415.977689": {
+      "sender_id": "U01FGBW8CG2",
+      "text": "Please keep as is :)",
+      "text_sha256": "3bffb1c371ec664eb8c317f3d16848473b18aa80e12128100fbdfb52109a00ee",
+      "status": "accepted_deferred",
+      "affected_template_ids": [
+        "3992739000249922001",
+        "3992739000253005213"
+      ],
+      "evidence": "runs/20261213T132914Z/slack-decisions.json",
+      "verified_in_review": "20261213T193120Z-reply-workflow",
+      "existing_action_not_repeated": true
+    },
+    "D0BEDN27RV2:1796866814.809599:1796868203.319539": {
+      "sender_id": "U01FGBW8CG2",
+      "text": "Leave this for now and no make any changes\n\nDo you mind getting GPT to make the messages more clear and simple ahhaah! Its low key confusing lol",
+      "text_sha256": "abbf44591ec36e68c9887b295a8bb4259afe902c75a9322a48dc862967d11ff0",
+      "status": "accepted_deferred",
+      "affected_template_ids": [
+        "3992739000249922001",
+        "3992739000253005213"
+      ],
+      "evidence": "runs/20261213T132914Z/slack-decisions.json",
+      "verified_in_review": "20261213T193120Z-reply-workflow",
+      "existing_action_not_repeated": true
+    },
+    "D0BEDN27RV2:1796952774.203599:1797125970.565859": {
+      "sender_id": "U01FGBW8CG2",
+      "text": "Please leave as is",
+      "text_sha256": "7cda4b1518dd1f9a4ca9034d83e71d8e62b0fe68b05c51fcd1b3685cceda81bb",
+      "status": "accepted_deferred",
+      "affected_template_ids": [
+        "3992739000249922001",
+        "3992739000253005213"
+      ],
+      "evidence": "runs/20261213T132914Z/slack-decisions.json",
+      "verified_in_review": "20261213T193120Z-reply-workflow",
+      "existing_action_not_repeated": true
+    },
+    "D0BEDN27RV2:1797083796.268509:1797126022.901909": {
+      "sender_id": "U01FGBW8CG2",
+      "text": "Please only update Grange - FHB/ower and Worcester - FHB/owner",
+      "text_sha256": "a843bba97288bc79464724760a124e6de5bca9221988192e225ac34b72ef60e1",
+      "status": "accepted_deferred",
+      "affected_template_ids": [
+        "3992739000206266031",
+        "3992739000202950699",
+        "3992739000244447001"
+      ],
+      "evidence": "runs/20261213T132914Z/slack-decisions.json",
+      "verified_in_review": "20261213T193120Z-reply-workflow",
+      "existing_action_not_repeated": true
+    },
+    "D0BEDN27RV2:1797125841.703079:1797126035.992749": {
+      "sender_id": "U01FGBW8CG2",
+      "text": "Please update",
+      "text_sha256": "9e6fcfaa1d8779ed0321b5c70baa365f230eb23230d13a8511ec8d6cd7f80f78",
+      "status": "completed",
+      "affected_template_ids": [
+        "3992739000241939047"
+      ],
+      "evidence": "runs/20261213T132914Z/slack-decisions.json",
+      "verified_in_review": "20261213T193120Z-reply-workflow",
+      "existing_action_not_repeated": true
+    }
+  }
 }
