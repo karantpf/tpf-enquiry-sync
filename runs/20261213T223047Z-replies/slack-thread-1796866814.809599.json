@@ -1,0 +1,65 @@
+{
+  "slack_data": {
+    "schema_version": 1,
+    "channel_id": "D0BEDN27RV2",
+    "message_ts": "1796866814.809599",
+    "ok": true,
+    "messages": [
+      {
+        "ts": "1796866814.809599",
+        "user": "U0BEDN1UV4L",
+        "bot_id": "",
+        "text": "<@U01FGBW8CG2> <@U0BEDN1UV4L>\n\nNew price-scope decision — Mountain View personal email.\n\nThe recently used template below has been read in full. Nine of its ten asking-price occurrences match the exact live development/unit figures, including Unit25 $759,000, Unit32 $769,000, Units61/62 $1,099,000 and the $759,000–$1,099,000 headline. No price edit is needed for those fields.\n\nOne scope remains unverified: “the corner units in Stage2 are $779,000”. Published stock lists $779,000 for StageTwo units31,33,50,54,57, but does not identify which are corner units. Please confirm the intended unit/group so future changes update the correct offer; I have not substituted the $769,000 development/group minimum or guessed corner positions.\n\n This is a mapping decision, not a confirmed price discrepancy or property replacement. The64 maintained templates have no new price differences or missing sources. Existing older-editor/scope holds remain unchanged. No Zoho edits, sends or activation in this run.\n\nTask: F0CJN2VCK63 *Sent using* <@U0CFJB0LG2C|ChatGPT>, with interactive elements",
+        "thread_ts": "1796866814.809599",
+        "reactions": [],
+        "edited": {
+          "ts": "1797200457.000000"
+        },
+        "attachment_context": "",
+        "app_id": "A097V82EGG2",
+        "team": "TFNM2DMFE",
+        "team_id": null,
+        "subtype": null,
+        "bot_profile": null,
+        "files": [],
+        "message_reference": "slack:D0BEDN27RV2:1796866814.809599:1796866814.809599"
+      },
+      {
+        "ts": "1796868203.319539",
+        "user": "U01FGBW8CG2",
+        "bot_id": "",
+        "text": "Leave this for now and no make any changes\n\nDo you mind getting GPT to make the messages more clear and simple ahhaah! Its low key confusing lol",
+        "thread_ts": "1796866814.809599",
+        "reactions": [
+          {
+            "name": "joy",
+            "count": 1,
+            "users": [
+              "U0BEDN1UV4L"
+            ]
+          }
+        ],
+        "edited": null,
+        "attachment_context": "",
+        "app_id": null,
+        "team": "TFNM2DMFE",
+        "team_id": null,
+        "subtype": null,
+        "bot_profile": null,
+        "files": [],
+        "is_unread": false,
+        "message_reference": "slack:D0BEDN27RV2:1796866814.809599:1796868203.319539"
+      }
+    ],
+    "has_more": false,
+    "response_metadata": {
+      "next_cursor": ""
+    },
+    "thread_read_state": {
+      "last_read": "1796868203.319539",
+      "has_unread_replies": false
+    }
+  },
+  "owner_id": "U0BEDN1UV4L",
+  "owner_name": "Karan Kumar"
+}

@@ -1,0 +1,35 @@
+{
+  "slack_data": {
+    "schema_version": 1,
+    "channel_id": "D0BEDN27RV2",
+    "message_ts": "1797194242.002539",
+    "ok": true,
+    "messages": [
+      {
+        "ts": "1797194242.002539",
+        "user": "U0BEDN1UV4L",
+        "bot_id": "",
+        "text": "<@U01FGBW8CG2> <@U0BEDN1UV4L> Two image-link destinations return 404 in six older templates. Please confirm the intended destinations below; I’ve preserved the existing holds and made no edits.\n\n Tracking task: F0CJN2VCK63 *Sent using* <@U0CFJB0LG2C|ChatGPT>, with interactive elements",
+        "thread_ts": "",
+        "reactions": [],
+        "edited": {
+          "ts": "1797200480.000000"
+        },
+        "attachment_context": "",
+        "app_id": "A097V82EGG2",
+        "team": "TFNM2DMFE",
+        "team_id": null,
+        "subtype": null,
+        "bot_profile": null,
+        "files": [],
+        "message_reference": "slack:D0BEDN27RV2:1797194242.002539:1797194242.002539"
+      }
+    ],
+    "has_more": false,
+    "response_metadata": {
+      "next_cursor": ""
+    }
+  },
+  "owner_id": "U0BEDN1UV4L",
+  "owner_name": "Karan Kumar"
+}
