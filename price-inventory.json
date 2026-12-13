@@ -64934,12 +64934,19 @@
         "release": "further explicit Karan instruction",
         "source_thread": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1796910031556659",
         "reply_ts": "1796924415.977689",
-        "recorded_at": "2026-12-10T19:33:40.328284+00:00"
+        "recorded_at": "2026-12-10T19:33:40.328284+00:00",
+        "narrow_approved_link_correction": {
+          "authority": "Karan\u2019s request to update the six templates authorizes the specified image-link changes, including Last Chance Stage 1.",
+          "scope": "Only the two image hrefs in wrapper10 and wrapper12",
+          "old_href": "https://www.thepropertyfactory.co.nz/property/2-allright-place-mount-wellington-auckland",
+          "new_href": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+          "state": "pending_compatible_editor"
+        }
       },
       "pending_link_correction": {
         "plan": "runs/20261213T224541Z-manual-link-action/link-only-plan.json",
         "target": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
-        "state": "Needs explicit Karan release of existing edit hold; prepared only",
+        "state": "approved_link_only_pending_compatible_editor",
         "source_checked": true,
         "saved": false
       }

@@ -516,7 +516,7 @@
             "1797201803.720569",
             "1797201814.644589"
           ],
-          "state": "Needs explicit Karan release of existing edit hold; prepared only",
+          "state": "approved_link_only_pending_compatible_editor",
           "zoho_review_url": "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&templateId=3992739000253005213"
         }
       ],
@@ -527,9 +527,14 @@
       "notification_receipt": "runs/20261213T224541Z-manual-link-action/notification-delivery.json",
       "last_action_at": "2026-12-13T22:51:01.940396+00:00",
       "save_blocker": "Older native editor NOT_SUPPORTED;browserfailsbeforeconnection",
-      "Karan_only_hold_ids": [
-        "3992739000253005213"
-      ]
+      "Karan_only_hold_ids": [],
+      "link_only_release": {
+        "authority": "Karan\u2019s request to update the six templates authorizes the specified image-link changes, including Last Chance Stage 1.",
+        "scope": "Only the two image hrefs in wrapper10 and wrapper12",
+        "old_href": "https://www.thepropertyfactory.co.nz/property/2-allright-place-mount-wellington-auckland",
+        "new_href": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+        "state": "pending_compatible_editor"
+      }
     }
   },
   "last_successful_update_at": "2026-12-13T13:35:43.454283+00:00",

@@ -1,0 +1,12 @@
+{
+  "run_id": "20261213T233559Z-link-update",
+  "run_kind": "manual_link_update_retry",
+  "completed_at": "2026-12-13T23:37:38.428628+00:00",
+  "templates_checked": 6,
+  "image_links_pending": 7,
+  "approved_templates": 6,
+  "save_attempts": 1,
+  "saved": 0,
+  "authority": "Karan\u2019s request to update the six templates authorizes the specified image-link changes, including Last Chance Stage 1.",
+  "result": "All six templates still contain the old links. Zoho rejected the Bayfield retry because its editor type is unsupported. A fresh read confirmed the saved body and native content match after normalizing inline image aliases. Cloud browser control failed before opening Zoho."
+}
