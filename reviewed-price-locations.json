@@ -1028,6 +1028,41 @@
       ],
       "reviewed_server_modified_time": "2026-01-13T23:52:00.173Z",
       "review_evidence": "runs/20261212T132748Z/additional-live-candidate-review.json"
+    },
+    {
+      "id": "3992739000241939047",
+      "source": "https://www.thepropertyfactory.co.nz/property/114-coronation-road-mangere-bridge-auckland",
+      "scope": "2-bedroom1.5-bathroomasking589000 and4-bedroom3-bathroom879000;UnderContractretained untilSold;preserve copy/native design",
+      "editor_capability": "html current native design",
+      "quotes_are_current_asking_not_rent_or_history": true,
+      "reviewed_server_modified_time": "2026-12-04T15:45:28+13:00",
+      "review_evidence": "runs/20261213T013228Z/new-current-use-review.json",
+      "reviewed_replacements": [
+        {
+          "field": "content",
+          "current_quote": "$589,000",
+          "source_aggregation": "min",
+          "source_beds": 2,
+          "source_baths": 1.5,
+          "count": 3
+        },
+        {
+          "field": "content",
+          "current_quote": "$879,000",
+          "source_aggregation": "min",
+          "source_beds": 4,
+          "source_baths": 3,
+          "count": 1
+        },
+        {
+          "field": "subject",
+          "current_quote": "$589,000",
+          "source_aggregation": "min",
+          "source_beds": 2,
+          "source_baths": 1.5,
+          "count": 1
+        }
+      ]
     }
   ]
 }

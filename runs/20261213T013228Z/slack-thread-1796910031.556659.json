@@ -1,0 +1,63 @@
+{
+  "slack_data": {
+    "schema_version": 1,
+    "channel_id": "D0BEDN27RV2",
+    "message_ts": "1796910031.556659",
+    "ok": true,
+    "messages": [
+      {
+        "ts": "1796910031.556659",
+        "user": "U0BEDN1UV4L",
+        "bot_id": "",
+        "text": "<@U01FGBW8CG2> <@U0BEDN1UV4L>\n\nMountain View Unit 25 is now *Reserved*; its *$759,000* price stays unchanged. I’ve updated the personal email, but its existing mobile layout needs fixing. Please review the older “Last chance” email before using it.\n\n <https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka|Live listing> · <https://thepropertyfactory.slack.com/lists/TFNM2DMFE/F0CJN2VCK63?record_id=Rec0CPR5UT932|Task> *Sent using* <@U0CFJB0LG2C>, with interactive elements",
+        "thread_ts": "1796910031.556659",
+        "reactions": [],
+        "edited": null,
+        "attachment_context": "",
+        "app_id": "A097V82EGG2",
+        "team": "TFNM2DMFE",
+        "team_id": null,
+        "subtype": null,
+        "bot_profile": null,
+        "files": [],
+        "message_reference": "slack:D0BEDN27RV2:1796910031.556659:1796910031.556659"
+      },
+      {
+        "ts": "1796924415.977689",
+        "user": "U01FGBW8CG2",
+        "bot_id": "",
+        "text": "Please keep as is :)",
+        "thread_ts": "1796910031.556659",
+        "reactions": [
+          {
+            "name": "+1::skin-tone-4",
+            "count": 1,
+            "users": [
+              "U0BEDN1UV4L"
+            ]
+          }
+        ],
+        "edited": null,
+        "attachment_context": "",
+        "app_id": null,
+        "team": "TFNM2DMFE",
+        "team_id": null,
+        "subtype": null,
+        "bot_profile": null,
+        "files": [],
+        "is_unread": false,
+        "message_reference": "slack:D0BEDN27RV2:1796910031.556659:1796924415.977689"
+      }
+    ],
+    "has_more": false,
+    "response_metadata": {
+      "next_cursor": ""
+    },
+    "thread_read_state": {
+      "last_read": "1796931042.268399",
+      "has_unread_replies": false
+    }
+  },
+  "owner_id": "U0BEDN1UV4L",
+  "owner_name": "Karan Kumar"
+}

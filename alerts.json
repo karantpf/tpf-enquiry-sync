@@ -67,7 +67,7 @@
         }
       },
       "fingerprint": "876e54cf0108233b236d55db380b2d4a7574d5d0522b933e123516a51b342b8a",
-      "last_rechecked_at": "2026-12-12T13:56:07.625529+00:00",
+      "last_rechecked_at": "2026-12-13T01:38:23.751122+00:00",
       "recheck_run": "20261212T132748Z",
       "price_rule": "Live website; Under Contract retained until explicitly Sold",
       "api_price_plans": 9,
@@ -98,7 +98,7 @@
       "first_reported_at": "2026-12-04T13:54:58.642083+00:00",
       "evidence": "runs/20261204T132622Z/scope-holds.json",
       "delivery": "canonical task Description updated/read back",
-      "last_rechecked_at": "2026-12-12T13:56:07.625529+00:00",
+      "last_rechecked_at": "2026-12-13T01:38:23.751122+00:00",
       "recheck_run": "20261205T133244Z",
       "current_template_name": "3 Mountain View Drive - Wanaka VA Tease",
       "latest_body_review": "runs/20261209T133527Z/scope-hold-bodies/3992739000245699007.json",
@@ -116,7 +116,7 @@
       "first_reported_at": "2026-12-04T13:54:58.642083+00:00",
       "evidence": "runs/20261204T132622Z/scope-holds.json",
       "delivery": "canonical task Description updated/read back",
-      "last_rechecked_at": "2026-12-12T13:56:07.625529+00:00",
+      "last_rechecked_at": "2026-12-13T01:38:23.751122+00:00",
       "recheck_run": "20261205T133244Z"
     },
     "asking-price-scope:3992739000219556378": {
@@ -131,13 +131,13 @@
       "first_reported_at": "2026-12-04T13:54:58.642083+00:00",
       "evidence": "runs/20261204T132622Z/scope-holds.json",
       "delivery": "canonical task Description updated/read back",
-      "last_rechecked_at": "2026-12-12T13:56:07.625529+00:00",
+      "last_rechecked_at": "2026-12-13T01:38:23.751122+00:00",
       "recheck_run": "20261205T133244Z"
     },
     "legacy-sold-comparison:3992739000236088292:meadowville": {
       "status": "blocked_editor_and_replacement_scope_decision",
       "first_reported_at": "2026-12-06T13:40:42.417501+00:00",
-      "last_rechecked_at": "2026-12-12T13:56:07.625529+00:00",
+      "last_rechecked_at": "2026-12-13T01:38:23.751122+00:00",
       "templates": [
         {
           "id": "3992739000236088292",
@@ -159,7 +159,7 @@
       "before": "$559,000 StageTwo",
       "verified_current": "$569,000 StageTwo",
       "first_seen_at": "2026-12-11T01:35:04.430241+00:00",
-      "last_rechecked_at": "2026-12-12T13:56:07.625529+00:00",
+      "last_rechecked_at": "2026-12-13T01:38:23.751122+00:00",
       "remote_edit_hold": {
         "state": "user_keep_as_is",
         "authority": "Karan explicitly confirmed in chat11December2026;Jonathan thread replies read back",
@@ -204,7 +204,8 @@
           "readback_verified": true
         }
       },
-      "last_notified_at": "2026-12-12T13:57:04.063237+00:00"
+      "last_notified_at": "2026-12-12T13:57:04.063237+00:00",
+      "last_rechecked_at": "2026-12-13T01:38:23.751122+00:00"
     },
     "image-verification:3992739000248248002:wolfbrook-interior": {
       "status": "source_unverified",
@@ -232,10 +233,31 @@
           "readback_verified": true
         }
       },
-      "last_notified_at": "2026-12-12T13:57:04.063237+00:00"
+      "last_notified_at": "2026-12-12T13:57:04.063237+00:00",
+      "last_rechecked_at": "2026-12-13T01:38:23.751122+00:00"
+    },
+    "availability-copy:3992739000241939047:unsold-home-status": {
+      "status": "review_needed",
+      "templates": [
+        {
+          "id": "3992739000241939047",
+          "name": "114 Coronation Road, Mangere Bridge, Auckland - FHB/Owner Occupier",
+          "audience": "FHB/Owner Occupier"
+        }
+      ],
+      "reason": "Buyer template says six available and offers a four-bedroom home; live table has four Available2BR homes and both4BR homes UnderContract. Asking589000/879000 match non-Soldstock. Review copy before use; not Sold,not a property replacement.",
+      "first_reported_at": "2026-12-13T01:38:23.751122+00:00",
+      "last_rechecked_at": "2026-12-13T01:38:23.751122+00:00",
+      "evidence": "runs/20261213T013228Z/new-current-use-review.json",
+      "task_comment_ts": "1797125837.214929",
+      "dm_message_ts": "1797125841.703079",
+      "dm_message_link": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1797125841703079",
+      "task_delivery_verified": true,
+      "dm_delivery_verified": true,
+      "delivery_receipt": "runs/20261213T013228Z/notification-delivery.json"
     }
   },
-  "last_successful_update_at": "2026-12-12T13:57:04.063237+00:00",
+  "last_successful_update_at": "2026-12-13T01:38:23.751122+00:00",
   "delivery_verified": true,
   "method": "One short new FitzgeraldStageTwo price decision in canonical task+sharedDM;bothreadback;keep-as-is repliesprocessed andoldissuesnotrealerted",
   "last_content_hash": "fb0ad3965df579638816ac478702c2ccb05a892e5b659686a3d97d643a35a8d1",
@@ -591,7 +613,7 @@
   "historical_global_baseline_alert_retired": true,
   "current_scope_evidence": "active-price-scope.json",
   "creation_reconciliation": "runs/active-scope-2026-12-04/creation-requests.json",
-  "last_scope_run_id": "20261212T132748Z",
+  "last_scope_run_id": "20261213T013228Z",
   "resolved": {
     "false-price-discrepancy:coe-available-only": {
       "reason": "Karan clarified retain Under Contract until Sold; Lot47 is Under Contract at939000; website upper price939000 matches existing template",
@@ -688,7 +710,7 @@
         "channel_id": "D0BEDN27RV2",
         "parent_ts": "1796952774.203599",
         "last_processed_reply_ts": null,
-        "no_replies_as_of": "2026-12-11T13:35:22.304268+00:00",
+        "no_replies_as_of": "2026-12-13T01:38:23.751122+00:00",
         "state": "FitzgeraldStageTwo price decision pending;no repeat notification"
       },
       {
@@ -700,16 +722,26 @@
           "capability:zoho-existing-template-editor-update",
           "asking-price-scope:3992739000244447001",
           "image-verification:3992739000248248002:wolfbrook-interior"
-        ]
+        ],
+        "no_replies_as_of": "2026-12-13T01:38:23.751122+00:00"
+      },
+      {
+        "channel_id": "D0BEDN27RV2",
+        "parent_ts": "1797125841.703079",
+        "last_processed_reply_ts": null,
+        "alert_keys": [
+          "availability-copy:3992739000241939047:unsold-home-status"
+        ],
+        "state": "Coronation buyer availability wording review;price current;no replacement"
       }
     ],
     "recorded_at": "2026-12-10T19:33:40.328284+00:00",
     "do_not_repeat_accepted_deferred_alerts": true,
-    "last_checked_at": "2026-12-12T13:56:07.625529+00:00",
-    "checked_in_run": "20261212T132748Z",
-    "latest_record_comment_check": "runs/20261212T132748Z/slack-task-comments.json",
-    "last_decisions_reconfirmed": "No new replies/authorization;both keep-as-is decisions retained."
+    "last_checked_at": "2026-12-13T01:38:23.751122+00:00",
+    "checked_in_run": "20261213T013228Z",
+    "latest_record_comment_check": "runs/20261213T013228Z/slack-task-comments.json",
+    "last_decisions_reconfirmed": "All4linkedthreads read;no new replies/authorization;both explicit keep-as-is holds retained."
   },
-  "last_routine_check_at": "2026-12-12T13:56:07.625529+00:00",
-  "last_run_notification": "sent one combined new/worsened issue note to canonical task and shared DM; both read back"
+  "last_routine_check_at": "2026-12-13T01:38:23.751122+00:00",
+  "last_run_notification": "one new current-use Coronation availability issue delivered/read back;no repeated old blockers"
 }
