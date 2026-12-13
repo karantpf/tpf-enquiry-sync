@@ -1,3 +1,5 @@
+Slack review links —14December2026: read slack-review-links.md;use scripts/slack_review_links.py and the observed ?type=email&templateId= review format,withoutaction=edit. Confirm ID/name/folder throughZoho,include a plain URL and searchfallback,readback postedtargets,and never claim API/signed-outHTTP checks prove logged-inUI navigation. Use the service-returned canonicalTaskList URL without inventedrecordqueries. No template content change is implied.
+
 # Background Slack reply workflow
 
 Karan requested automatic background checks and action on Jonathan’s replies on14December2026(Pacific/Auckland).

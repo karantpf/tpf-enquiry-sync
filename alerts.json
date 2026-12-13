@@ -991,5 +991,35 @@
       "verified_in_review": "20261213T193120Z-reply-workflow",
       "existing_action_not_repeated": true
     }
+  },
+  "slack_review_link_policy": {
+    "policy": "slack-review-links.md",
+    "constructor": "scripts/slack_review_links.py",
+    "review_route": "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&templateId=ID",
+    "authentication_required": true,
+    "signed_in_browser_verified": false,
+    "clean_index_message_ts": "1797200591.749659",
+    "clean_index_message_link": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1797200591749659",
+    "clean_index_readback_verified": true,
+    "auto_review_blocked_originals": [
+      {
+        "kind": "dm",
+        "id": "1796952774.203599"
+      },
+      {
+        "kind": "dm",
+        "id": "1797083796.268509"
+      },
+      {
+        "kind": "task_comment",
+        "id": "1796823818.996429"
+      },
+      {
+        "kind": "task_comment",
+        "id": "1797083790.856549"
+      }
+    ],
+    "evidence": "runs/20261213T221557Z-slack-link-repair/verification.json",
+    "template_ID_existence_is_not_UI_navigation_verification": true
   }
 }

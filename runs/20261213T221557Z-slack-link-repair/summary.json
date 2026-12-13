@@ -1,0 +1,18 @@
+{
+  "run_id": "20261213T221557Z-slack-link-repair",
+  "run_kind": "manual_slack_review_link_repair",
+  "completed_at": "2026-12-13T22:25:41.383521+00:00",
+  "template_ids_verified_by_api": 13,
+  "shared_dm_messages_repaired": 5,
+  "canonical_task_comments_repaired": 7,
+  "historical_edits_blocked_by_auto_review": 4,
+  "clean_link_reference_dm_sent": 1,
+  "clean_link_reference_task_comment_sent": 1,
+  "clean_index_read_back": true,
+  "signed_in_browser_verification": false,
+  "template_content_or_price_edits": 0,
+  "price_audit_performed": false,
+  "price_cursor_unchanged": true,
+  "review_route_status": "Observed human-shared format;IDs exist;not click-tested in authenticatedUI",
+  "blocked_originals_preserved": true
+}
