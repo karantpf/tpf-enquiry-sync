@@ -1,0 +1,78 @@
+{
+  "threads_read": 5,
+  "fresh_template_gets": 8,
+  "unactioned_in_scope_replies": 0,
+  "new_replies_since_last_review": 0,
+  "requested_changes_saved": [
+    "Coronation availability",
+    "Grange price",
+    "Worcester price"
+  ],
+  "keep_as_is_and_batch_holds_verified": true,
+  "templates": [
+    {
+      "id": "3992739000206266031",
+      "name": "Fitzgerald Lane, Lincoln,  - Marketing Email",
+      "fresh_modified_time": "2026-06-19T01:27:47.641Z",
+      "verification": "Complete native body fingerprint matches recorded current version",
+      "recorded_change_or_hold_verified": true,
+      "hold": true
+    },
+    {
+      "id": "3992739000248248002",
+      "name": "245 Grange Road Tauranga - Owner Occupier and FHB",
+      "fresh_modified_time": "2026-12-12T13:40:52.765Z",
+      "verification": "Complete native body fingerprint matches recorded current version",
+      "recorded_change_or_hold_verified": true,
+      "hold": false
+    },
+    {
+      "id": "3992739000241939047",
+      "name": "114 Coronation Road, Mangere Bridge, Auckland - FHB/Owner Occupier",
+      "fresh_modified_time": "2026-12-13T13:32:44.894Z",
+      "verification": "Complete native body fingerprint matches recorded current version",
+      "recorded_change_or_hold_verified": true,
+      "hold": false
+    },
+    {
+      "id": "3992739000249922001",
+      "name": "Fitzgerald Lane 1",
+      "fresh_modified_time": "2026-12-10T20:31:41.735Z",
+      "verification": "Complete native body fingerprint matches recorded current version",
+      "recorded_change_or_hold_verified": true,
+      "hold": true
+    },
+    {
+      "id": "3992739000202950699",
+      "name": "332 Oxford Terrace - Kim",
+      "fresh_modified_time": "2026-01-13T23:52:00.173Z",
+      "verification": "Complete native body fingerprint matches recorded current version",
+      "recorded_change_or_hold_verified": true,
+      "hold": true
+    },
+    {
+      "id": "3992739000253005213",
+      "name": "3 Mountain View Drive - Wanaka -   Last chance to secure Stage 1",
+      "fresh_modified_time": "2026-12-09T02:46:30.181Z",
+      "verification": "Complete native body fingerprint matches recorded current version",
+      "recorded_change_or_hold_verified": true,
+      "hold": true
+    },
+    {
+      "id": "3992739000244447001",
+      "name": "3 Mountain view Drive, Wanaka -Kim_",
+      "fresh_modified_time": "2026-10-22T00:01:59.365Z",
+      "verification": "Same server version;exact rendered text/static URLs/CID image count match;legacy cache lacks bindings so full-native identity not falsely claimed. Fresh complete native response retained.",
+      "recorded_change_or_hold_verified": true,
+      "hold": true
+    },
+    {
+      "id": "3992739000245432682",
+      "name": "584 Worcester Street, Linwood, Christchurc",
+      "fresh_modified_time": "2026-12-12T13:41:27.441Z",
+      "verification": "Complete native body fingerprint matches recorded current version",
+      "recorded_change_or_hold_verified": true,
+      "hold": false
+    }
+  ]
+}

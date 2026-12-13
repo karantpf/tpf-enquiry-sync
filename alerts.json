@@ -245,6 +245,122 @@
       },
       "last_notified_at": "2026-12-12T13:57:04.063237+00:00",
       "last_rechecked_at": "2026-12-13T13:35:43.454283+00:00"
+    },
+    "link-target-404:https://thepropertyfactory.direct/266-kilmore-street-christchurch-central-christchurch": {
+      "status": "needs_destination_confirmation",
+      "kind": "broken_image_link_destination",
+      "url": "https://thepropertyfactory.direct/266-kilmore-street-christchurch-central-christchurch",
+      "templates": [
+        {
+          "id": "3992739000191026200",
+          "name": "187 Fitz transfer to 332 Oxford Terrace - Marketing Email_Cloned",
+          "audience": "Marketing",
+          "edit_link": "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&action=edit&templateId=3992739000191026200",
+          "section": "Image link; exact intended destination unverified",
+          "existing_url": "https://thepropertyfactory.direct/266-kilmore-street-christchurch-central-christchurch",
+          "existing_property": "266 Kilmore Street",
+          "replacement": "not yet selected",
+          "status": "Needs destination confirmation; older editor",
+          "source_status": "HTTP404;never sale proof",
+          "remote_edit_made": false
+        },
+        {
+          "id": "3992739000188322344",
+          "name": "31 Bayfield Road, Dunedin - Marketing Email",
+          "audience": "Marketing",
+          "edit_link": "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&action=edit&templateId=3992739000188322344",
+          "section": "Image link; exact intended destination unverified",
+          "existing_url": "https://thepropertyfactory.direct/266-kilmore-street-christchurch-central-christchurch",
+          "existing_property": "266 Kilmore Street",
+          "replacement": "not yet selected",
+          "status": "Needs destination confirmation; older editor",
+          "source_status": "HTTP404;never sale proof",
+          "remote_edit_made": false
+        },
+        {
+          "id": "3992739000202950699",
+          "name": "332 Oxford Terrace - Kim",
+          "audience": "Kim / marketing",
+          "edit_link": "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&action=edit&templateId=3992739000202950699",
+          "section": "Image link; exact intended destination unverified",
+          "existing_url": "https://thepropertyfactory.direct/266-kilmore-street-christchurch-central-christchurch",
+          "existing_property": "266 Kilmore Street",
+          "replacement": "not yet selected",
+          "status": "Held; needs destination confirmation",
+          "source_status": "HTTP404;never sale proof",
+          "remote_edit_made": false
+        },
+        {
+          "id": "3992739000216248174",
+          "name": "46-48 Rosebery Street Spredon_",
+          "audience": "General / legacy",
+          "edit_link": "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&action=edit&templateId=3992739000216248174",
+          "section": "Image link; exact intended destination unverified",
+          "existing_url": "https://thepropertyfactory.direct/266-kilmore-street-christchurch-central-christchurch",
+          "existing_property": "266 Kilmore Street",
+          "replacement": "not yet selected",
+          "status": "Needs destination confirmation; older editor",
+          "source_status": "HTTP404;never sale proof",
+          "remote_edit_made": false
+        },
+        {
+          "id": "3992739000206266031",
+          "name": "Fitzgerald Lane, Lincoln,  - Marketing Email",
+          "audience": "Marketing",
+          "edit_link": "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&action=edit&templateId=3992739000206266031",
+          "section": "Image link; exact intended destination unverified",
+          "existing_url": "https://thepropertyfactory.direct/266-kilmore-street-christchurch-central-christchurch",
+          "existing_property": "266 Kilmore Street",
+          "replacement": "not yet selected",
+          "status": "Held; needs destination confirmation",
+          "source_status": "HTTP404;never sale proof",
+          "remote_edit_made": false
+        }
+      ],
+      "first_reported_at": "2026-12-13T20:38:17.279375+00:00",
+      "source_status": "HTTP404 after two attempts;no sale inferred",
+      "review_table_required": true,
+      "replacement_verified": false,
+      "remote_edits_made": false,
+      "evidence": "runs/20261213T202926Z-link-reply-audit/link-audit.json",
+      "delivery_receipt": "runs/20261213T202926Z-link-reply-audit/notification-delivery.json",
+      "task_comment_ts": "1797194238.195479",
+      "dm_message_ts": "1797194242.002539",
+      "dm_message_link": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1797194242002539",
+      "task_delivery_verified": true,
+      "dm_delivery_verified": true
+    },
+    "link-target-404:https://www.thepropertyfactory.co.nz/property/2-allright-place-mount-wellington-auckland": {
+      "status": "needs_destination_confirmation",
+      "kind": "broken_image_link_destination",
+      "url": "https://www.thepropertyfactory.co.nz/property/2-allright-place-mount-wellington-auckland",
+      "templates": [
+        {
+          "id": "3992739000253005213",
+          "name": "3 Mountain View Drive - Wanaka -   Last chance to secure Stage 1",
+          "audience": "Stage 1 / personal",
+          "edit_link": "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&action=edit&templateId=3992739000253005213",
+          "section": "Image link; exact intended destination unverified",
+          "existing_url": "https://www.thepropertyfactory.co.nz/property/2-allright-place-mount-wellington-auckland",
+          "existing_property": "2 Allright Place",
+          "replacement": "not yet selected",
+          "status": "Held; needs destination confirmation",
+          "source_status": "HTTP404;never sale proof",
+          "remote_edit_made": false
+        }
+      ],
+      "first_reported_at": "2026-12-13T20:38:17.279375+00:00",
+      "source_status": "HTTP404 after two attempts;no sale inferred",
+      "review_table_required": true,
+      "replacement_verified": false,
+      "remote_edits_made": false,
+      "evidence": "runs/20261213T202926Z-link-reply-audit/link-audit.json",
+      "delivery_receipt": "runs/20261213T202926Z-link-reply-audit/notification-delivery.json",
+      "task_comment_ts": "1797194238.195479",
+      "dm_message_ts": "1797194242.002539",
+      "dm_message_link": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1797194242002539",
+      "task_delivery_verified": true,
+      "dm_delivery_verified": true
     }
   },
   "last_successful_update_at": "2026-12-13T13:35:43.454283+00:00",
@@ -747,11 +863,21 @@
           "availability-copy:3992739000241939047:unsold-home-status"
         ],
         "state": "Approved availability correction saved/verified;completion read back"
+      },
+      {
+        "channel_id": "D0BEDN27RV2",
+        "parent_ts": "1797194242.002539",
+        "last_processed_reply_ts": null,
+        "state": "404image-linkdestination review;all6affectedtemplates listed;no replacement selected",
+        "alert_keys": [
+          "link-target-404:https://thepropertyfactory.direct/266-kilmore-street-christchurch-central-christchurch",
+          "link-target-404:https://www.thepropertyfactory.co.nz/property/2-allright-place-mount-wellington-auckland"
+        ]
       }
     ],
     "recorded_at": "2026-12-10T19:33:40.328284+00:00",
     "do_not_repeat_accepted_deferred_alerts": true,
-    "last_checked_at": "2026-12-13T19:33:17.501535+00:00",
+    "last_checked_at": "2026-12-13T20:38:17.279375+00:00",
     "checked_in_run": "20261213T132914Z",
     "latest_record_comment_check": "runs/20261213T132914Z/slack-task-comments.json",
     "last_decisions_reconfirmed": "5threads read. Jonathan reconfirmed Fitzgerald leave-as-is;restrict earlier batch to Grange/Worcester;approved Coronation availability edit now saved/verified. No sends/routing authority.",
@@ -769,7 +895,7 @@
         "decision": "Coronationbuyercompatibleavailabilitycopyupdateapproved"
       }
     ],
-    "manual_review_run": "20261213T193120Z-reply-workflow",
+    "manual_review_run": "20261213T202926Z-link-reply-audit",
     "workflow": "reply-workflow.md",
     "verify_author_ids": [
       "U01FGBW8CG2",
@@ -789,7 +915,8 @@
       ],
       "reply_polling": "hourly",
       "readback_verified": true
-    }
+    },
+    "last_review_result": "All5recentalertthreads/canonicalcommentschecked;no new/unactioned template instructions. Eight fresh saved-template reads verify completed changes/holds."
   },
   "last_routine_check_at": "2026-12-13T13:35:43.454283+00:00",
   "last_run_notification": "one approved Coronation availability correction completed/read back;accepted/deferred issues not repeated",

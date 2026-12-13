@@ -66,3 +66,7 @@ New MountainViewKim3992739000244447001 recent-use undated offer quotes759000/105
 # Decisions processed and Coronation corrected — 13 December2026
 
 Jonathan’s new replies reconfirm currentFitzgeraldLane1leave-as-is and limit the older namedalert batch toGrange/Worcester;olderFitzgeraldmarketing,OxfordKim andMountainViewKim remainaccepted/deferred,not fixed andnot repeatedlyalerted. These restrictions are recordedbytemplate/thread,not applied asglobalfreeze. Coronationbuyer availabilityissue resolvedunderreply1797126035.992749:preheader,intro,paragraph nowfourAvailable2BRandotherthreeUnderContracthomes. Asking589000/879000unchanged;fullsnapshotcommit192bcd2,savedreadback/exactcontentpreservation/staticlink-imageQA/800-375renderspassed. Evidence:runs/20261213T132914Z;completionreadbackreceipt notification-delivery.json.
+
+# Link/reply audit — 14 December 2026 NZDT
+
+All88maintainedcurrent-versionbodies checked:81clear;two404image-linkdestinations affect6oldertemplates (266Kilmore in5,2Allright inLastChanceStage1). Intendeddestinations unverified;no replacement/Soldinference/edit. Grangeinteriorphoto remainscloudCONNECT403,notorigin404. Sevenlegacy/Drive redirects validated rather than falselyflagged. All5recentalertthreads/canonicalcomments and8freshsavedtemplateGETs confirm requestedchanges/holds actioned;no unactioned in-scope reply. New404reviewtable delivered/readback toJonathan/KaranDM andcanonicaltask. Full evidence andall88Zohoeditlinks:runs/20261213T202926Z-link-reply-audit/report.md.
