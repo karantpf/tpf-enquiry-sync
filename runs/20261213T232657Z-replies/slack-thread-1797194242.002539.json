@@ -1,0 +1,93 @@
+{
+  "slack_data": {
+    "schema_version": 1,
+    "channel_id": "D0BEDN27RV2",
+    "message_ts": "1797194242.002539",
+    "ok": true,
+    "messages": [
+      {
+        "ts": "1797194242.002539",
+        "user": "U0BEDN1UV4L",
+        "bot_id": "",
+        "text": "<@U01FGBW8CG2> <@U0BEDN1UV4L> Two image-link destinations return 404 in six older templates. Please confirm the intended destinations below; I’ve preserved the existing holds and made no edits.\n\n Tracking task: F0CJN2VCK63 *Sent using* <@U0CFJB0LG2C|ChatGPT>, with interactive elements",
+        "thread_ts": "1797194242.002539",
+        "reactions": [],
+        "edited": {
+          "ts": "1797200480.000000"
+        },
+        "attachment_context": "",
+        "app_id": "A097V82EGG2",
+        "team": "TFNM2DMFE",
+        "team_id": null,
+        "subtype": null,
+        "bot_profile": null,
+        "files": [],
+        "message_reference": "slack:D0BEDN27RV2:1797194242.002539:1797194242.002539"
+      },
+      {
+        "ts": "1797201803.720569",
+        "user": "U01FGBW8CG2",
+        "bot_id": "",
+        "text": "Redirect the links to the respective listing pages",
+        "thread_ts": "1797194242.002539",
+        "reactions": [],
+        "edited": null,
+        "attachment_context": "",
+        "app_id": null,
+        "team": "TFNM2DMFE",
+        "team_id": null,
+        "subtype": null,
+        "bot_profile": null,
+        "files": [],
+        "is_unread": false,
+        "message_reference": "slack:D0BEDN27RV2:1797194242.002539:1797201803.720569"
+      },
+      {
+        "ts": "1797201814.644589",
+        "user": "U01FGBW8CG2",
+        "bot_id": "",
+        "text": "Instead of the home page",
+        "thread_ts": "1797194242.002539",
+        "reactions": [],
+        "edited": null,
+        "attachment_context": "",
+        "app_id": null,
+        "team": "TFNM2DMFE",
+        "team_id": null,
+        "subtype": null,
+        "bot_profile": null,
+        "files": [],
+        "is_unread": false,
+        "message_reference": "slack:D0BEDN27RV2:1797194242.002539:1797201814.644589"
+      },
+      {
+        "ts": "1797202198.138189",
+        "user": "U0BEDN1UV4L",
+        "bot_id": "",
+        "text": "<@U01FGBW8CG2> <@U0BEDN1UV4L> I found your instruction to point these image links to each template’s own listing page. The destinations are checked, but Zoho rejected the older-template save and the browser editor is unavailable, so nothing has been changed. The prepared links are below; Last Chance Stage 1 also retains Karan’s explicit edit hold.\n\n Task: F0CJN2VCK63 *Sent using* <@U0CFJB0LG2C>, with interactive elements",
+        "thread_ts": "1797194242.002539",
+        "reactions": [],
+        "edited": null,
+        "attachment_context": "",
+        "app_id": "A097V82EGG2",
+        "team": null,
+        "team_id": null,
+        "subtype": null,
+        "bot_profile": null,
+        "files": [],
+        "is_unread": false,
+        "message_reference": "slack:D0BEDN27RV2:1797194242.002539:1797202198.138189"
+      }
+    ],
+    "has_more": false,
+    "response_metadata": {
+      "next_cursor": ""
+    },
+    "thread_read_state": {
+      "last_read": "1797202198.138189",
+      "has_unread_replies": false
+    }
+  },
+  "owner_id": "U0BEDN1UV4L",
+  "owner_name": "Karan Kumar"
+}
