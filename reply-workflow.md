@@ -30,3 +30,7 @@ Store processed_slack_replies entries keyed by channel:parent_ts:reply_ts,with s
 For a requested change that has been completed,send one short completion in the existing thread mentioning Jonathan andKaran,with the exact Zoho review link,and update the canonical task audit. Keep independent task/DM receipts and read back both. Retry only failed deliveries. Do not repost completed/unchanged issues or routine no-reply checks. Replacement notifications still require all affected-template rows and proposed-versus-completed statuses.
 
 Every invocation commits/pushes its run evidence,decisions,last-run and caches as applicable to main,then releases only its own lock. Hourly polling is not a realtime webhook;no claim of instant delivery.
+
+## Pending compatible-editor actions
+
+A processed reply can have pending_compatible_editor status. Preserve its exact scoped plan,failed-save/readback and notification receipts. Do not mistake it for completed,and do not resubmit identical knownunsupportedwrites everyhour. Resume on a working compatibleeditor/capabilitychange or explicit relevantnewinstruction;fresh-read and resnapshot before any lateredit. Never infer that a narrow link permission releases unrelatedprice/copyholds.

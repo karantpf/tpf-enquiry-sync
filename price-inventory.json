@@ -4730,7 +4730,14 @@
         "fresh_current_body_read": false,
         "source_evidence": "runs/20261213T132914Z/live.json"
       },
-      "discovered_in_current_run": true
+      "discovered_in_current_run": true,
+      "pending_link_correction": {
+        "plan": "runs/20261213T224541Z-manual-link-action/link-only-plan.json",
+        "target": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
+        "state": "Approved link-only; pending compatible editor/manual save",
+        "source_checked": true,
+        "saved": false
+      }
     },
     {
       "id": "3992739000142817077",
@@ -12174,7 +12181,14 @@
         "fresh_current_body_read": false,
         "source_evidence": "runs/20261213T132914Z/live.json"
       },
-      "discovered_in_current_run": true
+      "discovered_in_current_run": true,
+      "pending_link_correction": {
+        "plan": "runs/20261213T224541Z-manual-link-action/link-only-plan.json",
+        "target": "https://www.thepropertyfactory.co.nz/property/31-bayfield-road-andersons-bay-dunedin",
+        "state": "Approved link-only; pending compatible editor/manual save",
+        "source_checked": true,
+        "saved": false
+      }
     },
     {
       "id": "3992739000113521009",
@@ -12509,7 +12523,22 @@
         "reply_ts": "1797126022.901909",
         "thread_ts": "1797083796.268509",
         "reason": "Only Grange buyer and Worcester buyer are to be updated from this alert batch;older Fitzgerald marketing/OxfordKim deferred",
-        "no_edit_until_further_explicit_instruction": true
+        "no_edit_until_further_explicit_instruction": true,
+        "narrow_approved_link_correction": {
+          "old_href": "https://thepropertyfactory.direct/266-kilmore-street-christchurch-central-christchurch",
+          "new_href": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
+          "href_count": 1,
+          "authority": "Jonathanreply1797201803.720569 underKaranstandingdelegation",
+          "all_price_copy_layout_and_other_edits_still_held": true,
+          "state": "pending_compatible_editor"
+        }
+      },
+      "pending_link_correction": {
+        "plan": "runs/20261213T224541Z-manual-link-action/link-only-plan.json",
+        "target": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
+        "state": "Approved link-only; pending compatible editor/manual save",
+        "source_checked": true,
+        "saved": false
       }
     },
     {
@@ -16329,7 +16358,14 @@
         "fresh_current_body_read": false,
         "source_evidence": "runs/20261213T132914Z/live.json"
       },
-      "discovered_in_current_run": true
+      "discovered_in_current_run": true,
+      "pending_link_correction": {
+        "plan": "runs/20261213T224541Z-manual-link-action/link-only-plan.json",
+        "target": "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch",
+        "state": "Approved link-only; pending compatible editor/manual save",
+        "source_checked": true,
+        "saved": false
+      }
     },
     {
       "id": "3992739000215983286",
@@ -40825,7 +40861,22 @@
         "reply_ts": "1797126022.901909",
         "thread_ts": "1797083796.268509",
         "reason": "Only Grange buyer and Worcester buyer are to be updated from this alert batch;older Fitzgerald marketing/OxfordKim deferred",
-        "no_edit_until_further_explicit_instruction": true
+        "no_edit_until_further_explicit_instruction": true,
+        "narrow_approved_link_correction": {
+          "old_href": "https://thepropertyfactory.direct/266-kilmore-street-christchurch-central-christchurch",
+          "new_href": "https://www.thepropertyfactory.co.nz/property/fitzgerald-lane-lincoln",
+          "href_count": 1,
+          "authority": "Jonathanreply1797201803.720569 underKaranstandingdelegation",
+          "all_price_copy_layout_and_other_edits_still_held": true,
+          "state": "pending_compatible_editor"
+        }
+      },
+      "pending_link_correction": {
+        "plan": "runs/20261213T224541Z-manual-link-action/link-only-plan.json",
+        "target": "https://www.thepropertyfactory.co.nz/property/fitzgerald-lane-lincoln",
+        "state": "Approved link-only; pending compatible editor/manual save",
+        "source_checked": true,
+        "saved": false
       }
     },
     {
@@ -64884,6 +64935,13 @@
         "source_thread": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1796910031556659",
         "reply_ts": "1796924415.977689",
         "recorded_at": "2026-12-10T19:33:40.328284+00:00"
+      },
+      "pending_link_correction": {
+        "plan": "runs/20261213T224541Z-manual-link-action/link-only-plan.json",
+        "target": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+        "state": "Needs explicit Karan release of existing edit hold; prepared only",
+        "source_checked": true,
+        "saved": false
       }
     },
     {
