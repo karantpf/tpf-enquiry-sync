@@ -1,0 +1,32 @@
+{
+  "id": "3992739000241939047",
+  "name": "114 Coronation Road, Mangere Bridge, Auckland - FHB/Owner Occupier",
+  "content_type": "html",
+  "expected_modified_time": "2026-12-04T02:45:28.792Z",
+  "expected_body_sha256": "8c240efd803a3fda4ce7bce172d541baf9073edd7223efedb0150570a565b6f2",
+  "expected_subject": "Mangere Bridge, Auckland from $589,000",
+  "replacements": [
+    {
+      "field": "content",
+      "before": "Six new homes left in Mangere Bridge, Auckland.",
+      "after": "Four new homes available in Mangere Bridge, Auckland.",
+      "count": 1
+    },
+    {
+      "field": "content",
+      "before": "We have six new homes available in Mangere Bridge, Auckland.",
+      "after": "We have four new homes available in Mangere Bridge, Auckland.",
+      "count": 1
+    },
+    {
+      "field": "content",
+      "before": "Seven new homes in Mangere Bridge, six still available. Five are two bedroom with one and a half bathrooms at $589,000. One is a four bedroom with three bathrooms and a car park at $879,000. The two bedroom homes do not come with a car park.",
+      "after": "Seven new homes in Mangere Bridge, with four two-bedroom homes currently available. The two-bedroom homes have one and a half bathrooms and are priced at $589,000. The fifth two-bedroom home and both four-bedroom homes are under contract. The four-bedroom homes have three bathrooms and a car park, with a published asking price of $879,000. The two-bedroom homes do not come with a car park.",
+      "count": 1
+    }
+  ],
+  "type": "approved_compatible_availability_only",
+  "approval_reply_ts": "1797126035.992749",
+  "asking_prices_unchanged": true,
+  "source": "https://www.thepropertyfactory.co.nz/property/114-coronation-road-mangere-bridge-auckland"
+}
