@@ -776,7 +776,20 @@
       "U0BEDN1UV4L"
     ],
     "deduplicate_by": "channel,parent,reply_ts,text_hash;not provider unread marker",
-    "action_authority": "Karan14December2026 requested checking Jonathan replies and acting within existing template-maintenance scope"
+    "action_authority": "Karan14December2026 requested checking Jonathan replies and acting within existing template-maintenance scope",
+    "background_monitor": {
+      "id": "Automation_fa809b319f108191aae404bb4694b802",
+      "is_enabled": true,
+      "schedule": "BEGIN:VEVENT\nDTSTART;TZID=Pacific/Auckland:20261204T023000\nRRULE:FREQ=HOURLY;INTERVAL=1\nEND:VEVENT",
+      "default_timezone": "Pacific/Auckland",
+      "next_run_time": "2026-12-14T09:30:00+13:00",
+      "full_price_audit_times": [
+        "02:30",
+        "14:30"
+      ],
+      "reply_polling": "hourly",
+      "readback_verified": true
+    }
   },
   "last_routine_check_at": "2026-12-13T13:35:43.454283+00:00",
   "last_run_notification": "one approved Coronation availability correction completed/read back;accepted/deferred issues not repeated",
