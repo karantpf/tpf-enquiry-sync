@@ -618,32 +618,6 @@
       "task_readback_verified": true,
       "last_reply_ts": "1797271124.789959",
       "last_decision": "Jonathan deferred the availability wording. Both existing Karan-only holds remain."
-    },
-    "asking-price:3992739000222582317:haverstock-native-editor": {
-      "status": "pending_karan_approval_for_html_replacement",
-      "kind": "native_editor_price_save_blocked",
-      "template_ids": [
-        "3992739000222582317",
-        "3992739000252467109"
-      ],
-      "source": "https://www.thepropertyfactory.co.nz/property/111-haverstock-road-sandringham-auckland",
-      "legacy_saved_asking_price": "$799,000",
-      "published_asking_price": "$750,000",
-      "observed_hero_click_destination": "https://www.thepropertyfactory.co.nz/property/75-randolph-street-woolston-christchurch",
-      "dm_message_ts": "1797255809.374219",
-      "dm_link": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1797255809374219",
-      "dm_readback_verified": true,
-      "task_comment_ts": "1797255805.040059",
-      "task_readback_verified": true,
-      "last_reply_ts": "1797271098.716839",
-      "last_decision": "The current native editor remains unsupported. Karan was asked to approve creating a separate HTML version while preserving the original.",
-      "clarification_delivery": {
-        "dm_message_ts": "1797272928.814319",
-        "dm_link": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1797272928814319",
-        "dm_readback_verified": true,
-        "task_comment_ts": "1797272934.246269",
-        "task_readback_verified": true
-      }
     }
   },
   "last_successful_update_at": "2026-12-13T13:35:43.454283+00:00",
@@ -1055,6 +1029,43 @@
         "task_readback_verified": true
       },
       "resolution_evidence": "runs/20261214T022920Z/price-edits/3992739000243933044-verification.json"
+    },
+    "asking-price:3992739000222582317:haverstock-native-editor": {
+      "status": "approved_replacement_saved_and_verified",
+      "kind": "native_editor_price_save_blocked",
+      "template_ids": [
+        "3992739000222582317",
+        "3992739000252467109"
+      ],
+      "source": "https://www.thepropertyfactory.co.nz/property/111-haverstock-road-sandringham-auckland",
+      "legacy_saved_asking_price": "$799,000",
+      "published_asking_price": "$750,000",
+      "observed_hero_click_destination": "https://www.thepropertyfactory.co.nz/property/75-randolph-street-woolston-christchurch",
+      "dm_message_ts": "1797255809.374219",
+      "dm_link": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1797255809374219",
+      "dm_readback_verified": true,
+      "task_comment_ts": "1797255805.040059",
+      "task_readback_verified": true,
+      "last_reply_ts": "1797271098.716839",
+      "last_decision": "The current native editor remains unsupported. Karan was asked to approve creating a separate HTML version while preserving the original.",
+      "clarification_delivery": {
+        "dm_message_ts": "1797272928.814319",
+        "dm_link": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1797272928814319",
+        "dm_readback_verified": true,
+        "task_comment_ts": "1797272934.246269",
+        "task_readback_verified": true
+      },
+      "verified_html_version_id": "3992739000253756045",
+      "original_native_version_retained": true,
+      "original_native_price_remains": "$799,000",
+      "resolved_at": "2026-12-14T19:34:22.182627+00:00",
+      "completion_delivery": {
+        "dm_message_ts": "1797276798.975209",
+        "dm_link": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1797276798975209",
+        "dm_readback_verified": true,
+        "task_comment_ts": "1797276794.956139",
+        "task_readback_verified": true
+      }
     }
   },
   "latest_scope_authority": "Karan,4Dec: creation from Jess tags; price maintenance only live active and in-use templates",
@@ -1178,7 +1189,7 @@
         "author": "Jonathan Glass",
         "reply": "Please keep as is :)",
         "confirmed_by_user_in_chat": true,
-        "last_checked_at": "2026-12-14T18:29:39.966327+00:00"
+        "last_checked_at": "2026-12-14T19:34:22.182627+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1187,7 +1198,7 @@
         "confirmed_by_user_in_chat": true,
         "exact_reply_ts": "1796868203.319539",
         "last_processed_reply_ts": "1796868203.319539",
-        "last_checked_at": "2026-12-14T18:29:39.966327+00:00"
+        "last_checked_at": "2026-12-14T19:34:22.182627+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1195,7 +1206,7 @@
         "last_processed_reply_ts": "1797125970.565859",
         "no_replies_as_of": "2026-12-13T01:38:23.751122+00:00",
         "state": "Accepted/deferred:Jonathan explicitly said leave FitzgeraldLane1as-is;hold retained,not factually fixed",
-        "last_checked_at": "2026-12-14T18:29:39.966327+00:00"
+        "last_checked_at": "2026-12-14T19:34:22.182627+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1208,7 +1219,7 @@
           "image-verification:3992739000248248002:wolfbrook-interior"
         ],
         "no_replies_as_of": "2026-12-13T01:38:23.751122+00:00",
-        "last_checked_at": "2026-12-14T18:29:39.966327+00:00"
+        "last_checked_at": "2026-12-14T19:34:22.182627+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1218,7 +1229,7 @@
           "availability-copy:3992739000241939047:unsold-home-status"
         ],
         "state": "Approved availability correction saved/verified;completion read back",
-        "last_checked_at": "2026-12-14T18:29:39.966327+00:00"
+        "last_checked_at": "2026-12-14T19:34:22.182627+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1230,7 +1241,7 @@
           "link-target-404:https://www.thepropertyfactory.co.nz/property/2-allright-place-mount-wellington-auckland"
         ],
         "no_replies_as_of": "2026-12-13T22:31:35.519548+00:00",
-        "last_checked_at": "2026-12-14T18:29:39.966327+00:00"
+        "last_checked_at": "2026-12-14T19:34:22.182627+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1238,7 +1249,7 @@
         "last_processed_reply_ts": null,
         "state": "Corrected review-link index;await signed-in confirmation;no template change authorized by index",
         "no_replies_as_of": "2026-12-13T23:27:34.340826+00:00",
-        "last_checked_at": "2026-12-14T18:29:39.966327+00:00"
+        "last_checked_at": "2026-12-14T19:34:22.182627+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1248,7 +1259,7 @@
         "alert_keys": [
           "availability-copy:3992739000243933044:all-22-still-available"
         ],
-        "last_checked_at": "2026-12-14T18:29:39.966327+00:00"
+        "last_checked_at": "2026-12-14T19:34:22.182627+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1258,25 +1269,25 @@
         "alert_keys": [
           "availability-copy:mountain-view-stage-one:unit3-available"
         ],
-        "last_checked_at": "2026-12-14T18:29:39.966327+00:00"
+        "last_checked_at": "2026-12-14T19:34:22.182627+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
         "parent_ts": "1797255809.374219",
-        "last_processed_reply_ts": "1797271098.716839",
-        "state": "pending_karan_approval_for_html_replacement",
+        "last_processed_reply_ts": "1797275637.706879",
+        "state": "Karan-approved HTML version saved, verified and announced. Legacy template preserved.",
         "alert_keys": [
           "asking-price:3992739000222582317:haverstock-native-editor"
         ],
-        "last_checked_at": "2026-12-14T18:29:39.966327+00:00"
+        "last_checked_at": "2026-12-14T19:34:22.182627+00:00"
       }
     ],
     "recorded_at": "2026-12-10T19:33:40.328284+00:00",
     "do_not_repeat_accepted_deferred_alerts": true,
-    "last_checked_at": "2026-12-14T18:29:39.966327+00:00",
-    "checked_in_run": "20261214T182739Z",
-    "latest_record_comment_check": "runs/20261214T182739Z/slack-reply-review.json",
-    "last_decisions_reconfirmed": "Jonathan deferred Mountain View wording and requested a Haverstock price and image correction. The Haverstock native editor requires an alternate path, and Karan was asked about an HTML version.",
+    "last_checked_at": "2026-12-14T19:34:22.182627+00:00",
+    "checked_in_run": "20261214T192903Z",
+    "latest_record_comment_check": "runs/20261214T192903Z/slack-reply-review.json",
+    "last_decisions_reconfirmed": "Karan approved the separate Haverstock HTML marketing template. Existing Mountain View holds were preserved.",
     "new_decisions": [
       {
         "reply_ts": "1797125970.565859",
@@ -1478,10 +1489,11 @@
       "sender_id": "U01FGBW8CG2",
       "text": "Update price and image",
       "text_sha256": "07891fc24eb7809a69045ecca12a9918ef4b4908986f3c65a36e5cd50f898e54",
-      "status": "pending_karan_approval_for_html_replacement",
+      "status": "saved_and_verified_on_approved_html_version",
       "decision": "The current native editor remains unsupported. Karan was asked to approve creating a separate HTML version while preserving the original.",
       "affected_template_ids": [
-        "3992739000222582317"
+        "3992739000222582317",
+        "3992739000253756045"
       ],
       "evidence": "runs/20261214T182739Z/slack-reply-review.json",
       "clarification_delivery": {
@@ -1491,7 +1503,34 @@
         "task_comment_ts": "1797272934.246269",
         "task_readback_verified": true
       },
-      "template_evidence": "runs/20261214T182739Z/haverstock-review.json"
+      "template_evidence": "runs/20261214T182739Z/haverstock-review.json",
+      "completion_delivery": {
+        "dm_message_ts": "1797276798.975209",
+        "dm_link": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1797276798975209",
+        "dm_readback_verified": true,
+        "task_comment_ts": "1797276794.956139",
+        "task_readback_verified": true
+      },
+      "verified_html_version_id": "3992739000253756045"
+    },
+    "D0BEDN27RV2:1797255809.374219:1797275637.706879": {
+      "sender_id": "U0BEDN1UV4L",
+      "text": "Yes <@U0CFJB0LG2C>",
+      "text_sha256": "83bbe9811335329d3afc50bfe6dbcb119c1becafad9633c9585d0453dc7f494b",
+      "status": "saved_and_verified",
+      "decision": "Karan approved the separate editable HTML marketing version, with current Haverstock price, photo and link, preserving original",
+      "affected_template_ids": [
+        "3992739000222582317",
+        "3992739000253756045"
+      ],
+      "evidence": "runs/20261214T192903Z/haverstock-qa.json",
+      "completion_delivery": {
+        "dm_message_ts": "1797276798.975209",
+        "dm_link": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1797276798975209",
+        "dm_readback_verified": true,
+        "task_comment_ts": "1797276794.956139",
+        "task_readback_verified": true
+      }
     }
   },
   "slack_review_link_policy": {

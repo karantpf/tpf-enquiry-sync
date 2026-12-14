@@ -13,3 +13,7 @@ The original legacy editor still rejects API saves. Its IDs remain in the audit 
 ## Quality checks
 
 The saved templates rendered the same as the prepared rebuilds at 800 and 375 px, with all images loaded. The legacy design itself uses a fixed 600 px table and overflows a 375 px viewport. That layout was preserved for this link-only migration. Link verification accepts a redirect from the legacy TPF domain only when it lands on the same exact property slug, or when the original logo already points to the brand homepage.
+
+## Haverstock marketing version
+
+Karan separately approved rebuilding 111 Haverstock Road as HTML. The new version in Sales Team Templates uses the live $750,000 asking price, a verified Haverstock hero and its correct listing link. The original marketing record remains selectable. The new ID is enrolled for price maintenance and carries over the fixed-width legacy layout. See the replacement manifest for the exact records and QA evidence.

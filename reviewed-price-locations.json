@@ -1220,6 +1220,30 @@
           "requires_copy_review_on_change": "Body calls this original StageOne price; reconcile that qualifier before a changed number is written"
         }
       ]
+    },
+    {
+      "id": "3992739000253756045",
+      "scope": "Same exact live property and offered configurations;under-contract prices retained untilSold;non-asking amounts preserved",
+      "source": "https://www.thepropertyfactory.co.nz/property/111-haverstock-road-sandringham-auckland",
+      "editor_capability": "HTML; connector-supported format",
+      "quotes_are_current_asking_not_rent_or_history": true,
+      "reviewed_replacements": [
+        {
+          "field": "content",
+          "current_quote": "$750,000",
+          "source_aggregation": "min",
+          "count": 2
+        },
+        {
+          "field": "subject",
+          "current_quote": "$750K",
+          "quote_format": "K",
+          "source_aggregation": "min",
+          "count": 1
+        }
+      ],
+      "reviewed_server_modified_time": "2026-12-14T19:32:06.733Z",
+      "review_evidence": "runs/20261214T192903Z/haverstock-qa.json"
     }
   ]
 }

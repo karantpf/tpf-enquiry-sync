@@ -7,7 +7,7 @@
       "name": "Sales Team Templates",
       "id": "3992739000099673465"
     },
-    "subject": "Dunedin’s Hidden Gem for Savvy Investors - from $599,000",
+    "subject": "Dunedin\u2019s Hidden Gem for Savvy Investors - from $599,000",
     "module": {
       "api_name": "Contacts",
       "id": "3992739000000002179"
@@ -33,7 +33,7 @@
       "name": "Sales Team Templates",
       "id": "3992739000099673465"
     },
-    "subject": "Riverside Living, Prime Location – 332 Oxford Terrace, Christchurch Central",
+    "subject": "Riverside Living, Prime Location \u2013 332 Oxford Terrace, Christchurch Central",
     "module": {
       "api_name": "Contacts",
       "id": "3992739000000002179"
@@ -59,7 +59,7 @@
       "name": "Kim's Templates",
       "id": "3992739000152895959"
     },
-    "subject": "Riverside Living, Prime Location – 332 Oxford Terrace, Christchurch Central",
+    "subject": "Riverside Living, Prime Location \u2013 332 Oxford Terrace, Christchurch Central",
     "module": {
       "api_name": "Contacts",
       "id": "3992739000000002179"
@@ -138,7 +138,7 @@
       "id": "3992739000244641377",
       "rid": "b1192e99-658f-490d-9a3e-4dca7e247e13"
     },
-    "subject": "Last 3 bed in s Own a Slice of Wanaka – An Exceptional Property Opportunity",
+    "subject": "Last 3 bed in s Own a Slice of Wanaka \u2013 An Exceptional Property Opportunity",
     "module": {
       "api_name": "Contacts",
       "id": "3992739000000002179"
@@ -155,5 +155,45 @@
     "connector_update_and_readback_test": "same native HTML type as Bayfield pilot",
     "maintenance": "read-only under existing edit hold",
     "link_qa": "deliverables/legacy-editor-recovery/3992739000253554234-saved.links.json"
+  },
+  {
+    "legacy_id": "3992739000222582317",
+    "html_id": "3992739000253756045",
+    "name": "111 Haverstock Road - Auckland - HTML",
+    "folder": {
+      "name": "Sales Team Templates",
+      "id": "3992739000099673465"
+    },
+    "subject": "Mt Albert Grammar Zoned Homes in the heart of Sandringham From $750K",
+    "module": {
+      "api_name": "Contacts",
+      "id": "3992739000000002179"
+    },
+    "primary_url": "https://www.thepropertyfactory.co.nz/property/111-haverstock-road-sandringham-auckland",
+    "old_target": "https://www.thepropertyfactory.co.nz/property/75-randolph-street-woolston-christchurch",
+    "changed_image_links": 1,
+    "source_html": "runs/20261214T192903Z/haverstock-original.html",
+    "prepared_html": "runs/20261214T192903Z/haverstock-prepared.html",
+    "saved_html": "runs/20261214T192903Z/haverstock-saved.html",
+    "zoho_review_url": "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&templateId=3992739000253756045",
+    "modified_time": "2026-12-14T19:32:06.733Z",
+    "association_cutover": "none; legacy ID retained",
+    "maintenance": "enrolled for scheduled mapped asking-price updates",
+    "link_qa": "runs/20261214T192903Z/haverstock-saved-links.json",
+    "approval_reply_ts": "1797275637.706879",
+    "renders": [
+      {
+        "viewport": 800,
+        "document_width": 800,
+        "images_loaded": 4,
+        "matches_prepared": true
+      },
+      {
+        "viewport": 375,
+        "document_width": 608,
+        "images_loaded": 4,
+        "matches_prepared": true
+      }
+    ]
   }
 ]

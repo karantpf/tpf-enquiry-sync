@@ -135,6 +135,28 @@
         "verified_price": "$750,000",
         "state": "saved_and_verified",
         "source_checked_at": "2026-12-14T13:35:24.991747+00:00"
+      },
+      {
+        "template_id": "3992739000253756045",
+        "scope": "Same exact live property and offered configurations;under-contract prices retained untilSold;non-asking amounts preserved",
+        "verified_price": "$750,000",
+        "state": "saved_and_verified",
+        "source_checked_at": "2026-12-14T19:29:56.989086+00:00",
+        "exact_reviewed_locations": [
+          {
+            "field": "content",
+            "current_quote": "$750,000",
+            "source_aggregation": "min",
+            "count": 2
+          },
+          {
+            "field": "subject",
+            "current_quote": "$750K",
+            "quote_format": "K",
+            "source_aggregation": "min",
+            "count": 1
+          }
+        ]
       }
     ],
     "https://www.thepropertyfactory.co.nz/property/114-coronation-road-mangere-bridge-auckland": [

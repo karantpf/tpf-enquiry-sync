@@ -3250,7 +3250,8 @@
           "status": "active",
           "checked_at": "2026-12-14T13:35:24.991747+00:00"
         }
-      ]
+      ],
+      "verified_html_version_id": "3992739000253756045"
     },
     {
       "id": "3992739000202950699",
@@ -3519,6 +3520,30 @@
           "checked_at": "2026-12-14T13:35:36.621038+00:00"
         }
       ]
+    },
+    {
+      "id": "3992739000253756045",
+      "name": "111 Haverstock Road - Auckland - HTML",
+      "state": "eligible",
+      "primary_url": "https://www.thepropertyfactory.co.nz/property/111-haverstock-road-sandringham-auckland",
+      "related_urls": [],
+      "approved_html_replacement_of": "3992739000222582317",
+      "use_evidence": {
+        "primary_url": "https://www.thepropertyfactory.co.nz/property/111-haverstock-road-sandringham-auckland",
+        "basis": "Karan explicitly approved the maintainable HTML version of the existing Haverstock marketing template in Slack",
+        "legacy_id": "3992739000222582317",
+        "approval_reply_ts": "1797275637.706879"
+      },
+      "saved_html": "runs/20261214T192903Z/haverstock-saved.html",
+      "current_server_modified_time": "2026-12-14T19:32:06.733Z",
+      "last_live_evidence": [
+        {
+          "url": "https://www.thepropertyfactory.co.nz/property/111-haverstock-road-sandringham-auckland",
+          "status": "active",
+          "checked_at": "2026-12-14T19:29:56.989086+00:00"
+        }
+      ],
+      "reviewed_price_locations": "reviewed-price-locations.json"
     }
   ],
   "other_current_use_candidates": [
