@@ -1,0 +1,40 @@
+{
+  "availability-copy:mountain-view-stage-one:unit3-available": {
+    "status": "needs_karan_decision",
+    "kind": "held_availability_copy_material_change",
+    "template_ids": [
+      "3992739000253005213",
+      "3992739000253554234"
+    ],
+    "source": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+    "stage_one": {
+      "unsold": 12,
+      "available": 1,
+      "under_contract": 11,
+      "available_unit": "3",
+      "previous_featured_unit_under_contract": "1"
+    },
+    "dm_message_ts": "1797255506.443479",
+    "dm_link": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1797255506443479",
+    "dm_readback_verified": true,
+    "task_comment_ts": "1797255510.935859",
+    "task_readback_verified": true
+  },
+  "asking-price:3992739000222582317:haverstock-native-editor": {
+    "status": "needs_decision_legacy_price_and_photo_link",
+    "kind": "native_editor_price_save_blocked",
+    "template_ids": [
+      "3992739000222582317",
+      "3992739000252467109"
+    ],
+    "source": "https://www.thepropertyfactory.co.nz/property/111-haverstock-road-sandringham-auckland",
+    "legacy_saved_asking_price": "$799,000",
+    "published_asking_price": "$750,000",
+    "observed_hero_click_destination": "https://www.thepropertyfactory.co.nz/property/75-randolph-street-woolston-christchurch",
+    "dm_message_ts": "1797255809.374219",
+    "dm_link": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1797255809374219",
+    "dm_readback_verified": true,
+    "task_comment_ts": "1797255805.040059",
+    "task_readback_verified": true
+  }
+}
