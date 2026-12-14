@@ -1,0 +1,89 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "kind": "href",
+      "url": "https://thepropertyfactory.direct/",
+      "title": "The Property Factory",
+      "h1": "A $1.05 bILLION TRACK RECORD",
+      "fragment_verified": null,
+      "status": 200,
+      "final_url": "https://www.thepropertyfactory.direct/",
+      "passed": true,
+      "attempts": 1,
+      "redirect_response": "200 https://www.thepropertyfactory.direct/"
+    },
+    {
+      "kind": "href",
+      "url": "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch",
+      "title": "46-48 Rosebery Street, Spreydon, Christchurch | The Property Factory",
+      "h1": "46-48 Rosebery Street, Spreydon, Christchurch",
+      "fragment_verified": null,
+      "status": 200,
+      "final_url": "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "href",
+      "url": "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch",
+      "title": "46-48 Rosebery Street, Spreydon, Christchurch | The Property Factory",
+      "h1": "46-48 Rosebery Street, Spreydon, Christchurch",
+      "fragment_verified": null,
+      "status": 200,
+      "final_url": "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "href",
+      "url": "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch",
+      "title": "46-48 Rosebery Street, Spreydon, Christchurch | The Property Factory",
+      "h1": "46-48 Rosebery Street, Spreydon, Christchurch",
+      "fragment_verified": null,
+      "status": 200,
+      "final_url": "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "href",
+      "url": "${!Unsubscribe.Default}",
+      "status": "native_merge_destination",
+      "verified": "Unsubscribe/action destination preserved; never requested"
+    },
+    {
+      "kind": "image",
+      "url": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b1f369d09ef874d0f683031_tpf-zoho-bayfield-logo.png",
+      "width": 250,
+      "height": 80,
+      "mime": "image/png",
+      "status": 200,
+      "final_url": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b1f369d09ef874d0f683031_tpf-zoho-bayfield-logo.png",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "image",
+      "url": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b1f378c10ee7fd80fdfecf9_tpf-zoho-rosebery-1.jpg",
+      "width": 602,
+      "height": 339,
+      "mime": "image/jpeg",
+      "status": 200,
+      "final_url": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b1f378c10ee7fd80fdfecf9_tpf-zoho-rosebery-1.jpg",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "image",
+      "url": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b1f378d34c10b01128134db_tpf-zoho-rosebery-2.jpg",
+      "width": 1014,
+      "height": 337,
+      "mime": "image/jpeg",
+      "status": 200,
+      "final_url": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b1f378d34c10b01128134db_tpf-zoho-rosebery-2.jpg",
+      "passed": true,
+      "attempts": 1
+    }
+  ]
+}
