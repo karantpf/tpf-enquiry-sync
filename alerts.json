@@ -1180,7 +1180,7 @@
   },
   "slack_reply_processing": {
     "required_before_edits_or_notifications": true,
-    "mode": "hourly background polling;price audit twice daily;not realtime",
+    "mode": "Slack polling every 30 minutes; price audit twice daily",
     "tracked_threads": [
       {
         "channel_id": "D0BEDN27RV2",

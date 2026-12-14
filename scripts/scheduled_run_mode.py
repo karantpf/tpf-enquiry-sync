@@ -1,4 +1,4 @@
-"""Select cheap hourly Slack review or the due twice-daily price audit. No remote calls."""
+"""Select the Slack reply check or the due twice-daily price audit. No remote calls."""
 import argparse,datetime,json
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -21,7 +21,7 @@ def select_mode(now,state):
     return {'run_kind':'price_maintenance_and_slack_replies' if due else 'slack_reply_check',
             'price_audit_due':due,'latest_due_price_slot':slot.isoformat(),
             'checked_at':now.isoformat(),'timezone':'Pacific/Auckland',
-            'reply_polling':'hourly at minute30;not realtime'}
+            'reply_polling':'every 30 minutes on the hour and half-hour'}
 
 def main():
     p=argparse.ArgumentParser();p.add_argument('--now');p.add_argument('--mark-price-audit-complete',action='store_true');p.add_argument('--run-id');a=p.parse_args()

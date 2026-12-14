@@ -4,14 +4,14 @@ Slack review links —14December2026: read slack-review-links.md;use scripts/sla
 
 Karan requested automatic background checks and action on Jonathan’s replies on14December2026(Pacific/Auckland).
 
-Use the single existing managed-cloud task Automation_fa809b319f108191aae404bb4694b802. Run hourly at minute30. Full price maintenance stays at02:30and14:30Pacific/Auckland. No additional Slack list/task/channel or second template writer.
+Use the single existing managed-cloud task Automation_fa809b319f108191aae404bb4694b802. Check Slack every 30 minutes, on the hour and half-hour. Full price maintenance stays at02:30and14:30Pacific/Auckland. No additional Slack list/task/channel or second template writer.
 
 ## Dispatch
 
 Acquire the shared .sync.lock before repository writes or remote template actions. Preserve work;fetch/fast-forward main. Run `python scripts/scheduled_run_mode.py`.
 
 - `slack_reply_check`: do the reply workflow below only. Do not paginate1790template metadata, sweep historical bodies or fetch every listing. Fetch schemas and fresh bodies/live sources only for an actionable reply’s affected templates. Do not call this a full price audit. Write last-run.json with run_kind, replies/actions and honest affected-template coverage;leave price-run-state.json and the last full audit summary untouched.
-- `price_maintenance_and_slack_replies`: process replies first,then the full sync.md price audit. After a completed full audit,run `python scripts/scheduled_run_mode.py --mark-price-audit-complete --run-id RUN_ID`,save its summary path in price-run-state.json,and commit state with the run. Failed/incomplete full audits do not advance the slot;the next hourly run catches up. Keep the price-slot cursor separate from hourly last-run.json.
+- `price_maintenance_and_slack_replies`: process replies first,then the full sync.md price audit. After a completed full audit,run `python scripts/scheduled_run_mode.py --mark-price-audit-complete --run-id RUN_ID`,save its summary path in price-run-state.json,and commit state with the run. Failed/incomplete full audits do not advance the slot;the next scheduled run catches up. Keep the price-slot cursor separate from the Slack reply run’s last-run.json.
 
 ## Read and ground
 
@@ -29,7 +29,7 @@ Store processed_slack_replies entries keyed by channel:parent_ts:reply_ts,with s
 
 For a requested change that has been completed,send one short completion in the existing thread mentioning Jonathan andKaran,with the exact Zoho review link,and update the canonical task audit. Keep independent task/DM receipts and read back both. Retry only failed deliveries. Do not repost completed/unchanged issues or routine no-reply checks. Replacement notifications still require all affected-template rows and proposed-versus-completed statuses.
 
-Every invocation commits/pushes its run evidence,decisions,last-run and caches as applicable to main,then releases only its own lock. Hourly polling is not a realtime webhook;no claim of instant delivery.
+Every invocation commits/pushes its run evidence,decisions,last-run and caches as applicable to main,then releases only its own lock. Slack polling runs every 30 minutes;no claim of instant delivery.
 
 ## Pending compatible-editor actions
 
