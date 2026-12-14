@@ -1,21 +1,18 @@
 {
-  "run_id": "20261214T022920Z",
+  "run_id": "20261214T033351Z",
   "run_kind": "slack_reply_check",
-  "checked_at": "2026-12-14T02:32:19.693479+00:00",
+  "checked_at": "2026-12-14T03:34:36.500737+00:00",
   "full_price_audit_performed": false,
   "threads_checked": 9,
-  "new_actionable_replies": 1,
-  "affected_template_ids": [
-    "3992739000243933044"
+  "matched_reply_records": 8,
+  "canonical_task_comments_checked": 19,
+  "new_actionable_replies": 0,
+  "affected_template_ids": [],
+  "live_sources_checked": 0,
+  "template_updates_applied": 0,
+  "notifications_sent": 0,
+  "ignored_out_of_scope_context": [
+    "Unrelated Mapbox discussion in the shared DM"
   ],
-  "live_sources_checked": 1,
-  "template_updates_applied": 1,
-  "save_and_required_qa_verified": true,
-  "notification_delivery": {
-    "dm_message_ts": "1797215490.764909",
-    "dm_link": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1797215490764909",
-    "dm_readback_verified": true,
-    "task_comment_ts": "1797215498.405749",
-    "task_readback_verified": true
-  }
+  "prior_completion_verified_in_thread_and_task": true
 }
