@@ -16,14 +16,13 @@
     {
       "kind": "href",
       "url": "https://www.thepropertyfactory.co.nz/property/31-bayfield-road-andersons-bay-dunedin",
-      "passed": true,
-      "error": "curl: (56) CONNECT tunnel failed, response 403\n",
-      "attempts": 2,
       "title": "31 Bayfield Road, Andersons Bay, Dunedin | The Property Factory",
       "h1": "31 Bayfield Road, Andersons Bay, Dunedin",
       "fragment_verified": null,
       "status": 200,
-      "final_url": "https://www.thepropertyfactory.co.nz/property/31-bayfield-road-andersons-bay-dunedin"
+      "final_url": "https://www.thepropertyfactory.co.nz/property/31-bayfield-road-andersons-bay-dunedin",
+      "passed": true,
+      "attempts": 1
     },
     {
       "kind": "href",
