@@ -1,0 +1,126 @@
+{
+  "file": "runs/20261214T192903Z/haverstock-prepared.html",
+  "checked_at": "2026-12-14T19:31:50.228683+00:00",
+  "passed": true,
+  "href_occurrences": 6,
+  "image_occurrences": 4,
+  "results": [
+    {
+      "kind": "href",
+      "url": "https://thepropertyfactory.direct/",
+      "title": "The Property Factory",
+      "h1": "A $1.05 bILLION TRACK RECORD",
+      "fragment_verified": null,
+      "status": 200,
+      "final_url": "https://www.thepropertyfactory.direct/",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "href",
+      "url": "https://www.thepropertyfactory.co.nz/property/111-haverstock-road-sandringham-auckland",
+      "title": "111 Haverstock Road, Sandringham, Auckland | The Property Factory",
+      "h1": "111 Haverstock Road, Sandringham, Auckland",
+      "fragment_verified": null,
+      "status": 200,
+      "final_url": "https://www.thepropertyfactory.co.nz/property/111-haverstock-road-sandringham-auckland",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "href",
+      "url": "https://www.thepropertyfactory.co.nz/property/111-haverstock-road-sandringham-auckland",
+      "title": "111 Haverstock Road, Sandringham, Auckland | The Property Factory",
+      "h1": "111 Haverstock Road, Sandringham, Auckland",
+      "fragment_verified": null,
+      "status": 200,
+      "final_url": "https://www.thepropertyfactory.co.nz/property/111-haverstock-road-sandringham-auckland",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "href",
+      "url": "https://www.thepropertyfactory.co.nz/property/111-haverstock-road-sandringham-auckland",
+      "title": "111 Haverstock Road, Sandringham, Auckland | The Property Factory",
+      "h1": "111 Haverstock Road, Sandringham, Auckland",
+      "fragment_verified": null,
+      "status": 200,
+      "final_url": "https://www.thepropertyfactory.co.nz/property/111-haverstock-road-sandringham-auckland",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "href",
+      "url": "https://www.thepropertyfactory.co.nz/property/111-haverstock-road-sandringham-auckland",
+      "passed": true,
+      "error": "curl: (56) CONNECT tunnel failed, response 403\n",
+      "attempts": 2,
+      "title": "111 Haverstock Road, Sandringham, Auckland | The Property Factory",
+      "h1": "111 Haverstock Road, Sandringham, Auckland",
+      "fragment_verified": null,
+      "status": 200,
+      "final_url": "https://www.thepropertyfactory.co.nz/property/111-haverstock-road-sandringham-auckland"
+    },
+    {
+      "kind": "href",
+      "url": "https://www.thepropertyfactory.co.nz/property/111-haverstock-road-sandringham-auckland?utm_source=chatgpt.com",
+      "title": "111 Haverstock Road, Sandringham, Auckland | The Property Factory",
+      "h1": "111 Haverstock Road, Sandringham, Auckland",
+      "fragment_verified": null,
+      "status": 200,
+      "final_url": "https://www.thepropertyfactory.co.nz/property/111-haverstock-road-sandringham-auckland?utm_source=chatgpt.com",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "exempt",
+      "url": "${!Unsubscribe.Default}",
+      "status": "native_merge_destination",
+      "verified": "Recipient/action destination preserved; never requested"
+    },
+    {
+      "kind": "image",
+      "url": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b1f369d09ef874d0f683031_tpf-zoho-bayfield-logo.png",
+      "width": 250,
+      "height": 80,
+      "mime": "image/png",
+      "status": 200,
+      "final_url": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b1f369d09ef874d0f683031_tpf-zoho-bayfield-logo.png",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "image",
+      "url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F6909cf2af329db1b34712d1c%2F6a03f28bac56dd65969c2674_111%2520Haverstock%2520Road%252001.avif&w=1200&output=jpg&q=90",
+      "width": 1200,
+      "height": 683,
+      "mime": "image/jpeg",
+      "status": 200,
+      "final_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F6909cf2af329db1b34712d1c%2F6a03f28bac56dd65969c2674_111%2520Haverstock%2520Road%252001.avif&w=1200&output=jpg&q=90",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "image",
+      "url": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b20440c5e29ccc489f7bc60_tpf-zoho-haverstock-2.png",
+      "width": 1005,
+      "height": 583,
+      "mime": "image/png",
+      "status": 200,
+      "final_url": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b20440c5e29ccc489f7bc60_tpf-zoho-haverstock-2.png",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "image",
+      "url": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b20440cb83cd7b7401c7e70_tpf-zoho-haverstock-3.png",
+      "width": 1005,
+      "height": 582,
+      "mime": "image/png",
+      "status": 200,
+      "final_url": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b20440cb83cd7b7401c7e70_tpf-zoho-haverstock-3.png",
+      "passed": true,
+      "attempts": 1
+    }
+  ]
+}
