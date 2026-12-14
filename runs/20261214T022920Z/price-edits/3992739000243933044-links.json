@@ -1,0 +1,95 @@
+{
+  "file": "runs/20261214T022920Z/price-edits/3992739000243933044-saved.html",
+  "checked_at": "2026-12-14T02:31:14.758745+00:00",
+  "passed": true,
+  "href_occurrences": 5,
+  "image_occurrences": 2,
+  "results": [
+    {
+      "kind": "href",
+      "url": "https://www.thepropertyfactory.co.nz/?utm_source=zoho&utm_medium=email&utm_campaign=release-barbadoes-chch-home&utm_content=header-logo&pf_prop=287-barbadoes-street-christchurch-central-christchurch&pf_cid=${!Contacts.id}",
+      "title": "New Zealand's Largest Range of New Build Homes | The Property Factory",
+      "h1": "Find The Right New-Build Property For\u00a0You",
+      "fragment_verified": null,
+      "status": 200,
+      "final_url": "https://www.thepropertyfactory.co.nz/?utm_source=zoho&utm_medium=email&utm_campaign=release-barbadoes-chch-home&utm_content=header-logo&pf_prop=287-barbadoes-street-christchurch-central-christchurch&pf_cid=TPF_LINK_CHECK",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "href",
+      "url": "https://www.thepropertyfactory.co.nz/property/287-barbadoes-street-christchurch-central-christchurch?utm_source=zoho&utm_medium=email&utm_campaign=release-barbadoes-chch-home&utm_content=hero-image&pf_prop=287-barbadoes-street-christchurch-central-christchurch&pf_cid=${!Contacts.id}",
+      "passed": true,
+      "error": "curl: (56) CONNECT tunnel failed, response 403\n",
+      "attempts": 2,
+      "title": "287 Barbadoes Street, Christchurch Central, Christchurch | The Property Factory",
+      "h1": "287 Barbadoes Street, Christchurch Central, Christchurch",
+      "fragment_verified": null,
+      "status": 200,
+      "final_url": "https://www.thepropertyfactory.co.nz/property/287-barbadoes-street-christchurch-central-christchurch?utm_source=zoho&utm_medium=email&utm_campaign=release-barbadoes-chch-home&utm_content=hero-image&pf_prop=287-barbadoes-street-christchurch-central-christchurch&pf_cid=TPF_LINK_CHECK"
+    },
+    {
+      "kind": "href",
+      "url": "https://www.thepropertyfactory.co.nz/property/287-barbadoes-street-christchurch-central-christchurch?utm_source=zoho&utm_medium=email&utm_campaign=release-barbadoes-chch-home&utm_content=button&pf_prop=287-barbadoes-street-christchurch-central-christchurch&pf_cid=${!Contacts.id}",
+      "title": "287 Barbadoes Street, Christchurch Central, Christchurch | The Property Factory",
+      "h1": "287 Barbadoes Street, Christchurch Central, Christchurch",
+      "fragment_verified": null,
+      "status": 200,
+      "final_url": "https://www.thepropertyfactory.co.nz/property/287-barbadoes-street-christchurch-central-christchurch?utm_source=zoho&utm_medium=email&utm_campaign=release-barbadoes-chch-home&utm_content=button&pf_prop=287-barbadoes-street-christchurch-central-christchurch&pf_cid=TPF_LINK_CHECK",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "href",
+      "url": "https://www.thepropertyfactory.co.nz/calculator?utm_source=zoho&utm_medium=email&utm_campaign=release-barbadoes-chch-home&utm_content=icr-button&pf_prop=287-barbadoes-street-christchurch-central-christchurch&pf_cid=${!Contacts.id}#quiz",
+      "passed": true,
+      "error": "HTTP 403",
+      "attempts": 2,
+      "title": "Property Investment Calculator NZ | The Property Factory",
+      "h1": "Learn, Grow, and Invest Smarter",
+      "fragment_verified": "quiz",
+      "status": 200,
+      "final_url": "https://www.thepropertyfactory.co.nz/calculator?utm_source=zoho&utm_medium=email&utm_campaign=release-barbadoes-chch-home&utm_content=icr-button&pf_prop=287-barbadoes-street-christchurch-central-christchurch&pf_cid=TPF_LINK_CHECK"
+    },
+    {
+      "kind": "href",
+      "url": "https://www.thepropertyfactory.co.nz/?utm_source=zoho&utm_medium=email&utm_campaign=release-barbadoes-chch-home&utm_content=footer-website&pf_prop=287-barbadoes-street-christchurch-central-christchurch&pf_cid=${!Contacts.id}",
+      "passed": true,
+      "error": "HTTP 403",
+      "attempts": 2,
+      "title": "New Zealand's Largest Range of New Build Homes | The Property Factory",
+      "h1": "Find The Right New-Build Property For\u00a0You",
+      "fragment_verified": null,
+      "status": 200,
+      "final_url": "https://www.thepropertyfactory.co.nz/?utm_source=zoho&utm_medium=email&utm_campaign=release-barbadoes-chch-home&utm_content=footer-website&pf_prop=287-barbadoes-street-christchurch-central-christchurch&pf_cid=TPF_LINK_CHECK"
+    },
+    {
+      "kind": "exempt",
+      "url": "${!Unsubscribe.Default}",
+      "status": "native_merge_destination",
+      "verified": "Recipient/action destination preserved; never requested"
+    },
+    {
+      "kind": "image",
+      "url": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6a5ed57cf2cc29a7f741b52c_tpf-logo-white.png",
+      "width": 1366,
+      "height": 495,
+      "mime": "image/png",
+      "status": 200,
+      "final_url": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6a5ed57cf2cc29a7f741b52c_tpf-logo-white.png",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "image",
+      "url": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6ad59cdeaf14ef1dbad62f94_287%20Barbadoes_V3_0008%20(1)%20copy.jpg",
+      "width": 2560,
+      "height": 1449,
+      "mime": "image/jpeg",
+      "status": 200,
+      "final_url": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6ad59cdeaf14ef1dbad62f94_287%20Barbadoes_V3_0008%20(1)%20copy.jpg",
+      "passed": true,
+      "attempts": 1
+    }
+  ]
+}

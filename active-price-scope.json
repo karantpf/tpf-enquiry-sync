@@ -3051,20 +3051,29 @@
         "associated": false,
         "last_used_time": "2026-12-05T13:11:18+13:00"
       },
-      "current_server_modified_time": "2026-10-19T04:50:55.379Z",
+      "current_server_modified_time": "2026-12-14T02:30:40.606Z",
       "reviewed_price_locations": "reviewed-price-locations.json",
       "last_live_evidence": [
         {
           "url": "https://www.thepropertyfactory.co.nz/property/287-barbadoes-street-christchurch-central-christchurch",
           "status": "active",
-          "checked_at": "2026-12-14T01:34:48.142359+00:00"
+          "checked_at": "2026-12-14T02:29:49.085917+00:00"
         }
       ],
-      "remote_edit_hold": {
-        "state": "approval_review_blocked_pending_copy_approval",
-        "reason": "Automatic approval review rejected the price-only save because the draft says all 22 are available; the current published stock shows 21 available and 1 sold. Ask Karan to approve a verified combined price and availability correction.",
+      "saved_html": "runs/20261214T022920Z/price-edits/3992739000243933044-saved.html",
+      "availability_copy": {
+        "state": "saved_and_verified",
+        "reply_ts": "1797213261.033379",
+        "stock": {
+          "unsold": 21,
+          "available": 21,
+          "under_contract": 0,
+          "sold": 1
+        },
         "source": "https://www.thepropertyfactory.co.nz/property/287-barbadoes-street-christchurch-central-christchurch",
-        "alert_key": "availability-copy:3992739000243933044:all-22-still-available"
+        "checked_at": "2026-12-14T02:29:49.085917+00:00",
+        "saved_phrase": "Twenty-two new freehold townhouses in the city centre. The published stock list shows 21 available and one sold.",
+        "evidence": "runs/20261214T022920Z/price-edits/3992739000243933044-verification.json"
       }
     },
     {

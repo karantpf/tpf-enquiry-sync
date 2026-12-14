@@ -800,21 +800,22 @@
       "reviewed_replacements": [
         {
           "field": "content",
-          "current_quote": "$679,000",
+          "current_quote": "$639,000",
           "source_aggregation": "min",
           "count": 2,
           "source_beds": 2
         },
         {
           "field": "subject",
-          "current_quote": "$679,000",
+          "current_quote": "$639,000",
           "source_aggregation": "min",
           "count": 1,
           "source_beds": 2
         }
       ],
-      "reviewed_server_modified_time": "2026-10-19T04:50:55.379Z",
-      "review_evidence": "runs/20261212T132748Z/additional-live-candidate-review.json"
+      "reviewed_server_modified_time": "2026-12-14T02:30:40.606Z",
+      "review_evidence": "runs/20261212T132748Z/additional-live-candidate-review.json",
+      "last_verified_price_edit_run": "20261214T022920Z"
     },
     {
       "id": "3992739000243933041",

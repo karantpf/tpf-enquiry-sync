@@ -595,31 +595,6 @@
         "task_comment_ts": "1797208331.176129",
         "task_comment_readback_verified": true
       }
-    },
-    "availability-copy:3992739000243933044:all-22-still-available": {
-      "status": "needs_decision",
-      "kind": "availability_copy_blocks_asking_price_edit",
-      "template_id": "3992739000243933044",
-      "source": "https://www.thepropertyfactory.co.nz/property/287-barbadoes-street-christchurch-central-christchurch",
-      "zoho_review_url": "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&templateId=3992739000243933044",
-      "available": 21,
-      "sold": 1,
-      "current_offer_asking_price": "$639,000",
-      "still_saved_asking_price": "$679,000",
-      "save_blocker": "Automatic approval review rejected the price-only save because the draft says all 22 are available; the current published stock shows 21 available and 1 sold. Ask Karan to approve a verified combined price and availability correction.",
-      "first_reported_at": "2026-12-14T01:42:09.674756+00:00",
-      "evidence": "runs/20261214T013347Z/dry-run.json",
-      "receipt": {
-        "dm_message_ts": "1797212431.983999",
-        "dm_link": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1797212431983999",
-        "dm_readback_verified": true,
-        "task_comment_ts": "1797212435.611529",
-        "task_readback_verified": true
-      },
-      "dm_message_ts": "1797212431.983999",
-      "task_comment_ts": "1797212435.611529",
-      "dm_delivery_verified": true,
-      "task_delivery_verified": true
     }
   },
   "last_successful_update_at": "2026-12-13T13:35:43.454283+00:00",
@@ -996,6 +971,41 @@
       "approval_reply_ts": "1797126035.992749",
       "resolved_at": "2026-12-13T13:35:43.454283+00:00",
       "notification_receipt": "runs/20261213T132914Z/notification-delivery.json"
+    },
+    "availability-copy:3992739000243933044:all-22-still-available": {
+      "status": "saved_and_verified",
+      "kind": "availability_copy_blocks_asking_price_edit",
+      "template_id": "3992739000243933044",
+      "source": "https://www.thepropertyfactory.co.nz/property/287-barbadoes-street-christchurch-central-christchurch",
+      "zoho_review_url": "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&templateId=3992739000243933044",
+      "available": 21,
+      "sold": 1,
+      "current_offer_asking_price": "$639,000",
+      "still_saved_asking_price": "$679,000",
+      "save_blocker": "Automatic approval review rejected the price-only save because the draft says all 22 are available; the current published stock shows 21 available and 1 sold. Ask Karan to approve a verified combined price and availability correction.",
+      "first_reported_at": "2026-12-14T01:42:09.674756+00:00",
+      "evidence": "runs/20261214T013347Z/dry-run.json",
+      "receipt": {
+        "dm_message_ts": "1797212431.983999",
+        "dm_link": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1797212431983999",
+        "dm_readback_verified": true,
+        "task_comment_ts": "1797212435.611529",
+        "task_readback_verified": true
+      },
+      "dm_message_ts": "1797212431.983999",
+      "task_comment_ts": "1797212435.611529",
+      "dm_delivery_verified": true,
+      "task_delivery_verified": true,
+      "resolved_at": "2026-12-14T02:32:19.693479+00:00",
+      "approval_reply_ts": "1797213261.033379",
+      "completion_delivery": {
+        "dm_message_ts": "1797215490.764909",
+        "dm_link": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1797215490764909",
+        "dm_readback_verified": true,
+        "task_comment_ts": "1797215498.405749",
+        "task_readback_verified": true
+      },
+      "resolution_evidence": "runs/20261214T022920Z/price-edits/3992739000243933044-verification.json"
     }
   },
   "latest_scope_authority": "Karan,4Dec: creation from Jess tags; price maintenance only live active and in-use templates",
@@ -1119,7 +1129,7 @@
         "author": "Jonathan Glass",
         "reply": "Please keep as is :)",
         "confirmed_by_user_in_chat": true,
-        "last_checked_at": "2026-12-14T01:42:09.674756+00:00"
+        "last_checked_at": "2026-12-14T02:32:19.693479+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1128,7 +1138,7 @@
         "confirmed_by_user_in_chat": true,
         "exact_reply_ts": "1796868203.319539",
         "last_processed_reply_ts": "1796868203.319539",
-        "last_checked_at": "2026-12-14T01:42:09.674756+00:00"
+        "last_checked_at": "2026-12-14T02:32:19.693479+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1136,7 +1146,7 @@
         "last_processed_reply_ts": "1797125970.565859",
         "no_replies_as_of": "2026-12-13T01:38:23.751122+00:00",
         "state": "Accepted/deferred:Jonathan explicitly said leave FitzgeraldLane1as-is;hold retained,not factually fixed",
-        "last_checked_at": "2026-12-14T01:42:09.674756+00:00"
+        "last_checked_at": "2026-12-14T02:32:19.693479+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1149,7 +1159,7 @@
           "image-verification:3992739000248248002:wolfbrook-interior"
         ],
         "no_replies_as_of": "2026-12-13T01:38:23.751122+00:00",
-        "last_checked_at": "2026-12-14T01:42:09.674756+00:00"
+        "last_checked_at": "2026-12-14T02:32:19.693479+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1159,7 +1169,7 @@
           "availability-copy:3992739000241939047:unsold-home-status"
         ],
         "state": "Approved availability correction saved/verified;completion read back",
-        "last_checked_at": "2026-12-14T01:42:09.674756+00:00"
+        "last_checked_at": "2026-12-14T02:32:19.693479+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1171,7 +1181,7 @@
           "link-target-404:https://www.thepropertyfactory.co.nz/property/2-allright-place-mount-wellington-auckland"
         ],
         "no_replies_as_of": "2026-12-13T22:31:35.519548+00:00",
-        "last_checked_at": "2026-12-14T01:42:09.674756+00:00"
+        "last_checked_at": "2026-12-14T02:32:19.693479+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1179,23 +1189,24 @@
         "last_processed_reply_ts": null,
         "state": "Corrected review-link index;await signed-in confirmation;no template change authorized by index",
         "no_replies_as_of": "2026-12-13T23:27:34.340826+00:00",
-        "last_checked_at": "2026-12-14T01:42:09.674756+00:00"
+        "last_checked_at": "2026-12-14T02:32:19.693479+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
         "parent_ts": "1797212431.983999",
-        "last_processed_reply_ts": null,
-        "state": "Awaiting Karan approval for 287 Barbadoes availability and price correction",
+        "last_processed_reply_ts": "1797213261.033379",
+        "state": "Approved correction saved and verified. Completion read back in existing thread and canonical task.",
         "alert_keys": [
           "availability-copy:3992739000243933044:all-22-still-available"
-        ]
+        ],
+        "last_checked_at": "2026-12-14T02:32:19.693479+00:00"
       }
     ],
     "recorded_at": "2026-12-10T19:33:40.328284+00:00",
     "do_not_repeat_accepted_deferred_alerts": true,
-    "last_checked_at": "2026-12-14T01:42:09.674756+00:00",
-    "checked_in_run": "20261214T013347Z",
-    "latest_record_comment_check": "runs/20261214T013347Z/slack-reply-review.json",
+    "last_checked_at": "2026-12-14T02:32:19.693479+00:00",
+    "checked_in_run": "20261214T022920Z",
+    "latest_record_comment_check": "runs/20261214T022920Z/slack-reply-review.json",
     "last_decisions_reconfirmed": "No new in-scope reply in tracked threads or task comments. Existing decisions and holds retained.",
     "new_decisions": [
       {
@@ -1362,6 +1373,24 @@
         "task_record_id": "Rec0CPR5UT932",
         "task_comment_ts": "1797208331.176129",
         "task_comment_readback_verified": true
+      }
+    },
+    "D0BEDN27RV2:1797212431.983999:1797213261.033379": {
+      "sender_id": "U01FGBW8CG2",
+      "text": "Update pricing and number of units available",
+      "text_sha256": "88c17024f9b47947bfa7b9bbb13db454100776d5ec30caa53699c520af0ed060",
+      "decision": "Correct the verified two-bedroom asking price and published available-home count together",
+      "affected_template_ids": [
+        "3992739000243933044"
+      ],
+      "status": "saved_and_verified",
+      "evidence": "runs/20261214T022920Z/edit-plan.json",
+      "completion_delivery": {
+        "dm_message_ts": "1797215490.764909",
+        "dm_link": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1797215490764909",
+        "dm_readback_verified": true,
+        "task_comment_ts": "1797215498.405749",
+        "task_readback_verified": true
       }
     }
   },

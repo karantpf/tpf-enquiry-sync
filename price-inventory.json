@@ -9179,7 +9179,7 @@
     {
       "id": "3992739000243933044",
       "name": "287 Barbadoes Street, Christchurch Central, Christchurch - Generic",
-      "subject": "Heart of Christchurch from $679,000",
+      "subject": "Heart of Christchurch from $639,000",
       "folder": {
         "name": "Sales Team Templates",
         "id": "3992739000099673465"
@@ -9189,7 +9189,7 @@
         "id": "3992739000000002179"
       },
       "category": "static",
-      "modified_time": "2026-10-19T17:50:55+13:00",
+      "modified_time": "2026-12-14T02:30:40.606Z",
       "content_type": "html",
       "rid": "2f013427-4026-4df1-b7f1-17d31ff47983",
       "price_check_enabled": true,
@@ -9201,17 +9201,17 @@
         ],
         "body_amount_contexts": [
           {
-            "value": "$679,000",
-            "context": "Twenty-two new freehold townhouses in Christchurch Central. From $679,000. NEW RELEASE \u00b7 CHRISTCHURCH Hi ${!Contacts.First_Name}, We have just released twenty-two new townhouses in the Christchurch city "
+            "value": "$639,000",
+            "context": "Twenty-two new freehold townhouses in Christchurch Central. From $639,000. NEW RELEASE \u00b7 CHRISTCHURCH Hi ${!Contacts.First_Name}, We have just released twenty-two new townhouses in the Christchurch city "
           },
           {
-            "value": "$679,000",
-            "context": "townhouses in the Christchurch city centre. Here is what you need to know. Townhouses \u00b7 Christchurch Central 287 Barbadoes Street $679,000 Bedrooms 2 Bathrooms 2\u20132.5 Parking Carpark Completion Q4 2027 7 x units of them can be used for visitor accommodation Seven of th"
+            "value": "$639,000",
+            "context": "townhouses in the Christchurch city centre. Here is what you need to know. Townhouses \u00b7 Christchurch Central 287 Barbadoes Street $639,000 Bedrooms 2 Bathrooms 2\u20132.5 Parking Carpark Completion Q4 2027 7 x units of them can be used for visitor accommodation Seven of th"
           }
         ],
         "unmarked_asking_price_contexts": [],
         "subject_amounts": [
-          "$679,000"
+          "$639,000"
         ],
         "subject_unmarked_asking_prices": [],
         "requires_price_mapping": true,
@@ -9226,16 +9226,10 @@
       "price_scope_evidence": "Exact live active offer plus actual Zoho use/association and complete current body review",
       "price_scope_review": "runs/20261212T132748Z/additional-live-candidate-review.json",
       "price_audit": {
-        "run_id": "20261214T013347Z",
-        "checked_at": "2026-12-14T01:42:09.674756+00:00",
-        "state": "approval_review_blocked_pending_copy_approval",
-        "source_evidence": "runs/20261214T013347Z/live.json"
-      },
-      "remote_edit_hold": {
-        "state": "approval_review_blocked_pending_copy_approval",
-        "reason": "Automatic approval review rejected the price-only save because the draft says all 22 are available; the current published stock shows 21 available and 1 sold. Ask Karan to approve a verified combined price and availability correction.",
-        "source": "https://www.thepropertyfactory.co.nz/property/287-barbadoes-street-christchurch-central-christchurch",
-        "alert_key": "availability-copy:3992739000243933044:all-22-still-available"
+        "run_id": "20261214T022920Z",
+        "checked_at": "2026-12-14T02:32:19.693479+00:00",
+        "state": "saved_and_verified",
+        "source_evidence": "runs/20261214T022920Z/live.json"
       }
     },
     {
