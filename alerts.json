@@ -1189,7 +1189,7 @@
         "author": "Jonathan Glass",
         "reply": "Please keep as is :)",
         "confirmed_by_user_in_chat": true,
-        "last_checked_at": "2026-12-14T19:34:22.182627+00:00"
+        "last_checked_at": "2026-12-14T20:34:19.167188+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1198,7 +1198,7 @@
         "confirmed_by_user_in_chat": true,
         "exact_reply_ts": "1796868203.319539",
         "last_processed_reply_ts": "1796868203.319539",
-        "last_checked_at": "2026-12-14T19:34:22.182627+00:00"
+        "last_checked_at": "2026-12-14T20:34:19.167188+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1206,7 +1206,7 @@
         "last_processed_reply_ts": "1797125970.565859",
         "no_replies_as_of": "2026-12-13T01:38:23.751122+00:00",
         "state": "Accepted/deferred:Jonathan explicitly said leave FitzgeraldLane1as-is;hold retained,not factually fixed",
-        "last_checked_at": "2026-12-14T19:34:22.182627+00:00"
+        "last_checked_at": "2026-12-14T20:34:19.167188+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1219,7 +1219,7 @@
           "image-verification:3992739000248248002:wolfbrook-interior"
         ],
         "no_replies_as_of": "2026-12-13T01:38:23.751122+00:00",
-        "last_checked_at": "2026-12-14T19:34:22.182627+00:00"
+        "last_checked_at": "2026-12-14T20:34:19.167188+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1229,7 +1229,7 @@
           "availability-copy:3992739000241939047:unsold-home-status"
         ],
         "state": "Approved availability correction saved/verified;completion read back",
-        "last_checked_at": "2026-12-14T19:34:22.182627+00:00"
+        "last_checked_at": "2026-12-14T20:34:19.167188+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1241,7 +1241,7 @@
           "link-target-404:https://www.thepropertyfactory.co.nz/property/2-allright-place-mount-wellington-auckland"
         ],
         "no_replies_as_of": "2026-12-13T22:31:35.519548+00:00",
-        "last_checked_at": "2026-12-14T19:34:22.182627+00:00"
+        "last_checked_at": "2026-12-14T20:34:19.167188+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1249,7 +1249,7 @@
         "last_processed_reply_ts": null,
         "state": "Corrected review-link index;await signed-in confirmation;no template change authorized by index",
         "no_replies_as_of": "2026-12-13T23:27:34.340826+00:00",
-        "last_checked_at": "2026-12-14T19:34:22.182627+00:00"
+        "last_checked_at": "2026-12-14T20:34:19.167188+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1259,47 +1259,49 @@
         "alert_keys": [
           "availability-copy:3992739000243933044:all-22-still-available"
         ],
-        "last_checked_at": "2026-12-14T19:34:22.182627+00:00"
+        "last_checked_at": "2026-12-14T20:34:19.167188+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
         "parent_ts": "1797255506.443479",
-        "last_processed_reply_ts": "1797271124.789959",
+        "last_processed_reply_ts": "1797277518.596909",
         "state": "accepted_deferred",
         "alert_keys": [
           "availability-copy:mountain-view-stage-one:unit3-available"
         ],
-        "last_checked_at": "2026-12-14T19:34:22.182627+00:00"
+        "last_checked_at": "2026-12-14T20:34:19.167188+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
         "parent_ts": "1797255809.374219",
-        "last_processed_reply_ts": "1797275637.706879",
+        "last_processed_reply_ts": "1797280338.623199",
         "state": "Karan-approved HTML version saved, verified and announced. Legacy template preserved.",
         "alert_keys": [
           "asking-price:3992739000222582317:haverstock-native-editor"
         ],
-        "last_checked_at": "2026-12-14T19:34:22.182627+00:00"
+        "last_checked_at": "2026-12-14T20:34:19.167188+00:00"
+      },
+      {
+        "channel_id": "D0BEDN27RV2",
+        "parent_ts": "1796847258.393069",
+        "last_processed_reply_ts": null,
+        "last_checked_at": "2026-12-14T20:34:19.167188+00:00"
       }
     ],
     "recorded_at": "2026-12-10T19:33:40.328284+00:00",
     "do_not_repeat_accepted_deferred_alerts": true,
-    "last_checked_at": "2026-12-14T19:34:22.182627+00:00",
-    "checked_in_run": "20261214T192903Z",
-    "latest_record_comment_check": "runs/20261214T192903Z/slack-reply-review.json",
+    "last_checked_at": "2026-12-14T20:34:19.167188+00:00",
+    "checked_in_run": "20261214T203054Z",
+    "latest_record_comment_check": "runs/20261214T203054Z/slack-reply-review.json",
     "last_decisions_reconfirmed": "Karan approved the separate Haverstock HTML marketing template. Existing Mountain View holds were preserved.",
     "new_decisions": [
       {
-        "reply_ts": "1797125970.565859",
-        "decision": "FitzgeraldLane1keepasis"
+        "reply_ts": "1797277518.596909",
+        "decision": "Karan requested status. Jonathan deferred both versions, and this question does not lift the hold."
       },
       {
-        "reply_ts": "1797126022.901909",
-        "decision": "OnlyGrange/Worcesterfrompriorbatch;deferolderFitzgerald/Oxford/Kim"
-      },
-      {
-        "reply_ts": "1797126035.992749",
-        "decision": "Coronationbuyercompatibleavailabilitycopyupdateapproved"
+        "reply_ts": "1797280002.498839",
+        "decision": "Jonathan repeated the photo-link correction after delivery. Verified HTML version already meets it. Message does not identify whether he opened the older marketing template, whose editor previously blocked saves. Ask once and reuse the prior completion receipt."
       }
     ],
     "manual_review_run": "20261213T224541Z-manual-link-action",
@@ -1323,7 +1325,7 @@
       "reply_polling": "every 30 minutes",
       "readback_verified": true
     },
-    "last_review_result": "All7threads/canonicalcomments checked;no new/edited instructions. Existing7-href plan remainspendingcompatibleeditor;no identicalunsupportedwrite retry."
+    "last_review_result": "Mountain View hold status answered. Haverstock HTML link verification referenced and older version clarified in the existing thread."
   },
   "last_routine_check_at": "2026-12-13T13:35:43.454283+00:00",
   "last_run_notification": "New Barbadoes approval decision sent to existing shared DM and canonical task; price-only saves did not trigger routine notices.",
@@ -1536,27 +1538,64 @@
       "sender_id": "U0BEDN1UV4L",
       "text": "<@U0CFJB0LG2C> has this been actioned?",
       "text_sha256": "307489cddcf4a6a45bae3bc84ddd77142c2e8d1c2fd267eddebd325f420b74c1",
-      "status": "reply_delivery_pending",
+      "status": "status_answered_hold_retained",
       "decision": "Karan requested status. Jonathan deferred both versions, and this question does not lift the hold.",
       "affected_template_ids": [
         "3992739000253005213",
         "3992739000253554234"
       ],
       "evidence": "runs/20261214T203054Z/slack-reply-review.json",
-      "notification_plan": "runs/20261214T203054Z/reply-notification-plan.json"
+      "notification_plan": "runs/20261214T203054Z/reply-notification-plan.json",
+      "reply_delivery": {
+        "request_ts": "1797277518.596909",
+        "dm_message_ts": "1797280404.031839",
+        "dm_link": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1797280404031839?thread_ts=1797255506.443479&cid=D0BEDN27RV2",
+        "dm_readback_verified": true,
+        "dm_task_reference_rendered_as": "F0CJN2VCK63"
+      }
     },
     "D0BEDN27RV2:1797255809.374219:1797280002.498839": {
       "sender_id": "U01FGBW8CG2",
       "text": "Update the image link so that it doesnt go to randolph street and goes to haverstock road instead",
       "text_sha256": "431993586c014b9902b3307b0d7afcf54fc1c8283a30940eb381881eda797f3f",
-      "status": "reply_delivery_pending",
+      "status": "clarification_sent_legacy_version",
       "decision": "Jonathan repeated the photo-link correction after delivery. Verified HTML version already meets it. Message does not identify whether he opened the older marketing template, whose editor previously blocked saves. Ask once and reuse the prior completion receipt.",
       "affected_template_ids": [
         "3992739000222582317",
         "3992739000253756045"
       ],
       "evidence": "runs/20261214T203054Z/slack-reply-review.json",
-      "notification_plan": "runs/20261214T203054Z/reply-notification-plan.json"
+      "notification_plan": "runs/20261214T203054Z/reply-notification-plan.json",
+      "reply_delivery": {
+        "request_ts": "1797280002.498839",
+        "dm_message_ts": "1797280397.809769",
+        "dm_link": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1797280397809769?thread_ts=1797255809.374219&cid=D0BEDN27RV2",
+        "dm_readback_verified": true,
+        "task_comment_ts": "1797280408.834499",
+        "task_readback_verified": true,
+        "dm_task_reference_rendered_as": "F0CJN2VCK63"
+      }
+    },
+    "D0BEDN27RV2:1797255809.374219:1797280338.623199": {
+      "sender_id": "U01FGBW8CG2",
+      "text": "<@U0CFJB0LG2C> let me know when it is done",
+      "text_sha256": "f3b3a7ad42ca44821c15d709ff77bd2d36781c120aea59b8baa759c3f24bbbdf",
+      "decision": "Jonathan requested a completion update on the same Haverstock photo-link issue. The subsequent thread reply pointed to the already verified HTML version and asked about the older version.",
+      "status": "covered_by_existing_thread_response",
+      "affected_template_ids": [
+        "3992739000222582317",
+        "3992739000253756045"
+      ],
+      "evidence": "runs/20261214T203054Z/slack-reply-review.json",
+      "reply_delivery": {
+        "request_ts": "1797280002.498839",
+        "dm_message_ts": "1797280397.809769",
+        "dm_link": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1797280397809769?thread_ts=1797255809.374219&cid=D0BEDN27RV2",
+        "dm_readback_verified": true,
+        "task_comment_ts": "1797280408.834499",
+        "task_readback_verified": true,
+        "dm_task_reference_rendered_as": "F0CJN2VCK63"
+      }
     }
   },
   "slack_review_link_policy": {
