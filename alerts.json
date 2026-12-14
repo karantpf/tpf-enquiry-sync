@@ -77,7 +77,7 @@
         "property": "75 Randolph Street",
         "previous_live_price": 509000,
         "current_live_price": 499000,
-        "remaining_stale_range": "$509,000 \u2013 $529,000",
+        "remaining_stale_range": "$509,000 – $529,000",
         "target_range": "$499,000",
         "current_heading_subject_already_match": true,
         "write_retry": "NOT_SUPPORTED",
@@ -98,7 +98,7 @@
           "name": "3 Mountain View Drive - Wanaka Standard Template"
         }
       ],
-      "reason": "Quoted759k\u20131.05m range does not label stage scope; current Stage One is759k\u20131.05m and Stage Two769k\u20131.099m. Confirm whether the header is Stage One only or all currently offered stages.",
+      "reason": "Quoted759k–1.05m range does not label stage scope; current Stage One is759k–1.05m and Stage Two769k–1.099m. Confirm whether the header is Stage One only or all currently offered stages.",
       "first_reported_at": "2026-12-04T13:54:58.642083+00:00",
       "evidence": "runs/20261204T132622Z/scope-holds.json",
       "delivery": "canonical task Description updated/read back",
@@ -116,7 +116,7 @@
           "name": "3 Mountain View Drive - Wanaka Standard Template-SamBrooksStage2"
         }
       ],
-      "reason": "Header mixes769k\u20131.05m while copy discusses remaining Stage One and next Stage Two homes; Stage Two three-bedroom asking price is1.099m. Confirm intended header offer scope before changing it.",
+      "reason": "Header mixes769k–1.05m while copy discusses remaining Stage One and next Stage Two homes; Stage Two three-bedroom asking price is1.099m. Confirm intended header offer scope before changing it.",
       "first_reported_at": "2026-12-04T13:54:58.642083+00:00",
       "evidence": "runs/20261204T132622Z/scope-holds.json",
       "delivery": "canonical task Description updated/read back",
@@ -131,7 +131,7 @@
           "name": "4 Oakridge Street, Halswell_ Marketing"
         }
       ],
-      "reason": "Existing offer says2/3bedrooms and advertises3-bedroom garaging; only2-bedroom/1-bathroom stock is currently unsold (including Under Contract until Sold). Old579k\u2013679k range cannot be represented as the same advertised group without an availability-copy correction.",
+      "reason": "Existing offer says2/3bedrooms and advertises3-bedroom garaging; only2-bedroom/1-bathroom stock is currently unsold (including Under Contract until Sold). Old579k–679k range cannot be represented as the same advertised group without an availability-copy correction.",
       "first_reported_at": "2026-12-04T13:54:58.642083+00:00",
       "evidence": "runs/20261204T132622Z/scope-holds.json",
       "delivery": "canonical task Description updated/read back",
@@ -571,7 +571,7 @@
       "save_blocker": "Legacy records remain unsupported; verified replacements have new IDs.",
       "Karan_only_hold_ids": [],
       "link_only_release": {
-        "authority": "Karan\u2019s request to update the six templates authorizes the specified image-link changes, including Last Chance Stage 1.",
+        "authority": "Karan’s request to update the six templates authorizes the specified image-link changes, including Last Chance Stage 1.",
         "scope": "Only the two image hrefs in wrapper10 and wrapper12",
         "old_href": "https://www.thepropertyfactory.co.nz/property/2-allright-place-mount-wellington-auckland",
         "new_href": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
@@ -1089,7 +1089,7 @@
     "authority": "Karan10December2026 explicitly requested Jonathan and Karan",
     "workspace_id": "TFNM2DMFE",
     "channel_id": "D0BEDN27RV2",
-    "conversation_type": "existing shared Jonathan\u2013Karan DM",
+    "conversation_type": "existing shared Jonathan–Karan DM",
     "recipients": [
       {
         "name": "Jonathan Glass",
@@ -1121,12 +1121,12 @@
         "Audience/version",
         "Zoho edit link",
         "Primary/comparison section",
-        "Existing \u2192 proposed/applied property with live links",
+        "Existing → proposed/applied property with live links",
         "Reason/status"
       ],
       "all_affected_templates": true,
       "destinations": [
-        "Jonathan\u2013Karan shared DM",
+        "Jonathan–Karan shared DM",
         "canonical task alert",
         "user-facing replacement report"
       ],
@@ -1134,7 +1134,7 @@
     },
     "message_style": {
       "plain_english": true,
-      "target_sentences_excluding_required_table": "2\u20134",
+      "target_sentences_excluding_required_table": "2–4",
       "order": [
         "property and issue/change",
         "one action/question if needed",
@@ -1313,14 +1313,14 @@
     "background_monitor": {
       "id": "Automation_fa809b319f108191aae404bb4694b802",
       "is_enabled": true,
-      "schedule": "BEGIN:VEVENT\nDTSTART;TZID=Pacific/Auckland:20261204T023000\nRRULE:FREQ=HOURLY;INTERVAL=1\nEND:VEVENT",
+      "schedule": "BEGIN:VEVENT\nDTSTART;TZID=Pacific/Auckland:20261204T023000\nRRULE:FREQ=MINUTELY;INTERVAL=30\nEND:VEVENT",
       "default_timezone": "Pacific/Auckland",
-      "next_run_time": "2026-12-14T09:30:00+13:00",
+      "next_run_time": "2026-12-15T10:00:00+13:00",
       "full_price_audit_times": [
         "02:30",
         "14:30"
       ],
-      "reply_polling": "hourly",
+      "reply_polling": "every 30 minutes",
       "readback_verified": true
     },
     "last_review_result": "All7threads/canonicalcomments checked;no new/edited instructions. Existing7-href plan remainspendingcompatibleeditor;no identicalunsupportedwrite retry."
@@ -1395,7 +1395,7 @@
       "sender_id": "U01FGBW8CG2",
       "text": "Redirect the links to the respective listing pages",
       "text_sha256": "e3cc6ff39215bbb3fe3571d5faae0409deb3a5d480f8d9bcb3caf2203fa9858e",
-      "decision": "Redirect existing image-click links to each template\u2019s exact listing page,not homepage;link-only change",
+      "decision": "Redirect existing image-click links to each template’s exact listing page,not homepage;link-only change",
       "affected_template_ids": [
         "3992739000188322344",
         "3992739000191026200",
@@ -1427,7 +1427,7 @@
       "sender_id": "U01FGBW8CG2",
       "text": "Instead of the home page",
       "text_sha256": "9505b00d95f22771c058238c27dae02e5b3c6731d4c1659321b14e060d9727ab",
-      "decision": "Redirect existing image-click links to each template\u2019s exact listing page,not homepage;link-only change",
+      "decision": "Redirect existing image-click links to each template’s exact listing page,not homepage;link-only change",
       "affected_template_ids": [
         "3992739000188322344",
         "3992739000191026200",
@@ -1531,6 +1531,32 @@
         "task_comment_ts": "1797276794.956139",
         "task_readback_verified": true
       }
+    },
+    "D0BEDN27RV2:1797255506.443479:1797277518.596909": {
+      "sender_id": "U0BEDN1UV4L",
+      "text": "<@U0CFJB0LG2C> has this been actioned?",
+      "text_sha256": "307489cddcf4a6a45bae3bc84ddd77142c2e8d1c2fd267eddebd325f420b74c1",
+      "status": "reply_delivery_pending",
+      "decision": "Karan requested status. Jonathan deferred both versions, and this question does not lift the hold.",
+      "affected_template_ids": [
+        "3992739000253005213",
+        "3992739000253554234"
+      ],
+      "evidence": "runs/20261214T203054Z/slack-reply-review.json",
+      "notification_plan": "runs/20261214T203054Z/reply-notification-plan.json"
+    },
+    "D0BEDN27RV2:1797255809.374219:1797280002.498839": {
+      "sender_id": "U01FGBW8CG2",
+      "text": "Update the image link so that it doesnt go to randolph street and goes to haverstock road instead",
+      "text_sha256": "431993586c014b9902b3307b0d7afcf54fc1c8283a30940eb381881eda797f3f",
+      "status": "reply_delivery_pending",
+      "decision": "Jonathan repeated the photo-link correction after delivery. Verified HTML version already meets it. Message does not identify whether he opened the older marketing template, whose editor previously blocked saves. Ask once and reuse the prior completion receipt.",
+      "affected_template_ids": [
+        "3992739000222582317",
+        "3992739000253756045"
+      ],
+      "evidence": "runs/20261214T203054Z/slack-reply-review.json",
+      "notification_plan": "runs/20261214T203054Z/reply-notification-plan.json"
     }
   },
   "slack_review_link_policy": {
