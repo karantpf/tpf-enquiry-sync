@@ -34,3 +34,5 @@ Every invocation commits/pushes its run evidence,decisions,last-run and caches a
 ## Pending compatible-editor actions
 
 A processed reply can have pending_compatible_editor status. Preserve its exact scoped plan,failed-save/readback and notification receipts. Do not mistake it for completed,and do not resubmit identical knownunsupportedwrites everyhour. Resume on a working compatibleeditor/capabilitychange or explicit relevantnewinstruction;fresh-read and resnapshot before any lateredit. Never infer that a narrow link permission releases unrelatedprice/copyholds.
+
+For the six migrated image-link corrections, read `deliverables/legacy-editor-recovery/replacements.json` before processing another reply on the same alert. The corrected links are verified on the replacement IDs. The original IDs are preserved and may still be selected by staff. Use the replacement ID and verify its folder and name in future review links. Keep the old and new IDs in the action evidence, and record any later cutover as a separate decision. Apply the original edit holds to the replacements.

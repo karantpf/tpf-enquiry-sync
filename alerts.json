@@ -247,7 +247,7 @@
       "last_rechecked_at": "2026-12-13T13:35:43.454283+00:00"
     },
     "link-target-404:https://thepropertyfactory.direct/266-kilmore-street-christchurch-central-christchurch": {
-      "status": "destination_confirmed_pending_compatible_editor",
+      "status": "verified_html_replacements_available_legacy_ids_unchanged",
       "kind": "broken_image_link_destination",
       "url": "https://thepropertyfactory.direct/266-kilmore-street-christchurch-central-christchurch",
       "templates": [
@@ -320,7 +320,7 @@
       "first_reported_at": "2026-12-13T20:38:17.279375+00:00",
       "source_status": "HTTP404 after two attempts;no sale inferred",
       "review_table_required": true,
-      "replacement_verified": false,
+      "replacement_verified": true,
       "remote_edits_made": false,
       "evidence": "runs/20261213T202926Z-link-reply-audit/link-audit.json",
       "delivery_receipt": "runs/20261213T202926Z-link-reply-audit/notification-delivery.json",
@@ -452,13 +452,55 @@
       ],
       "notification_receipt": "runs/20261213T224541Z-manual-link-action/notification-delivery.json",
       "last_action_at": "2026-12-13T22:51:01.940396+00:00",
-      "save_blocker": "Older native editor NOT_SUPPORTED;browserfailsbeforeconnection",
+      "save_blocker": "Legacy records remain unsupported; verified replacements have new IDs.",
       "Karan_only_hold_ids": [
         "3992739000253005213"
-      ]
+      ],
+      "verified_html_replacements": {
+        "3992739000188322344": {
+          "id": "3992739000253557327",
+          "url": "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&templateId=3992739000253557327",
+          "destination": "https://www.thepropertyfactory.co.nz/property/31-bayfield-road-andersons-bay-dunedin",
+          "evidence": "deliverables/legacy-editor-recovery/bayfield-saved.links.json"
+        },
+        "3992739000191026200": {
+          "id": "3992739000253532319",
+          "url": "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&templateId=3992739000253532319",
+          "destination": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
+          "evidence": "deliverables/legacy-editor-recovery/3992739000253532319-saved.links.json"
+        },
+        "3992739000202950699": {
+          "id": "3992739000253410200",
+          "url": "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&templateId=3992739000253410200",
+          "destination": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
+          "evidence": "deliverables/legacy-editor-recovery/3992739000253410200-saved.links.json"
+        },
+        "3992739000206266031": {
+          "id": "3992739000253407063",
+          "url": "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&templateId=3992739000253407063",
+          "destination": "https://www.thepropertyfactory.co.nz/property/fitzgerald-lane-lincoln",
+          "evidence": "deliverables/legacy-editor-recovery/3992739000253407063-saved.links.json"
+        },
+        "3992739000216248174": {
+          "id": "3992739000253540137",
+          "url": "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&templateId=3992739000253540137",
+          "destination": "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch",
+          "evidence": "deliverables/legacy-editor-recovery/3992739000253540137-saved.links.json"
+        }
+      },
+      "replacement_delivery": {
+        "thread_ts": "1797194242.002539",
+        "message_ts": "1797208325.748539",
+        "message_link": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1797208325748539",
+        "message_readback_verified": true,
+        "task_list_id": "F0CJN2VCK63",
+        "task_record_id": "Rec0CPR5UT932",
+        "task_comment_ts": "1797208331.176129",
+        "task_comment_readback_verified": true
+      }
     },
     "link-target-404:https://www.thepropertyfactory.co.nz/property/2-allright-place-mount-wellington-auckland": {
-      "status": "destination_confirmed_pending_compatible_editor",
+      "status": "verified_html_replacements_available_legacy_ids_unchanged",
       "kind": "broken_image_link_destination",
       "url": "https://www.thepropertyfactory.co.nz/property/2-allright-place-mount-wellington-auckland",
       "templates": [
@@ -479,7 +521,7 @@
       "first_reported_at": "2026-12-13T20:38:17.279375+00:00",
       "source_status": "HTTP404 after two attempts;no sale inferred",
       "review_table_required": true,
-      "replacement_verified": false,
+      "replacement_verified": true,
       "remote_edits_made": false,
       "evidence": "runs/20261213T202926Z-link-reply-audit/link-audit.json",
       "delivery_receipt": "runs/20261213T202926Z-link-reply-audit/notification-delivery.json",
@@ -526,7 +568,7 @@
       ],
       "notification_receipt": "runs/20261213T224541Z-manual-link-action/notification-delivery.json",
       "last_action_at": "2026-12-13T22:51:01.940396+00:00",
-      "save_blocker": "Older native editor NOT_SUPPORTED;browserfailsbeforeconnection",
+      "save_blocker": "Legacy records remain unsupported; verified replacements have new IDs.",
       "Karan_only_hold_ids": [],
       "link_only_release": {
         "authority": "Karan\u2019s request to update the six templates authorizes the specified image-link changes, including Last Chance Stage 1.",
@@ -534,6 +576,24 @@
         "old_href": "https://www.thepropertyfactory.co.nz/property/2-allright-place-mount-wellington-auckland",
         "new_href": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
         "state": "pending_compatible_editor"
+      },
+      "verified_html_replacements": {
+        "3992739000253005213": {
+          "id": "3992739000253554234",
+          "url": "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&templateId=3992739000253554234",
+          "destination": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+          "evidence": "deliverables/legacy-editor-recovery/3992739000253554234-saved.links.json"
+        }
+      },
+      "replacement_delivery": {
+        "thread_ts": "1797194242.002539",
+        "message_ts": "1797208325.748539",
+        "message_link": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1797208325748539",
+        "message_readback_verified": true,
+        "task_list_id": "F0CJN2VCK63",
+        "task_record_id": "Rec0CPR5UT932",
+        "task_comment_ts": "1797208331.176129",
+        "task_comment_readback_verified": true
       }
     }
   },
@@ -1186,12 +1246,24 @@
         "3992739000216248174",
         "3992739000253005213"
       ],
-      "status": "approved_link_only_pending_compatible_editor;LastChancerequiresKaranholdrelease",
+      "status": "completed_on_verified_html_replacements_original_ids_unchanged",
       "prepared_plan": "runs/20261213T224541Z-manual-link-action/link-only-plan.json",
       "failed_save_evidence": "runs/20261213T224541Z-manual-link-action/native-save-result.json",
       "retry_when": "compatible_editor_available_or_capability_change;do not retry sameunsupportedAPIhourly",
       "notification_receipt": "runs/20261213T224541Z-manual-link-action/notification-delivery.json",
-      "remote_changes_saved": false
+      "remote_changes_saved": false,
+      "html_replacement_status": "Rebuilt and verified on six new HTML IDs. Original templates retained.",
+      "html_replacement_evidence": "deliverables/legacy-editor-recovery/replacements.json",
+      "completion_delivery": {
+        "thread_ts": "1797194242.002539",
+        "message_ts": "1797208325.748539",
+        "message_link": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1797208325748539",
+        "message_readback_verified": true,
+        "task_list_id": "F0CJN2VCK63",
+        "task_record_id": "Rec0CPR5UT932",
+        "task_comment_ts": "1797208331.176129",
+        "task_comment_readback_verified": true
+      }
     },
     "D0BEDN27RV2:1797194242.002539:1797201814.644589": {
       "sender_id": "U01FGBW8CG2",
@@ -1206,12 +1278,24 @@
         "3992739000216248174",
         "3992739000253005213"
       ],
-      "status": "approved_link_only_pending_compatible_editor;LastChancerequiresKaranholdrelease",
+      "status": "completed_on_verified_html_replacements_original_ids_unchanged",
       "prepared_plan": "runs/20261213T224541Z-manual-link-action/link-only-plan.json",
       "failed_save_evidence": "runs/20261213T224541Z-manual-link-action/native-save-result.json",
       "retry_when": "compatible_editor_available_or_capability_change;do not retry sameunsupportedAPIhourly",
       "notification_receipt": "runs/20261213T224541Z-manual-link-action/notification-delivery.json",
-      "remote_changes_saved": false
+      "remote_changes_saved": false,
+      "html_replacement_status": "Rebuilt and verified on six new HTML IDs. Original templates retained.",
+      "html_replacement_evidence": "deliverables/legacy-editor-recovery/replacements.json",
+      "completion_delivery": {
+        "thread_ts": "1797194242.002539",
+        "message_ts": "1797208325.748539",
+        "message_link": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1797208325748539",
+        "message_readback_verified": true,
+        "task_list_id": "F0CJN2VCK63",
+        "task_record_id": "Rec0CPR5UT932",
+        "task_comment_ts": "1797208331.176129",
+        "task_comment_readback_verified": true
+      }
     }
   },
   "slack_review_link_policy": {

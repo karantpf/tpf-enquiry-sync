@@ -1063,6 +1063,152 @@
           "count": 1
         }
       ]
+    },
+    {
+      "id": "3992739000253557327",
+      "scope": "unsold (including Under Contract until Sold)2/3-bedroom whole-development range; all599k/765k occurrences are current asking-price fields",
+      "reviewed_replacements": [
+        {
+          "field": "content",
+          "before": "$599,000",
+          "count": 1,
+          "source_aggregation": "min",
+          "current_quote": "$599,000"
+        },
+        {
+          "field": "content",
+          "before": "$765,000",
+          "count": 1,
+          "source_aggregation": "max",
+          "current_quote": "$765,000"
+        },
+        {
+          "field": "subject",
+          "before": "$599,000",
+          "count": 1,
+          "source_aggregation": "min",
+          "current_quote": "$599,000"
+        }
+      ],
+      "source": "https://www.thepropertyfactory.co.nz/property/31-bayfield-road-andersons-bay-dunedin",
+      "editor_capability": "HTML; supported update and read-back proven on Bayfield pilot",
+      "quotes_are_current_asking_not_rent_or_history": true,
+      "source_filter": {
+        "Status": "unsold (including Under Contract until Sold)"
+      }
+    },
+    {
+      "id": "3992739000253532319",
+      "scope": "current Oxford offer: development-wide From price;187Fitzgerald is historical referral copy and316million is preserved",
+      "reviewed_replacements": [
+        {
+          "field": "content",
+          "before": "$639,000",
+          "count": 1,
+          "source_aggregation": "min",
+          "current_quote": "$639,000"
+        }
+      ],
+      "source": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
+      "editor_capability": "HTML; supported update and read-back proven on Bayfield pilot",
+      "quotes_are_current_asking_not_rent_or_history": true,
+      "source_filter": {
+        "Status": "unsold (including Under Contract until Sold)"
+      }
+    },
+    {
+      "id": "3992739000253410200",
+      "scope": "Same exact live property and offered configurations;under-contract prices retained untilSold;non-asking amounts preserved",
+      "source": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
+      "editor_capability": "HTML; supported update and read-back proven on Bayfield pilot",
+      "quotes_are_current_asking_not_rent_or_history": true,
+      "reviewed_replacements": [
+        {
+          "field": "content",
+          "current_quote": "$639,000",
+          "source_aggregation": "min",
+          "count": 1
+        }
+      ],
+      "reviewed_server_modified_time": "2026-01-13T23:52:00.173Z",
+      "review_evidence": "runs/20261212T132748Z/additional-live-candidate-review.json"
+    },
+    {
+      "id": "3992739000253407063",
+      "scope": "Same exact live property and offered configurations;under-contract prices retained untilSold;non-asking amounts preserved",
+      "source": "https://www.thepropertyfactory.co.nz/property/fitzgerald-lane-lincoln",
+      "editor_capability": "HTML; supported update and read-back proven on Bayfield pilot",
+      "quotes_are_current_asking_not_rent_or_history": true,
+      "reviewed_replacements": [
+        {
+          "field": "content",
+          "current_quote": "$559,000",
+          "source_aggregation": "min",
+          "count": 2,
+          "source_beds": 2
+        },
+        {
+          "field": "content",
+          "current_quote": "$669,000",
+          "source_aggregation": "min",
+          "count": 1,
+          "source_beds": 3
+        },
+        {
+          "field": "subject",
+          "current_quote": "$559,000",
+          "source_aggregation": "min",
+          "count": 1
+        }
+      ],
+      "reviewed_server_modified_time": "2026-06-19T01:27:47.641Z",
+      "review_evidence": "runs/20261212T132748Z/additional-live-candidate-review.json"
+    },
+    {
+      "id": "3992739000253540137",
+      "scope": "unsold (including Under Contract until Sold)2-bedroom/2-bathroom current From price;10k cashback claim preserved separately",
+      "reviewed_replacements": [
+        {
+          "field": "content",
+          "before": "$545'000",
+          "count": 1,
+          "source_aggregation": "min",
+          "current_quote": "$545'000"
+        }
+      ],
+      "source": "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch",
+      "editor_capability": "HTML; supported update and read-back proven on Bayfield pilot",
+      "quotes_are_current_asking_not_rent_or_history": true,
+      "source_filter": {
+        "Status": "unsold (including Under Contract until Sold)"
+      }
+    },
+    {
+      "id": "3992739000253554234",
+      "name": "3 Mountain View Drive - Wanaka -   Last chance to secure Stage 1",
+      "source": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+      "scope": "Exact named StageOne Units25 and1 asking prices, including Under Contract until Sold; never substitute StageTwo3bed1.099m",
+      "editor_capability": "HTML; supported update and read-back proven on Bayfield pilot",
+      "reviewed_server_modified_time": "2026-12-09T02:46:30.181Z",
+      "reviewed_replacements": [
+        {
+          "field": "content",
+          "current_quote": "$759,000",
+          "source_aggregation": "unit",
+          "source_unit": "25",
+          "source_unit_stage": "Stage One",
+          "count": 2
+        },
+        {
+          "field": "content",
+          "current_quote": "$1,050,000",
+          "source_aggregation": "unit",
+          "source_unit": "1",
+          "source_unit_stage": "Stage One",
+          "count": 2,
+          "requires_copy_review_on_change": "Body calls this original StageOne price; reconcile that qualifier before a changed number is written"
+        }
+      ]
     }
   ]
 }

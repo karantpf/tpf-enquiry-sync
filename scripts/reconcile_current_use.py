@@ -22,7 +22,7 @@ for entry in active_scope['templates']:
  used=None
  try:used=datetime.datetime.fromisoformat(t.get('last_used_time') or '')
  except ValueError:pass
- if not selected and not t.get('associated') and used is None:
+ if not selected and not entry.get('approved_html_replacement_of') and not t.get('associated') and used is None:
   # This is a hold for fresh evidence, never proof of retirement or deletion.
   t.update(price_scope_state='needs_current_use_reconfirmation',price_check_enabled=False);entry['state']='needs_current_use_reconfirmation'
  # A previously established actual-use timestamp does not expire the maintained set.

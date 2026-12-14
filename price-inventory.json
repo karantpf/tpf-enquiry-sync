@@ -4734,9 +4734,10 @@
       "pending_link_correction": {
         "plan": "runs/20261213T224541Z-manual-link-action/link-only-plan.json",
         "target": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
-        "state": "Approved link-only; pending compatible editor/manual save",
+        "state": "verified_html_replacement_available_original_unchanged",
         "source_checked": true,
-        "saved": false
+        "saved": false,
+        "replacement_id": "3992739000253532319"
       }
     },
     {
@@ -12185,9 +12186,10 @@
       "pending_link_correction": {
         "plan": "runs/20261213T224541Z-manual-link-action/link-only-plan.json",
         "target": "https://www.thepropertyfactory.co.nz/property/31-bayfield-road-andersons-bay-dunedin",
-        "state": "Approved link-only; pending compatible editor/manual save",
+        "state": "verified_html_replacement_available_original_unchanged",
         "source_checked": true,
-        "saved": false
+        "saved": false,
+        "replacement_id": "3992739000253557327"
       }
     },
     {
@@ -12536,9 +12538,10 @@
       "pending_link_correction": {
         "plan": "runs/20261213T224541Z-manual-link-action/link-only-plan.json",
         "target": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
-        "state": "Approved link-only; pending compatible editor/manual save",
+        "state": "verified_html_replacement_available_original_unchanged",
         "source_checked": true,
-        "saved": false
+        "saved": false,
+        "replacement_id": "3992739000253410200"
       }
     },
     {
@@ -16362,9 +16365,10 @@
       "pending_link_correction": {
         "plan": "runs/20261213T224541Z-manual-link-action/link-only-plan.json",
         "target": "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch",
-        "state": "Approved link-only; pending compatible editor/manual save",
+        "state": "verified_html_replacement_available_original_unchanged",
         "source_checked": true,
-        "saved": false
+        "saved": false,
+        "replacement_id": "3992739000253540137"
       }
     },
     {
@@ -40874,9 +40878,10 @@
       "pending_link_correction": {
         "plan": "runs/20261213T224541Z-manual-link-action/link-only-plan.json",
         "target": "https://www.thepropertyfactory.co.nz/property/fitzgerald-lane-lincoln",
-        "state": "Approved link-only; pending compatible editor/manual save",
+        "state": "verified_html_replacement_available_original_unchanged",
         "source_checked": true,
-        "saved": false
+        "saved": false,
+        "replacement_id": "3992739000253407063"
       }
     },
     {
@@ -64946,9 +64951,10 @@
       "pending_link_correction": {
         "plan": "runs/20261213T224541Z-manual-link-action/link-only-plan.json",
         "target": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
-        "state": "approved_link_only_pending_compatible_editor",
+        "state": "verified_html_replacement_available_original_unchanged",
         "source_checked": true,
-        "saved": false
+        "saved": false,
+        "replacement_id": "3992739000253554234"
       }
     },
     {
@@ -65180,6 +65186,218 @@
         "body_cache_reused_at_current_server_version": true,
         "fresh_current_body_read": false,
         "source_evidence": "runs/20261213T132914Z/live.json"
+      }
+    },
+    {
+      "id": "3992739000253557327",
+      "name": "31 Bayfield Road, Dunedin - Marketing Email - HTML",
+      "subject": "Dunedin\u2019s Hidden Gem for Savvy Investors - from $599,000",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "modified_time": "2026-12-14T00:24:55.866Z",
+      "category": "static",
+      "content_type": "html",
+      "last_used_time": null,
+      "associated": false,
+      "price_check_enabled": true,
+      "price_scope_state": "eligible",
+      "body_state": "current_body_cached",
+      "body_cache": "price-cache/3992739000253557327.json",
+      "price_scope_evidence": {
+        "primary_url": "https://www.thepropertyfactory.co.nz/property/31-bayfield-road-andersons-bay-dunedin",
+        "basis": "Karan approved background-maintainable HTML replacements of current templates",
+        "legacy_id": "3992739000188322344"
+      }
+    },
+    {
+      "id": "3992739000253532319",
+      "name": "187 Fitz transfer to 332 Oxford Terrace - Marketing Email_Cloned - HTML",
+      "subject": "Riverside Living, Prime Location \u2013 332 Oxford Terrace, Christchurch Central",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "modified_time": "2026-12-14T00:27:00.849Z",
+      "category": "static",
+      "content_type": "html",
+      "last_used_time": null,
+      "associated": false,
+      "price_check_enabled": true,
+      "price_scope_state": "eligible",
+      "body_state": "current_body_cached",
+      "body_cache": "price-cache/3992739000253532319.json",
+      "price_scope_evidence": {
+        "primary_url": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
+        "basis": "Karan approved background-maintainable HTML replacements of current templates",
+        "legacy_id": "3992739000191026200"
+      }
+    },
+    {
+      "id": "3992739000253410200",
+      "name": "332 Oxford Terrace - Kim - HTML",
+      "subject": "Riverside Living, Prime Location \u2013 332 Oxford Terrace, Christchurch Central",
+      "folder": {
+        "name": "Kim's Templates",
+        "id": "3992739000152895959"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "modified_time": "2026-12-14T00:27:07.452Z",
+      "category": "static",
+      "content_type": "html",
+      "last_used_time": null,
+      "associated": false,
+      "price_check_enabled": true,
+      "price_scope_state": "eligible",
+      "body_state": "current_body_cached",
+      "body_cache": "price-cache/3992739000253410200.json",
+      "price_scope_evidence": {
+        "primary_url": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
+        "basis": "Karan approved background-maintainable HTML replacements of current templates",
+        "legacy_id": "3992739000202950699"
+      },
+      "remote_edit_hold": {
+        "state": "user_keep_as_is",
+        "authority": "Jonathan Glass in verified shared DM; restrictive instruction within existing maintenance scope",
+        "reply_ts": "1797126022.901909",
+        "thread_ts": "1797083796.268509",
+        "reason": "Only Grange buyer and Worcester buyer are to be updated from this alert batch;older Fitzgerald marketing/OxfordKim deferred",
+        "no_edit_until_further_explicit_instruction": true,
+        "narrow_approved_link_correction": {
+          "old_href": "https://thepropertyfactory.direct/266-kilmore-street-christchurch-central-christchurch",
+          "new_href": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
+          "href_count": 1,
+          "authority": "Jonathanreply1797201803.720569 underKaranstandingdelegation",
+          "all_price_copy_layout_and_other_edits_still_held": true,
+          "state": "saved_and_verified_on_html_replacement"
+        }
+      }
+    },
+    {
+      "id": "3992739000253407063",
+      "name": "Fitzgerald Lane, Lincoln,  - Marketing Email - HTML",
+      "subject": "Fitzgerald Lane, Deserves Serious Consideration -  Priced From $559,000",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "modified_time": "2026-12-14T00:27:14.176Z",
+      "category": "static",
+      "content_type": "html",
+      "last_used_time": null,
+      "associated": false,
+      "price_check_enabled": true,
+      "price_scope_state": "eligible",
+      "body_state": "current_body_cached",
+      "body_cache": "price-cache/3992739000253407063.json",
+      "price_scope_evidence": {
+        "primary_url": "https://www.thepropertyfactory.co.nz/property/fitzgerald-lane-lincoln",
+        "basis": "Karan approved background-maintainable HTML replacements of current templates",
+        "legacy_id": "3992739000206266031"
+      },
+      "remote_edit_hold": {
+        "state": "user_keep_as_is",
+        "authority": "Jonathan Glass in verified shared DM; restrictive instruction within existing maintenance scope",
+        "reply_ts": "1797126022.901909",
+        "thread_ts": "1797083796.268509",
+        "reason": "Only Grange buyer and Worcester buyer are to be updated from this alert batch;older Fitzgerald marketing/OxfordKim deferred",
+        "no_edit_until_further_explicit_instruction": true,
+        "narrow_approved_link_correction": {
+          "old_href": "https://thepropertyfactory.direct/266-kilmore-street-christchurch-central-christchurch",
+          "new_href": "https://www.thepropertyfactory.co.nz/property/fitzgerald-lane-lincoln",
+          "href_count": 1,
+          "authority": "Jonathanreply1797201803.720569 underKaranstandingdelegation",
+          "all_price_copy_layout_and_other_edits_still_held": true,
+          "state": "saved_and_verified_on_html_replacement"
+        }
+      }
+    },
+    {
+      "id": "3992739000253540137",
+      "name": "46-48 Rosebery Street Spredon_ - HTML",
+      "subject": "Zero deposit for a limited time to secure - Cashmere High Zone",
+      "folder": {
+        "name": "Sales Team Templates",
+        "id": "3992739000099673465"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "modified_time": "2026-12-14T00:27:20.475Z",
+      "category": "static",
+      "content_type": "html",
+      "last_used_time": null,
+      "associated": false,
+      "price_check_enabled": true,
+      "price_scope_state": "eligible",
+      "body_state": "current_body_cached",
+      "body_cache": "price-cache/3992739000253540137.json",
+      "price_scope_evidence": {
+        "primary_url": "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch",
+        "basis": "Karan approved background-maintainable HTML replacements of current templates",
+        "legacy_id": "3992739000216248174"
+      }
+    },
+    {
+      "id": "3992739000253554234",
+      "name": "3 Mountain View Drive - Wanaka -   Last chance to secure Stage 1 - HTML",
+      "subject": "Last 3 bed in s Own a Slice of Wanaka \u2013 An Exceptional Property Opportunity",
+      "folder": {
+        "name": "Bianca's Templates",
+        "id": "3992739000244641377",
+        "rid": "b1192e99-658f-490d-9a3e-4dca7e247e13"
+      },
+      "primary_module": {
+        "api_name": "Contacts",
+        "id": "3992739000000002179"
+      },
+      "modified_time": "2026-12-14T00:28:51.116Z",
+      "category": "static",
+      "content_type": "html",
+      "last_used_time": null,
+      "associated": false,
+      "price_check_enabled": true,
+      "price_scope_state": "eligible",
+      "body_state": "current_body_cached",
+      "body_cache": "price-cache/3992739000253554234.json",
+      "price_scope_evidence": {
+        "primary_url": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+        "basis": "Karan approved background-maintainable HTML replacements of current templates",
+        "legacy_id": "3992739000253005213"
+      },
+      "remote_edit_hold": {
+        "state": "user_keep_as_is",
+        "authority": "Karan explicitly confirmed in chat11December2026;Jonathan thread replies read back",
+        "applies_to": "all automatic remote edits for these two MountainView templates;continue read-only checks",
+        "do_not_undo_already_saved_reserved_wording": true,
+        "release": "further explicit Karan instruction",
+        "source_thread": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1796910031556659",
+        "reply_ts": "1796924415.977689",
+        "recorded_at": "2026-12-10T19:33:40.328284+00:00",
+        "narrow_approved_link_correction": {
+          "authority": "Karan\u2019s request to update the six templates authorizes the specified image-link changes, including Last Chance Stage 1.",
+          "scope": "Only the two image hrefs in wrapper10 and wrapper12",
+          "old_href": "https://www.thepropertyfactory.co.nz/property/2-allright-place-mount-wellington-auckland",
+          "new_href": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+          "state": "saved_and_verified_on_html_replacement"
+        }
       }
     }
   ],

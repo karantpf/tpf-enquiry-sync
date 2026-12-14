@@ -1,17 +1,15 @@
-# Background maintenance for legacy Zoho templates
+# Legacy Zoho templates rebuilt as HTML
 
-The Zoho connector returned NOT_SUPPORTED on a link-only save to Bayfield (3992739000188322344), even with the original template format preserved and no content_type override. Read-back confirmed the original link remained. The Cloud browser again failed before it attached to Zoho with “the gaas-browser node_repl sandbox cannot be disabled.” Cloud diagnostics had no retained capture for the failure.
+Six replacement templates are saved in Zoho as HTML in their original folders and Contacts module. Each has a distinct name ending in `- HTML` and a new template ID. The original records are preserved. Zoho returned no associations for those originals. This covers the new template versions without linking them to workflows or changing which version staff select. No emails were sent.
 
-## Pilot
+[Open the replacement manifest](replacements.json) for exact old and new IDs, Zoho review links, listing destinations, verification evidence and price scope. The seven approved image-click links now go to the exact listings in the six replacements. TPF's Webflow image library serves byte-identical copies of the original embedded assets. Original subject, visible copy, prices, merge fields and link destinations outside the approved changes were preserved. The Bayfield exterior image also received descriptive alternative text.
 
-The Bayfield pilot source changes the one broken image-click link to the exact Bayfield listing. Local checks confirm that the visible text, image references and all other hyperlinks are unchanged. The remaining five templates have exact destination and folder mappings in scope.json. Zoho returned HTTP 204 on association lookups for all six. That response provides no evidence of linked workflows and does not account for people who select a template by name.
+## Connector test and scheduled maintenance
 
-Bayfield’s source uses three embedded images. Their original Zoho identifiers are bound to the existing template. Before creating the pilot, retrieve the same images and verify that the new HTML template can reference them durably in the same folder. Preview URLs alone are insufficient. If an image cannot be preserved, stop the pilot before switching usage.
+The connector created Bayfield as HTML, then updated the new template's exterior image alternative text and returned the exact saved HTML on read-back. The other five are the same supported HTML type. Price maintenance uses the new IDs, rechecks the exact live listing, snapshots before each update and verifies after saving. Bayfield, Oxford cloned marketing and Rosebery are enrolled for mapped price changes. Oxford Kim, Fitzgerald marketing and Mountain View Stage 1 retain the existing edit holds and are read-only while those holds apply.
 
-After approval, create one unsent HTML pilot with a distinct name in Sales Team Templates. Compare the rendering at 800 and 375 px and verify the exact image link, original images, subject, prices, merge fields and remaining links. Then exercise a meaningful connector update and read the new version back. A successful create alone does not prove the scheduled job can maintain it. Confirm staff can find the new template before adding it to the scheduled scope. Keep the existing version available during the pilot. Apply the same acceptance checks to each further migration before any production switch.
+The original legacy editor still rejects API saves. Its IDs remain in the audit record because staff may still select them. For any actual sending workflow, confirm and record which new ID it uses before marking the old ID replaced in production. Where staff select templates by name, use the version ending in `- HTML`. The other legacy templates in the wider library are outside this migration.
 
-## In-place support request draft
+## Quality checks
 
-Can Zoho CRM update the image-click href in an existing legacy drag-and-drop email template while retaining its template ID and embedded images? Template 3992739000188322344 returns NOT_SUPPORTED on a minimal update with content and version_description. The request omitted content_type. Read-back shows the previous version remained saved. Please identify a supported endpoint or an in-place migration path writable by the API.
-
-A Cloud browser repair would restore a possible manual save path. It would still need verification in a scheduled run before it could be considered an unattended maintenance solution.
+The saved templates rendered the same as the prepared rebuilds at 800 and 375 px, with all images loaded. The legacy design itself uses a fixed 600 px table and overflows a 375 px viewport. That layout was preserved for this link-only migration. Link verification accepts a redirect from the legacy TPF domain only when it lands on the same exact property slug, or when the original logo already points to the brand homepage.

@@ -27,10 +27,19 @@ def check_one(entry):
     if not LEGACY:assert url.startswith('https://cdn.prod.website-files.com/'),'image not absolute Webflow CDN'
     image=Image.open(io.BytesIO(data));image.load();assert image.width>0 and image.height>0;result.update(width=image.width,height=image.height,mime=mime)
    else:
-    assert urlsplit(final).hostname==expected.hostname or {urlsplit(final).hostname,expected.hostname}<={'www.thepropertyfactory.co.nz','thepropertyfactory.co.nz'},'Unexpected landing host'
-    assert unquote(urlsplit(final).path).rstrip('/')==unquote(expected.path).rstrip('/'),f'Unexpected landing path {urlsplit(final).path}'
+    landing=urlsplit(final)
+    current_tpf={'www.thepropertyfactory.co.nz','thepropertyfactory.co.nz'}
+    legacy_tpf={'www.thepropertyfactory.direct','thepropertyfactory.direct'}
+    expected_path=unquote(expected.path).rstrip('/')
+    landing_path=unquote(landing.path).rstrip('/')
+    same_property_redirect=(expected.hostname in legacy_tpf and landing.hostname in current_tpf
+                            and re.fullmatch(r'/[a-z0-9-]+',expected_path)
+                            and landing_path=='/property'+expected_path)
+    assert (landing.hostname==expected.hostname or {landing.hostname,expected.hostname}<=current_tpf
+            or {landing.hostname,expected.hostname}<=legacy_tpf or same_property_redirect),'Unexpected landing host'
+    assert landing_path==expected_path or same_property_redirect,f'Unexpected landing path {landing.path}'
     tree=html.fromstring(data);title=' '.join(tree.xpath('//title/text()'));h1=' '.join(tree.xpath('//h1//text()'));assert not re.search(r'404|page not found',title+' '+h1,re.I),'soft 404'
-    if expected.path.startswith('/property/'):assert h1.strip(),'listing lacks heading'
+    if landing_path.startswith('/property/'):assert h1.strip(),'listing lacks heading'
     if expected.fragment:assert tree.xpath('//*[@id=$id or @name=$id]',id=expected.fragment),'missing fragment '+expected.fragment
     result.update(title=title,h1=h1,fragment_verified=expected.fragment or None)
    result.update(status=code,final_url=final,passed=True,attempts=attempt+1);return result
