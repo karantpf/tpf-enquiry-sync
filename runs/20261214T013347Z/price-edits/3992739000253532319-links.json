@@ -1,0 +1,103 @@
+{
+  "file": "runs/20261214T013347Z/price-edits/3992739000253532319-saved.html",
+  "checked_at": "2026-12-14T01:39:33.426333+00:00",
+  "passed": true,
+  "href_occurrences": 4,
+  "image_occurrences": 4,
+  "results": [
+    {
+      "kind": "href",
+      "url": "https://thepropertyfactory.direct/",
+      "title": "The Property Factory",
+      "h1": "A $1.05 bILLION TRACK RECORD",
+      "fragment_verified": null,
+      "status": 200,
+      "final_url": "https://www.thepropertyfactory.direct/",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "href",
+      "url": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
+      "title": "332 Oxford Terrace, Christchurch Central, Christchurch | The Property Factory",
+      "h1": "332 Oxford Terrace, Christchurch Central, Christchurch",
+      "fragment_verified": null,
+      "status": 200,
+      "final_url": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "href",
+      "url": "https://thepropertyfactory.direct/332-oxford-terrace-christchurch-central-christchurch",
+      "title": "332 Oxford Terrace, Christchurch Central, Christchurch | The Property Factory",
+      "h1": "332 Oxford Terrace, Christchurch Central, Christchurch",
+      "fragment_verified": null,
+      "status": 200,
+      "final_url": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "href",
+      "url": "https://thepropertyfactory.direct/332-oxford-terrace-christchurch-central-christchurch",
+      "title": "332 Oxford Terrace, Christchurch Central, Christchurch | The Property Factory",
+      "h1": "332 Oxford Terrace, Christchurch Central, Christchurch",
+      "fragment_verified": null,
+      "status": 200,
+      "final_url": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "exempt",
+      "url": "${!Unsubscribe.Default}",
+      "status": "native_merge_destination",
+      "verified": "Recipient/action destination preserved; never requested"
+    },
+    {
+      "kind": "image",
+      "url": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b1f369d09ef874d0f683031_tpf-zoho-bayfield-logo.png",
+      "width": 250,
+      "height": 80,
+      "mime": "image/png",
+      "status": 200,
+      "final_url": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b1f369d09ef874d0f683031_tpf-zoho-bayfield-logo.png",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "image",
+      "url": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b1f378497a0d8a0fe45c15f_tpf-zoho-oxford-1.png",
+      "width": 1668,
+      "height": 870,
+      "mime": "image/png",
+      "status": 200,
+      "final_url": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b1f378497a0d8a0fe45c15f_tpf-zoho-oxford-1.png",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "image",
+      "url": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b1f3785e896c8dc21a3f925_tpf-zoho-oxford-2.png",
+      "width": 748,
+      "height": 747,
+      "mime": "image/png",
+      "status": 200,
+      "final_url": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b1f3785e896c8dc21a3f925_tpf-zoho-oxford-2.png",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "image",
+      "url": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b1f378597201a3d9cfd7c1a_tpf-zoho-oxford-3.png",
+      "width": 711,
+      "height": 700,
+      "mime": "image/png",
+      "status": 200,
+      "final_url": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b1f378597201a3d9cfd7c1a_tpf-zoho-oxford-3.png",
+      "passed": true,
+      "attempts": 1
+    }
+  ]
+}

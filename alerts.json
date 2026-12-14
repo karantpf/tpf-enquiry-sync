@@ -595,6 +595,31 @@
         "task_comment_ts": "1797208331.176129",
         "task_comment_readback_verified": true
       }
+    },
+    "availability-copy:3992739000243933044:all-22-still-available": {
+      "status": "needs_decision",
+      "kind": "availability_copy_blocks_asking_price_edit",
+      "template_id": "3992739000243933044",
+      "source": "https://www.thepropertyfactory.co.nz/property/287-barbadoes-street-christchurch-central-christchurch",
+      "zoho_review_url": "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&templateId=3992739000243933044",
+      "available": 21,
+      "sold": 1,
+      "current_offer_asking_price": "$639,000",
+      "still_saved_asking_price": "$679,000",
+      "save_blocker": "Automatic approval review rejected the price-only save because the draft says all 22 are available; the current published stock shows 21 available and 1 sold. Ask Karan to approve a verified combined price and availability correction.",
+      "first_reported_at": "2026-12-14T01:42:09.674756+00:00",
+      "evidence": "runs/20261214T013347Z/dry-run.json",
+      "receipt": {
+        "dm_message_ts": "1797212431.983999",
+        "dm_link": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1797212431983999",
+        "dm_readback_verified": true,
+        "task_comment_ts": "1797212435.611529",
+        "task_readback_verified": true
+      },
+      "dm_message_ts": "1797212431.983999",
+      "task_comment_ts": "1797212435.611529",
+      "dm_delivery_verified": true,
+      "task_delivery_verified": true
     }
   },
   "last_successful_update_at": "2026-12-13T13:35:43.454283+00:00",
@@ -977,7 +1002,7 @@
   "historical_global_baseline_alert_retired": true,
   "current_scope_evidence": "active-price-scope.json",
   "creation_reconciliation": "runs/active-scope-2026-12-04/creation-requests.json",
-  "last_scope_run_id": "20261213T132914Z",
+  "last_scope_run_id": "20261214T013347Z",
   "resolved": {
     "false-price-discrepancy:coe-available-only": {
       "reason": "Karan clarified retain Under Contract until Sold; Lot47 is Under Contract at939000; website upper price939000 matches existing template",
@@ -1061,7 +1086,7 @@
         "author": "Jonathan Glass",
         "reply": "Please keep as is :)",
         "confirmed_by_user_in_chat": true,
-        "last_checked_at": "2026-12-13T23:27:34.340826+00:00"
+        "last_checked_at": "2026-12-14T01:42:09.674756+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1070,7 +1095,7 @@
         "confirmed_by_user_in_chat": true,
         "exact_reply_ts": "1796868203.319539",
         "last_processed_reply_ts": "1796868203.319539",
-        "last_checked_at": "2026-12-13T23:27:34.340826+00:00"
+        "last_checked_at": "2026-12-14T01:42:09.674756+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1078,7 +1103,7 @@
         "last_processed_reply_ts": "1797125970.565859",
         "no_replies_as_of": "2026-12-13T01:38:23.751122+00:00",
         "state": "Accepted/deferred:Jonathan explicitly said leave FitzgeraldLane1as-is;hold retained,not factually fixed",
-        "last_checked_at": "2026-12-13T23:27:34.340826+00:00"
+        "last_checked_at": "2026-12-14T01:42:09.674756+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1091,7 +1116,7 @@
           "image-verification:3992739000248248002:wolfbrook-interior"
         ],
         "no_replies_as_of": "2026-12-13T01:38:23.751122+00:00",
-        "last_checked_at": "2026-12-13T23:27:34.340826+00:00"
+        "last_checked_at": "2026-12-14T01:42:09.674756+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1101,19 +1126,19 @@
           "availability-copy:3992739000241939047:unsold-home-status"
         ],
         "state": "Approved availability correction saved/verified;completion read back",
-        "last_checked_at": "2026-12-13T23:27:34.340826+00:00"
+        "last_checked_at": "2026-12-14T01:42:09.674756+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
         "parent_ts": "1797194242.002539",
-        "last_processed_reply_ts": "1797202198.138189",
-        "state": "Jonathanconfirmed exactlistingdestinations;prepared;API/browserblocked;LastChanceKaranholdretained",
+        "last_processed_reply_ts": "1797208325.748539",
+        "state": "Corrected links on six verified HTML replacement IDs; legacy originals remain in place; completion was already delivered.",
         "alert_keys": [
           "link-target-404:https://thepropertyfactory.direct/266-kilmore-street-christchurch-central-christchurch",
           "link-target-404:https://www.thepropertyfactory.co.nz/property/2-allright-place-mount-wellington-auckland"
         ],
         "no_replies_as_of": "2026-12-13T22:31:35.519548+00:00",
-        "last_checked_at": "2026-12-13T23:27:34.340826+00:00"
+        "last_checked_at": "2026-12-14T01:42:09.674756+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1121,15 +1146,24 @@
         "last_processed_reply_ts": null,
         "state": "Corrected review-link index;await signed-in confirmation;no template change authorized by index",
         "no_replies_as_of": "2026-12-13T23:27:34.340826+00:00",
-        "last_checked_at": "2026-12-13T23:27:34.340826+00:00"
+        "last_checked_at": "2026-12-14T01:42:09.674756+00:00"
+      },
+      {
+        "channel_id": "D0BEDN27RV2",
+        "parent_ts": "1797212431.983999",
+        "last_processed_reply_ts": null,
+        "state": "Awaiting Karan approval for 287 Barbadoes availability and price correction",
+        "alert_keys": [
+          "availability-copy:3992739000243933044:all-22-still-available"
+        ]
       }
     ],
     "recorded_at": "2026-12-10T19:33:40.328284+00:00",
     "do_not_repeat_accepted_deferred_alerts": true,
-    "last_checked_at": "2026-12-13T23:27:34.340826+00:00",
-    "checked_in_run": "20261213T232657Z-replies",
-    "latest_record_comment_check": "runs/20261213T232657Z-replies/slack-task-comments.json",
-    "last_decisions_reconfirmed": "Sixtrackedthreads andcanonicalcommentschecked;no new/edited Jonathaninstructions;completedchangesandaccepted/deferredholds retained.",
+    "last_checked_at": "2026-12-14T01:42:09.674756+00:00",
+    "checked_in_run": "20261214T013347Z",
+    "latest_record_comment_check": "runs/20261214T013347Z/slack-reply-review.json",
+    "last_decisions_reconfirmed": "No new in-scope reply in tracked threads or task comments. Existing decisions and holds retained.",
     "new_decisions": [
       {
         "reply_ts": "1797125970.565859",
@@ -1168,7 +1202,7 @@
     "last_review_result": "All7threads/canonicalcomments checked;no new/edited instructions. Existing7-href plan remainspendingcompatibleeditor;no identicalunsupportedwrite retry."
   },
   "last_routine_check_at": "2026-12-13T13:35:43.454283+00:00",
-  "last_run_notification": "one approved Coronation availability correction completed/read back;accepted/deferred issues not repeated",
+  "last_run_notification": "New Barbadoes approval decision sent to existing shared DM and canonical task; price-only saves did not trigger routine notices.",
   "processed_slack_replies": {
     "D0BEDN27RV2:1796910031.556659:1796924415.977689": {
       "sender_id": "U01FGBW8CG2",

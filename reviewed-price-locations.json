@@ -100,7 +100,9 @@
           "before": "$545'000",
           "count": 1,
           "source_aggregation": "min",
-          "current_quote": "$545'000"
+          "current_quote": "$545'000",
+          "source_beds": 2,
+          "source_baths": 2
         }
       ],
       "source": "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch",
@@ -1073,7 +1075,7 @@
           "before": "$599,000",
           "count": 1,
           "source_aggregation": "min",
-          "current_quote": "$599,000"
+          "current_quote": "$615,000"
         },
         {
           "field": "content",
@@ -1087,7 +1089,7 @@
           "before": "$599,000",
           "count": 1,
           "source_aggregation": "min",
-          "current_quote": "$599,000"
+          "current_quote": "$615,000"
         }
       ],
       "source": "https://www.thepropertyfactory.co.nz/property/31-bayfield-road-andersons-bay-dunedin",
@@ -1095,7 +1097,9 @@
       "quotes_are_current_asking_not_rent_or_history": true,
       "source_filter": {
         "Status": "unsold (including Under Contract until Sold)"
-      }
+      },
+      "reviewed_server_modified_time": "2026-12-14T01:36:51.353Z",
+      "last_verified_price_edit_run": "20261214T013347Z"
     },
     {
       "id": "3992739000253532319",
@@ -1106,7 +1110,7 @@
           "before": "$639,000",
           "count": 1,
           "source_aggregation": "min",
-          "current_quote": "$639,000"
+          "current_quote": "$629,000"
         }
       ],
       "source": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
@@ -1114,7 +1118,9 @@
       "quotes_are_current_asking_not_rent_or_history": true,
       "source_filter": {
         "Status": "unsold (including Under Contract until Sold)"
-      }
+      },
+      "reviewed_server_modified_time": "2026-12-14T01:37:18.518Z",
+      "last_verified_price_edit_run": "20261214T013347Z"
     },
     {
       "id": "3992739000253410200",
@@ -1173,7 +1179,9 @@
           "before": "$545'000",
           "count": 1,
           "source_aggregation": "min",
-          "current_quote": "$545'000"
+          "current_quote": "$549,000",
+          "source_beds": 2,
+          "source_baths": 2
         }
       ],
       "source": "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch",
@@ -1181,7 +1189,9 @@
       "quotes_are_current_asking_not_rent_or_history": true,
       "source_filter": {
         "Status": "unsold (including Under Contract until Sold)"
-      }
+      },
+      "reviewed_server_modified_time": "2026-12-14T01:38:58.346Z",
+      "last_verified_price_edit_run": "20261214T013347Z"
     },
     {
       "id": "3992739000253554234",

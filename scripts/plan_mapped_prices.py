@@ -11,11 +11,11 @@ def eligible(t):return policy.get('scope_mode')!='live_active_in_use' or t.get('
 live={p['url']:p for p in json.loads((RUN/'live.json').read_text())};plans=[];mapped=[];issues=[]
 def money(n):return '$'+f'{int(n):,}'
 def available(p):return unsold_priced_rows(p) # Historical function name; includes Under Contract until Sold.
-def rangeprice(p):
+def rangeprice(p, *, stock_only=False):
  rows=available(p)
  if p['status']!='active' or p.get('stock_error') or not rows:raise ValueError('No verified unsold stock price')
  headline=p.get('headline_price',{});low=headline.get('low');high=headline.get('high')
- if isinstance(low,(int,float)) and low>0:return money(low)+('–'+money(high) if isinstance(high,(int,float)) and high>low else '')
+ if not stock_only and isinstance(low,(int,float)) and low>0:return money(low)+('–'+money(high) if isinstance(high,(int,float)) and high>low else '')
  vals=[r['Price'] for r in rows];return money(min(vals))+('–'+money(max(vals)) if min(vals)!=max(vals) else '')
 def body(t):
  d=json.loads((ROOT/t['body_cache']).read_text());return d.get('mail_content') or d['content']
@@ -39,20 +39,28 @@ for m in manifests:
  if not eligible(t):continue
  if t['body_state']!='current_body_cached':continue
  content=body(t);tree=html.fromstring(content);replacements=[];evidence=[]
+ generic=not m.get('primary_url')
  for c in m.get('cards',m.get('comparisons',[])):
   try:
-   p=live[c['url']];new=rangeprice(p);nodes=tree.xpath(c['price_xpath']);assert len(nodes)==1,'Price locator missing/ambiguous'
+   p=live[c['url']];new=rangeprice(p,stock_only=generic);nodes=tree.xpath(c['price_xpath']);assert len(nodes)==1,'Price locator missing/ambiguous'
    old=nodes[0].text_content().strip();assert re.fullmatch(r'\$[\d,]+(?:–\$[\d,]+)?',old),'Unexpected price text'
    evidence.append({'url':c['url'],'scope':'all currently unsold published stock rows (Under Contract retained until Sold)','old':old,'current':new,'xpath':c['price_xpath'],'source_checked_at':p['checked_at']})
    if old!=new:
-    assert content.count(old)==1,'Repeated price requires per-location mapping'
-    replacements.append({'field':'content','before':old,'after':new,'count':1})
+    before,after=old,new
+    if content.count(old)!=1:
+     tag=re.escape(nodes[0].tag)
+     matches=re.findall(r'<'+tag+r'\b[^>]*>'+re.escape(old)+r'</'+tag+r'\s*>',content)
+     assert len(matches)==1,'Repeated price requires per-location mapping'
+     before=matches[0];after=before.replace('>'+old+'<','>'+new+'<',1)
+     edited=html.fromstring(content.replace(before,after,1)).xpath(c['price_xpath'])
+     assert len(edited)==1 and edited[0].text_content().strip()==new,'Price fragment does not match the approved card'
+    replacements.append({'field':'content','before':before,'after':after,'count':1})
   except (KeyError,ValueError,AssertionError) as e:issues.append({'id':t['id'],'property':c['url'],'issue':str(e)})
  # Header uses the exact primary scope; Rolleston minimum excludes its Halswell alternative.
  try:
   sources=[live[m['primary_url']]] if m.get('primary_url') else [live[c['url']] for c in m.get('cards',m.get('comparisons',[])) if 'Rolleston' not in m['name'] or c['slug'].startswith('lot-')]
   if any(p['status']!='active' or p.get('stock_error') for p in sources):raise ValueError('Header source unavailable')
-  prices=[p.get('headline_price',{}).get('low') or min(r['Price'] for r in available(p)) for p in sources];assert prices,'No unsold header price'
+  prices=[(None if generic else p.get('headline_price',{}).get('low')) or min(r['Price'] for r in available(p)) for p in sources];assert prices,'No unsold header price'
   nodes=tree.xpath(m.get('header_price_xpath','//h1/following-sibling::p[1]/span'));assert len(nodes)==1,'Header locator missing/ambiguous'
   old=nodes[0].text_content().strip();new=money(min(prices));evidence.append({'urls':[p['url'] for p in sources],'scope':'Unsold-stock minimum; Rolleston lots only for Rolleston header','old':old,'current':new,'xpath':m.get('header_price_xpath')})
   if old!=new:

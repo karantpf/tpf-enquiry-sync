@@ -1,0 +1,92 @@
+{
+  "file": "runs/20261214T013347Z/price-edits/3992739000253557327-saved.html",
+  "checked_at": "2026-12-14T01:39:37.754783+00:00",
+  "passed": true,
+  "href_occurrences": 4,
+  "image_occurrences": 3,
+  "results": [
+    {
+      "kind": "href",
+      "url": "https://thepropertyfactory.direct/",
+      "title": "The Property Factory",
+      "h1": "A $1.05 bILLION TRACK RECORD",
+      "fragment_verified": null,
+      "status": 200,
+      "final_url": "https://www.thepropertyfactory.direct/",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "href",
+      "url": "https://www.thepropertyfactory.co.nz/property/31-bayfield-road-andersons-bay-dunedin",
+      "title": "31 Bayfield Road, Andersons Bay, Dunedin | The Property Factory",
+      "h1": "31 Bayfield Road, Andersons Bay, Dunedin",
+      "fragment_verified": null,
+      "status": 200,
+      "final_url": "https://www.thepropertyfactory.co.nz/property/31-bayfield-road-andersons-bay-dunedin",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "href",
+      "url": "https://thepropertyfactory.direct/31-bayfield-road-andersons-bay-dunedin",
+      "title": "31 Bayfield Road, Andersons Bay, Dunedin | The Property Factory",
+      "h1": "31 Bayfield Road, Andersons Bay, Dunedin",
+      "fragment_verified": null,
+      "status": 200,
+      "final_url": "https://www.thepropertyfactory.co.nz/property/31-bayfield-road-andersons-bay-dunedin",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "href",
+      "url": "https://thepropertyfactory.direct/31-bayfield-road-andersons-bay-dunedin",
+      "title": "31 Bayfield Road, Andersons Bay, Dunedin | The Property Factory",
+      "h1": "31 Bayfield Road, Andersons Bay, Dunedin",
+      "fragment_verified": null,
+      "status": 200,
+      "final_url": "https://www.thepropertyfactory.co.nz/property/31-bayfield-road-andersons-bay-dunedin",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "exempt",
+      "url": "${!Unsubscribe.Default}",
+      "status": "native_merge_destination",
+      "verified": "Recipient/action destination preserved; never requested"
+    },
+    {
+      "kind": "image",
+      "url": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b1f369d09ef874d0f683031_tpf-zoho-bayfield-logo.png",
+      "width": 250,
+      "height": 80,
+      "mime": "image/png",
+      "status": 200,
+      "final_url": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b1f369d09ef874d0f683031_tpf-zoho-bayfield-logo.png",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "image",
+      "url": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b1f369d2d98881144f0eecb_tpf-zoho-bayfield-exterior.png",
+      "width": 930,
+      "height": 452,
+      "mime": "image/png",
+      "status": 200,
+      "final_url": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b1f369d2d98881144f0eecb_tpf-zoho-bayfield-exterior.png",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "image",
+      "url": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b1f369da72121f2b3b38677_tpf-zoho-bayfield-interior.png",
+      "width": 1058,
+      "height": 347,
+      "mime": "image/png",
+      "status": 200,
+      "final_url": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b1f369da72121f2b3b38677_tpf-zoho-bayfield-interior.png",
+      "passed": true,
+      "attempts": 1
+    }
+  ]
+}
