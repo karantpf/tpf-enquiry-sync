@@ -1072,7 +1072,40 @@
         "compact affected-template table for possible/applied replacements"
       ],
       "technical_evidence": "repository only unless material to decision",
-      "repost_unchanged_alert_for_rewording": false
+      "repost_unchanged_alert_for_rewording": false,
+      "stock_counts": {
+        "authority": "Karan, 14 December 2026",
+        "headline": "Total published homes with an explicit non-Sold status, including Under Contract",
+        "breakdown": "State Available and Under Contract separately, plus any other reported explicit non-Sold statuses",
+        "example": "7 homes are unsold: 4 available and 3 under contract.",
+        "sold_out_action": "Under Contract alone is not a trigger for removal, replacement or route pause"
+      },
+      "stock_count_revision_verification": {
+        "revisions": [
+          {
+            "dm_ts": "1797125841.703079",
+            "task_comment_ts": "1797125837.214929",
+            "dm_verified": true,
+            "task_verified": true
+          },
+          {
+            "dm_ts": "1797168856.980629",
+            "task_comment_ts": "1797168849.793999",
+            "dm_verified": true,
+            "task_verified": true
+          },
+          {
+            "dm_ts": "1797212431.983999",
+            "task_comment_ts": "1797212435.611529",
+            "dm_verified": true,
+            "task_verified": true
+          }
+        ],
+        "automation_prompt_verified": true,
+        "automation_schedule_preserved": true,
+        "existing_barbadoes_reply_remains_for_scheduled_review": true,
+        "recorded_at": "2026-12-14T01:56:32.110389+00:00"
+      }
     }
   },
   "slack_reply_processing": {
