@@ -1,0 +1,42 @@
+{
+  "source_url": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+  "price_range": {
+    "low": 759000,
+    "high": 1099000
+  },
+  "unit_status_changes": [
+    {
+      "stage": "Stage One",
+      "unit": "2",
+      "previous_status": "Under Contract",
+      "status": "Sold"
+    },
+    {
+      "stage": "Stage One",
+      "unit": "29",
+      "previous_status": "Under Contract",
+      "status": "Reserved"
+    },
+    {
+      "stage": "Stage Two",
+      "unit": "33",
+      "previous_status": "Reserved",
+      "status": "Available"
+    },
+    {
+      "stage": "Stage Two",
+      "unit": "57",
+      "previous_status": "Available",
+      "status": "Reserved"
+    }
+  ],
+  "stage_one_unsold": 11,
+  "stage_one_published_statuses": {
+    "Available": 1,
+    "Reserved": 1,
+    "Under Contract": 9,
+    "Sold": 12
+  },
+  "available_unit_is_still_3": true,
+  "action": "Preserved the existing Mountain View hold. No new template discrepancy: the advertised range and the single available Stage One home are unchanged."
+}
