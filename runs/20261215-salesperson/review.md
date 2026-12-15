@@ -1,0 +1,5 @@
+# Manual salesperson drafts for review
+
+Jonathan’s edited 84 Murray Place reply in Email Templates (1797301724.375159, edit 1797301779.000000) names 163 Deans Avenue Zoho 3992739000248534066 as the manual-salesperson reference. His Settlers Avenue cross-reference (1797301796.763279) requests the same treatment. The already saved automatic-enquiry examples are a separate purpose. The older Settlers legacy investor marketing email 3992739000184026133 used historical pricing and a native legacy editor and is retained separately. Drafts here use the requested Property Spotlight format and are for manual selection.
+
+Murray Place’s exact live listing confirms three bedrooms, two bathrooms plus separate toilet, internal-access garaging and lifts in selected homes. No headline or unit asking prices are published. Settlers’ exact listing and published stock agree on the two-bedroom, one-bathroom $595,000 starting option without a dedicated car park. Other home and parking options are described separately. Investor variants ask recipients to request the appraisal for their chosen home. No rental return, completion or availability count is asserted.
