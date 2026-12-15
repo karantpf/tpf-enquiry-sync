@@ -1,0 +1,94 @@
+{
+  "channel_id": "C0CK8V67FV1",
+  "previous_channel_id": "C0CGFTEG8LF",
+  "destination_verified_by": "Slack conversation move notice and historical preview attachments",
+  "checked_at": "2026-12-15T01:02:33.335Z",
+  "templates": [
+    {
+      "key": "K8-owner",
+      "id": "3992739000253789013",
+      "name": "Enquiry - 84 Murray Place - FHB and Owner-Occupier",
+      "folder": "Dans Folder",
+      "exact": true
+    },
+    {
+      "key": "K8-investor",
+      "id": "3992739000253789018",
+      "name": "Enquiry - 84 Murray Place - Investor",
+      "folder": "Dans Folder",
+      "exact": true
+    },
+    {
+      "key": "K9-owner",
+      "id": "3992739000253735053",
+      "name": "Enquiry - 111 Settlers Avenue - FHB and Owner-Occupier",
+      "folder": "Dans Folder",
+      "exact": true
+    },
+    {
+      "key": "K9-investor",
+      "id": "3992739000253723065",
+      "name": "Enquiry - 111 Settlers Avenue - Investor",
+      "folder": "Dans Folder",
+      "exact": true
+    }
+  ],
+  "uploads": [
+    {
+      "key": "K8-owner",
+      "id": "3992739000253789013",
+      "file_id": "F0CSNA6TR5F",
+      "slug": "84-murray-place",
+      "audience": "buyer-owner"
+    },
+    {
+      "key": "K8-investor",
+      "id": "3992739000253789018",
+      "file_id": "F0CSNABHVDF",
+      "slug": "84-murray-place",
+      "audience": "investor"
+    },
+    {
+      "key": "K9-owner",
+      "id": "3992739000253735053",
+      "file_id": "F0CSNACL4JV",
+      "slug": "111-settlers-avenue",
+      "audience": "buyer-owner"
+    },
+    {
+      "key": "K9-investor",
+      "id": "3992739000253723065",
+      "file_id": "F0CTEQL99JL",
+      "slug": "111-settlers-avenue",
+      "audience": "investor"
+    }
+  ],
+  "parent_messages": [
+    {
+      "id": "F0CSNACL4JV",
+      "ts": "1797296507.891499"
+    },
+    {
+      "id": "F0CSNA6TR5F",
+      "ts": "1797296503.329369"
+    }
+  ],
+  "investor_replies": [
+    {
+      "key": "K8-investor",
+      "parent": "1797296503.329369",
+      "reply_ts": "1797296529.630709",
+      "verified": true,
+      "readable": true
+    },
+    {
+      "key": "K9-investor",
+      "parent": "1797296507.891499",
+      "reply_ts": "1797296535.858329",
+      "verified": true,
+      "readable": true
+    }
+  ],
+  "saved_desktop_mobile_link_qa": "passed",
+  "delivery_readback_verified": true
+}

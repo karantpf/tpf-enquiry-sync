@@ -1,0 +1,125 @@
+{
+  "file": "runs/20261215-jess-listings/K8-owner-saved.html",
+  "checked_at": "2026-12-15T00:59:25.116397+00:00",
+  "passed": true,
+  "href_occurrences": 5,
+  "image_occurrences": 5,
+  "results": [
+    {
+      "kind": "href",
+      "url": "https://www.thepropertyfactory.co.nz/?utm_source=zoho&utm_medium=email&utm_campaign=84-murray-place-st-albans-christchurch-owner-enquiry&utm_content=header-logo&pf_prop=84-murray-place-st-albans-christchurch&pf_cid=${!Contacts.id}",
+      "title": "New Zealand's Largest Range of New Build Homes | The Property Factory",
+      "h1": "Find The Right New-Build Property For\u00a0You",
+      "fragment_verified": null,
+      "status": 200,
+      "final_url": "https://www.thepropertyfactory.co.nz/?utm_source=zoho&utm_medium=email&utm_campaign=84-murray-place-st-albans-christchurch-owner-enquiry&utm_content=header-logo&pf_prop=84-murray-place-st-albans-christchurch&pf_cid=TPF_LINK_CHECK",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "href",
+      "url": "https://www.thepropertyfactory.co.nz/property/84-murray-place-st-albans-christchurch?utm_source=zoho&utm_medium=email&utm_campaign=84-murray-place-st-albans-christchurch-owner-enquiry&utm_content=hero-image&pf_prop=84-murray-place-st-albans-christchurch&pf_cid=${!Contacts.id}",
+      "title": "84 Murray Place, St Albans, Christchurch | The Property Factory",
+      "h1": "84 Murray Place, St Albans, Christchurch",
+      "fragment_verified": null,
+      "status": 200,
+      "final_url": "https://www.thepropertyfactory.co.nz/property/84-murray-place-st-albans-christchurch?utm_source=zoho&utm_medium=email&utm_campaign=84-murray-place-st-albans-christchurch-owner-enquiry&utm_content=hero-image&pf_prop=84-murray-place-st-albans-christchurch&pf_cid=TPF_LINK_CHECK",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "href",
+      "url": "https://www.thepropertyfactory.co.nz/property/84-murray-place-st-albans-christchurch?utm_source=zoho&utm_medium=email&utm_campaign=84-murray-place-st-albans-christchurch-owner-enquiry&utm_content=property-cta&pf_prop=84-murray-place-st-albans-christchurch&pf_cid=${!Contacts.id}",
+      "title": "84 Murray Place, St Albans, Christchurch | The Property Factory",
+      "h1": "84 Murray Place, St Albans, Christchurch",
+      "fragment_verified": null,
+      "status": 200,
+      "final_url": "https://www.thepropertyfactory.co.nz/property/84-murray-place-st-albans-christchurch?utm_source=zoho&utm_medium=email&utm_campaign=84-murray-place-st-albans-christchurch-owner-enquiry&utm_content=property-cta&pf_prop=84-murray-place-st-albans-christchurch&pf_cid=TPF_LINK_CHECK",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "href",
+      "url": "https://www.thepropertyfactory.co.nz/property/84-murray-place-st-albans-christchurch?utm_source=zoho&utm_medium=email&utm_campaign=84-murray-place-st-albans-christchurch-owner-enquiry&utm_content=property-view&pf_prop=84-murray-place-st-albans-christchurch&pf_cid=${!Contacts.id}",
+      "title": "84 Murray Place, St Albans, Christchurch | The Property Factory",
+      "h1": "84 Murray Place, St Albans, Christchurch",
+      "fragment_verified": null,
+      "status": 200,
+      "final_url": "https://www.thepropertyfactory.co.nz/property/84-murray-place-st-albans-christchurch?utm_source=zoho&utm_medium=email&utm_campaign=84-murray-place-st-albans-christchurch-owner-enquiry&utm_content=property-view&pf_prop=84-murray-place-st-albans-christchurch&pf_cid=TPF_LINK_CHECK",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "href",
+      "url": "https://www.thepropertyfactory.co.nz/calculator?utm_source=zoho&utm_medium=email&utm_campaign=84-murray-place-st-albans-christchurch-owner-enquiry&utm_content=quiz-cta&pf_prop=84-murray-place-st-albans-christchurch&pf_cid=${!Contacts.id}#quiz",
+      "title": "Property Investment Calculator NZ | The Property Factory",
+      "h1": "Learn, Grow, and Invest Smarter",
+      "fragment_verified": "quiz",
+      "status": 200,
+      "final_url": "https://www.thepropertyfactory.co.nz/calculator?utm_source=zoho&utm_medium=email&utm_campaign=84-murray-place-st-albans-christchurch-owner-enquiry&utm_content=quiz-cta&pf_prop=84-murray-place-st-albans-christchurch&pf_cid=TPF_LINK_CHECK",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "exempt",
+      "url": "${!Unsubscribe.Default}",
+      "status": "native_merge_destination",
+      "verified": "Recipient/action destination preserved; never requested"
+    },
+    {
+      "kind": "image",
+      "url": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6a5ed57cf2cc29a7f741b52c_tpf-logo-white.png",
+      "width": 1366,
+      "height": 495,
+      "mime": "image/png",
+      "status": 200,
+      "final_url": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6a5ed57cf2cc29a7f741b52c_tpf-logo-white.png",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "image",
+      "url": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b19e801eb28cdd63251be8e_84%20Murray_Street%20View_Final.jpg",
+      "width": 2560,
+      "height": 1422,
+      "mime": "image/jpeg",
+      "status": 200,
+      "final_url": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b19e801eb28cdd63251be8e_84%20Murray_Street%20View_Final.jpg",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "image",
+      "url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F6909bb1c8f634168cba143a6%2F690b4c3077bc6f0fc452f594_icon-bed.svg&w=64&h=64&fit=contain&output=png",
+      "width": 64,
+      "height": 64,
+      "mime": "image/png",
+      "status": 200,
+      "final_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F6909bb1c8f634168cba143a6%2F690b4c3077bc6f0fc452f594_icon-bed.svg&w=64&h=64&fit=contain&output=png",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "image",
+      "url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F6909bb1c8f634168cba143a6%2F690b4c30c38dbaf4d549aaa6_icon-barh.svg&w=64&h=64&fit=contain&output=png",
+      "width": 64,
+      "height": 64,
+      "mime": "image/png",
+      "status": 200,
+      "final_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F6909bb1c8f634168cba143a6%2F690b4c30c38dbaf4d549aaa6_icon-barh.svg&w=64&h=64&fit=contain&output=png",
+      "passed": true,
+      "attempts": 1
+    },
+    {
+      "kind": "image",
+      "url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F6909bb1c8f634168cba143a6%2F690b4c30a59c96e07341fc93_icon-car.svg&w=64&h=64&fit=contain&output=png",
+      "width": 64,
+      "height": 64,
+      "mime": "image/png",
+      "status": 200,
+      "final_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F6909bb1c8f634168cba143a6%2F690b4c30a59c96e07341fc93_icon-car.svg&w=64&h=64&fit=contain&output=png",
+      "passed": true,
+      "attempts": 1
+    }
+  ]
+}
