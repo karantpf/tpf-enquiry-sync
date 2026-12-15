@@ -1,0 +1,67 @@
+{
+  "templates": [
+    {
+      "key": "1-owner",
+      "id": "3992739000253788043",
+      "name": "Salesperson - 84 Murray Place - FHB and Owner-Occupier",
+      "subject": "84 Murray Place, Christchurch \u2014 Homes & floor plans",
+      "folder": "Dans Folder",
+      "module": "Contacts",
+      "associated": false,
+      "purpose": "manual_salesperson",
+      "property": "84 Murray Place",
+      "audience": "owner",
+      "zoho_url": "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&templateId=3992739000253788043",
+      "saved_html": "runs/20261215-salesperson/1-owner-saved.html"
+    },
+    {
+      "key": "1-investor",
+      "id": "3992739000253721132",
+      "name": "Salesperson - 84 Murray Place - Investor",
+      "subject": "84 Murray Place, Christchurch \u2014 Property investment overview",
+      "folder": "Dans Folder",
+      "module": "Contacts",
+      "associated": false,
+      "purpose": "manual_salesperson",
+      "property": "84 Murray Place",
+      "audience": "investor",
+      "zoho_url": "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&templateId=3992739000253721132",
+      "saved_html": "runs/20261215-salesperson/1-investor-saved.html"
+    },
+    {
+      "key": "2-owner",
+      "id": "3992739000253789035",
+      "name": "Salesperson - 111 Settlers Avenue - FHB and Owner-Occupier",
+      "subject": "111 Settlers Avenue, Auckland \u2014 Homes & floor plans",
+      "folder": "Dans Folder",
+      "module": "Contacts",
+      "associated": false,
+      "purpose": "manual_salesperson",
+      "property": "111 Settlers Avenue",
+      "audience": "owner",
+      "zoho_url": "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&templateId=3992739000253789035",
+      "saved_html": "runs/20261215-salesperson/2-owner-saved.html"
+    },
+    {
+      "key": "2-investor",
+      "id": "3992739000253738019",
+      "name": "Salesperson - 111 Settlers Avenue - Investor",
+      "subject": "111 Settlers Avenue, Auckland \u2014 Property investment overview",
+      "folder": "Dans Folder",
+      "module": "Contacts",
+      "associated": false,
+      "purpose": "manual_salesperson",
+      "property": "111 Settlers Avenue",
+      "audience": "investor",
+      "zoho_url": "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&templateId=3992739000253738019",
+      "saved_html": "runs/20261215-salesperson/2-investor-saved.html"
+    }
+  ],
+  "reference_template_id": "3992739000248534066",
+  "automatic_reference_template_id": "3992739000253723065",
+  "older_settlers_marketing_id": "3992739000184026133",
+  "decision": "Separate manual salesperson drafts requested in both verified Slack threads; purpose is independent of audience.",
+  "slack_source": "runs/20261215-salesperson/slack-source.json",
+  "saved_html_verified": true,
+  "saved_link_and_render_qa": "passed"
+}
