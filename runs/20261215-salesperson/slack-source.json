@@ -1,0 +1,34 @@
+[
+  {
+    "channel_id": "C0CK8V67FV1",
+    "parent_ts": "1797296503.329369",
+    "reply": [
+      {
+        "ts": "1797301724.375159",
+        "sender": "U01FGBW8CG2",
+        "edited_ts": "1797301779.000000",
+        "text": "Murray Place listing should be sales person version of the email template instead of the auto follow up email template - <https://crm.zoho.com/crm/org689609262/settings/templates?type=email&templateId=3992739000248534066|crm.zoho.com/crm/org689609262/settings/templates?type=email&templateId=3992739000248534066>\n\nWe have 2 version of the templates\n\n1. The auto email based on their inquiry - example here: <https://crm.zoho.com/crm/org689609262/settings/templates?type=email&templateId=3992739000253723065|crm.zoho.com/crm/org689609262/settings/templates?type=email&templateId=3992739000253723065>\n2. Email template for sales people to send manually - example here:<https://crm.zoho.com/crm/org689609262/settings/templates?type=email&templateId=3992739000248534066|crm.zoho.com/crm/org689609262/settings/templates?type=email&templateId=3992739000248534066>\n<@U0BEDN1UV4L> please see above, might need to adjust some of the GPT cloud set up accomodate for above"
+      }
+    ],
+    "affected_enquiry_ids": [
+      "3992739000253789013",
+      "3992739000253789018"
+    ]
+  },
+  {
+    "channel_id": "C0CK8V67FV1",
+    "parent_ts": "1797296507.891499",
+    "reply": [
+      {
+        "ts": "1797301796.763279",
+        "sender": "U01FGBW8CG2",
+        "edited_ts": null,
+        "text": "Please see this message - <https://thepropertyfactory.slack.com/archives/C0CK8V67FV1/p1797301724375159?thread_ts=1797296503.329369&amp;cid=C0CK8V67FV1|https://thepropertyfactory.slack.com/archives/C0CK8V67FV1/p1797301724375159?thread_ts=1797296503.329369&amp;cid=C0CK8V67FV1>\n\nSame situation as Murray Place <@U0BEDN1UV4L>"
+      }
+    ],
+    "affected_enquiry_ids": [
+      "3992739000253735053",
+      "3992739000253723065"
+    ]
+  }
+]
