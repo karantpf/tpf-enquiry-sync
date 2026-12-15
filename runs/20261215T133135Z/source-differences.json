@@ -1,0 +1,55 @@
+[
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+    "unit_status_changes": [
+      {
+        "unit": "33",
+        "stage": "Stage Two",
+        "previous_status": "Available",
+        "status": "Reserved"
+      },
+      {
+        "unit": "31",
+        "stage": "Stage Two",
+        "previous_status": "Reserved",
+        "status": "Sold"
+      }
+    ],
+    "published_counts": {
+      "Available": 13,
+      "Reserved": 4,
+      "Under Contract": 11,
+      "Sold": 15
+    },
+    "mapped_prices_unchanged": true
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/canopy-55-deans-avenue-addington-christchurch",
+    "unit_status_changes": [
+      {
+        "unit": "77",
+        "stage": null,
+        "previous_status": "Under Contract",
+        "status": "Sold"
+      },
+      {
+        "unit": "85",
+        "stage": null,
+        "previous_status": "Available",
+        "status": "Sold"
+      },
+      {
+        "unit": "97",
+        "stage": null,
+        "previous_status": "Available",
+        "status": "On Hold"
+      }
+    ],
+    "published_counts": {
+      "Sold": 91,
+      "Available": 37,
+      "On Hold": 1
+    },
+    "mapped_prices_unchanged": true
+  }
+]

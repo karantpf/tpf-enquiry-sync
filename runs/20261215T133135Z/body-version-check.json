@@ -1,0 +1,940 @@
+[
+  {
+    "id": "3992739000152981238",
+    "listed_modified_time": "2025-03-21T09:44:30+13:00",
+    "body_modified_time": "2025-03-20T20:44:30.931Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261208T013124Z/discovery-bodies/3992739000152981238.json"
+  },
+  {
+    "id": "3992739000171355137",
+    "listed_modified_time": "2025-07-16T13:37:07+12:00",
+    "body_modified_time": "2025-07-16T01:37:07.893Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261208T132723Z/discovery-bodies/3992739000171355137.json"
+  },
+  {
+    "id": "3992739000188322344",
+    "listed_modified_time": "2025-11-28T16:55:50+13:00",
+    "body_modified_time": "2025-11-28T03:55:50.511Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261204T132622Z/price-edits/3992739000188322344-before.json"
+  },
+  {
+    "id": "3992739000191026200",
+    "listed_modified_time": "2025-11-06T16:40:18+13:00",
+    "body_modified_time": "2025-11-06T03:40:18.614Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261204T132622Z/price-edits/3992739000191026200-before.json"
+  },
+  {
+    "id": "3992739000202950699",
+    "listed_modified_time": "2026-01-14T12:52:00+13:00",
+    "body_modified_time": "2026-01-13T23:52:00.173Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261212T132748Z/new-native-cache-before/3992739000202950699.json"
+  },
+  {
+    "id": "3992739000203336109",
+    "listed_modified_time": "2026-05-06T16:04:02+12:00",
+    "body_modified_time": "2026-05-06T04:04:02.807Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261204T132622Z/price-edits/3992739000203336109-before.json"
+  },
+  {
+    "id": "3992739000206234913",
+    "listed_modified_time": "2026-07-17T16:16:29+12:00",
+    "body_modified_time": "2026-07-17T04:16:29.076Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261204T132622Z/price-edits/3992739000206234913-before.json"
+  },
+  {
+    "id": "3992739000206266031",
+    "listed_modified_time": "2026-06-19T13:27:47+12:00",
+    "body_modified_time": "2026-06-19T01:27:47.641Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261212T132748Z/new-native-cache-before/3992739000206266031.json"
+  },
+  {
+    "id": "3992739000211098161",
+    "listed_modified_time": "2026-06-19T14:27:46+12:00",
+    "body_modified_time": "2026-06-19T02:27:46.329Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261204T132622Z/price-edits/3992739000211098161-before.json"
+  },
+  {
+    "id": "3992739000216248174",
+    "listed_modified_time": "2026-11-23T13:20:30+13:00",
+    "body_modified_time": "2026-11-23T00:20:30.736Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261204T132622Z/price-edits/3992739000216248174-before.json"
+  },
+  {
+    "id": "3992739000219466401",
+    "listed_modified_time": "2026-04-22T14:46:42+12:00",
+    "body_modified_time": "2026-04-22T02:46:42.549Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000219466401.json"
+  },
+  {
+    "id": "3992739000219466408",
+    "listed_modified_time": "2026-04-22T14:58:54+12:00",
+    "body_modified_time": "2026-04-22T02:58:54.479Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000219466408.json"
+  },
+  {
+    "id": "3992739000219466429",
+    "listed_modified_time": "2026-04-22T15:17:14+12:00",
+    "body_modified_time": "2026-04-22T03:17:14.547Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000219466429.json"
+  },
+  {
+    "id": "3992739000219539017",
+    "listed_modified_time": "2026-04-23T09:32:08+12:00",
+    "body_modified_time": "2026-04-22T21:32:08.344Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000219539017.json"
+  },
+  {
+    "id": "3992739000219539024",
+    "listed_modified_time": "2026-04-23T11:36:56+12:00",
+    "body_modified_time": "2026-04-22T23:36:56.461Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000219539024.json"
+  },
+  {
+    "id": "3992739000219539344",
+    "listed_modified_time": "2026-04-23T15:23:26+12:00",
+    "body_modified_time": "2026-04-23T03:23:26.532Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000219539344.json"
+  },
+  {
+    "id": "3992739000219539379",
+    "listed_modified_time": "2026-04-23T12:45:22+12:00",
+    "body_modified_time": "2026-04-23T00:45:22.431Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000219539379.json"
+  },
+  {
+    "id": "3992739000219539957",
+    "listed_modified_time": "2026-05-17T14:49:46+12:00",
+    "body_modified_time": "2026-05-17T02:49:46.851Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000219539957.json"
+  },
+  {
+    "id": "3992739000219539993",
+    "listed_modified_time": "2026-04-24T10:43:16+12:00",
+    "body_modified_time": "2026-04-23T22:43:16.334Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000219539993.json"
+  },
+  {
+    "id": "3992739000219592011",
+    "listed_modified_time": "2026-04-23T16:12:51+12:00",
+    "body_modified_time": "2026-04-23T04:12:51.202Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000219592011.json"
+  },
+  {
+    "id": "3992739000219592034",
+    "listed_modified_time": "2026-04-24T10:38:28+12:00",
+    "body_modified_time": "2026-04-23T22:38:28.159Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000219592034.json"
+  },
+  {
+    "id": "3992739000219592052",
+    "listed_modified_time": "2026-04-24T10:34:56+12:00",
+    "body_modified_time": "2026-04-23T22:34:56.010Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000219592052.json"
+  },
+  {
+    "id": "3992739000219592900",
+    "listed_modified_time": "2026-04-24T13:58:01+12:00",
+    "body_modified_time": "2026-04-24T01:58:01.081Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000219592900.json"
+  },
+  {
+    "id": "3992739000219592921",
+    "listed_modified_time": "2026-04-24T14:00:47+12:00",
+    "body_modified_time": "2026-04-24T02:00:47.773Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000219592921.json"
+  },
+  {
+    "id": "3992739000219592928",
+    "listed_modified_time": "2026-04-24T14:01:32+12:00",
+    "body_modified_time": "2026-04-24T02:01:32.189Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000219592928.json"
+  },
+  {
+    "id": "3992739000219592956",
+    "listed_modified_time": "2026-04-24T14:03:13+12:00",
+    "body_modified_time": "2026-04-24T02:03:13.215Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000219592956.json"
+  },
+  {
+    "id": "3992739000219592963",
+    "listed_modified_time": "2026-04-24T14:03:33+12:00",
+    "body_modified_time": "2026-04-24T02:03:33.313Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000219592963.json"
+  },
+  {
+    "id": "3992739000219948093",
+    "listed_modified_time": "2026-04-28T14:24:19+12:00",
+    "body_modified_time": "2026-04-28T02:24:19.149Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000219948093.json"
+  },
+  {
+    "id": "3992739000219948135",
+    "listed_modified_time": "2026-04-28T13:39:58+12:00",
+    "body_modified_time": "2026-04-28T01:39:58.435Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000219948135.json"
+  },
+  {
+    "id": "3992739000219948146",
+    "listed_modified_time": "2026-04-28T14:11:40+12:00",
+    "body_modified_time": "2026-04-28T02:11:40.414Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000219948146.json"
+  },
+  {
+    "id": "3992739000219959636",
+    "listed_modified_time": "2026-05-12T16:35:38+12:00",
+    "body_modified_time": "2026-05-12T04:35:38.126Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261207T133457Z/price-edits/3992739000219959636-before.json"
+  },
+  {
+    "id": "3992739000222582317",
+    "listed_modified_time": "2026-05-14T14:14:16+12:00",
+    "body_modified_time": "2026-05-14T02:14:16.809Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261214T133426Z/price-edits/3992739000222582317-before.json"
+  },
+  {
+    "id": "3992739000226104018",
+    "listed_modified_time": "2026-06-11T09:45:35+12:00",
+    "body_modified_time": "2026-06-10T21:45:35.493Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261212T132748Z/new-native-cache-before/3992739000226104018.json"
+  },
+  {
+    "id": "3992739000228627024",
+    "listed_modified_time": "2026-07-02T16:51:55+12:00",
+    "body_modified_time": "2026-07-02T04:51:55.934Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261212T132748Z/new-native-cache-before/3992739000228627024.json"
+  },
+  {
+    "id": "3992739000230631001",
+    "listed_modified_time": "2026-07-22T14:18:29+12:00",
+    "body_modified_time": "2026-07-22T02:18:29.762Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261212T132748Z/new-native-cache-before/3992739000230631001.json"
+  },
+  {
+    "id": "3992739000231825154",
+    "listed_modified_time": "2026-07-24T11:06:55+12:00",
+    "body_modified_time": "2026-07-23T23:06:55.150Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261207T001523Z-investment-picks-complete/3992739000231825154-candidate.json"
+  },
+  {
+    "id": "3992739000234207507",
+    "listed_modified_time": "2026-08-10T13:25:28+12:00",
+    "body_modified_time": "2026-08-10T01:25:28.841Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261208T132723Z/discovery-bodies/3992739000234207507.json"
+  },
+  {
+    "id": "3992739000236088292",
+    "listed_modified_time": "2026-08-24T12:04:44+12:00",
+    "body_modified_time": "2026-08-24T00:04:44.678Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000236088292.json"
+  },
+  {
+    "id": "3992739000236557083",
+    "listed_modified_time": "2026-08-27T09:35:04+12:00",
+    "body_modified_time": "2026-08-26T21:35:04.083Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000236557083.json"
+  },
+  {
+    "id": "3992739000237759036",
+    "listed_modified_time": "2026-09-10T09:35:36+12:00",
+    "body_modified_time": "2026-09-09T21:35:36.034Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261204T132622Z/price-edits/3992739000237759036-before.json"
+  },
+  {
+    "id": "3992739000238591476",
+    "listed_modified_time": "2026-09-17T17:44:38+12:00",
+    "body_modified_time": "2026-09-17T05:44:38.158Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000238591476.json"
+  },
+  {
+    "id": "3992739000238591485",
+    "listed_modified_time": "2026-09-17T17:57:48+12:00",
+    "body_modified_time": "2026-09-17T05:57:48.093Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000238591485.json"
+  },
+  {
+    "id": "3992739000238591493",
+    "listed_modified_time": "2026-09-17T17:44:42+12:00",
+    "body_modified_time": "2026-09-17T05:44:42.218Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000238591493.json"
+  },
+  {
+    "id": "3992739000238591496",
+    "listed_modified_time": "2026-09-17T17:44:44+12:00",
+    "body_modified_time": "2026-09-17T05:44:44.080Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000238591496.json"
+  },
+  {
+    "id": "3992739000238591500",
+    "listed_modified_time": "2026-09-17T17:44:46+12:00",
+    "body_modified_time": "2026-09-17T05:44:46.070Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000238591500.json"
+  },
+  {
+    "id": "3992739000238591505",
+    "listed_modified_time": "2026-09-17T17:44:48+12:00",
+    "body_modified_time": "2026-09-17T05:44:48.087Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000238591505.json"
+  },
+  {
+    "id": "3992739000238591514",
+    "listed_modified_time": "2026-09-17T17:57:46+12:00",
+    "body_modified_time": "2026-09-17T05:57:46.376Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000238591514.json"
+  },
+  {
+    "id": "3992739000238591583",
+    "listed_modified_time": "2026-09-17T18:09:33+12:00",
+    "body_modified_time": "2026-09-17T06:09:33.152Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000238591583.json"
+  },
+  {
+    "id": "3992739000238591586",
+    "listed_modified_time": "2026-09-17T18:09:35+12:00",
+    "body_modified_time": "2026-09-17T06:09:35.089Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000238591586.json"
+  },
+  {
+    "id": "3992739000238591589",
+    "listed_modified_time": "2026-09-17T18:09:31+12:00",
+    "body_modified_time": "2026-09-17T06:09:31.221Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000238591589.json"
+  },
+  {
+    "id": "3992739000238591592",
+    "listed_modified_time": "2026-09-17T18:09:39+12:00",
+    "body_modified_time": "2026-09-17T06:09:39.240Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000238591592.json"
+  },
+  {
+    "id": "3992739000238591595",
+    "listed_modified_time": "2026-09-17T18:09:37+12:00",
+    "body_modified_time": "2026-09-17T06:09:37.109Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000238591595.json"
+  },
+  {
+    "id": "3992739000238591601",
+    "listed_modified_time": "2026-09-17T17:44:50+12:00",
+    "body_modified_time": "2026-09-17T05:44:50.288Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000238591601.json"
+  },
+  {
+    "id": "3992739000240039457",
+    "listed_modified_time": "2026-09-25T11:03:10+12:00",
+    "body_modified_time": "2026-09-24T23:03:10.746Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261212T132748Z/new-native-cache-before/3992739000240039457.json"
+  },
+  {
+    "id": "3992739000241204552",
+    "listed_modified_time": "2026-10-01T16:38:36+13:00",
+    "body_modified_time": "2026-10-01T03:38:36.526Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261212T132748Z/new-native-cache-before/3992739000241204552.json"
+  },
+  {
+    "id": "3992739000241225035",
+    "listed_modified_time": "2026-12-07T15:48:09+13:00",
+    "body_modified_time": "2026-12-07T02:48:09.041Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000241225035.json"
+  },
+  {
+    "id": "3992739000241429695",
+    "listed_modified_time": "2026-10-05T11:07:33+13:00",
+    "body_modified_time": "2026-10-04T22:07:33.712Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261208T013124Z/discovery-bodies/3992739000241429695.json"
+  },
+  {
+    "id": "3992739000241939033",
+    "listed_modified_time": "2026-12-15T02:38:20+13:00",
+    "body_modified_time": "2026-12-14T13:38:20.907Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261214T133426Z/price-edits/3992739000241939033-saved.json"
+  },
+  {
+    "id": "3992739000241939047",
+    "listed_modified_time": "2026-12-14T02:32:44+13:00",
+    "body_modified_time": "2026-12-13T13:32:44.894Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261213T132914Z/price-edits/3992739000241939047-saved.json"
+  },
+  {
+    "id": "3992739000243933035",
+    "listed_modified_time": "2026-12-08T12:46:24+13:00",
+    "body_modified_time": "2026-12-07T23:46:24.377Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261207T234453Z-cashflow-caption/saved.json"
+  },
+  {
+    "id": "3992739000243933041",
+    "listed_modified_time": "2026-10-19T17:49:09+13:00",
+    "body_modified_time": "2026-10-19T04:49:09.103Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000243933041.json"
+  },
+  {
+    "id": "3992739000243933044",
+    "listed_modified_time": "2026-12-14T15:30:40+13:00",
+    "body_modified_time": "2026-12-14T02:30:40.606Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261214T022920Z/price-edits/3992739000243933044-saved.json"
+  },
+  {
+    "id": "3992739000245432550",
+    "listed_modified_time": "2026-11-14T15:17:55+13:00",
+    "body_modified_time": "2026-11-14T02:17:55.362Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000245432550.json"
+  },
+  {
+    "id": "3992739000245432682",
+    "listed_modified_time": "2026-12-13T02:41:27+13:00",
+    "body_modified_time": "2026-12-12T13:41:27.441Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261212T132748Z/price-edits/3992739000245432682-saved.json"
+  },
+  {
+    "id": "3992739000245432756",
+    "listed_modified_time": "2026-12-07T10:45:19+13:00",
+    "body_modified_time": "2026-12-06T21:45:19.578Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261208T222624Z-enquiry-coverage/current-targets/3992739000245432756.json"
+  },
+  {
+    "id": "3992739000245432759",
+    "listed_modified_time": "2026-12-07T15:47:45+13:00",
+    "body_modified_time": "2026-12-07T02:47:45.075Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261208T222624Z-enquiry-coverage/current-targets/3992739000245432759.json"
+  },
+  {
+    "id": "3992739000246455089",
+    "listed_modified_time": "2026-11-05T11:27:01+13:00",
+    "body_modified_time": "2026-11-04T22:27:01.481Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "evidence/templates/3992739000246455089.json"
+  },
+  {
+    "id": "3992739000246688277",
+    "listed_modified_time": "2026-11-05T14:44:31+13:00",
+    "body_modified_time": "2026-11-05T01:44:31.872Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000246688277.json"
+  },
+  {
+    "id": "3992739000246875047",
+    "listed_modified_time": "2026-11-06T11:47:35+13:00",
+    "body_modified_time": "2026-11-05T22:47:35.660Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000246875047.json"
+  },
+  {
+    "id": "3992739000246881030",
+    "listed_modified_time": "2026-12-07T15:47:21+13:00",
+    "body_modified_time": "2026-12-07T02:47:21.938Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000246881030.json"
+  },
+  {
+    "id": "3992739000246883031",
+    "listed_modified_time": "2026-12-07T15:47:10+13:00",
+    "body_modified_time": "2026-12-07T02:47:10.294Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000246883031.json"
+  },
+  {
+    "id": "3992739000247110168",
+    "listed_modified_time": "2026-11-09T15:40:52+13:00",
+    "body_modified_time": "2026-11-09T02:40:52.793Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261206T234935Z-mobile-photos/3992739000247110168-before.json"
+  },
+  {
+    "id": "3992739000247181367",
+    "listed_modified_time": "2026-12-07T15:47:32+13:00",
+    "body_modified_time": "2026-12-07T02:47:32.990Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000247181367.json"
+  },
+  {
+    "id": "3992739000247231385",
+    "listed_modified_time": "2026-11-09T16:03:19+13:00",
+    "body_modified_time": "2026-11-09T03:03:19.929Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000247231385.json"
+  },
+  {
+    "id": "3992739000247740096",
+    "listed_modified_time": "2026-11-12T15:17:08+13:00",
+    "body_modified_time": "2026-11-12T02:17:08.606Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000247740096.json"
+  },
+  {
+    "id": "3992739000247811275",
+    "listed_modified_time": "2026-11-12T11:46:20+13:00",
+    "body_modified_time": "2026-11-11T22:46:20.318Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000247811275.json"
+  },
+  {
+    "id": "3992739000247811316",
+    "listed_modified_time": "2026-11-12T12:00:56+13:00",
+    "body_modified_time": "2026-11-11T23:00:56.365Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000247811316.json"
+  },
+  {
+    "id": "3992739000247833101",
+    "listed_modified_time": "2026-11-12T15:16:20+13:00",
+    "body_modified_time": "2026-11-12T02:16:20.136Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000247833101.json"
+  },
+  {
+    "id": "3992739000248248002",
+    "listed_modified_time": "2026-12-13T02:40:52+13:00",
+    "body_modified_time": "2026-12-12T13:40:52.765Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261212T132748Z/price-edits/3992739000248248002-saved.json"
+  },
+  {
+    "id": "3992739000249035025",
+    "listed_modified_time": "2026-11-26T11:34:07+13:00",
+    "body_modified_time": "2026-11-25T22:34:07.652Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261207T001523Z-investment-picks-complete/3992739000249035025-candidate.json"
+  },
+  {
+    "id": "3992739000249922001",
+    "listed_modified_time": "2026-12-11T09:31:41+13:00",
+    "body_modified_time": "2026-12-10T20:31:41.735Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261211T012735Z/changed-held-bodies/3992739000249922001.json"
+  },
+  {
+    "id": "3992739000250222036",
+    "listed_modified_time": "2026-11-24T13:53:46+13:00",
+    "body_modified_time": "2026-11-24T00:53:46.409Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000250222036.json"
+  },
+  {
+    "id": "3992739000250628051",
+    "listed_modified_time": "2026-11-26T11:20:31+13:00",
+    "body_modified_time": "2026-11-25T22:20:31.381Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000250628051.json"
+  },
+  {
+    "id": "3992739000251766044",
+    "listed_modified_time": "2026-12-10T08:27:20+13:00",
+    "body_modified_time": "2026-12-09T19:27:20.712Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261210-warrington-shirley/saved/3992739000251766044.json"
+  },
+  {
+    "id": "3992739000251769056",
+    "listed_modified_time": "2026-12-10T08:23:29+13:00",
+    "body_modified_time": "2026-12-09T19:23:29.795Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261210-warrington-shirley/saved/3992739000251769056.json"
+  },
+  {
+    "id": "3992739000251769061",
+    "listed_modified_time": "2026-12-15T02:41:41+13:00",
+    "body_modified_time": "2026-12-14T13:41:41.093Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261214T133426Z/price-edits/3992739000251769061-saved.json"
+  },
+  {
+    "id": "3992739000251776004",
+    "listed_modified_time": "2026-12-07T15:47:57+13:00",
+    "body_modified_time": "2026-12-07T02:47:57.611Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000251776004.json"
+  },
+  {
+    "id": "3992739000251782039",
+    "listed_modified_time": "2026-12-07T12:59:03+13:00",
+    "body_modified_time": "2026-12-06T23:59:03.119Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261206T234935Z-mobile-photos/3992739000251782039-saved.json"
+  },
+  {
+    "id": "3992739000251784044",
+    "listed_modified_time": "2026-12-15T02:39:25+13:00",
+    "body_modified_time": "2026-12-14T13:39:25.759Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261214T133426Z/price-edits/3992739000251784044-saved.json"
+  },
+  {
+    "id": "3992739000251784049",
+    "listed_modified_time": "2026-12-15T02:37:53+13:00",
+    "body_modified_time": "2026-12-14T13:37:53.637Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261214T133426Z/price-edits/3992739000251784049-saved.json"
+  },
+  {
+    "id": "3992739000251789033",
+    "listed_modified_time": "2026-12-07T15:48:34+13:00",
+    "body_modified_time": "2026-12-07T02:48:34.759Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000251789033.json"
+  },
+  {
+    "id": "3992739000251789038",
+    "listed_modified_time": "2026-12-07T15:45:07+13:00",
+    "body_modified_time": "2026-12-07T02:45:07.163Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000251789038.json"
+  },
+  {
+    "id": "3992739000251790036",
+    "listed_modified_time": "2026-12-07T13:03:19+13:00",
+    "body_modified_time": "2026-12-07T00:03:19.143Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261206T234935Z-mobile-photos/3992739000251790036-saved.json"
+  },
+  {
+    "id": "3992739000251792041",
+    "listed_modified_time": "2026-12-14T14:39:22+13:00",
+    "body_modified_time": "2026-12-14T01:39:22.688Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261214T013347Z/price-edits/3992739000251792041-saved.json"
+  },
+  {
+    "id": "3992739000251793008",
+    "listed_modified_time": "2026-12-07T15:45:38+13:00",
+    "body_modified_time": "2026-12-07T02:45:38.191Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000251793008.json"
+  },
+  {
+    "id": "3992739000251807006",
+    "listed_modified_time": "2026-12-15T02:40:45+13:00",
+    "body_modified_time": "2026-12-14T13:40:45.065Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261214T133426Z/price-edits/3992739000251807006-saved.json"
+  },
+  {
+    "id": "3992739000251807011",
+    "listed_modified_time": "2026-12-07T13:00:23+13:00",
+    "body_modified_time": "2026-12-07T00:00:23.476Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261206T234935Z-mobile-photos/3992739000251807011-saved.json"
+  },
+  {
+    "id": "3992739000251808032",
+    "listed_modified_time": "2026-12-07T15:41:05+13:00",
+    "body_modified_time": "2026-12-07T02:41:05.502Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000251808032.json"
+  },
+  {
+    "id": "3992739000251809014",
+    "listed_modified_time": "2026-12-07T14:33:21+13:00",
+    "body_modified_time": "2026-12-07T01:33:21.738Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261207T012816Z/price-edits/3992739000251809014-saved.json"
+  },
+  {
+    "id": "3992739000251809019",
+    "listed_modified_time": "2026-12-10T08:26:56+13:00",
+    "body_modified_time": "2026-12-09T19:26:56.142Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261210-warrington-shirley/saved/3992739000251809019.json"
+  },
+  {
+    "id": "3992739000252019012",
+    "listed_modified_time": "2026-12-09T21:52:40+13:00",
+    "body_modified_time": "2026-12-09T08:52:40.329Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261209T133527Z/current-bodies/3992739000252019012.json"
+  },
+  {
+    "id": "3992739000252046032",
+    "listed_modified_time": "2026-12-07T14:34:34+13:00",
+    "body_modified_time": "2026-12-07T01:34:34.603Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261207T012816Z/price-edits/3992739000252046032-saved.json"
+  },
+  {
+    "id": "3992739000252289208",
+    "listed_modified_time": "2026-12-07T15:39:48+13:00",
+    "body_modified_time": "2026-12-07T02:39:48.590Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000252289208.json"
+  },
+  {
+    "id": "3992739000252297310",
+    "listed_modified_time": "2026-12-10T08:26:13+13:00",
+    "body_modified_time": "2026-12-09T19:26:13.298Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261210-warrington-shirley/saved/3992739000252297310.json"
+  },
+  {
+    "id": "3992739000252299177",
+    "listed_modified_time": "2026-12-10T08:24:51+13:00",
+    "body_modified_time": "2026-12-09T19:24:51.908Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261210-warrington-shirley/saved/3992739000252299177.json"
+  },
+  {
+    "id": "3992739000252299182",
+    "listed_modified_time": "2026-12-10T08:26:34+13:00",
+    "body_modified_time": "2026-12-09T19:26:34.401Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261210-warrington-shirley/saved/3992739000252299182.json"
+  },
+  {
+    "id": "3992739000252299187",
+    "listed_modified_time": "2026-12-07T15:41:30+13:00",
+    "body_modified_time": "2026-12-07T02:41:30.204Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000252299187.json"
+  },
+  {
+    "id": "3992739000252300184",
+    "listed_modified_time": "2026-12-07T15:46:01+13:00",
+    "body_modified_time": "2026-12-07T02:46:01.403Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000252300184.json"
+  },
+  {
+    "id": "3992739000252334175",
+    "listed_modified_time": "2026-12-15T02:41:13+13:00",
+    "body_modified_time": "2026-12-14T13:41:13.253Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261214T133426Z/price-edits/3992739000252334175-saved.json"
+  },
+  {
+    "id": "3992739000252334180",
+    "listed_modified_time": "2026-12-10T08:28:06+13:00",
+    "body_modified_time": "2026-12-09T19:28:06.529Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261210-warrington-shirley/saved/3992739000252334180.json"
+  },
+  {
+    "id": "3992739000252335183",
+    "listed_modified_time": "2026-12-07T15:36:08+13:00",
+    "body_modified_time": "2026-12-07T02:36:08.704Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000252335183.json"
+  },
+  {
+    "id": "3992739000252340148",
+    "listed_modified_time": "2026-12-07T15:46:37+13:00",
+    "body_modified_time": "2026-12-07T02:46:37.289Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000252340148.json"
+  },
+  {
+    "id": "3992739000252340153",
+    "listed_modified_time": "2026-12-07T15:43:37+13:00",
+    "body_modified_time": "2026-12-07T02:43:37.304Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000252340153.json"
+  },
+  {
+    "id": "3992739000252348215",
+    "listed_modified_time": "2026-12-07T15:38:18+13:00",
+    "body_modified_time": "2026-12-07T02:38:18.680Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000252348215.json"
+  },
+  {
+    "id": "3992739000252366128",
+    "listed_modified_time": "2026-12-07T15:44:22+13:00",
+    "body_modified_time": "2026-12-07T02:44:22.058Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000252366128.json"
+  },
+  {
+    "id": "3992739000252396133",
+    "listed_modified_time": "2026-12-07T15:44:10+13:00",
+    "body_modified_time": "2026-12-07T02:44:10.056Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000252396133.json"
+  },
+  {
+    "id": "3992739000252409211",
+    "listed_modified_time": "2026-12-07T15:44:56+13:00",
+    "body_modified_time": "2026-12-07T02:44:56.520Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000252409211.json"
+  },
+  {
+    "id": "3992739000252409216",
+    "listed_modified_time": "2026-12-15T02:39:51+13:00",
+    "body_modified_time": "2026-12-14T13:39:51.284Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261214T133426Z/price-edits/3992739000252409216-saved.json"
+  },
+  {
+    "id": "3992739000252413139",
+    "listed_modified_time": "2026-12-10T08:27:43+13:00",
+    "body_modified_time": "2026-12-09T19:27:43.937Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261210-warrington-shirley/saved/3992739000252413139.json"
+  },
+  {
+    "id": "3992739000252449118",
+    "listed_modified_time": "2026-12-15T02:40:18+13:00",
+    "body_modified_time": "2026-12-14T13:40:18.143Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261214T133426Z/price-edits/3992739000252449118-saved.json"
+  },
+  {
+    "id": "3992739000252467109",
+    "listed_modified_time": "2026-12-15T02:38:59+13:00",
+    "body_modified_time": "2026-12-14T13:38:59.634Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261214T133426Z/price-edits/3992739000252467109-saved.json"
+  },
+  {
+    "id": "3992739000252749042",
+    "listed_modified_time": "2026-12-10T08:28:47+13:00",
+    "body_modified_time": "2026-12-09T19:28:47.439Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261210-warrington-shirley/saved/3992739000252749042.json"
+  },
+  {
+    "id": "3992739000252965026",
+    "listed_modified_time": "2026-12-09T15:28:16+13:00",
+    "body_modified_time": "2026-12-09T02:28:16.397Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261209T021937Z-jess-request/owner-saved.json"
+  },
+  {
+    "id": "3992739000252981084",
+    "listed_modified_time": "2026-12-09T15:28:37+13:00",
+    "body_modified_time": "2026-12-09T02:28:37.216Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261209T021937Z-jess-request/investor-saved.json"
+  },
+  {
+    "id": "3992739000252983010",
+    "listed_modified_time": "2026-12-09T11:36:34+13:00",
+    "body_modified_time": "2026-12-08T22:36:34.280Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261208T222624Z-enquiry-coverage/rutherford-owner-enquiry-saved.json"
+  },
+  {
+    "id": "3992739000253005213",
+    "listed_modified_time": "2026-12-09T15:46:30+13:00",
+    "body_modified_time": "2026-12-09T02:46:30.181Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261209T133527Z/discovery-bodies/3992739000253005213.json"
+  },
+  {
+    "id": "3992739000253316030",
+    "listed_modified_time": "2026-12-10T17:25:01+13:00",
+    "body_modified_time": "2026-12-10T04:25:01.230Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261210T133207Z/discovery-bodies/3992739000253316030.json"
+  },
+  {
+    "id": "3992739000253407063",
+    "listed_modified_time": "2026-12-14T13:27:14+13:00",
+    "body_modified_time": "2026-12-14T00:27:14.176Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000253407063.json"
+  },
+  {
+    "id": "3992739000253410200",
+    "listed_modified_time": "2026-12-14T13:27:07+13:00",
+    "body_modified_time": "2026-12-14T00:27:07.452Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000253410200.json"
+  },
+  {
+    "id": "3992739000253532319",
+    "listed_modified_time": "2026-12-14T14:37:18+13:00",
+    "body_modified_time": "2026-12-14T01:37:18.518Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261214T013347Z/price-edits/3992739000253532319-saved.json"
+  },
+  {
+    "id": "3992739000253540137",
+    "listed_modified_time": "2026-12-14T14:38:58+13:00",
+    "body_modified_time": "2026-12-14T01:38:58.346Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261214T013347Z/price-edits/3992739000253540137-saved.json"
+  },
+  {
+    "id": "3992739000253554234",
+    "listed_modified_time": "2026-12-14T13:28:51+13:00",
+    "body_modified_time": "2026-12-14T00:28:51.116Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "price-cache/3992739000253554234.json"
+  },
+  {
+    "id": "3992739000253557327",
+    "listed_modified_time": "2026-12-14T14:36:51+13:00",
+    "body_modified_time": "2026-12-14T01:36:51.353Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261214T013347Z/price-edits/3992739000253557327-saved.json"
+  },
+  {
+    "id": "3992739000253756045",
+    "listed_modified_time": "2026-12-15T08:32:06+13:00",
+    "body_modified_time": "2026-12-14T19:32:06.733Z",
+    "comparison_matches_at_published_precision": true,
+    "cache": "runs/20261214T192903Z/haverstock-saved.json"
+  }
+]
