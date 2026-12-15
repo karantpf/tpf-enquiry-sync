@@ -1,0 +1,63 @@
+{
+  "run_id": "20261215-jess-listings",
+  "templates": [
+    {
+      "id": "3992739000253789013",
+      "audience": "owner",
+      "name": "Enquiry - 84 Murray Place - FHB and Owner-Occupier",
+      "subject": "84 Murray Place, Christchurch — Brochure & Availability.",
+      "folder": "Dans Folder",
+      "cell": "K8",
+      "comment_id": "doco.10mgVAzT_Uq8P0axF-bRWA",
+      "property": "84 Murray Place",
+      "source_url": "https://www.thepropertyfactory.co.nz/property/84-murray-place-st-albans-christchurch",
+      "saved_readback_verified": true,
+      "zoho_url": "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&templateId=3992739000253789013"
+    },
+    {
+      "id": "3992739000253789018",
+      "audience": "investor",
+      "name": "Enquiry - 84 Murray Place - Investor",
+      "subject": "84 Murray Place, Christchurch | Investment Inquiry.",
+      "folder": "Dans Folder",
+      "cell": "K8",
+      "comment_id": "doco.10mgVAzT_Uq8P0axF-bRWA",
+      "property": "84 Murray Place",
+      "source_url": "https://www.thepropertyfactory.co.nz/property/84-murray-place-st-albans-christchurch",
+      "saved_readback_verified": true,
+      "zoho_url": "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&templateId=3992739000253789018"
+    },
+    {
+      "id": "3992739000253735053",
+      "audience": "owner",
+      "name": "Enquiry - 111 Settlers Avenue - FHB and Owner-Occupier",
+      "subject": "111 Settlers Avenue, Auckland — Brochure & Availability.",
+      "folder": "Dans Folder",
+      "cell": "K9",
+      "comment_id": "doco.E9dIEIWwyHvr1p8U027uaA",
+      "property": "111 Settlers Avenue",
+      "source_url": "https://www.thepropertyfactory.co.nz/property/111-settlers-avenue-hobsonville-auckland",
+      "saved_readback_verified": true,
+      "zoho_url": "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&templateId=3992739000253735053"
+    },
+    {
+      "id": "3992739000253723065",
+      "audience": "investor",
+      "name": "Enquiry - 111 Settlers Avenue - Investor",
+      "subject": "111 Settlers Avenue, Auckland | Investment Inquiry.",
+      "folder": "Dans Folder",
+      "cell": "K9",
+      "comment_id": "doco.E9dIEIWwyHvr1p8U027uaA",
+      "property": "111 Settlers Avenue",
+      "source_url": "https://www.thepropertyfactory.co.nz/property/111-settlers-avenue-hobsonville-auckland",
+      "saved_readback_verified": true,
+      "zoho_url": "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&templateId=3992739000253723065"
+    }
+  ],
+  "prepared_static_link_and_render_qa": "passed",
+  "saved_content_read_back": "verified",
+  "saved_render_and_link_qa": "pending after managed Cloud shell disconnected",
+  "sheet_completion": "pending saved QA; no checkboxes changed",
+  "automation_prompt_update": "rejected and existing schedule read back",
+  "recovery": "Do not create again. Reopen these exact Zoho IDs and complete saved QA before checkbox write."
+}
