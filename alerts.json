@@ -77,7 +77,7 @@
         "property": "75 Randolph Street",
         "previous_live_price": 509000,
         "current_live_price": 499000,
-        "remaining_stale_range": "$509,000 \u2013 $529,000",
+        "remaining_stale_range": "$509,000 – $529,000",
         "target_range": "$499,000",
         "current_heading_subject_already_match": true,
         "write_retry": "NOT_SUPPORTED",
@@ -98,7 +98,7 @@
           "name": "3 Mountain View Drive - Wanaka Standard Template"
         }
       ],
-      "reason": "Quoted759k\u20131.05m range does not label stage scope; current Stage One is759k\u20131.05m and Stage Two769k\u20131.099m. Confirm whether the header is Stage One only or all currently offered stages.",
+      "reason": "Quoted759k–1.05m range does not label stage scope; current Stage One is759k–1.05m and Stage Two769k–1.099m. Confirm whether the header is Stage One only or all currently offered stages.",
       "first_reported_at": "2026-12-04T13:54:58.642083+00:00",
       "evidence": "runs/20261204T132622Z/scope-holds.json",
       "delivery": "canonical task Description updated/read back",
@@ -116,7 +116,7 @@
           "name": "3 Mountain View Drive - Wanaka Standard Template-SamBrooksStage2"
         }
       ],
-      "reason": "Header mixes769k\u20131.05m while copy discusses remaining Stage One and next Stage Two homes; Stage Two three-bedroom asking price is1.099m. Confirm intended header offer scope before changing it.",
+      "reason": "Header mixes769k–1.05m while copy discusses remaining Stage One and next Stage Two homes; Stage Two three-bedroom asking price is1.099m. Confirm intended header offer scope before changing it.",
       "first_reported_at": "2026-12-04T13:54:58.642083+00:00",
       "evidence": "runs/20261204T132622Z/scope-holds.json",
       "delivery": "canonical task Description updated/read back",
@@ -131,7 +131,7 @@
           "name": "4 Oakridge Street, Halswell_ Marketing"
         }
       ],
-      "reason": "Existing offer says2/3bedrooms and advertises3-bedroom garaging; only2-bedroom/1-bathroom stock is currently unsold (including Under Contract until Sold). Old579k\u2013679k range cannot be represented as the same advertised group without an availability-copy correction.",
+      "reason": "Existing offer says2/3bedrooms and advertises3-bedroom garaging; only2-bedroom/1-bathroom stock is currently unsold (including Under Contract until Sold). Old579k–679k range cannot be represented as the same advertised group without an availability-copy correction.",
       "first_reported_at": "2026-12-04T13:54:58.642083+00:00",
       "evidence": "runs/20261204T132622Z/scope-holds.json",
       "delivery": "canonical task Description updated/read back",
@@ -571,7 +571,7 @@
       "save_blocker": "Legacy records remain unsupported; verified replacements have new IDs.",
       "Karan_only_hold_ids": [],
       "link_only_release": {
-        "authority": "Karan\u2019s request to update the six templates authorizes the specified image-link changes, including Last Chance Stage 1.",
+        "authority": "Karan’s request to update the six templates authorizes the specified image-link changes, including Last Chance Stage 1.",
         "scope": "Only the two image hrefs in wrapper10 and wrapper12",
         "old_href": "https://www.thepropertyfactory.co.nz/property/2-allright-place-mount-wellington-auckland",
         "new_href": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
@@ -1089,7 +1089,7 @@
     "authority": "Karan10December2026 explicitly requested Jonathan and Karan",
     "workspace_id": "TFNM2DMFE",
     "channel_id": "D0BEDN27RV2",
-    "conversation_type": "existing shared Jonathan\u2013Karan DM",
+    "conversation_type": "existing shared Jonathan–Karan DM",
     "recipients": [
       {
         "name": "Jonathan Glass",
@@ -1121,12 +1121,12 @@
         "Audience/version",
         "Zoho edit link",
         "Primary/comparison section",
-        "Existing \u2192 proposed/applied property with live links",
+        "Existing → proposed/applied property with live links",
         "Reason/status"
       ],
       "all_affected_templates": true,
       "destinations": [
-        "Jonathan\u2013Karan shared DM",
+        "Jonathan–Karan shared DM",
         "canonical task alert",
         "user-facing replacement report"
       ],
@@ -1134,7 +1134,7 @@
     },
     "message_style": {
       "plain_english": true,
-      "target_sentences_excluding_required_table": "2\u20134",
+      "target_sentences_excluding_required_table": "2–4",
       "order": [
         "property and issue/change",
         "one action/question if needed",
@@ -1189,7 +1189,7 @@
         "author": "Jonathan Glass",
         "reply": "Please keep as is :)",
         "confirmed_by_user_in_chat": true,
-        "last_checked_at": "2026-12-15T02:05:50.483791+00:00"
+        "last_checked_at": "2026-12-15T02:31:25.091272+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1198,7 +1198,7 @@
         "confirmed_by_user_in_chat": true,
         "exact_reply_ts": "1796868203.319539",
         "last_processed_reply_ts": "1796868203.319539",
-        "last_checked_at": "2026-12-15T02:05:50.483791+00:00"
+        "last_checked_at": "2026-12-15T02:31:25.091272+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1206,7 +1206,7 @@
         "last_processed_reply_ts": "1797125970.565859",
         "no_replies_as_of": "2026-12-13T01:38:23.751122+00:00",
         "state": "Accepted/deferred:Jonathan explicitly said leave FitzgeraldLane1as-is;hold retained,not factually fixed",
-        "last_checked_at": "2026-12-15T02:05:50.483791+00:00"
+        "last_checked_at": "2026-12-15T02:31:25.091272+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1219,7 +1219,7 @@
           "image-verification:3992739000248248002:wolfbrook-interior"
         ],
         "no_replies_as_of": "2026-12-13T01:38:23.751122+00:00",
-        "last_checked_at": "2026-12-15T02:05:50.483791+00:00"
+        "last_checked_at": "2026-12-15T02:31:25.091272+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1229,7 +1229,7 @@
           "availability-copy:3992739000241939047:unsold-home-status"
         ],
         "state": "Approved availability correction saved/verified;completion read back",
-        "last_checked_at": "2026-12-15T02:05:50.483791+00:00"
+        "last_checked_at": "2026-12-15T02:31:25.091272+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1241,7 +1241,7 @@
           "link-target-404:https://www.thepropertyfactory.co.nz/property/2-allright-place-mount-wellington-auckland"
         ],
         "no_replies_as_of": "2026-12-13T22:31:35.519548+00:00",
-        "last_checked_at": "2026-12-15T02:05:50.483791+00:00"
+        "last_checked_at": "2026-12-15T02:31:25.091272+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1249,7 +1249,7 @@
         "last_processed_reply_ts": null,
         "state": "Corrected review-link index;await signed-in confirmation;no template change authorized by index",
         "no_replies_as_of": "2026-12-13T23:27:34.340826+00:00",
-        "last_checked_at": "2026-12-15T02:05:50.483791+00:00"
+        "last_checked_at": "2026-12-15T02:31:25.091272+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1259,7 +1259,7 @@
         "alert_keys": [
           "availability-copy:3992739000243933044:all-22-still-available"
         ],
-        "last_checked_at": "2026-12-15T02:05:50.483791+00:00"
+        "last_checked_at": "2026-12-15T02:31:25.091272+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1269,7 +1269,7 @@
         "alert_keys": [
           "availability-copy:mountain-view-stage-one:unit3-available"
         ],
-        "last_checked_at": "2026-12-15T02:05:50.483791+00:00"
+        "last_checked_at": "2026-12-15T02:31:25.091272+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1279,20 +1279,20 @@
         "alert_keys": [
           "asking-price:3992739000222582317:haverstock-native-editor"
         ],
-        "last_checked_at": "2026-12-15T02:05:50.483791+00:00"
+        "last_checked_at": "2026-12-15T02:31:25.091272+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
         "parent_ts": "1796847258.393069",
         "last_processed_reply_ts": null,
-        "last_checked_at": "2026-12-15T02:05:50.483791+00:00"
+        "last_checked_at": "2026-12-15T02:31:25.091272+00:00"
       }
     ],
     "recorded_at": "2026-12-10T19:33:40.328284+00:00",
     "do_not_repeat_accepted_deferred_alerts": true,
-    "last_checked_at": "2026-12-15T02:05:50.483791+00:00",
-    "checked_in_run": "20261215T020051Z",
-    "latest_record_comment_check": "runs/20261215T020051Z/slack-reply-review.json",
+    "last_checked_at": "2026-12-15T02:31:25.091272+00:00",
+    "checked_in_run": "20261215T022940Z",
+    "latest_record_comment_check": "runs/20261215T022940Z/slack-reply-review.json",
     "last_decisions_reconfirmed": "Tracked alert replies and task comments matched their prior records.",
     "new_decisions": [],
     "manual_review_run": "20261213T224541Z-manual-link-action",
@@ -1316,7 +1316,7 @@
       "reply_polling": "every 30 minutes",
       "readback_verified": true
     },
-    "last_review_result": "No new or edited instructions in tracked threads or canonical task."
+    "last_review_result": "No new or edited instructions in tracked shared DM threads or canonical task."
   },
   "last_routine_check_at": "2026-12-13T13:35:43.454283+00:00",
   "last_run_notification": "New Barbadoes approval decision sent to existing shared DM and canonical task; price-only saves did not trigger routine notices.",
@@ -1388,7 +1388,7 @@
       "sender_id": "U01FGBW8CG2",
       "text": "Redirect the links to the respective listing pages",
       "text_sha256": "e3cc6ff39215bbb3fe3571d5faae0409deb3a5d480f8d9bcb3caf2203fa9858e",
-      "decision": "Redirect existing image-click links to each template\u2019s exact listing page,not homepage;link-only change",
+      "decision": "Redirect existing image-click links to each template’s exact listing page,not homepage;link-only change",
       "affected_template_ids": [
         "3992739000188322344",
         "3992739000191026200",
@@ -1420,7 +1420,7 @@
       "sender_id": "U01FGBW8CG2",
       "text": "Instead of the home page",
       "text_sha256": "9505b00d95f22771c058238c27dae02e5b3c6731d4c1659321b14e060d9727ab",
-      "decision": "Redirect existing image-click links to each template\u2019s exact listing page,not homepage;link-only change",
+      "decision": "Redirect existing image-click links to each template’s exact listing page,not homepage;link-only change",
       "affected_template_ids": [
         "3992739000188322344",
         "3992739000191026200",
