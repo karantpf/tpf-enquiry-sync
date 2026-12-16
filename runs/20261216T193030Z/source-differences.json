@@ -1,0 +1,88 @@
+[
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+    "checked_at": "2026-12-16T19:31:22.592640+00:00",
+    "price_changed": false,
+    "rows_before": [
+      {
+        "Status": "Available",
+        "External": 151,
+        "Block": "Duplex H - Type 2",
+        "Car Park": "1 Gar + 1 Car",
+        "Baths": "2 BA",
+        "Price": 1050000,
+        "Stage": "Stage One",
+        "Beds": "3 BR",
+        "Unit/Lot": "9",
+        "Internal": 125.6
+      },
+      {
+        "Status": "Under Contract",
+        "External": 151,
+        "Block": "Duplex G - Type 1",
+        "Car Park": "1 Gar + 1 Car",
+        "Baths": "2 BA",
+        "Price": 1050000,
+        "Stage": "Stage One",
+        "Beds": "3 BR",
+        "Unit/Lot": "8",
+        "Internal": 125.6
+      }
+    ],
+    "rows_after": [
+      {
+        "Status": "Reserved",
+        "External": 151,
+        "Block": "Duplex H - Type 2",
+        "Car Park": "1 Gar + 1 Car",
+        "Baths": "2 BA",
+        "Price": 1050000,
+        "Stage": "Stage One",
+        "Beds": "3 BR",
+        "Unit/Lot": "9",
+        "Internal": 125.6
+      },
+      {
+        "Status": "Sold",
+        "External": 151,
+        "Block": "Duplex G - Type 1",
+        "Car Park": "1 Gar + 1 Car",
+        "Baths": "2 BA",
+        "Price": 1050000,
+        "Stage": "Stage One",
+        "Beds": "3 BR",
+        "Unit/Lot": "8",
+        "Internal": 125.6
+      }
+    ]
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/300-310-manchester-street-christchurch-central-christchurch",
+    "checked_at": "2026-12-16T19:31:22.900065+00:00",
+    "price_changed": false,
+    "rows_before": [
+      {
+        "Internal": 90.29,
+        "Status": "Under Contract",
+        "Beds": "2 BR",
+        "Lot": 62,
+        "Unit/Lot": "14",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 649000
+      }
+    ],
+    "rows_after": [
+      {
+        "Internal": 90.29,
+        "Status": "Sold",
+        "Beds": "2 BR",
+        "Lot": 62,
+        "Unit/Lot": "14",
+        "Car Park": "1 Carpark",
+        "Baths": "2 BA",
+        "Price": 649000
+      }
+    ]
+  }
+]

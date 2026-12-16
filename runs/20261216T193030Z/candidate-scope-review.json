@@ -1,0 +1,54 @@
+[
+  {
+    "id": "3992739000253496262",
+    "name": "382 Colombo Street - Certificate of Insurance",
+    "primary_candidate": "https://www.thepropertyfactory.co.nz/property/382-colombo-street-sydenham-christchurch",
+    "associated": false,
+    "last_used_time": "2026-12-14T16:46:58+13:00",
+    "basis": "exact address tokens in template name plus current association/recent actual use",
+    "state": "live_and_body_scope_review_required",
+    "decision": "operational_no_static_asking_price",
+    "reason": "Certificate of insurance/CCC handoff with no property offer or asking price.",
+    "body_snapshot": "runs/20261216T193030Z/candidate-bodies/3992739000253496262.json",
+    "live_checked_at": "2026-12-16T19:34:09.884030+00:00"
+  },
+  {
+    "id": "3992739000245699007",
+    "name": "3 Mountain View Drive - Wanaka VA Tease",
+    "primary_candidate": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+    "associated": false,
+    "last_used_time": "2026-12-16T18:58:43+13:00",
+    "basis": "exact address tokens in template name plus current association/recent actual use",
+    "state": "live_and_body_scope_review_required",
+    "decision": "existing_offer_scope_hold_and_new_image_link_exception",
+    "reason": "Unlabelled $759,000–$1,050,000 range could describe Stage One or a narrower offer. Two primary photos link to a confirmed 404.",
+    "body_snapshot": "runs/20261216T193030Z/candidate-bodies/3992739000245699007.json",
+    "live_checked_at": "2026-12-16T19:31:22.592640+00:00"
+  },
+  {
+    "id": "3992739000244447001",
+    "name": "3 Mountain view Drive, Wanaka -Kim_",
+    "primary_candidate": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+    "associated": false,
+    "last_used_time": "2026-12-12T14:32:40+13:00",
+    "basis": "exact address tokens in template name plus current association/recent actual use",
+    "state": "live_and_body_scope_review_required",
+    "decision": "accepted_deferred",
+    "reason": "Explicit keep-as-is decision covers the uncertain offer scope.",
+    "body_snapshot": "runs/20261216T193030Z/candidate-bodies/3992739000244447001.json",
+    "live_checked_at": "2026-12-16T19:31:22.592640+00:00"
+  },
+  {
+    "id": "3992739000219556378",
+    "name": "4 Oakridge Street, Halswell_ Marketing",
+    "primary_candidate": "https://www.thepropertyfactory.co.nz/property/4-oakridge-street-halswell-christchurch",
+    "associated": false,
+    "last_used_time": "2026-12-10T08:59:56+13:00",
+    "basis": "exact address tokens in template name plus current association/recent actual use",
+    "state": "live_and_body_scope_review_required",
+    "decision": "existing_offer_scope_hold",
+    "reason": "Advertised two- and three-bedroom mix and garaging no longer match the published two-bedroom-only unsold stock. The existing review remains open.",
+    "body_snapshot": "runs/20261216T193030Z/candidate-bodies/3992739000219556378.json",
+    "live_checked_at": "2026-12-16T19:31:24.596645+00:00"
+  }
+]

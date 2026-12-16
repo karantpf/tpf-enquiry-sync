@@ -634,7 +634,21 @@
       "task_comment_ts": "1797384995.746939",
       "task_readback_verified": true
     },
-    "availability-copy:mountain-view-stage-one:units3-and9-available": {
+    "availability-copy:mountain-view-stage-one:unit9-reserved": {
+      "key": "mountain_view_stage_one_unit_9_reserved",
+      "parent_ts": "1797385001.025699",
+      "dm_message_ts": "1797449746.159209",
+      "dm_link": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1797449746159209?thread_ts=1797385001.025699&cid=D0BEDN27RV2",
+      "dm_readback_verified": true,
+      "task_comment_ts": "1797449735.288099",
+      "task_readback_verified": true,
+      "verified_links": [
+        "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&templateId=3992739000254028038",
+        "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&templateId=3992739000253005213",
+        "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&templateId=3992739000253554234",
+        "https://thepropertyfactory.slack.com/lists/TFNM2DMFE/F0CJN2VCK63"
+      ],
+      "dm_readback_format": "Formatted Slack thread, including native table and task reference",
       "status": "decision_needed",
       "template_ids": [
         "3992739000254028038",
@@ -642,12 +656,38 @@
         "3992739000253554234"
       ],
       "source": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
-      "evidence": "runs/20261216T013133Z/mountain-view-availability.json",
-      "dm_message_ts": "1797385001.025699",
-      "dm_link": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1797385001025699",
+      "evidence": "runs/20261216T193030Z/mountain-view-availability.json",
+      "delivery_receipt": "runs/20261216T193030Z/notification-delivery.json"
+    },
+    "link-target-404:mountain-view-va-tease:2-allright-place": {
+      "key": "mountain_view_va_tease_image_links",
+      "parent_ts": "1797194242.002539",
+      "dm_message_ts": "1797449741.908539",
+      "dm_link": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1797449741908539?thread_ts=1797194242.002539&cid=D0BEDN27RV2",
       "dm_readback_verified": true,
-      "task_comment_ts": "1797384995.746939",
-      "task_readback_verified": true
+      "task_comment_ts": "1797449738.203769",
+      "task_readback_verified": true,
+      "verified_links": [
+        "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&templateId=3992739000245699007",
+        "https://www.thepropertyfactory.co.nz/property/2-allright-place-mount-wellington-auckland",
+        "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+        "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&templateId=3992739000253005213",
+        "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&templateId=3992739000253554234",
+        "https://thepropertyfactory.slack.com/lists/TFNM2DMFE/F0CJN2VCK63"
+      ],
+      "dm_readback_format": "Formatted Slack thread, including native table and task reference",
+      "status": "decision_needed",
+      "template_ids": [
+        "3992739000245699007",
+        "3992739000253005213"
+      ],
+      "source": "https://www.thepropertyfactory.co.nz/property/2-allright-place-mount-wellington-auckland",
+      "proposed_destination": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+      "applied_to_va_tease": false,
+      "earlier_correction_on_html_id": "3992739000253554234",
+      "review_table_required": true,
+      "evidence": "runs/20261216T193030Z/candidate-scope-review.json",
+      "delivery_receipt": "runs/20261216T193030Z/notification-delivery.json"
     }
   },
   "last_successful_update_at": "2026-12-13T13:35:43.454283+00:00",
@@ -1102,11 +1142,27 @@
   "historical_global_baseline_alert_retired": true,
   "current_scope_evidence": "active-price-scope.json",
   "creation_reconciliation": "runs/active-scope-2026-12-04/creation-requests.json",
-  "last_scope_run_id": "20261216T013133Z",
+  "last_scope_run_id": "20261216T193030Z",
   "resolved": {
     "false-price-discrepancy:coe-available-only": {
       "reason": "Karan clarified retain Under Contract until Sold; Lot47 is Under Contract at939000; website upper price939000 matches existing template",
       "evidence": "runs/20261206T204210Z-investment-picks-preview/live.json"
+    },
+    "availability-copy:mountain-view-stage-one:units3-and9-available": {
+      "status": "superseded_by_fresh_unit_9_reserved_status",
+      "template_ids": [
+        "3992739000254028038",
+        "3992739000253005213",
+        "3992739000253554234"
+      ],
+      "source": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+      "evidence": "runs/20261216T013133Z/mountain-view-availability.json",
+      "dm_message_ts": "1797385001.025699",
+      "dm_link": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1797385001025699",
+      "dm_readback_verified": true,
+      "task_comment_ts": "1797384995.746939",
+      "task_readback_verified": true,
+      "superseded_at": "2026-12-16T19:37:56.714259+00:00"
     }
   },
   "last_deduplication_check": {
@@ -1219,7 +1275,7 @@
         "author": "Jonathan Glass",
         "reply": "Please keep as is :)",
         "confirmed_by_user_in_chat": true,
-        "last_checked_at": "2026-12-16T04:59:39.042388+00:00"
+        "last_checked_at": "2026-12-16T19:32:34.392807+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1228,7 +1284,7 @@
         "confirmed_by_user_in_chat": true,
         "exact_reply_ts": "1796868203.319539",
         "last_processed_reply_ts": "1796868203.319539",
-        "last_checked_at": "2026-12-16T04:59:39.042388+00:00"
+        "last_checked_at": "2026-12-16T19:32:34.392807+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1236,7 +1292,7 @@
         "last_processed_reply_ts": "1797125970.565859",
         "no_replies_as_of": "2026-12-13T01:38:23.751122+00:00",
         "state": "Accepted/deferred:Jonathan explicitly said leave FitzgeraldLane1as-is;hold retained,not factually fixed",
-        "last_checked_at": "2026-12-16T04:59:39.042388+00:00"
+        "last_checked_at": "2026-12-16T19:32:34.392807+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1249,7 +1305,7 @@
           "image-verification:3992739000248248002:wolfbrook-interior"
         ],
         "no_replies_as_of": "2026-12-13T01:38:23.751122+00:00",
-        "last_checked_at": "2026-12-16T04:59:39.042388+00:00"
+        "last_checked_at": "2026-12-16T19:32:34.392807+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1259,7 +1315,7 @@
           "availability-copy:3992739000241939047:unsold-home-status"
         ],
         "state": "Approved availability correction saved/verified;completion read back",
-        "last_checked_at": "2026-12-16T04:59:39.042388+00:00"
+        "last_checked_at": "2026-12-16T19:32:34.392807+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1271,7 +1327,7 @@
           "link-target-404:https://www.thepropertyfactory.co.nz/property/2-allright-place-mount-wellington-auckland"
         ],
         "no_replies_as_of": "2026-12-13T22:31:35.519548+00:00",
-        "last_checked_at": "2026-12-16T04:59:39.042388+00:00"
+        "last_checked_at": "2026-12-16T19:32:34.392807+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1279,7 +1335,7 @@
         "last_processed_reply_ts": null,
         "state": "Corrected review-link index;await signed-in confirmation;no template change authorized by index",
         "no_replies_as_of": "2026-12-13T23:27:34.340826+00:00",
-        "last_checked_at": "2026-12-16T04:59:39.042388+00:00"
+        "last_checked_at": "2026-12-16T19:32:34.392807+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1289,7 +1345,7 @@
         "alert_keys": [
           "availability-copy:3992739000243933044:all-22-still-available"
         ],
-        "last_checked_at": "2026-12-16T04:59:39.042388+00:00"
+        "last_checked_at": "2026-12-16T19:32:34.392807+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1299,7 +1355,7 @@
         "alert_keys": [
           "availability-copy:mountain-view-stage-one:unit3-available"
         ],
-        "last_checked_at": "2026-12-16T04:59:39.042388+00:00"
+        "last_checked_at": "2026-12-16T19:32:34.392807+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1309,26 +1365,26 @@
         "alert_keys": [
           "asking-price:3992739000222582317:haverstock-native-editor"
         ],
-        "last_checked_at": "2026-12-16T04:59:39.042388+00:00"
+        "last_checked_at": "2026-12-16T19:32:34.392807+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
         "parent_ts": "1796847258.393069",
         "last_processed_reply_ts": null,
-        "last_checked_at": "2026-12-16T04:59:39.042388+00:00"
+        "last_checked_at": "2026-12-16T19:32:34.392807+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
         "parent_ts": "1797385001.025699",
         "last_processed_reply_ts": null,
-        "last_checked_at": "2026-12-16T04:59:39.042388+00:00"
+        "last_checked_at": "2026-12-16T19:32:34.392807+00:00"
       }
     ],
     "recorded_at": "2026-12-10T19:33:40.328284+00:00",
     "do_not_repeat_accepted_deferred_alerts": true,
-    "last_checked_at": "2026-12-16T04:59:39.042388+00:00",
-    "checked_in_run": "20261216T045900Z",
-    "latest_record_comment_check": "runs/20261216T045900Z/slack-reply-review.json",
+    "last_checked_at": "2026-12-16T19:32:34.392807+00:00",
+    "checked_in_run": "20261216T193030Z",
+    "latest_record_comment_check": "runs/20261216T193030Z/slack-reply-review.json",
     "last_decisions_reconfirmed": "Tracked alert replies and task comments matched their prior records.",
     "new_decisions": [],
     "manual_review_run": "20261213T224541Z-manual-link-action",
@@ -1354,8 +1410,14 @@
     },
     "last_review_result": "No new or edited instructions in tracked threads or canonical task."
   },
-  "last_routine_check_at": "2026-12-16T01:38:05.558608+00:00",
-  "last_run_notification": "New Barbadoes approval decision sent to existing shared DM and canonical task; price-only saves did not trigger routine notices.",
+  "last_routine_check_at": "2026-12-16T19:37:56.714259+00:00",
+  "last_run_notification": {
+    "path": "runs/20261216T193030Z/notification-delivery.json",
+    "issues": [
+      "mountain_view_stage_one_unit_9_reserved",
+      "mountain_view_va_tease_image_links"
+    ]
+  },
   "processed_slack_replies": {
     "D0BEDN27RV2:1796910031.556659:1796924415.977689": {
       "sender_id": "U01FGBW8CG2",

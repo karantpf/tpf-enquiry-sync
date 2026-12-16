@@ -19,8 +19,8 @@
       "header_price_xpath": "//h1/following-sibling::p[1]/span",
       "layouts": [],
       "hero": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62c82e9062e043c4b4f_email-46-48-rosebery-street-spreydon-christchurch-3d64f887.jpg",
-      "intro_before": "Thanks for enquiring about new builds in Spreydon. I\u2019ve included four developments below so you can compare the plans and see which homes you\u2019d like to look at more closely.",
-      "intro_after": "Thanks for enquiring about new builds in Spreydon. I\u2019ve included three developments below so you can compare the plans and see which homes you\u2019d like to look at more closely.",
+      "intro_before": "Thanks for enquiring about new builds in Spreydon. I’ve included four developments below so you can compare the plans and see which homes you’d like to look at more closely.",
+      "intro_after": "Thanks for enquiring about new builds in Spreydon. I’ve included three developments below so you can compare the plans and see which homes you’d like to look at more closely.",
       "comparisons": [
         {
           "slug": "34-hillier-place-spreydon-christchurch",
@@ -28,8 +28,8 @@
           "city": "Christchurch",
           "suburb": "Spreydon",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62a0a26a9c36fdb1a4f_email-34-hillier-place-spreydon-christchurch-ea709a3e.jpg",
-          "price": "$559,000\u2013$659,000",
-          "specs": "2 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park / 1 garage",
+          "price": "$559,000–$659,000",
+          "specs": "2 beds · 1–2 baths · 1 off-street car park / 1 garage",
           "image_placement": "compare-hillier-image",
           "text_placement": "compare-hillier",
           "price_xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-hillier&\")]]//p[@class=\"home-price\"]",
@@ -105,7 +105,7 @@
           "suburb": "Spreydon",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62c82e9062e043c4b4f_email-46-48-rosebery-street-spreydon-christchurch-3d64f887.jpg",
           "price": "$539,000",
-          "specs": "2 beds \u00b7 2 baths \u00b7 1 off-street car park",
+          "specs": "2 beds · 2 baths · 1 off-street car park",
           "image_placement": "compare-rosebery-image",
           "text_placement": "compare-rosebery",
           "price_xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-rosebery&\")]]//p[@class=\"home-price\"]",
@@ -200,8 +200,8 @@
           "city": "Christchurch",
           "suburb": "Spreydon",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62cfb4e54569bdb52d0_email-9-forsyth-street-spreydon-christchurch-005766ff.jpg",
-          "price": "$539,000\u2013$555,000",
-          "specs": "2 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park",
+          "price": "$539,000–$555,000",
+          "specs": "2 beds · 1–2 baths · 1 off-street car park",
           "image_placement": "compare-forsyth-image",
           "text_placement": "compare-forsyth",
           "price_xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-forsyth&\")]]//p[@class=\"home-price\"]",
@@ -261,8 +261,8 @@
           "city": "Christchurch",
           "suburb": "Spreydon",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62a0a26a9c36fdb1a4f_email-34-hillier-place-spreydon-christchurch-ea709a3e.jpg",
-          "price": "$559,000\u2013$659,000",
-          "specs": "2 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park / 1 garage",
+          "price": "$559,000–$659,000",
+          "specs": "2 beds · 1–2 baths · 1 off-street car park / 1 garage",
           "image_placement": "compare-hillier-image",
           "text_placement": "compare-hillier",
           "price_xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-hillier&\")]]//p[@class=\"home-price\"]",
@@ -339,7 +339,7 @@
           "suburb": "Spreydon",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62c82e9062e043c4b4f_email-46-48-rosebery-street-spreydon-christchurch-3d64f887.jpg",
           "price": "$549,000",
-          "specs": "2 beds \u00b7 2 baths \u00b7 1 off-street car park",
+          "specs": "2 beds · 2 baths · 1 off-street car park",
           "image_placement": "compare-rosebery-image",
           "text_placement": "compare-rosebery",
           "price_xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-rosebery&\")]]//p[@class=\"home-price\"]",
@@ -435,8 +435,8 @@
           "city": "Christchurch",
           "suburb": "Spreydon",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62cfb4e54569bdb52d0_email-9-forsyth-street-spreydon-christchurch-005766ff.jpg",
-          "price": "$539,000\u2013$689,000",
-          "specs": "2 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park",
+          "price": "$539,000–$689,000",
+          "specs": "2 beds · 1–2 baths · 1 off-street car park",
           "image_placement": "compare-forsyth-image",
           "text_placement": "compare-forsyth",
           "price_xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-forsyth&\")]]//p[@class=\"home-price\"]",
@@ -483,8 +483,8 @@
       "hero_slug": null,
       "subject_verified_at": "2026-12-06T21:47:10.291435+00:00",
       "mobile_photo_layout": "full_width_above_details_at_620px",
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current"
     },
     {
@@ -512,9 +512,9 @@
         },
         {
           "beds": 3.0,
-          "bathrooms": "2\u20133",
+          "bathrooms": "2–3",
           "parking": "1 off-street car park / 1 garage",
-          "description": "Available 3-bedroom plans with 2\u20133 bathrooms."
+          "description": "Available 3-bedroom plans with 2–3 bathrooms."
         },
         {
           "beds": 4.0,
@@ -533,8 +533,8 @@
           "city": "Christchurch",
           "suburb": "Christchurch Central",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6ae3f4c907fe50d81eba82bc_Armagh_front_view.jpg",
-          "price": "$899,000\u2013$919,000",
-          "specs": "3 beds \u00b7 2 baths \u00b7 1 garage",
+          "price": "$899,000–$919,000",
+          "specs": "3 beds · 2 baths · 1 garage",
           "image_placement": "compare-armagh-image",
           "text_placement": "compare-armagh",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-armagh&\")]/following-sibling::p[2]",
@@ -630,8 +630,8 @@
           "city": "Christchurch",
           "suburb": "Christchurch Central",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62a733ede0f57729d3b_email-332-oxford-terrace-christchurch-central-christchurch-df84f57e.jpg",
-          "price": "$629,000\u2013$829,000",
-          "specs": "2 beds \u00b7 1\u20132 baths \u00b7 no dedicated park / 1 off-street car park / 1 garage",
+          "price": "$629,000–$829,000",
+          "specs": "2 beds · 1–2 baths · no dedicated park / 1 off-street car park / 1 garage",
           "image_placement": "compare-oxford-image",
           "text_placement": "compare-oxford",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-oxford&\")]/following-sibling::p[2]",
@@ -733,8 +733,8 @@
           "city": "Christchurch",
           "suburb": "Christchurch Central",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08b6cc70d0cb11b10d16a0_6b08b448a1e63fc02f91bb42_287-barbadoes-street-christchurch-central-christch-thumb.jpeg",
-          "price": "$639,000\u2013$719,000",
-          "specs": "2 beds \u00b7 2\u20132.5 baths \u00b7 1 off-street car park",
+          "price": "$639,000–$719,000",
+          "specs": "2 beds · 2–2.5 baths · 1 off-street car park",
           "image_placement": "compare-barbadoes-image",
           "text_placement": "compare-barbadoes",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-barbadoes&\")]/following-sibling::p[2]",
@@ -989,8 +989,8 @@
       "mso_wrapper_retained": false,
       "mso_properties_retained": false,
       "mobile_photo_layout": "full_width_above_details_at_620px",
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current"
     },
     {
@@ -1027,8 +1027,8 @@
           "city": "Christchurch",
           "suburb": "St Albans",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08b6cd70d0cb11b10d16e3_6b08b44aeb1214784634b621_29-berry-street-st-albans-christchurch-thumb.jpeg",
-          "price": "$435,000\u2013$460,000",
-          "specs": "1 beds \u00b7 1 baths \u00b7 no dedicated park",
+          "price": "$435,000–$460,000",
+          "specs": "1 beds · 1 baths · no dedicated park",
           "image_placement": "compare-berry-image",
           "text_placement": "compare-berry",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-berry&\")]/following-sibling::p[2]",
@@ -1114,7 +1114,7 @@
           "suburb": "Christchurch Central",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6abb1e6548a4e4b98a3da7b1_2280090667.jpg",
           "price": "$560,000",
-          "specs": "2 beds \u00b7 1.5 baths \u00b7 1 off-street car park",
+          "specs": "2 beds · 1.5 baths · 1 off-street car park",
           "image_placement": "compare-fitzgerald-image",
           "text_placement": "compare-fitzgerald",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-fitzgerald&\")]/following-sibling::p[2]",
@@ -1140,7 +1140,7 @@
           "suburb": "Addington",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08b6cc70d0cb11b10d16ae_6b08b44875a8121ef38c28e9_14-whiteleigh-avenue-addington-christchurch-thumb.jpeg",
           "price": "$415,000",
-          "specs": "1 beds \u00b7 1 baths \u00b7 no dedicated park",
+          "specs": "1 beds · 1 baths · no dedicated park",
           "image_placement": "compare-whiteleigh-image",
           "text_placement": "compare-whiteleigh",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-whiteleigh&\")]/following-sibling::p[2]",
@@ -1353,13 +1353,13 @@
       "mso_wrapper_retained": false,
       "mso_properties_retained": false,
       "mobile_photo_layout": "full_width_above_details_at_620px",
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current"
     },
     {
       "id": "3992739000251807006",
-      "name": "Enquiry - 46\u201348 Rosebery Street - FHB and Owner-Occupier",
+      "name": "Enquiry - 46–48 Rosebery Street - FHB and Owner-Occupier",
       "subject": "Your Rosebery Street enquiry | Spreydon homes",
       "folder": {
         "name": "Dans Folder",
@@ -1382,8 +1382,8 @@
         }
       ],
       "hero": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62c82e9062e043c4b4f_email-46-48-rosebery-street-spreydon-christchurch-3d64f887.jpg",
-      "intro_before": "Thanks for asking about 46\u201348 Rosebery Street. The two-bedroom homes pair open-plan living downstairs with two bathrooms upstairs and a dedicated car park.",
-      "intro_after": "Thanks for asking about 46\u201348 Rosebery Street. The two-bedroom homes pair open-plan living downstairs with two bathrooms upstairs and a dedicated car park.",
+      "intro_before": "Thanks for asking about 46–48 Rosebery Street. The two-bedroom homes pair open-plan living downstairs with two bathrooms upstairs and a dedicated car park.",
+      "intro_after": "Thanks for asking about 46–48 Rosebery Street. The two-bedroom homes pair open-plan living downstairs with two bathrooms upstairs and a dedicated car park.",
       "comparisons": [
         {
           "slug": "34-hillier-place-spreydon-christchurch",
@@ -1391,8 +1391,8 @@
           "city": "Christchurch",
           "suburb": "Spreydon",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62a0a26a9c36fdb1a4f_email-34-hillier-place-spreydon-christchurch-ea709a3e.jpg",
-          "price": "$559,000\u2013$659,000",
-          "specs": "2 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park / 1 garage",
+          "price": "$559,000–$659,000",
+          "specs": "2 beds · 1–2 baths · 1 off-street car park / 1 garage",
           "image_placement": "compare-hillier-image",
           "text_placement": "compare-hillier",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-hillier&\")]/following-sibling::p[2]",
@@ -1468,7 +1468,7 @@
           "suburb": "Spreydon",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c6281224c9bc7a0b1ceb_email-138-simeon-street-spreydon-christchurch-11e8a38c.jpg",
           "price": "$699,000",
-          "specs": "3 beds \u00b7 2 baths \u00b7 1 garage",
+          "specs": "3 beds · 2 baths · 1 garage",
           "image_placement": "compare-simeon-image",
           "text_placement": "compare-simeon",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-simeon&\")]/following-sibling::p[2]",
@@ -1503,8 +1503,8 @@
           "city": "Christchurch",
           "suburb": "Spreydon",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62cfb4e54569bdb52d0_email-9-forsyth-street-spreydon-christchurch-005766ff.jpg",
-          "price": "$539,000\u2013$689,000",
-          "specs": "2 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park",
+          "price": "$539,000–$689,000",
+          "specs": "2 beds · 1–2 baths · 1 off-street car park",
           "image_placement": "compare-forsyth-image",
           "text_placement": "compare-forsyth",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-forsyth&\")]/following-sibling::p[2]",
@@ -1558,8 +1558,8 @@
       "mso_wrapper_retained": false,
       "mso_properties_retained": false,
       "mobile_photo_layout": "full_width_above_details_at_620px",
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current"
     },
     {
@@ -1596,8 +1596,8 @@
           "city": "Christchurch",
           "suburb": "Riccarton",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c6293e98251897c0a89c_email-27-29-kilmarnock-street-riccarton-christchurch-5014a1e3.jpg",
-          "price": "$599,000\u2013$999,000",
-          "specs": "2\u20133 beds \u00b7 2 baths \u00b7 1 off-street car park / 1 garage + 1 car park",
+          "price": "$599,000–$999,000",
+          "specs": "2–3 beds · 2 baths · 1 off-street car park / 1 garage + 1 car park",
           "image_placement": "compare-kilmarnock-image",
           "text_placement": "compare-kilmarnock",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-kilmarnock&\")]/following-sibling::p[2]",
@@ -1887,8 +1887,8 @@
           "city": "Christchurch",
           "suburb": "Riccarton",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6af380107dc6e5e1c496ab64_2338525015.jpg",
-          "price": "$639,000\u2013$859,000",
-          "specs": "2\u20133 beds \u00b7 2\u20133 baths \u00b7 1 off-street car park / 1 garage / 1 garage + 1 car park",
+          "price": "$639,000–$859,000",
+          "specs": "2–3 beds · 2–3 baths · 1 off-street car park / 1 garage / 1 garage + 1 car park",
           "image_placement": "compare-picton-image",
           "text_placement": "compare-picton",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-picton&\")]/following-sibling::p[2]",
@@ -2003,8 +2003,8 @@
           "city": "Christchurch",
           "suburb": "Addington",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62d66c85cc9c87ed4ee_email-canopy-55-deans-avenue-addington-christchurch-b3de8046.jpg",
-          "price": "$709,000\u2013$1,109,000",
-          "specs": "1\u20133 beds \u00b7 1\u20133 baths \u00b7 1 off-street car park / 1 garage",
+          "price": "$709,000–$1,109,000",
+          "specs": "1–3 beds · 1–3 baths · 1 off-street car park / 1 garage",
           "image_placement": "compare-canopy-image",
           "text_placement": "compare-canopy",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-canopy&\")]/following-sibling::p[2]",
@@ -2535,14 +2535,14 @@
       "mso_wrapper_retained": false,
       "mso_properties_retained": false,
       "mobile_photo_layout": "full_width_above_details_at_620px",
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current"
     },
     {
       "id": "3992739000251789033",
       "name": "Enquiry - 11 Hobson Street - FHB and Owner-Occupier",
-      "subject": "11 Hobson Street, Hamilton \u2014 Brochure & Availability",
+      "subject": "11 Hobson Street, Hamilton — Brochure & Availability",
       "folder": {
         "name": "Dans Folder",
         "id": "3992739000110561098"
@@ -2573,8 +2573,8 @@
           "city": "Hamilton",
           "suburb": "Chedworth",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6ad1376dda0cb8440d795347_01_-_Road_front_shot.jpg",
-          "price": "$599,000\u2013$619,000",
-          "specs": "2 beds \u00b7 1.5\u20132 baths \u00b7 1 off-street car park",
+          "price": "$599,000–$619,000",
+          "specs": "2 beds · 1.5–2 baths · 1 off-street car park",
           "image_placement": "compare-rutherford-image",
           "text_placement": "compare-rutherford",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-rutherford&\")]/following-sibling::p[2]",
@@ -2649,8 +2649,8 @@
           "city": "Hamilton",
           "suburb": "Forest Lake",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6af15d7b4a099cb198161fe2_EXT_1.jpg",
-          "price": "$599,000\u2013$699,000",
-          "specs": "2\u20133 beds \u00b7 2 baths \u00b7 1 off-street car park",
+          "price": "$599,000–$699,000",
+          "specs": "2–3 beds · 2 baths · 1 off-street car park",
           "image_placement": "compare-storey-image",
           "text_placement": "compare-storey",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-storey&\")]/following-sibling::p[2]",
@@ -2716,7 +2716,7 @@
           "suburb": "Fairview Downs",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6abaf9400bec50990d5f1378__1_of_5_Render_1.jpg",
           "price": "$599,000",
-          "specs": "2 beds \u00b7 1 baths \u00b7 1 off-street car park",
+          "specs": "2 beds · 1 baths · 1 off-street car park",
           "image_placement": "compare-raymond-image",
           "text_placement": "compare-raymond",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-raymond&\")]/following-sibling::p[2]",
@@ -2793,8 +2793,8 @@
       "mobile_photo_layout": "full_width_above_details_at_620px",
       "current_body_read_run": "20261207T133457Z",
       "latest_external_version_preserved": true,
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current"
     },
     {
@@ -2838,8 +2838,8 @@
           "city": "Hamilton",
           "suburb": "Chedworth",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6ad1376dda0cb8440d795347_01_-_Road_front_shot.jpg",
-          "price": "$599,000\u2013$619,000",
-          "specs": "2 beds \u00b7 1.5\u20132 baths \u00b7 1 off-street car park",
+          "price": "$599,000–$619,000",
+          "specs": "2 beds · 1.5–2 baths · 1 off-street car park",
           "image_placement": "compare-rutherford-image",
           "text_placement": "compare-rutherford",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-rutherford&\")]/following-sibling::p[2]",
@@ -2914,8 +2914,8 @@
           "city": "Hamilton",
           "suburb": "Forest Lake",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6af15d7b4a099cb198161fe2_EXT_1.jpg",
-          "price": "$599,000\u2013$699,000",
-          "specs": "2\u20133 beds \u00b7 2 baths \u00b7 1 off-street car park",
+          "price": "$599,000–$699,000",
+          "specs": "2–3 beds · 2 baths · 1 off-street car park",
           "image_placement": "compare-storey-image",
           "text_placement": "compare-storey",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-storey&\")]/following-sibling::p[2]",
@@ -2981,7 +2981,7 @@
           "suburb": "Fairview Downs",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6abaf9400bec50990d5f1378__1_of_5_Render_1.jpg",
           "price": "$599,000",
-          "specs": "2 beds \u00b7 1 baths \u00b7 1 off-street car park",
+          "specs": "2 beds · 1 baths · 1 off-street car park",
           "image_placement": "compare-raymond-image",
           "text_placement": "compare-raymond",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-raymond&\")]/following-sibling::p[2]",
@@ -3056,9 +3056,9 @@
       "mso_properties_retained": false,
       "financial_source_preference": "Exact live TPF webpage per Karan7Dec2026; linked PDF discrepancy no longer a source-choice blocker",
       "financial_overview": {
-        "expected_weekly_rent": "$600\u2013$750",
-        "gross_yield": "5.34%\u20135.39%",
-        "weekly_cashflow": "\u2212$89 to \u2212$80",
+        "expected_weekly_rent": "$600–$750",
+        "gross_yield": "5.34%–5.39%",
+        "weekly_cashflow": "−$89 to −$80",
         "historical_twenty_year_capital_growth": "5.39%",
         "indicative_development_overview": true
       },
@@ -3066,8 +3066,8 @@
       "mobile_photo_layout": "full_width_above_details_at_620px",
       "current_body_read_run": "20261207T133457Z",
       "latest_external_version_preserved": true,
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current"
     },
     {
@@ -3089,9 +3089,9 @@
       "layouts": [
         {
           "beds": 2.0,
-          "bathrooms": "1\u20132",
+          "bathrooms": "1–2",
           "parking": "no dedicated park / 1 off-street car park / 1 garage",
-          "description": "Available 2-bedroom plans with 1\u20132 bathrooms."
+          "description": "Available 2-bedroom plans with 1–2 bathrooms."
         }
       ],
       "hero": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62a733ede0f57729d3b_email-332-oxford-terrace-christchurch-central-christchurch-df84f57e.jpg",
@@ -3104,8 +3104,8 @@
           "city": "Christchurch",
           "suburb": "Christchurch Central",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62945ffd9dfc37795c1_email-300-310-manchester-street-christchurch-central-christchurch-226b7c8d.jpg",
-          "price": "$599,000\u2013$1,199,000",
-          "specs": "2\u20134 beds \u00b7 2\u20133 baths \u00b7 no dedicated park / 1 off-street car park / 1 garage",
+          "price": "$599,000–$1,199,000",
+          "specs": "2–4 beds · 2–3 baths · no dedicated park / 1 off-street car park / 1 garage",
           "image_placement": "compare-manchester-image",
           "text_placement": "compare-manchester",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-manchester&\")]/following-sibling::p[2]",
@@ -3490,8 +3490,8 @@
           "city": "Christchurch",
           "suburb": "Christchurch Central",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6ae3f4c907fe50d81eba82bc_Armagh_front_view.jpg",
-          "price": "$899,000\u2013$919,000",
-          "specs": "3 beds \u00b7 2 baths \u00b7 1 garage",
+          "price": "$899,000–$919,000",
+          "specs": "3 beds · 2 baths · 1 garage",
           "image_placement": "compare-armagh-image",
           "text_placement": "compare-armagh",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-armagh&\")]/following-sibling::p[2]",
@@ -3587,8 +3587,8 @@
           "city": "Christchurch",
           "suburb": "Christchurch Central",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62a0a26a9c36fdb19ee_email-300-hereford-street-christchurch-central-christchurch-30dadde7.jpg",
-          "price": "$459,000\u2013$479,000",
-          "specs": "1 beds \u00b7 1 baths \u00b7 no dedicated park",
+          "price": "$459,000–$479,000",
+          "specs": "1 beds · 1 baths · no dedicated park",
           "image_placement": "compare-hereford-image",
           "text_placement": "compare-hereford",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-hereford&\")]/following-sibling::p[2]",
@@ -3711,8 +3711,8 @@
       "mso_wrapper_retained": false,
       "mso_properties_retained": false,
       "mobile_photo_layout": "full_width_above_details_at_620px",
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current"
     },
     {
@@ -3740,7 +3740,7 @@
         }
       ],
       "hero": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62b45ffd9dfc377960a_email-4-oakridge-street-halswell-christchurch-5f1a57a0.jpg",
-      "intro_before": "Thanks for asking about 4 Oakridge Street in Halswell. The development has two- and three-bedroom designs, so there\u2019s a choice if you need another bedroom or want a smaller home to look after.",
+      "intro_before": "Thanks for asking about 4 Oakridge Street in Halswell. The development has two- and three-bedroom designs, so there’s a choice if you need another bedroom or want a smaller home to look after.",
       "intro_after": "Thanks for asking about 4 Oakridge Street in Halswell. The currently available two-bedroom designs offer a smaller home to look after, with a choice of parking options.",
       "comparisons": [
         {
@@ -3749,8 +3749,8 @@
           "city": "Christchurch",
           "suburb": "Halswell",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62ddf6265ff4c546d5c_email-coe-street-halswell-christchurch-17c30e29.jpg",
-          "price": "$679,000\u2013$939,000",
-          "specs": "2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 garage + car park / 2 garages + car park",
+          "price": "$679,000–$939,000",
+          "specs": "2–3 beds · 1–2 baths · 1 garage + car park / 2 garages + car park",
           "image_placement": "compare-coe-image",
           "text_placement": "compare-coe",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-coe&\")]/following-sibling::p[2]",
@@ -3935,8 +3935,8 @@
           "city": "Christchurch",
           "suburb": "Halswell",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6ad6fc80819877ec5d7a0061_Single%20block4.jpg",
-          "price": "$735,000\u2013$765,000",
-          "specs": "3 beds \u00b7 2 baths \u00b7 1 garage",
+          "price": "$735,000–$765,000",
+          "specs": "3 beds · 2 baths · 1 garage",
           "image_placement": "compare-creekside-image",
           "text_placement": "compare-creekside",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-creekside&\")]/following-sibling::p[2]",
@@ -4060,14 +4060,14 @@
       "mso_wrapper_retained": false,
       "mso_properties_retained": false,
       "mobile_photo_layout": "full_width_above_details_at_620px",
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current"
     },
     {
       "id": "3992739000251769056",
       "name": "Enquiry - 44 Golf Links Road - FHB and Owner-Occupier",
-      "subject": "44 Golf Links Road, Christchurch \u2014 Brochure & Availability",
+      "subject": "44 Golf Links Road, Christchurch — Brochure & Availability",
       "folder": {
         "name": "Dans Folder",
         "id": "3992739000110561098"
@@ -4098,8 +4098,8 @@
           "city": "Christchurch",
           "suburb": "Richmond",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c6274d4b240c869356a4_email-103-warden-street-richmond-christchurch-f7a3b248.jpg",
-          "price": "$499,000\u2013$639,000",
-          "specs": "2 beds \u00b7 1 baths \u00b7 no dedicated park / 1 garage",
+          "price": "$499,000–$639,000",
+          "specs": "2 beds · 1 baths · no dedicated park / 1 garage",
           "image_placement": "compare-warden-image",
           "text_placement": "compare-warden",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-warden&\")]/following-sibling::p[2]",
@@ -4134,8 +4134,8 @@
           "city": "Christchurch",
           "suburb": "Richmond",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6acd9a0e8cd1ba3f30ad3410_104%20North%20Parade%2002.jpg",
-          "price": "$599,000\u2013$659,000",
-          "specs": "2 beds \u00b7 2 baths \u00b7 1 off-street car park / 1 garage",
+          "price": "$599,000–$659,000",
+          "specs": "2 beds · 2 baths · 1 off-street car park / 1 garage",
           "image_placement": "compare-north-image",
           "text_placement": "compare-north",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-north&\")]/following-sibling::p[2]",
@@ -4230,8 +4230,8 @@
           "city": "Christchurch",
           "suburb": "Shirley",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b187840a97d30c609077a48_6b18782d8fc8b62143d77628_25-shirley-road-shirley-christchurch-thumb.jpeg",
-          "price": "$485,000\u2013$625,000",
-          "specs": "2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park",
+          "price": "$485,000–$625,000",
+          "specs": "2–3 beds · 1–2 baths · 1 off-street car park",
           "image_placement": "compare-shirley-image",
           "text_placement": "compare-shirley",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-shirley&\")]/following-sibling::p[2]",
@@ -4315,8 +4315,8 @@
       "mso_wrapper_retained": false,
       "mso_properties_retained": false,
       "mobile_photo_layout": "full_width_above_details_at_620px",
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current",
       "current_body_read_run": "20261209T133527Z",
       "latest_external_version_preserved": true,
@@ -4369,7 +4369,7 @@
             }
           ],
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11d4e30bbf70ca37e7196a_email-lot-476-arbor-green-rolleston-1b3de7f4.jpg",
-          "specs": "4 beds \u00b7 2 baths \u00b7 2 garages",
+          "specs": "4 beds · 2 baths · 2 garages",
           "text_placement": "compare-lot476",
           "image_placement": "compare-lot476-image",
           "price_xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-lot476&\")]]//p[@class=\"home-price\"]",
@@ -4380,7 +4380,7 @@
           "url": "https://www.thepropertyfactory.co.nz/property/coe-street-halswell-christchurch",
           "city": "Christchurch",
           "area": "Halswell, Christchurch",
-          "price": "$679,000\u2013$929,000",
+          "price": "$679,000–$929,000",
           "price_scope": "minimum and maximum of explicit Available stock rows",
           "stock_rows": [
             {
@@ -4555,7 +4555,7 @@
             }
           ],
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62ddf6265ff4c546d5c_email-coe-street-halswell-christchurch-17c30e29.jpg",
-          "specs": "2\u20133 beds \u00b7 1\u20132 baths \u00b7 2 garages + 1 car park / 1 garage + 1 car park",
+          "specs": "2–3 beds · 1–2 baths · 2 garages + 1 car park / 1 garage + 1 car park",
           "text_placement": "compare-coe",
           "image_placement": "compare-coe-image",
           "price_xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-coe&\")]]//p[@class=\"home-price\"]",
@@ -4582,7 +4582,7 @@
             }
           ],
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08b6cd70d0cb11b10d16f3_6b08b44aa3c53d6adf48625a_lot-955-arbor-green-rolleston-thumb.jpeg",
-          "specs": "3 beds \u00b7 2 baths \u00b7 1 garage",
+          "specs": "3 beds · 2 baths · 1 garage",
           "text_placement": "compare-lot955",
           "image_placement": "compare-lot955-image",
           "price_xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-lot955&\")]]//p[@class=\"home-price\"]",
@@ -4638,7 +4638,7 @@
             }
           ],
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11d4e30bbf70ca37e7196a_email-lot-476-arbor-green-rolleston-1b3de7f4.jpg",
-          "specs": "4 beds \u00b7 2 baths \u00b7 2 garages",
+          "specs": "4 beds · 2 baths · 2 garages",
           "text_placement": "compare-lot476",
           "image_placement": "compare-lot476-image",
           "price_xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-lot476&\")]]//p[@class=\"home-price\"]",
@@ -4651,7 +4651,7 @@
           "url": "https://www.thepropertyfactory.co.nz/property/coe-street-halswell-christchurch",
           "city": "Christchurch",
           "area": "Halswell, Christchurch",
-          "price": "$679,000\u2013$939,000",
+          "price": "$679,000–$939,000",
           "price_scope": "minimum and maximum of explicit Available stock rows",
           "stock_rows": [
             {
@@ -4826,7 +4826,7 @@
             }
           ],
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62ddf6265ff4c546d5c_email-coe-street-halswell-christchurch-17c30e29.jpg",
-          "specs": "2\u20133 beds \u00b7 1\u20132 baths \u00b7 2 garages + 1 car park / 1 garage + 1 car park",
+          "specs": "2–3 beds · 1–2 baths · 2 garages + 1 car park / 1 garage + 1 car park",
           "text_placement": "compare-coe",
           "image_placement": "compare-coe-image",
           "price_xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-coe&\")]]//p[@class=\"home-price\"]",
@@ -4855,7 +4855,7 @@
             }
           ],
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08b6cd70d0cb11b10d16f3_6b08b44aa3c53d6adf48625a_lot-955-arbor-green-rolleston-thumb.jpeg",
-          "specs": "3 beds \u00b7 2 baths \u00b7 1 garage",
+          "specs": "3 beds · 2 baths · 1 garage",
           "text_placement": "compare-lot955",
           "image_placement": "compare-lot955-image",
           "price_xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-lot955&\")]]//p[@class=\"home-price\"]",
@@ -4875,8 +4875,8 @@
       ],
       "subject_verified_at": "2026-12-06T21:47:10.291435+00:00",
       "mobile_photo_layout": "full_width_above_details_at_620px",
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current",
       "current_body_read_run": "20261209T133527Z",
       "latest_external_version_preserved": true
@@ -4916,7 +4916,7 @@
           "url": "https://www.thepropertyfactory.co.nz/property/1-mangahoe-road-mount-wellington-auckland",
           "city": "Auckland",
           "area": "Mount Wellington",
-          "price": "$680,000\u2013$925,000",
+          "price": "$680,000–$925,000",
           "price_scope": "minimum and maximum of explicit Available stock rows",
           "stock_rows": [
             {
@@ -5071,7 +5071,7 @@
             }
           ],
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b07ba2815c6c62b04a166d2_renders%202.jpg",
-          "specs": "3\u20134 beds \u00b7 3 baths \u00b7 1 off-street car park / 1 garage",
+          "specs": "3–4 beds · 3 baths · 1 off-street car park / 1 garage",
           "text_placement": "compare-mangahoe",
           "image_placement": "compare-mangahoe-image",
           "price_xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-mangahoe&\")]]//p[@class=\"home-price\"]",
@@ -5084,7 +5084,7 @@
           "url": "https://www.thepropertyfactory.co.nz/property/114-coronation-road-mangere-bridge-auckland",
           "city": "Auckland",
           "area": "Mangere Bridge",
-          "price": "$589,000\u2013$879,000",
+          "price": "$589,000–$879,000",
           "price_scope": "minimum and maximum of explicit Available stock rows",
           "stock_rows": [
             {
@@ -5129,7 +5129,7 @@
             }
           ],
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08b6cd70d0cb11b10d16d0_6b08b44aaa4360eb8810e877_114-coronation-road-mangere-bridge-auckland-thumb.jpeg",
-          "specs": "2 beds \u00b7 1.5 baths \u00b7 no dedicated park",
+          "specs": "2 beds · 1.5 baths · no dedicated park",
           "text_placement": "compare-coronation",
           "image_placement": "compare-coronation-image",
           "price_xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-coronation&\")]]//p[@class=\"home-price\"]",
@@ -5142,7 +5142,7 @@
           "url": "https://www.thepropertyfactory.co.nz/property/2-william-avenue-cole-place-manurewa-auckland",
           "city": "Auckland",
           "area": "Manurewa",
-          "price": "$539,000\u2013$579,000",
+          "price": "$539,000–$579,000",
           "price_scope": "minimum and maximum of explicit Available stock rows",
           "stock_rows": [
             {
@@ -5167,7 +5167,7 @@
             }
           ],
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11d4e4626083d026e2664f_email-2-william-avenue-cole-place-manurewa-auckland-c50e6457.jpg",
-          "specs": "2 beds \u00b7 1.5 baths \u00b7 1 off-street car park",
+          "specs": "2 beds · 1.5 baths · 1 off-street car park",
           "text_placement": "compare-william",
           "image_placement": "compare-william-image",
           "price_xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-william&\")]]//p[@class=\"home-price\"]",
@@ -5180,7 +5180,7 @@
           "url": "https://www.thepropertyfactory.co.nz/property/82-beach-haven-road-beach-haven-auckland",
           "city": "Auckland",
           "area": "Beach Haven",
-          "price": "$699,000\u2013$849,000",
+          "price": "$699,000–$849,000",
           "price_scope": "minimum and maximum of explicit Available stock rows",
           "stock_rows": [
             {
@@ -5295,7 +5295,7 @@
             }
           ],
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11d4e45fdc478024aefcd2_email-82-beach-haven-road-beach-haven-auckland-cf61cb5f.jpg",
-          "specs": "2\u20133 beds \u00b7 2\u20133 baths \u00b7 1 off-street car park",
+          "specs": "2–3 beds · 2–3 baths · 1 off-street car park",
           "text_placement": "compare-beachhaven",
           "image_placement": "compare-beachhaven-image",
           "price_xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-beachhaven&\")]]//p[@class=\"home-price\"]",
@@ -5343,8 +5343,8 @@
         "runs/20261207T012816Z/price-edits/3992739000252046032-800.png",
         "runs/20261207T012816Z/price-edits/3992739000252046032-375.png"
       ],
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current"
     },
     {
@@ -5377,8 +5377,8 @@
           "city": "Hamilton",
           "suburb": "Chedworth",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6ad1376dda0cb8440d795347_01_-_Road_front_shot.jpg",
-          "price": "$599,000\u2013$619,000",
-          "specs": "2 beds \u00b7 1.5\u20132 baths1 off-street car park",
+          "price": "$599,000–$619,000",
+          "specs": "2 beds · 1.5–2 baths1 off-street car park",
           "image_placement": "compare-rutherford-image",
           "text_placement": "compare-rutherford",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-rutherford&\")]/following-sibling::p[2]",
@@ -5391,8 +5391,8 @@
           "city": "Hamilton",
           "suburb": "Forest Lake",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6af15d7b4a099cb198161fe2_EXT_1.jpg",
-          "price": "$599,000\u2013$699,000",
-          "specs": "2\u20133 beds \u00b7 2 baths1 off-street car park",
+          "price": "$599,000–$699,000",
+          "specs": "2–3 beds · 2 baths1 off-street car park",
           "image_placement": "compare-storey-image",
           "text_placement": "compare-storey",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-storey&\")]/following-sibling::p[2]",
@@ -5405,8 +5405,8 @@
           "city": "Hamilton",
           "suburb": "Maeroa",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08d454dca8643b64e97aa3_6b08d3a985746393c2344bff_11-hobson-street-maeroa-hamilton-hero.jpeg",
-          "price": "$599,000\u2013$629,000",
-          "specs": "2 beds \u00b7 2 baths \u00b7 1 off-street car park",
+          "price": "$599,000–$629,000",
+          "specs": "2 beds · 2 baths · 1 off-street car park",
           "image_placement": "compare-hobson-image",
           "text_placement": "compare-hobson",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-hobson&\")]/following-sibling::p[2]",
@@ -5432,8 +5432,8 @@
       "mobile_photo_layout": "full_width_above_details_at_620px",
       "current_body_read_run": "20261207T133457Z",
       "latest_external_version_preserved": true,
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current"
     },
     {
@@ -5471,7 +5471,7 @@
           "suburb": "Fairview Downs",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6abaf9400bec50990d5f1378__1_of_5_Render_1.jpg",
           "price": "$599,000",
-          "specs": "2 beds \u00b7 1 bath \u00b7 1 off-street car park",
+          "specs": "2 beds · 1 bath · 1 off-street car park",
           "image_placement": "compare-raymond-image",
           "text_placement": "compare-raymond",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-raymond&\")]/following-sibling::p[2]",
@@ -5484,8 +5484,8 @@
           "city": "Hamilton",
           "suburb": "Forest Lake",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6af15d7b4a099cb198161fe2_EXT_1.jpg",
-          "price": "$599,000\u2013$699,000",
-          "specs": "2\u20133 beds \u00b7 2 baths1 off-street car park",
+          "price": "$599,000–$699,000",
+          "specs": "2–3 beds · 2 baths1 off-street car park",
           "image_placement": "compare-storey-image",
           "text_placement": "compare-storey",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-storey&\")]/following-sibling::p[2]",
@@ -5498,8 +5498,8 @@
           "city": "Hamilton",
           "suburb": "Maeroa",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08d454dca8643b64e97aa3_6b08d3a985746393c2344bff_11-hobson-street-maeroa-hamilton-hero.jpeg",
-          "price": "$599,000\u2013$629,000",
-          "specs": "2 beds \u00b7 2 baths \u00b7 1 off-street car park",
+          "price": "$599,000–$629,000",
+          "specs": "2 beds · 2 baths · 1 off-street car park",
           "image_placement": "compare-hobson-image",
           "text_placement": "compare-hobson",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-hobson&\")]/following-sibling::p[2]",
@@ -5525,8 +5525,8 @@
       "mobile_photo_layout": "full_width_above_details_at_620px",
       "current_body_read_run": "20261207T133457Z",
       "latest_external_version_preserved": true,
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current"
     },
     {
@@ -5561,7 +5561,7 @@
           "suburb": "Tuakau",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6aebd7e5148acc377b20cff8_Lot%2018%2C%20main%20image.jpg",
           "price": "$860,000",
-          "specs": "4 beds \u00b7 2 baths \u00b7 Single garage",
+          "specs": "4 beds · 2 baths · Single garage",
           "image_placement": "compare-lot-18-image",
           "text_placement": "compare-lot-18",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-lot-18&\")]/following-sibling::p[2]",
@@ -5575,7 +5575,7 @@
           "suburb": "Tuakau",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6aebd7c40b5c8516bbaa831e_Lot%2017%2C%20main%20image.jpg",
           "price": "$824,000",
-          "specs": "3 beds \u00b7 2 baths \u00b7 Double garage",
+          "specs": "3 beds · 2 baths · Double garage",
           "image_placement": "compare-lot-17-image",
           "text_placement": "compare-lot-17",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-lot-17&\")]/following-sibling::p[2]",
@@ -5588,8 +5588,8 @@
           "city": "Auckland",
           "suburb": "Mangere Bridge",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08b6cd70d0cb11b10d16d0_6b08b44aaa4360eb8810e877_114-coronation-road-mangere-bridge-auckland-thumb.jpeg",
-          "price": "$589,000\u2013$879,000",
-          "specs": "2\u20134 beds \u00b7 1.5\u20133 baths \u00b7 0\u20131 car parks",
+          "price": "$589,000–$879,000",
+          "specs": "2–4 beds · 1.5–3 baths · 0–1 car parks",
           "image_placement": "compare-coronation-image",
           "text_placement": "compare-coronation",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-coronation&\")]/following-sibling::p[2]",
@@ -5611,8 +5611,8 @@
       "source_review": "runs/20261206T234935Z-mobile-photos/aarts-source-review.json",
       "current_body_read_run": "20261207T133457Z",
       "latest_external_version_preserved": true,
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current"
     },
     {
@@ -5647,7 +5647,7 @@
           "suburb": "Tuakau",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6aed21cc0c1f71787a75b9ce_Lot%2016%2C%206%20Taiporutu%20Crescent%2C%20Tuakau.jpg",
           "price": "$866,000",
-          "specs": "3 beds + flexible room \u00b7 2 baths \u00b7 Double garage",
+          "specs": "3 beds + flexible room · 2 baths · Double garage",
           "image_placement": "compare-lot-16-image",
           "text_placement": "compare-lot-16",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-lot-16&\")]/following-sibling::p[2]",
@@ -5661,7 +5661,7 @@
           "suburb": "Tuakau",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6aebd7c40b5c8516bbaa831e_Lot%2017%2C%20main%20image.jpg",
           "price": "$824,000",
-          "specs": "3 beds \u00b7 2 baths \u00b7 Double garage",
+          "specs": "3 beds · 2 baths · Double garage",
           "image_placement": "compare-lot-17-image",
           "text_placement": "compare-lot-17",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-lot-17&\")]/following-sibling::p[2]",
@@ -5674,8 +5674,8 @@
           "city": "Auckland",
           "suburb": "Mangere Bridge",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08b6cd70d0cb11b10d16d0_6b08b44aaa4360eb8810e877_114-coronation-road-mangere-bridge-auckland-thumb.jpeg",
-          "price": "$589,000\u2013$879,000",
-          "specs": "2\u20134 beds \u00b7 1.5\u20133 baths \u00b7 0\u20131 car parks",
+          "price": "$589,000–$879,000",
+          "specs": "2–4 beds · 1.5–3 baths · 0–1 car parks",
           "image_placement": "compare-coronation-image",
           "text_placement": "compare-coronation",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-coronation&\")]/following-sibling::p[2]",
@@ -5697,8 +5697,8 @@
       "source_review": "runs/20261206T234935Z-mobile-photos/aarts-source-review.json",
       "current_body_read_run": "20261207T133457Z",
       "latest_external_version_preserved": true,
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current"
     },
     {
@@ -5735,7 +5735,7 @@
           "suburb": "Beach Haven, Auckland",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6afe50f473836ad81b4beaf2_22%20Lancaster_1.jpg",
           "price": "$789,000",
-          "specs": "3 beds \u00b7 2 baths \u00b7 1 car park",
+          "specs": "3 beds · 2 baths · 1 car park",
           "image_placement": "compare-22-lancaster-road-beach-haven-auckland-image",
           "text_placement": "compare-22-lancaster-road-beach-haven-auckland",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-22-lancaster-road-beach-haven-auckland&\")]/following-sibling::p[2]",
@@ -5749,7 +5749,7 @@
           "suburb": "Tuakau, Auckland",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6aebd7e5148acc377b20cff8_Lot%2018,%20main%20image.jpg",
           "price": "$860,000",
-          "specs": "4 beds \u00b7 2 baths \u00b7 1 garage",
+          "specs": "4 beds · 2 baths · 1 garage",
           "image_placement": "compare-lot-18-aarts-estate-tuakau-auckland-image",
           "text_placement": "compare-lot-18-aarts-estate-tuakau-auckland",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-lot-18-aarts-estate-tuakau-auckland&\")]/following-sibling::p[2]",
@@ -5763,7 +5763,7 @@
           "suburb": "Tuakau, Auckland",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6aed21cc0c1f71787a75b9ce_Lot%2016,%206%20Taiporutu%20Crescent,%20Tuakau.jpg",
           "price": "$866,000",
-          "specs": "4 beds \u00b7 2 baths \u00b7 2 garage",
+          "specs": "4 beds · 2 baths · 2 garage",
           "image_placement": "compare-lot-16-aarts-estate-tuakau-auckland-image",
           "text_placement": "compare-lot-16-aarts-estate-tuakau-auckland",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-lot-16-aarts-estate-tuakau-auckland&\")]/following-sibling::p[2]",
@@ -5786,7 +5786,7 @@
       "financial_metrics": [
         [
           "Expected weekly rent",
-          "$580\u2013$630",
+          "$580–$630",
           "Rental appraisal range"
         ],
         [
@@ -5796,7 +5796,7 @@
         ],
         [
           "Weekly cash flow",
-          "\u2212$385",
+          "−$385",
           "Estimated weekly shortfall"
         ],
         [
@@ -5808,8 +5808,8 @@
       "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold",
       "current_body_read_run": "20261207T133457Z",
       "latest_external_version_preserved": true,
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current"
     },
     {
@@ -5833,7 +5833,7 @@
       "layouts": [
         {
           "label": "2-bedroom homes",
-          "bathrooms": "2\u20132.5 bathrooms",
+          "bathrooms": "2–2.5 bathrooms",
           "parking": "1 car park / 1 garage",
           "description": "Compare the individual plans and home pricing."
         },
@@ -5852,7 +5852,7 @@
           "suburb": "Wanaka",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08b345bda4e369288a6ec9_6b08b32f90b5cfb1659f6fce_tenby-6-121-thumb.jpeg",
           "price": "$1,200,000",
-          "specs": "2 beds \u00b7 2 baths \u00b7 1 garage",
+          "specs": "2 beds · 2 baths · 1 garage",
           "image_placement": "compare-121-tenby-street-wanaka-image",
           "text_placement": "compare-121-tenby-street-wanaka",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-121-tenby-street-wanaka&\")]/following-sibling::p[2]",
@@ -5866,7 +5866,7 @@
           "suburb": "Beach Haven, Auckland",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6afe50f473836ad81b4beaf2_22%20Lancaster_1.jpg",
           "price": "$789,000",
-          "specs": "3 beds \u00b7 2 baths \u00b7 1 car park",
+          "specs": "3 beds · 2 baths · 1 car park",
           "image_placement": "compare-22-lancaster-road-beach-haven-auckland-image",
           "text_placement": "compare-22-lancaster-road-beach-haven-auckland",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-22-lancaster-road-beach-haven-auckland&\")]/following-sibling::p[2]",
@@ -5879,8 +5879,8 @@
           "city": "Christchurch",
           "suburb": "Addington, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62d66c85cc9c87ed4ee_email-canopy-55-deans-avenue-addington-christchurch-b3de8046.jpg",
-          "price": "$709,000\u2013$1,109,000",
-          "specs": "Townhouse, dual-key and apartment configurations \u00b7 Parking options vary by home",
+          "price": "$709,000–$1,109,000",
+          "specs": "Townhouse, dual-key and apartment configurations · Parking options vary by home",
           "image_placement": "compare-canopy-55-deans-avenue-addington-christchurch-image",
           "text_placement": "compare-canopy-55-deans-avenue-addington-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-canopy-55-deans-avenue-addington-christchurch&\")]/following-sibling::p[2]",
@@ -5903,17 +5903,17 @@
       "financial_metrics": [
         [
           "Expected weekly rent",
-          "$750\u2013$920",
+          "$750–$920",
           "Rental appraisal range"
         ],
         [
           "Gross yield",
-          "4.48%\u20135.28%",
+          "4.48%–5.28%",
           "Before ownership costs"
         ],
         [
           "Weekly cash flow",
-          "\u2212$358 to \u2212$188",
+          "−$358 to −$188",
           "Estimated weekly shortfall"
         ],
         [
@@ -5925,8 +5925,8 @@
       "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold",
       "current_body_read_run": "20261207T133457Z",
       "latest_external_version_preserved": true,
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current"
     },
     {
@@ -5962,8 +5962,8 @@
           "city": "Christchurch",
           "suburb": "St Albans, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08b6cd70d0cb11b10d16e3_6b08b44aeb1214784634b621_29-berry-street-st-albans-christchurch-thumb.jpeg",
-          "price": "$435,000\u2013$460,000",
-          "specs": "1 beds \u00b7 1 baths \u00b7 No off-street parking",
+          "price": "$435,000–$460,000",
+          "specs": "1 beds · 1 baths · No off-street parking",
           "image_placement": "compare-29-berry-street-st-albans-christchurch-image",
           "text_placement": "compare-29-berry-street-st-albans-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-29-berry-street-st-albans-christchurch&\")]/following-sibling::p[2]",
@@ -5976,8 +5976,8 @@
           "city": "Christchurch",
           "suburb": "Christchurch Central, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62a0a26a9c36fdb19ee_email-300-hereford-street-christchurch-central-christchurch-30dadde7.jpg",
-          "price": "$459,000\u2013$479,000",
-          "specs": "1 beds \u00b7 1 baths \u00b7 No off-street parking",
+          "price": "$459,000–$479,000",
+          "specs": "1 beds · 1 baths · No off-street parking",
           "image_placement": "compare-300-hereford-street-christchurch-central-christchurch-image",
           "text_placement": "compare-300-hereford-street-christchurch-central-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-300-hereford-street-christchurch-central-christchurch&\")]/following-sibling::p[2]",
@@ -5990,8 +5990,8 @@
           "city": "Christchurch",
           "suburb": "Spreydon, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62cfb4e54569bdb52d0_email-9-forsyth-street-spreydon-christchurch-005766ff.jpg",
-          "price": "$539,000\u2013$689,000",
-          "specs": "2\u20133 beds \u00b7 1\u20132 baths \u00b7 Parking options vary by home",
+          "price": "$539,000–$689,000",
+          "specs": "2–3 beds · 1–2 baths · Parking options vary by home",
           "image_placement": "compare-9-forsyth-street-spreydon-christchurch-image",
           "text_placement": "compare-9-forsyth-street-spreydon-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-9-forsyth-street-spreydon-christchurch&\")]/following-sibling::p[2]",
@@ -6014,7 +6014,7 @@
       "financial_metrics": [
         [
           "Expected weekly rent",
-          "$430\u2013$460",
+          "$430–$460",
           "Rental appraisal range"
         ],
         [
@@ -6024,7 +6024,7 @@
         ],
         [
           "Weekly cash flow",
-          "\u2212$130",
+          "−$130",
           "Estimated weekly shortfall, assuming 100% borrowing"
         ],
         [
@@ -6042,8 +6042,8 @@
         "figures_unchanged": true,
         "caption": "Estimated weekly shortfall, assuming 100% borrowing"
       },
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current"
     },
     {
@@ -6079,8 +6079,8 @@
           "city": "Christchurch",
           "suburb": "Shirley",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b187840a97d30c609077a48_6b18782d8fc8b62143d77628_25-shirley-road-shirley-christchurch-thumb.jpeg",
-          "price": "$485,000\u2013$625,000",
-          "specs": "2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park",
+          "price": "$485,000–$625,000",
+          "specs": "2–3 beds · 1–2 baths · 1 off-street car park",
           "image_placement": "compare-shirley-image",
           "text_placement": "compare-shirley",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-shirley&\")]/following-sibling::p[2]",
@@ -6155,8 +6155,8 @@
           "city": "Christchurch",
           "suburb": "Spreydon, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62a0a26a9c36fdb1a4f_email-34-hillier-place-spreydon-christchurch-ea709a3e.jpg",
-          "price": "$559,000\u2013$659,000",
-          "specs": "2 beds \u00b7 1\u20132 baths \u00b7 Parking options vary by home",
+          "price": "$559,000–$659,000",
+          "specs": "2 beds · 1–2 baths · Parking options vary by home",
           "image_placement": "compare-34-hillier-place-spreydon-christchurch-image",
           "text_placement": "compare-34-hillier-place-spreydon-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-34-hillier-place-spreydon-christchurch&\")]/following-sibling::p[2]",
@@ -6169,8 +6169,8 @@
           "city": "Auckland",
           "suburb": "Manurewa, Auckland",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08d453a3cd4aa5bd25ba6b_6b08d379d71a5d5d7229ea0b_6-8-lyndon-place-manurewa-auckland-hero.jpeg",
-          "price": "$559,000\u2013$699,000",
-          "specs": "2\u20133 beds \u00b7 2\u20132.5 baths \u00b7 Parking options vary by home",
+          "price": "$559,000–$699,000",
+          "specs": "2–3 beds · 2–2.5 baths · Parking options vary by home",
           "image_placement": "compare-6-8-lyndon-place-manurewa-auckland-image",
           "text_placement": "compare-6-8-lyndon-place-manurewa-auckland",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-6-8-lyndon-place-manurewa-auckland&\")]/following-sibling::p[2]",
@@ -6193,7 +6193,7 @@
       "financial_metrics": [
         [
           "Expected weekly rent",
-          "$580\u2013$600",
+          "$580–$600",
           "Rental appraisal range"
         ],
         [
@@ -6203,7 +6203,7 @@
         ],
         [
           "Weekly cash flow",
-          "\u2212$135",
+          "−$135",
           "Estimated weekly shortfall"
         ],
         [
@@ -6215,8 +6215,8 @@
       "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold",
       "current_body_read_run": "20261207T133457Z",
       "latest_external_version_preserved": true,
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current",
       "last_comparison_swap_run": "20261210-warrington-shirley"
     },
@@ -6241,7 +6241,7 @@
       "layouts": [
         {
           "label": "2-bedroom homes",
-          "bathrooms": "2\u20132.5 bathrooms",
+          "bathrooms": "2–2.5 bathrooms",
           "parking": "1 car park / 1 garage",
           "description": "Compare the individual plans and home pricing."
         },
@@ -6259,8 +6259,8 @@
           "city": "Christchurch",
           "suburb": "Christchurch Central, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62a733ede0f57729d3b_email-332-oxford-terrace-christchurch-central-christchurch-df84f57e.jpg",
-          "price": "$629,000\u2013$829,000",
-          "specs": "2 beds \u00b7 1\u20132 baths \u00b7 Parking options vary by home",
+          "price": "$629,000–$829,000",
+          "specs": "2 beds · 1–2 baths · Parking options vary by home",
           "image_placement": "compare-332-oxford-terrace-christchurch-central-christchurch-image",
           "text_placement": "compare-332-oxford-terrace-christchurch-central-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-332-oxford-terrace-christchurch-central-christchurch&\")]/following-sibling::p[2]",
@@ -6273,8 +6273,8 @@
           "city": "Dunedin",
           "suburb": "Andersons Bay, Dunedin",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08d455dca8643b64e97af8_6b08d3ab865191ea459e343b_31-bayfield-road-andersons-bay-dunedin-hero.jpeg",
-          "price": "$615,000\u2013$765,000",
-          "specs": "2\u20133 beds \u00b7 2 baths \u00b7 Parking options vary by home",
+          "price": "$615,000–$765,000",
+          "specs": "2–3 beds · 2 baths · Parking options vary by home",
           "image_placement": "compare-31-bayfield-road-andersons-bay-dunedin-image",
           "text_placement": "compare-31-bayfield-road-andersons-bay-dunedin",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-31-bayfield-road-andersons-bay-dunedin&\")]/following-sibling::p[2]",
@@ -6287,8 +6287,8 @@
           "city": "Hamilton",
           "suburb": "Maeroa, Hamilton",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08d454dca8643b64e97aa3_6b08d3a985746393c2344bff_11-hobson-street-maeroa-hamilton-hero.jpeg",
-          "price": "$599,000\u2013$629,000",
-          "specs": "2 beds \u00b7 2 baths \u00b7 1 car park",
+          "price": "$599,000–$629,000",
+          "specs": "2 beds · 2 baths · 1 car park",
           "image_placement": "compare-11-hobson-street-maeroa-hamilton-image",
           "text_placement": "compare-11-hobson-street-maeroa-hamilton",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-11-hobson-street-maeroa-hamilton&\")]/following-sibling::p[2]",
@@ -6311,17 +6311,17 @@
       "financial_metrics": [
         [
           "Expected weekly rent",
-          "$650\u2013$750",
+          "$650–$750",
           "Rental appraisal range"
         ],
         [
           "Gross yield",
-          "5.07%\u20135.37%",
+          "5.07%–5.37%",
           "Before ownership costs"
         ],
         [
           "Weekly cash flow",
-          "\u2212$188 to \u2212$152",
+          "−$188 to −$152",
           "Estimated weekly shortfall"
         ],
         [
@@ -6333,8 +6333,8 @@
       "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold",
       "current_body_read_run": "20261207T133457Z",
       "latest_external_version_preserved": true,
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current"
     },
     {
@@ -6376,8 +6376,8 @@
           "city": "Auckland",
           "suburb": "Manurewa, Auckland",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08d453a3cd4aa5bd25ba6b_6b08d379d71a5d5d7229ea0b_6-8-lyndon-place-manurewa-auckland-hero.jpeg",
-          "price": "$559,000\u2013$699,000",
-          "specs": "2\u20133 beds \u00b7 2\u20132.5 baths \u00b7 Parking options vary by home",
+          "price": "$559,000–$699,000",
+          "specs": "2–3 beds · 2–2.5 baths · Parking options vary by home",
           "image_placement": "compare-6-8-lyndon-place-manurewa-auckland-image",
           "text_placement": "compare-6-8-lyndon-place-manurewa-auckland",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-6-8-lyndon-place-manurewa-auckland&\")]/following-sibling::p[2]",
@@ -6390,8 +6390,8 @@
           "city": "Auckland",
           "suburb": "Birkdale, Auckland",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08d454dca8643b64e97a9d_6b08d3a91ed22066013f8347_30-seon-place-birkdale-auckland-hero.jpeg",
-          "price": "$650,000\u2013$749,000",
-          "specs": "2 beds \u00b7 1\u20132 baths \u00b7 1 car park",
+          "price": "$650,000–$749,000",
+          "specs": "2 beds · 1–2 baths · 1 car park",
           "image_placement": "compare-30-seon-place-birkdale-auckland-image",
           "text_placement": "compare-30-seon-place-birkdale-auckland",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-30-seon-place-birkdale-auckland&\")]/following-sibling::p[2]",
@@ -6405,7 +6405,7 @@
           "suburb": "Beach Haven, Auckland",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6afe50f473836ad81b4beaf2_22%20Lancaster_1.jpg",
           "price": "$789,000",
-          "specs": "3 beds \u00b7 2 baths \u00b7 1 car park",
+          "specs": "3 beds · 2 baths · 1 car park",
           "image_placement": "compare-22-lancaster-road-beach-haven-auckland-image",
           "text_placement": "compare-22-lancaster-road-beach-haven-auckland",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-22-lancaster-road-beach-haven-auckland&\")]/following-sibling::p[2]",
@@ -6428,17 +6428,17 @@
       "financial_metrics": [
         [
           "Expected weekly rent",
-          "$550\u2013$900",
+          "$550–$900",
           "Rental appraisal range"
         ],
         [
           "Gross yield",
-          "4.95%\u20135.18%",
+          "4.95%–5.18%",
           "Before ownership costs"
         ],
         [
           "Weekly cash flow",
-          "\u2212$238 to \u2212$185",
+          "−$238 to −$185",
           "Estimated weekly shortfall"
         ],
         [
@@ -6450,8 +6450,8 @@
       "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold",
       "current_body_read_run": "20261207T133457Z",
       "latest_external_version_preserved": true,
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current"
     },
     {
@@ -6487,8 +6487,8 @@
           "city": "Christchurch",
           "suburb": "St Albans, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08b6cd70d0cb11b10d16e3_6b08b44aeb1214784634b621_29-berry-street-st-albans-christchurch-thumb.jpeg",
-          "price": "$435,000\u2013$460,000",
-          "specs": "1 beds \u00b7 1 baths \u00b7 No off-street parking",
+          "price": "$435,000–$460,000",
+          "specs": "1 beds · 1 baths · No off-street parking",
           "image_placement": "compare-29-berry-street-st-albans-christchurch-image",
           "text_placement": "compare-29-berry-street-st-albans-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-29-berry-street-st-albans-christchurch&\")]/following-sibling::p[2]",
@@ -6502,7 +6502,7 @@
           "suburb": "Addington, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08b6cc70d0cb11b10d16ae_6b08b44875a8121ef38c28e9_14-whiteleigh-avenue-addington-christchurch-thumb.jpeg",
           "price": "$415,000",
-          "specs": "1 beds \u00b7 1 baths \u00b7 No off-street parking",
+          "specs": "1 beds · 1 baths · No off-street parking",
           "image_placement": "compare-14-whiteleigh-avenue-addington-christchurch-image",
           "text_placement": "compare-14-whiteleigh-avenue-addington-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-14-whiteleigh-avenue-addington-christchurch&\")]/following-sibling::p[2]",
@@ -6515,8 +6515,8 @@
           "city": "Christchurch",
           "suburb": "Spreydon, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62cfb4e54569bdb52d0_email-9-forsyth-street-spreydon-christchurch-005766ff.jpg",
-          "price": "$539,000\u2013$689,000",
-          "specs": "2\u20133 beds \u00b7 1\u20132 baths \u00b7 Parking options vary by home",
+          "price": "$539,000–$689,000",
+          "specs": "2–3 beds · 1–2 baths · Parking options vary by home",
           "image_placement": "compare-9-forsyth-street-spreydon-christchurch-image",
           "text_placement": "compare-9-forsyth-street-spreydon-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-9-forsyth-street-spreydon-christchurch&\")]/following-sibling::p[2]",
@@ -6539,17 +6539,17 @@
       "financial_metrics": [
         [
           "Expected weekly rent",
-          "$440\u2013$500",
+          "$440–$500",
           "Rental appraisal range"
         ],
         [
           "Gross yield",
-          "5.21%\u20135.27%",
+          "5.21%–5.27%",
           "Before ownership costs"
         ],
         [
           "Weekly cash flow",
-          "\u2212$132 to \u2212$127",
+          "−$132 to −$127",
           "Estimated weekly shortfall"
         ],
         [
@@ -6561,8 +6561,8 @@
       "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold",
       "current_body_read_run": "20261207T133457Z",
       "latest_external_version_preserved": true,
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current"
     },
     {
@@ -6598,8 +6598,8 @@
           "city": "Christchurch",
           "suburb": "Spreydon, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62a0a26a9c36fdb1a4f_email-34-hillier-place-spreydon-christchurch-ea709a3e.jpg",
-          "price": "$559,000\u2013$659,000",
-          "specs": "2 beds \u00b7 1\u20132 baths \u00b7 Parking options vary by home",
+          "price": "$559,000–$659,000",
+          "specs": "2 beds · 1–2 baths · Parking options vary by home",
           "image_placement": "compare-34-hillier-place-spreydon-christchurch-image",
           "text_placement": "compare-34-hillier-place-spreydon-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-34-hillier-place-spreydon-christchurch&\")]/following-sibling::p[2]",
@@ -6612,8 +6612,8 @@
           "city": "Christchurch",
           "suburb": "Lincoln, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b04ed80a31d41ba04a7eb13_07_Hope_Drive_front_day.jpg",
-          "price": "$559,000\u2013$769,000",
-          "specs": "2\u20134 beds \u00b7 2 baths \u00b7 Parking options vary by home",
+          "price": "$559,000–$769,000",
+          "specs": "2–4 beds · 2 baths · Parking options vary by home",
           "image_placement": "compare-fitzgerald-lane-lincoln-image",
           "text_placement": "compare-fitzgerald-lane-lincoln",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-fitzgerald-lane-lincoln&\")]/following-sibling::p[2]",
@@ -6626,8 +6626,8 @@
           "city": "Christchurch",
           "suburb": "Spreydon, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62cfb4e54569bdb52d0_email-9-forsyth-street-spreydon-christchurch-005766ff.jpg",
-          "price": "$539,000\u2013$689,000",
-          "specs": "2\u20133 beds \u00b7 1\u20132 baths \u00b7 Parking options vary by home",
+          "price": "$539,000–$689,000",
+          "specs": "2–3 beds · 1–2 baths · Parking options vary by home",
           "image_placement": "compare-9-forsyth-street-spreydon-christchurch-image",
           "text_placement": "compare-9-forsyth-street-spreydon-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-9-forsyth-street-spreydon-christchurch&\")]/following-sibling::p[2]",
@@ -6650,17 +6650,17 @@
       "financial_metrics": [
         [
           "Expected weekly rent",
-          "$550\u2013$570",
+          "$550–$570",
           "Rental appraisal range"
         ],
         [
           "Gross yield",
-          "5.15%\u20135.2%",
+          "5.15%–5.2%",
           "Before ownership costs"
         ],
         [
           "Weekly cash flow",
-          "\u2212$137 to \u2212$132",
+          "−$137 to −$132",
           "Estimated weekly shortfall"
         ],
         [
@@ -6672,8 +6672,8 @@
       "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold",
       "current_body_read_run": "20261207T133457Z",
       "latest_external_version_preserved": true,
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current"
     },
     {
@@ -6709,8 +6709,8 @@
           "city": "Christchurch",
           "suburb": "Addington, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62d66c85cc9c87ed4ee_email-canopy-55-deans-avenue-addington-christchurch-b3de8046.jpg",
-          "price": "$709,000\u2013$1,109,000",
-          "specs": "Townhouse, dual-key and apartment configurations \u00b7 Parking options vary by home",
+          "price": "$709,000–$1,109,000",
+          "specs": "Townhouse, dual-key and apartment configurations · Parking options vary by home",
           "image_placement": "compare-canopy-55-deans-avenue-addington-christchurch-image",
           "text_placement": "compare-canopy-55-deans-avenue-addington-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-canopy-55-deans-avenue-addington-christchurch&\")]/following-sibling::p[2]",
@@ -6723,8 +6723,8 @@
           "city": "Christchurch",
           "suburb": "Spreydon, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08b6cd70d0cb11b10d16d8_6b08b44a90b5cfb1659fc8b4_47-49-wychbury-street-spreydon-christchurch-thumb.jpeg",
-          "price": "$659,000\u2013$759,000",
-          "specs": "2\u20133 beds \u00b7 2 baths \u00b7 Parking options vary by home",
+          "price": "$659,000–$759,000",
+          "specs": "2–3 beds · 2 baths · Parking options vary by home",
           "image_placement": "compare-47-49-wychbury-street-spreydon-christchurch-image",
           "text_placement": "compare-47-49-wychbury-street-spreydon-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-47-49-wychbury-street-spreydon-christchurch&\")]/following-sibling::p[2]",
@@ -6737,8 +6737,8 @@
           "city": "Christchurch",
           "suburb": "Christchurch Central, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62a733ede0f57729d3b_email-332-oxford-terrace-christchurch-central-christchurch-df84f57e.jpg",
-          "price": "$629,000\u2013$829,000",
-          "specs": "2 beds \u00b7 1\u20132 baths \u00b7 Parking options vary by home",
+          "price": "$629,000–$829,000",
+          "specs": "2 beds · 1–2 baths · Parking options vary by home",
           "image_placement": "compare-332-oxford-terrace-christchurch-central-christchurch-image",
           "text_placement": "compare-332-oxford-terrace-christchurch-central-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-332-oxford-terrace-christchurch-central-christchurch&\")]/following-sibling::p[2]",
@@ -6761,17 +6761,17 @@
       "financial_metrics": [
         [
           "Expected weekly rent",
-          "$550\u2013$640",
+          "$550–$640",
           "Rental appraisal range"
         ],
         [
           "Gross yield",
-          "4.48%\u20134.49%",
+          "4.48%–4.49%",
           "Before ownership costs"
         ],
         [
           "Weekly cash flow",
-          "\u2212$234 to \u2212$224",
+          "−$234 to −$224",
           "Estimated weekly shortfall"
         ],
         [
@@ -6783,8 +6783,8 @@
       "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold",
       "current_body_read_run": "20261207T133457Z",
       "latest_external_version_preserved": true,
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current"
     },
     {
@@ -6808,7 +6808,7 @@
       "layouts": [
         {
           "label": "2-bedroom homes",
-          "bathrooms": "1\u20132 bathrooms",
+          "bathrooms": "1–2 bathrooms",
           "parking": "1 car park / 1 garage",
           "description": "Compare the individual plans and home pricing."
         }
@@ -6820,8 +6820,8 @@
           "city": "Christchurch",
           "suburb": "Lincoln, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b04ed80a31d41ba04a7eb13_07_Hope_Drive_front_day.jpg",
-          "price": "$559,000\u2013$769,000",
-          "specs": "2\u20134 beds \u00b7 2 baths \u00b7 Parking options vary by home",
+          "price": "$559,000–$769,000",
+          "specs": "2–4 beds · 2 baths · Parking options vary by home",
           "image_placement": "compare-fitzgerald-lane-lincoln-image",
           "text_placement": "compare-fitzgerald-lane-lincoln",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-fitzgerald-lane-lincoln&\")]/following-sibling::p[2]",
@@ -6834,8 +6834,8 @@
           "city": "Christchurch",
           "suburb": "Riccarton, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62c3ed73ef9a5de3829_email-60-division-street-riccarton-christchurch-afb95711.jpg",
-          "price": "$550,000\u2013$575,000",
-          "specs": "2 beds \u00b7 1.5 baths \u00b7 Parking options vary by home",
+          "price": "$550,000–$575,000",
+          "specs": "2 beds · 1.5 baths · Parking options vary by home",
           "image_placement": "compare-60-division-street-riccarton-christchurch-image",
           "text_placement": "compare-60-division-street-riccarton-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-60-division-street-riccarton-christchurch&\")]/following-sibling::p[2]",
@@ -6848,8 +6848,8 @@
           "city": "Christchurch",
           "suburb": "Shirley",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b187840a97d30c609077a48_6b18782d8fc8b62143d77628_25-shirley-road-shirley-christchurch-thumb.jpeg",
-          "price": "$485,000\u2013$625,000",
-          "specs": "2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park",
+          "price": "$485,000–$625,000",
+          "specs": "2–3 beds · 1–2 baths · 1 off-street car park",
           "image_placement": "compare-shirley-image",
           "text_placement": "compare-shirley",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-shirley&\")]/following-sibling::p[2]",
@@ -6934,17 +6934,17 @@
       "financial_metrics": [
         [
           "Expected weekly rent",
-          "$530\u2013$580",
+          "$530–$580",
           "Rental appraisal range"
         ],
         [
           "Gross yield",
-          "4.6%\u20135.06%",
+          "4.6%–5.06%",
           "Before ownership costs"
         ],
         [
           "Weekly cash flow",
-          "\u2212$203 to \u2212$145",
+          "−$203 to −$145",
           "Estimated weekly shortfall"
         ],
         [
@@ -6956,8 +6956,8 @@
       "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold",
       "current_body_read_run": "20261207T133457Z",
       "latest_external_version_preserved": true,
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current",
       "last_comparison_swap_run": "20261210-warrington-shirley"
     },
@@ -6982,7 +6982,7 @@
       "layouts": [
         {
           "label": "2-bedroom homes",
-          "bathrooms": "1\u20132 bathrooms",
+          "bathrooms": "1–2 bathrooms",
           "parking": "1 car park",
           "description": "Compare the individual plans and home pricing."
         },
@@ -7001,7 +7001,7 @@
           "suburb": "Spreydon, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62c82e9062e043c4b4f_email-46-48-rosebery-street-spreydon-christchurch-3d64f887.jpg",
           "price": "$549,000",
-          "specs": "2 beds \u00b7 2 baths \u00b7 1 car park",
+          "specs": "2 beds · 2 baths · 1 car park",
           "image_placement": "compare-46-48-rosebery-street-spreydon-christchurch-image",
           "text_placement": "compare-46-48-rosebery-street-spreydon-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-46-48-rosebery-street-spreydon-christchurch&\")]/following-sibling::p[2]",
@@ -7015,7 +7015,7 @@
           "suburb": "Shirley, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62b4cac15d5271cc71b_email-44-golf-links-road-shirley-christchurch-d498a1f1.jpg",
           "price": "$539,000",
-          "specs": "2 beds \u00b7 2 baths \u00b7 1 car park",
+          "specs": "2 beds · 2 baths · 1 car park",
           "image_placement": "compare-44-golf-links-road-shirley-christchurch-image",
           "text_placement": "compare-44-golf-links-road-shirley-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-44-golf-links-road-shirley-christchurch&\")]/following-sibling::p[2]",
@@ -7028,8 +7028,8 @@
           "city": "Christchurch",
           "suburb": "Riccarton, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62c3ed73ef9a5de3829_email-60-division-street-riccarton-christchurch-afb95711.jpg",
-          "price": "$550,000\u2013$575,000",
-          "specs": "2 beds \u00b7 1.5 baths \u00b7 Parking options vary by home",
+          "price": "$550,000–$575,000",
+          "specs": "2 beds · 1.5 baths · Parking options vary by home",
           "image_placement": "compare-60-division-street-riccarton-christchurch-image",
           "text_placement": "compare-60-division-street-riccarton-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-60-division-street-riccarton-christchurch&\")]/following-sibling::p[2]",
@@ -7052,17 +7052,17 @@
       "financial_metrics": [
         [
           "Expected weekly rent",
-          "$530\u2013$640",
+          "$530–$640",
           "Rental appraisal range"
         ],
         [
           "Gross yield",
-          "4.51%\u20135.11%",
+          "4.51%–5.11%",
           "Before ownership costs"
         ],
         [
           "Weekly cash flow",
-          "\u2212$252 to \u2212$163",
+          "−$252 to −$163",
           "Estimated weekly shortfall"
         ],
         [
@@ -7074,8 +7074,8 @@
       "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold",
       "current_body_read_run": "20261207T133457Z",
       "latest_external_version_preserved": true,
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current"
     },
     {
@@ -7117,8 +7117,8 @@
           "city": "Christchurch",
           "suburb": "Christchurch Central, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62945ffd9dfc37795c1_email-300-310-manchester-street-christchurch-central-christchurch-226b7c8d.jpg",
-          "price": "$599,000\u2013$1,199,000",
-          "specs": "2\u20134 beds \u00b7 2\u20133 baths \u00b7 Parking options vary by home",
+          "price": "$599,000–$1,199,000",
+          "specs": "2–4 beds · 2–3 baths · Parking options vary by home",
           "image_placement": "compare-300-310-manchester-street-christchurch-central-christchurch-image",
           "text_placement": "compare-300-310-manchester-street-christchurch-central-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-300-310-manchester-street-christchurch-central-christchurch&\")]/following-sibling::p[2]",
@@ -7131,8 +7131,8 @@
           "city": "Christchurch",
           "suburb": "Riccarton, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c6293e98251897c0a89c_email-27-29-kilmarnock-street-riccarton-christchurch-5014a1e3.jpg",
-          "price": "$599,000\u2013$999,000",
-          "specs": "2\u20133 beds \u00b7 2 baths \u00b7 Parking options vary by home",
+          "price": "$599,000–$999,000",
+          "specs": "2–3 beds · 2 baths · Parking options vary by home",
           "image_placement": "compare-27-29-kilmarnock-street-riccarton-christchurch-image",
           "text_placement": "compare-27-29-kilmarnock-street-riccarton-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-27-29-kilmarnock-street-riccarton-christchurch&\")]/following-sibling::p[2]",
@@ -7145,8 +7145,8 @@
           "city": "Christchurch",
           "suburb": "Halswell, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62b45ffd9dfc377960a_email-4-oakridge-street-halswell-christchurch-5f1a57a0.jpg",
-          "price": "$579,000\u2013$629,000",
-          "specs": "2 beds \u00b7 1 baths \u00b7 Parking options vary by home",
+          "price": "$579,000–$629,000",
+          "specs": "2 beds · 1 baths · Parking options vary by home",
           "image_placement": "compare-4-oakridge-street-halswell-christchurch-image",
           "text_placement": "compare-4-oakridge-street-halswell-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-4-oakridge-street-halswell-christchurch&\")]/following-sibling::p[2]",
@@ -7169,17 +7169,17 @@
       "financial_metrics": [
         [
           "Expected weekly rent",
-          "$540\u2013$610",
+          "$540–$610",
           "Rental appraisal range"
         ],
         [
           "Gross yield",
-          "4.1%\u20134.77%",
+          "4.1%–4.77%",
           "Before ownership costs"
         ],
         [
           "Weekly cash flow",
-          "\u2212$288 to \u2212$178",
+          "−$288 to −$178",
           "Estimated weekly shortfall"
         ],
         [
@@ -7191,8 +7191,8 @@
       "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold",
       "current_body_read_run": "20261207T133457Z",
       "latest_external_version_preserved": true,
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current"
     },
     {
@@ -7234,8 +7234,8 @@
           "city": "Christchurch",
           "suburb": "Christchurch Central, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62a733ede0f57729d3b_email-332-oxford-terrace-christchurch-central-christchurch-df84f57e.jpg",
-          "price": "$629,000\u2013$829,000",
-          "specs": "2 beds \u00b7 1\u20132 baths \u00b7 Parking options vary by home",
+          "price": "$629,000–$829,000",
+          "specs": "2 beds · 1–2 baths · Parking options vary by home",
           "image_placement": "compare-332-oxford-terrace-christchurch-central-christchurch-image",
           "text_placement": "compare-332-oxford-terrace-christchurch-central-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-332-oxford-terrace-christchurch-central-christchurch&\")]/following-sibling::p[2]",
@@ -7249,7 +7249,7 @@
           "suburb": "Spreydon, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c6281224c9bc7a0b1ceb_email-138-simeon-street-spreydon-christchurch-11e8a38c.jpg",
           "price": "$699,000",
-          "specs": "3 beds \u00b7 2 baths \u00b7 1 garage",
+          "specs": "3 beds · 2 baths · 1 garage",
           "image_placement": "compare-138-simeon-street-spreydon-christchurch-image",
           "text_placement": "compare-138-simeon-street-spreydon-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-138-simeon-street-spreydon-christchurch&\")]/following-sibling::p[2]",
@@ -7262,8 +7262,8 @@
           "city": "Christchurch",
           "suburb": "Addington, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62d66c85cc9c87ed4ee_email-canopy-55-deans-avenue-addington-christchurch-b3de8046.jpg",
-          "price": "$709,000\u2013$1,109,000",
-          "specs": "Townhouse, dual-key and apartment configurations \u00b7 Parking options vary by home",
+          "price": "$709,000–$1,109,000",
+          "specs": "Townhouse, dual-key and apartment configurations · Parking options vary by home",
           "image_placement": "compare-canopy-55-deans-avenue-addington-christchurch-image",
           "text_placement": "compare-canopy-55-deans-avenue-addington-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-canopy-55-deans-avenue-addington-christchurch&\")]/following-sibling::p[2]",
@@ -7286,17 +7286,17 @@
       "financial_metrics": [
         [
           "Expected weekly rent",
-          "$550\u2013$660",
+          "$550–$660",
           "Rental appraisal range"
         ],
         [
           "Gross yield",
-          "4.46%\u20134.66%",
+          "4.46%–4.66%",
           "Before ownership costs"
         ],
         [
           "Weekly cash flow",
-          "\u2212$249 to \u2212$214",
+          "−$249 to −$214",
           "Estimated weekly shortfall"
         ],
         [
@@ -7308,8 +7308,8 @@
       "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold",
       "current_body_read_run": "20261207T133457Z",
       "latest_external_version_preserved": true,
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current"
     },
     {
@@ -7346,7 +7346,7 @@
           "suburb": "Addington, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08b6cc70d0cb11b10d16ae_6b08b44875a8121ef38c28e9_14-whiteleigh-avenue-addington-christchurch-thumb.jpeg",
           "price": "$415,000",
-          "specs": "1 beds \u00b7 1 baths \u00b7 No off-street parking",
+          "specs": "1 beds · 1 baths · No off-street parking",
           "image_placement": "compare-14-whiteleigh-avenue-addington-christchurch-image",
           "text_placement": "compare-14-whiteleigh-avenue-addington-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-14-whiteleigh-avenue-addington-christchurch&\")]/following-sibling::p[2]",
@@ -7359,8 +7359,8 @@
           "city": "Christchurch",
           "suburb": "Christchurch Central, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62a0a26a9c36fdb19ee_email-300-hereford-street-christchurch-central-christchurch-30dadde7.jpg",
-          "price": "$459,000\u2013$479,000",
-          "specs": "1 beds \u00b7 1 baths \u00b7 No off-street parking",
+          "price": "$459,000–$479,000",
+          "specs": "1 beds · 1 baths · No off-street parking",
           "image_placement": "compare-300-hereford-street-christchurch-central-christchurch-image",
           "text_placement": "compare-300-hereford-street-christchurch-central-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-300-hereford-street-christchurch-central-christchurch&\")]/following-sibling::p[2]",
@@ -7373,8 +7373,8 @@
           "city": "Christchurch",
           "suburb": "Spreydon, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62cfb4e54569bdb52d0_email-9-forsyth-street-spreydon-christchurch-005766ff.jpg",
-          "price": "$539,000\u2013$689,000",
-          "specs": "2\u20133 beds \u00b7 1\u20132 baths \u00b7 Parking options vary by home",
+          "price": "$539,000–$689,000",
+          "specs": "2–3 beds · 1–2 baths · Parking options vary by home",
           "image_placement": "compare-9-forsyth-street-spreydon-christchurch-image",
           "text_placement": "compare-9-forsyth-street-spreydon-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-9-forsyth-street-spreydon-christchurch&\")]/following-sibling::p[2]",
@@ -7397,17 +7397,17 @@
       "financial_metrics": [
         [
           "Expected weekly rent",
-          "$450\u2013$520",
+          "$450–$520",
           "Rental appraisal range"
         ],
         [
           "Gross yield",
-          "5.65%\u20135.68%",
+          "5.65%–5.68%",
           "Before ownership costs"
         ],
         [
           "Weekly cash flow",
-          "\u2212$84",
+          "−$84",
           "Estimated weekly shortfall"
         ],
         [
@@ -7419,8 +7419,8 @@
       "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold",
       "current_body_read_run": "20261207T133457Z",
       "latest_external_version_preserved": true,
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current"
     },
     {
@@ -7456,8 +7456,8 @@
           "city": "Christchurch",
           "suburb": "Halswell, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62b45ffd9dfc377960a_email-4-oakridge-street-halswell-christchurch-5f1a57a0.jpg",
-          "price": "$579,000\u2013$629,000",
-          "specs": "2 beds \u00b7 1 baths \u00b7 Parking options vary by home",
+          "price": "$579,000–$629,000",
+          "specs": "2 beds · 1 baths · Parking options vary by home",
           "image_placement": "compare-4-oakridge-street-halswell-christchurch-image",
           "text_placement": "compare-4-oakridge-street-halswell-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-4-oakridge-street-halswell-christchurch&\")]/following-sibling::p[2]",
@@ -7470,8 +7470,8 @@
           "city": "Christchurch",
           "suburb": "Shirley",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b187840a97d30c609077a48_6b18782d8fc8b62143d77628_25-shirley-road-shirley-christchurch-thumb.jpeg",
-          "price": "$485,000\u2013$625,000",
-          "specs": "2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park",
+          "price": "$485,000–$625,000",
+          "specs": "2–3 beds · 1–2 baths · 1 off-street car park",
           "image_placement": "compare-shirley-image",
           "text_placement": "compare-shirley",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-shirley&\")]/following-sibling::p[2]",
@@ -7547,7 +7547,7 @@
           "suburb": "Fenton Park, Rotorua",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6ab598c1353882066ce16d9a_Render-1-Lower-Res-scaled.jpg",
           "price": "$565,000",
-          "specs": "2 beds \u00b7 1 baths \u00b7 1 car park",
+          "specs": "2 beds · 1 baths · 1 car park",
           "image_placement": "compare-11-kain-avenue-fenton-park-rotorua-image",
           "text_placement": "compare-11-kain-avenue-fenton-park-rotorua",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-11-kain-avenue-fenton-park-rotorua&\")]/following-sibling::p[2]",
@@ -7570,7 +7570,7 @@
       "financial_metrics": [
         [
           "Expected weekly rent",
-          "$570\u2013$620",
+          "$570–$620",
           "Rental appraisal range"
         ],
         [
@@ -7580,7 +7580,7 @@
         ],
         [
           "Weekly cash flow",
-          "\u2212$86",
+          "−$86",
           "Estimated weekly shortfall"
         ],
         [
@@ -7592,8 +7592,8 @@
       "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold",
       "current_body_read_run": "20261207T133457Z",
       "latest_external_version_preserved": true,
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current",
       "last_comparison_swap_run": "20261210-warrington-shirley"
     },
@@ -7637,7 +7637,7 @@
           "suburb": "Beach Haven, Auckland",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6afe50f473836ad81b4beaf2_22%20Lancaster_1.jpg",
           "price": "$789,000",
-          "specs": "3 beds \u00b7 2 baths \u00b7 1 car park",
+          "specs": "3 beds · 2 baths · 1 car park",
           "image_placement": "compare-22-lancaster-road-beach-haven-auckland-image",
           "text_placement": "compare-22-lancaster-road-beach-haven-auckland",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-22-lancaster-road-beach-haven-auckland&\")]/following-sibling::p[2]",
@@ -7651,7 +7651,7 @@
           "suburb": "Tuakau, Auckland",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6aebd7c40b5c8516bbaa831e_Lot%2017,%20main%20image.jpg",
           "price": "$824,000",
-          "specs": "3 beds \u00b7 2 baths \u00b7 2 garage",
+          "specs": "3 beds · 2 baths · 2 garage",
           "image_placement": "compare-lot-17-aarts-estate-tuakau-auckland-image",
           "text_placement": "compare-lot-17-aarts-estate-tuakau-auckland",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-lot-17-aarts-estate-tuakau-auckland&\")]/following-sibling::p[2]",
@@ -7665,7 +7665,7 @@
           "suburb": "Tuakau, Auckland",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6aebd7e5148acc377b20cff8_Lot%2018,%20main%20image.jpg",
           "price": "$860,000",
-          "specs": "4 beds \u00b7 2 baths \u00b7 1 garage",
+          "specs": "4 beds · 2 baths · 1 garage",
           "image_placement": "compare-lot-18-aarts-estate-tuakau-auckland-image",
           "text_placement": "compare-lot-18-aarts-estate-tuakau-auckland",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-lot-18-aarts-estate-tuakau-auckland&\")]/following-sibling::p[2]",
@@ -7688,17 +7688,17 @@
       "financial_metrics": [
         [
           "Expected weekly rent",
-          "$730\u2013$930",
+          "$730–$930",
           "Rental appraisal range"
         ],
         [
           "Gross yield",
-          "4.5%\u20135.07%",
+          "4.5%–5.07%",
           "Before ownership costs"
         ],
         [
           "Weekly cash flow",
-          "\u2212$158 to \u2212$255",
+          "−$158 to −$255",
           "Estimated weekly shortfall"
         ],
         [
@@ -7710,8 +7710,8 @@
       "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold",
       "current_body_read_run": "20261207T133457Z",
       "latest_external_version_preserved": true,
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current"
     },
     {
@@ -7747,8 +7747,8 @@
           "city": "Christchurch",
           "suburb": "Shirley",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b187840a97d30c609077a48_6b18782d8fc8b62143d77628_25-shirley-road-shirley-christchurch-thumb.jpeg",
-          "price": "$485,000\u2013$625,000",
-          "specs": "2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park",
+          "price": "$485,000–$625,000",
+          "specs": "2–3 beds · 1–2 baths · 1 off-street car park",
           "image_placement": "compare-shirley-image",
           "text_placement": "compare-shirley",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-shirley&\")]/following-sibling::p[2]",
@@ -7823,8 +7823,8 @@
           "city": "Christchurch",
           "suburb": "Spreydon, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62a0a26a9c36fdb1a4f_email-34-hillier-place-spreydon-christchurch-ea709a3e.jpg",
-          "price": "$559,000\u2013$659,000",
-          "specs": "2 beds \u00b7 1\u20132 baths \u00b7 Parking options vary by home",
+          "price": "$559,000–$659,000",
+          "specs": "2 beds · 1–2 baths · Parking options vary by home",
           "image_placement": "compare-34-hillier-place-spreydon-christchurch-image",
           "text_placement": "compare-34-hillier-place-spreydon-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-34-hillier-place-spreydon-christchurch&\")]/following-sibling::p[2]",
@@ -7837,8 +7837,8 @@
           "city": "Christchurch",
           "suburb": "Christchurch Central, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62945ffd9dfc37795c1_email-300-310-manchester-street-christchurch-central-christchurch-226b7c8d.jpg",
-          "price": "$599,000\u2013$1,199,000",
-          "specs": "2\u20134 beds \u00b7 2\u20133 baths \u00b7 Parking options vary by home",
+          "price": "$599,000–$1,199,000",
+          "specs": "2–4 beds · 2–3 baths · Parking options vary by home",
           "image_placement": "compare-300-310-manchester-street-christchurch-central-christchurch-image",
           "text_placement": "compare-300-310-manchester-street-christchurch-central-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-300-310-manchester-street-christchurch-central-christchurch&\")]/following-sibling::p[2]",
@@ -7861,17 +7861,17 @@
       "financial_metrics": [
         [
           "Expected weekly rent",
-          "$550\u2013$690",
+          "$550–$690",
           "Rental appraisal range"
         ],
         [
           "Gross yield",
-          "5.07%\u20135.21%",
+          "5.07%–5.21%",
           "Before ownership costs"
         ],
         [
           "Weekly cash flow",
-          "\u2212$130 to \u2212$119",
+          "−$130 to −$119",
           "Estimated weekly shortfall"
         ],
         [
@@ -7883,8 +7883,8 @@
       "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold",
       "current_body_read_run": "20261207T133457Z",
       "latest_external_version_preserved": true,
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current",
       "last_comparison_swap_run": "20261210-warrington-shirley"
     },
@@ -7921,8 +7921,8 @@
           "city": "Christchurch",
           "suburb": "Spreydon, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62a0a26a9c36fdb1a4f_email-34-hillier-place-spreydon-christchurch-ea709a3e.jpg",
-          "price": "$559,000\u2013$659,000",
-          "specs": "2 beds \u00b7 1\u20132 baths \u00b7 Parking options vary by home",
+          "price": "$559,000–$659,000",
+          "specs": "2 beds · 1–2 baths · Parking options vary by home",
           "image_placement": "compare-34-hillier-place-spreydon-christchurch-image",
           "text_placement": "compare-34-hillier-place-spreydon-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-34-hillier-place-spreydon-christchurch&\")]/following-sibling::p[2]",
@@ -7934,8 +7934,8 @@
           "city": "Christchurch",
           "suburb": "Halswell, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62b45ffd9dfc377960a_email-4-oakridge-street-halswell-christchurch-5f1a57a0.jpg",
-          "price": "$579,000\u2013$629,000",
-          "specs": "2 beds \u00b7 1 baths \u00b7 Parking options vary by home",
+          "price": "$579,000–$629,000",
+          "specs": "2 beds · 1 baths · Parking options vary by home",
           "image_placement": "compare-4-oakridge-street-halswell-christchurch-image",
           "text_placement": "compare-4-oakridge-street-halswell-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-4-oakridge-street-halswell-christchurch&\")]/following-sibling::p[2]",
@@ -7947,8 +7947,8 @@
           "city": "Christchurch",
           "suburb": "Lincoln, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b04ed80a31d41ba04a7eb13_07_Hope_Drive_front_day.jpg",
-          "price": "$559,000\u2013$769,000",
-          "specs": "2\u20134 beds \u00b7 2 baths \u00b7 Parking options vary by home",
+          "price": "$559,000–$769,000",
+          "specs": "2–4 beds · 2 baths · Parking options vary by home",
           "image_placement": "compare-fitzgerald-lane-lincoln-image",
           "text_placement": "compare-fitzgerald-lane-lincoln",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-fitzgerald-lane-lincoln&\")]/following-sibling::p[2]",
@@ -7970,17 +7970,17 @@
       "financial_metrics": [
         [
           "Expected weekly rent",
-          "$510\u2013$590",
+          "$510–$590",
           "Rental appraisal range"
         ],
         [
           "Gross yield",
-          "4.83%\u20135.08%",
+          "4.83%–5.08%",
           "Before ownership costs"
         ],
         [
           "Weekly cash flow",
-          "\u2212$156 to \u2212$130",
+          "−$156 to −$130",
           "Estimated weekly shortfall"
         ],
         [
@@ -8000,7 +8000,7 @@
     },
     {
       "id": "3992739000251769061",
-      "name": "Enquiry - 46\u201348 Rosebery Street - Investor",
+      "name": "Enquiry - 46–48 Rosebery Street - Investor",
       "subject": "46-48 Rosebery Street, Christchurch | Investment Inquiry",
       "folder": {
         "name": "Dans Folder",
@@ -8031,8 +8031,8 @@
           "city": "Christchurch",
           "suburb": "Spreydon, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62cfb4e54569bdb52d0_email-9-forsyth-street-spreydon-christchurch-005766ff.jpg",
-          "price": "$539,000\u2013$689,000",
-          "specs": "2\u20133 beds \u00b7 1\u20132 baths \u00b7 Parking options vary by home",
+          "price": "$539,000–$689,000",
+          "specs": "2–3 beds · 1–2 baths · Parking options vary by home",
           "image_placement": "compare-9-forsyth-street-spreydon-christchurch-image",
           "text_placement": "compare-9-forsyth-street-spreydon-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-9-forsyth-street-spreydon-christchurch&\")]/following-sibling::p[2]",
@@ -8046,7 +8046,7 @@
           "suburb": "Shirley, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62b4cac15d5271cc71b_email-44-golf-links-road-shirley-christchurch-d498a1f1.jpg",
           "price": "$539,000",
-          "specs": "2 beds \u00b7 2 baths \u00b7 1 car park",
+          "specs": "2 beds · 2 baths · 1 car park",
           "image_placement": "compare-44-golf-links-road-shirley-christchurch-image",
           "text_placement": "compare-44-golf-links-road-shirley-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-44-golf-links-road-shirley-christchurch&\")]/following-sibling::p[2]",
@@ -8059,8 +8059,8 @@
           "city": "Christchurch",
           "suburb": "Riccarton, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62c3ed73ef9a5de3829_email-60-division-street-riccarton-christchurch-afb95711.jpg",
-          "price": "$550,000\u2013$575,000",
-          "specs": "2 beds \u00b7 1.5 baths \u00b7 Parking options vary by home",
+          "price": "$550,000–$575,000",
+          "specs": "2 beds · 1.5 baths · Parking options vary by home",
           "image_placement": "compare-60-division-street-riccarton-christchurch-image",
           "text_placement": "compare-60-division-street-riccarton-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-60-division-street-riccarton-christchurch&\")]/following-sibling::p[2]",
@@ -8083,17 +8083,17 @@
       "financial_metrics": [
         [
           "Expected weekly rent",
-          "$540\u2013$560",
+          "$540–$560",
           "Rental appraisal range"
         ],
         [
           "Gross yield",
-          "5.12%\u20135.21%",
+          "5.12%–5.21%",
           "Before ownership costs"
         ],
         [
           "Weekly cash flow",
-          "\u2212$142 to \u2212$133",
+          "−$142 to −$133",
           "Estimated weekly shortfall"
         ],
         [
@@ -8105,8 +8105,8 @@
       "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold",
       "current_body_read_run": "20261207T133457Z",
       "latest_external_version_preserved": true,
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current"
     },
     {
@@ -8142,8 +8142,8 @@
           "city": "Christchurch",
           "suburb": "Spreydon, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62cfb4e54569bdb52d0_email-9-forsyth-street-spreydon-christchurch-005766ff.jpg",
-          "price": "$539,000\u2013$689,000",
-          "specs": "2\u20133 beds \u00b7 1\u20132 baths \u00b7 Parking options vary by home",
+          "price": "$539,000–$689,000",
+          "specs": "2–3 beds · 1–2 baths · Parking options vary by home",
           "image_placement": "compare-9-forsyth-street-spreydon-christchurch-image",
           "text_placement": "compare-9-forsyth-street-spreydon-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-9-forsyth-street-spreydon-christchurch&\")]/following-sibling::p[2]",
@@ -8157,7 +8157,7 @@
           "suburb": "Spreydon, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62c82e9062e043c4b4f_email-46-48-rosebery-street-spreydon-christchurch-3d64f887.jpg",
           "price": "$549,000",
-          "specs": "2 beds \u00b7 2 baths \u00b7 1 car park",
+          "specs": "2 beds · 2 baths · 1 car park",
           "image_placement": "compare-46-48-rosebery-street-spreydon-christchurch-image",
           "text_placement": "compare-46-48-rosebery-street-spreydon-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-46-48-rosebery-street-spreydon-christchurch&\")]/following-sibling::p[2]",
@@ -8170,8 +8170,8 @@
           "city": "Christchurch",
           "suburb": "Riccarton, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62c3ed73ef9a5de3829_email-60-division-street-riccarton-christchurch-afb95711.jpg",
-          "price": "$550,000\u2013$575,000",
-          "specs": "2 beds \u00b7 1.5 baths \u00b7 Parking options vary by home",
+          "price": "$550,000–$575,000",
+          "specs": "2 beds · 1.5 baths · Parking options vary by home",
           "image_placement": "compare-60-division-street-riccarton-christchurch-image",
           "text_placement": "compare-60-division-street-riccarton-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-60-division-street-riccarton-christchurch&\")]/following-sibling::p[2]",
@@ -8194,7 +8194,7 @@
       "financial_metrics": [
         [
           "Expected weekly rent",
-          "$530\u2013$560",
+          "$530–$560",
           "Rental appraisal range"
         ],
         [
@@ -8204,7 +8204,7 @@
         ],
         [
           "Weekly cash flow",
-          "\u2212$124",
+          "−$124",
           "Estimated weekly shortfall"
         ],
         [
@@ -8216,8 +8216,8 @@
       "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold",
       "current_body_read_run": "20261207T133457Z",
       "latest_external_version_preserved": true,
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current"
     },
     {
@@ -8259,8 +8259,8 @@
           "city": "Auckland",
           "suburb": "Mangere Bridge, Auckland",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08b6cd70d0cb11b10d16d0_6b08b44aaa4360eb8810e877_114-coronation-road-mangere-bridge-auckland-thumb.jpeg",
-          "price": "$589,000\u2013$879,000",
-          "specs": "2\u20134 beds \u00b7 1.5\u20133 baths \u00b7 Parking options vary by home",
+          "price": "$589,000–$879,000",
+          "specs": "2–4 beds · 1.5–3 baths · Parking options vary by home",
           "image_placement": "compare-114-coronation-road-mangere-bridge-auckland-image",
           "text_placement": "compare-114-coronation-road-mangere-bridge-auckland",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-114-coronation-road-mangere-bridge-auckland&\")]/following-sibling::p[2]",
@@ -8273,8 +8273,8 @@
           "city": "Auckland",
           "suburb": "Birkdale, Auckland",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08d454dca8643b64e97a9d_6b08d3a91ed22066013f8347_30-seon-place-birkdale-auckland-hero.jpeg",
-          "price": "$650,000\u2013$749,000",
-          "specs": "2 beds \u00b7 1\u20132 baths \u00b7 1 car park",
+          "price": "$650,000–$749,000",
+          "specs": "2 beds · 1–2 baths · 1 car park",
           "image_placement": "compare-30-seon-place-birkdale-auckland-image",
           "text_placement": "compare-30-seon-place-birkdale-auckland",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-30-seon-place-birkdale-auckland&\")]/following-sibling::p[2]",
@@ -8288,7 +8288,7 @@
           "suburb": "Beach Haven, Auckland",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6afe50f473836ad81b4beaf2_22%20Lancaster_1.jpg",
           "price": "$789,000",
-          "specs": "3 beds \u00b7 2 baths \u00b7 1 car park",
+          "specs": "3 beds · 2 baths · 1 car park",
           "image_placement": "compare-22-lancaster-road-beach-haven-auckland-image",
           "text_placement": "compare-22-lancaster-road-beach-haven-auckland",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-22-lancaster-road-beach-haven-auckland&\")]/following-sibling::p[2]",
@@ -8311,17 +8311,17 @@
       "financial_metrics": [
         [
           "Expected weekly rent",
-          "$610\u2013$710",
+          "$610–$710",
           "Rental appraisal range"
         ],
         [
           "Gross yield",
-          "5.25%\u20135.61%",
+          "5.25%–5.61%",
           "Before ownership costs"
         ],
         [
           "Weekly cash flow",
-          "\u2212$112 to \u2212$73",
+          "−$112 to −$73",
           "Estimated weekly shortfall"
         ],
         [
@@ -8333,8 +8333,8 @@
       "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold",
       "current_body_read_run": "20261207T133457Z",
       "latest_external_version_preserved": true,
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current"
     },
     {
@@ -8364,7 +8364,7 @@
         },
         {
           "label": "3-bedroom homes",
-          "bathrooms": "2\u20133 bathrooms",
+          "bathrooms": "2–3 bathrooms",
           "parking": "1 garage / 1 car park",
           "description": "Compare the individual plans and home pricing."
         },
@@ -8382,8 +8382,8 @@
           "city": "Christchurch",
           "suburb": "Riccarton, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c6293e98251897c0a89c_email-27-29-kilmarnock-street-riccarton-christchurch-5014a1e3.jpg",
-          "price": "$599,000\u2013$999,000",
-          "specs": "2\u20133 beds \u00b7 2 baths \u00b7 Parking options vary by home",
+          "price": "$599,000–$999,000",
+          "specs": "2–3 beds · 2 baths · Parking options vary by home",
           "image_placement": "compare-27-29-kilmarnock-street-riccarton-christchurch-image",
           "text_placement": "compare-27-29-kilmarnock-street-riccarton-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-27-29-kilmarnock-street-riccarton-christchurch&\")]/following-sibling::p[2]",
@@ -8396,8 +8396,8 @@
           "city": "Christchurch",
           "suburb": "Halswell, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62b45ffd9dfc377960a_email-4-oakridge-street-halswell-christchurch-5f1a57a0.jpg",
-          "price": "$579,000\u2013$629,000",
-          "specs": "2 beds \u00b7 1 baths \u00b7 Parking options vary by home",
+          "price": "$579,000–$629,000",
+          "specs": "2 beds · 1 baths · Parking options vary by home",
           "image_placement": "compare-4-oakridge-street-halswell-christchurch-image",
           "text_placement": "compare-4-oakridge-street-halswell-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-4-oakridge-street-halswell-christchurch&\")]/following-sibling::p[2]",
@@ -8410,8 +8410,8 @@
           "city": "Christchurch",
           "suburb": "Shirley",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b187840a97d30c609077a48_6b18782d8fc8b62143d77628_25-shirley-road-shirley-christchurch-thumb.jpeg",
-          "price": "$485,000\u2013$625,000",
-          "specs": "2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park",
+          "price": "$485,000–$625,000",
+          "specs": "2–3 beds · 1–2 baths · 1 off-street car park",
           "image_placement": "compare-shirley-image",
           "text_placement": "compare-shirley",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-shirley&\")]/following-sibling::p[2]",
@@ -8496,17 +8496,17 @@
       "financial_metrics": [
         [
           "Expected weekly rent",
-          "$530\u2013$750",
+          "$530–$750",
           "Rental appraisal range"
         ],
         [
           "Gross yield",
-          "3.49%\u20134.62%",
+          "3.49%–4.62%",
           "Before ownership costs"
         ],
         [
           "Weekly cash flow",
-          "\u2212$433 to \u2212$177",
+          "−$433 to −$177",
           "Estimated weekly shortfall"
         ],
         [
@@ -8518,8 +8518,8 @@
       "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold",
       "current_body_read_run": "20261207T133457Z",
       "latest_external_version_preserved": true,
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current",
       "last_comparison_swap_run": "20261210-warrington-shirley"
     },
@@ -8568,8 +8568,8 @@
           "city": "Christchurch",
           "suburb": "Spreydon, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62a0a26a9c36fdb1a4f_email-34-hillier-place-spreydon-christchurch-ea709a3e.jpg",
-          "price": "$559,000\u2013$659,000",
-          "specs": "2 beds \u00b7 1\u20132 baths \u00b7 Parking options vary by home",
+          "price": "$559,000–$659,000",
+          "specs": "2 beds · 1–2 baths · Parking options vary by home",
           "image_placement": "compare-34-hillier-place-spreydon-christchurch-image",
           "text_placement": "compare-34-hillier-place-spreydon-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-34-hillier-place-spreydon-christchurch&\")]/following-sibling::p[2]",
@@ -8582,8 +8582,8 @@
           "city": "Christchurch",
           "suburb": "Riccarton, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62c3ed73ef9a5de3829_email-60-division-street-riccarton-christchurch-afb95711.jpg",
-          "price": "$550,000\u2013$575,000",
-          "specs": "2 beds \u00b7 1.5 baths \u00b7 Parking options vary by home",
+          "price": "$550,000–$575,000",
+          "specs": "2 beds · 1.5 baths · Parking options vary by home",
           "image_placement": "compare-60-division-street-riccarton-christchurch-image",
           "text_placement": "compare-60-division-street-riccarton-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-60-division-street-riccarton-christchurch&\")]/following-sibling::p[2]",
@@ -8596,8 +8596,8 @@
           "city": "Christchurch",
           "suburb": "Shirley",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b187840a97d30c609077a48_6b18782d8fc8b62143d77628_25-shirley-road-shirley-christchurch-thumb.jpeg",
-          "price": "$485,000\u2013$625,000",
-          "specs": "2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park",
+          "price": "$485,000–$625,000",
+          "specs": "2–3 beds · 1–2 baths · 1 off-street car park",
           "image_placement": "compare-shirley-image",
           "text_placement": "compare-shirley",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-shirley&\")]/following-sibling::p[2]",
@@ -8682,7 +8682,7 @@
       "financial_metrics": [
         [
           "Expected weekly rent",
-          "$530\u2013$730",
+          "$530–$730",
           "Rental appraisal range"
         ],
         [
@@ -8692,7 +8692,7 @@
         ],
         [
           "Weekly cash flow",
-          "\u2212$103 to \u2212$95",
+          "−$103 to −$95",
           "Estimated weekly shortfall"
         ],
         [
@@ -8704,8 +8704,8 @@
       "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold",
       "current_body_read_run": "20261207T133457Z",
       "latest_external_version_preserved": true,
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current",
       "last_comparison_swap_run": "20261210-warrington-shirley"
     },
@@ -8748,8 +8748,8 @@
           "city": "Christchurch",
           "suburb": "Christchurch Central, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62945ffd9dfc37795c1_email-300-310-manchester-street-christchurch-central-christchurch-226b7c8d.jpg",
-          "price": "$599,000\u2013$1,199,000",
-          "specs": "2\u20134 beds \u00b7 2\u20133 baths \u00b7 Parking options vary by home",
+          "price": "$599,000–$1,199,000",
+          "specs": "2–4 beds · 2–3 baths · Parking options vary by home",
           "image_placement": "compare-300-310-manchester-street-christchurch-central-christchurch-image",
           "text_placement": "compare-300-310-manchester-street-christchurch-central-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-300-310-manchester-street-christchurch-central-christchurch&\")]/following-sibling::p[2]",
@@ -8762,8 +8762,8 @@
           "city": "Christchurch",
           "suburb": "Halswell, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62b45ffd9dfc377960a_email-4-oakridge-street-halswell-christchurch-5f1a57a0.jpg",
-          "price": "$579,000\u2013$629,000",
-          "specs": "2 beds \u00b7 1 baths \u00b7 Parking options vary by home",
+          "price": "$579,000–$629,000",
+          "specs": "2 beds · 1 baths · Parking options vary by home",
           "image_placement": "compare-4-oakridge-street-halswell-christchurch-image",
           "text_placement": "compare-4-oakridge-street-halswell-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-4-oakridge-street-halswell-christchurch&\")]/following-sibling::p[2]",
@@ -8776,8 +8776,8 @@
           "city": "Christchurch",
           "suburb": "Shirley",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b187840a97d30c609077a48_6b18782d8fc8b62143d77628_25-shirley-road-shirley-christchurch-thumb.jpeg",
-          "price": "$485,000\u2013$625,000",
-          "specs": "2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park",
+          "price": "$485,000–$625,000",
+          "specs": "2–3 beds · 1–2 baths · 1 off-street car park",
           "image_placement": "compare-shirley-image",
           "text_placement": "compare-shirley",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-shirley&\")]/following-sibling::p[2]",
@@ -8862,17 +8862,17 @@
       "financial_metrics": [
         [
           "Expected weekly rent",
-          "$565\u2013$695",
+          "$565–$695",
           "Rental appraisal range"
         ],
         [
           "Gross yield",
-          "3.62%\u20134.9%",
+          "3.62%–4.9%",
           "Before ownership costs"
         ],
         [
           "Weekly cash flow",
-          "\u2212$398 to \u2212$146",
+          "−$398 to −$146",
           "Estimated weekly shortfall"
         ],
         [
@@ -8884,8 +8884,8 @@
       "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold",
       "current_body_read_run": "20261207T133457Z",
       "latest_external_version_preserved": true,
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current",
       "last_comparison_swap_run": "20261210-warrington-shirley"
     },
@@ -8910,13 +8910,13 @@
       "layouts": [
         {
           "label": "2-bedroom homes",
-          "bathrooms": "1\u20131.5 bathrooms",
+          "bathrooms": "1–1.5 bathrooms",
           "parking": "1 car park",
           "description": "Compare the individual plans and home pricing."
         },
         {
           "label": "3-bedroom homes",
-          "bathrooms": "2\u20132.5 bathrooms",
+          "bathrooms": "2–2.5 bathrooms",
           "parking": "1 garage",
           "description": "Compare the individual plans and home pricing."
         }
@@ -8928,8 +8928,8 @@
           "city": "Christchurch",
           "suburb": "Spreydon, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62a0a26a9c36fdb1a4f_email-34-hillier-place-spreydon-christchurch-ea709a3e.jpg",
-          "price": "$559,000\u2013$659,000",
-          "specs": "2 beds \u00b7 1\u20132 baths \u00b7 Parking options vary by home",
+          "price": "$559,000–$659,000",
+          "specs": "2 beds · 1–2 baths · Parking options vary by home",
           "image_placement": "compare-34-hillier-place-spreydon-christchurch-image",
           "text_placement": "compare-34-hillier-place-spreydon-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-34-hillier-place-spreydon-christchurch&\")]/following-sibling::p[2]",
@@ -8942,8 +8942,8 @@
           "city": "Christchurch",
           "suburb": "Lincoln, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b04ed80a31d41ba04a7eb13_07_Hope_Drive_front_day.jpg",
-          "price": "$559,000\u2013$769,000",
-          "specs": "2\u20134 beds \u00b7 2 baths \u00b7 Parking options vary by home",
+          "price": "$559,000–$769,000",
+          "specs": "2–4 beds · 2 baths · Parking options vary by home",
           "image_placement": "compare-fitzgerald-lane-lincoln-image",
           "text_placement": "compare-fitzgerald-lane-lincoln",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-fitzgerald-lane-lincoln&\")]/following-sibling::p[2]",
@@ -8956,8 +8956,8 @@
           "city": "Christchurch",
           "suburb": "Riccarton, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62c3ed73ef9a5de3829_email-60-division-street-riccarton-christchurch-afb95711.jpg",
-          "price": "$550,000\u2013$575,000",
-          "specs": "2 beds \u00b7 1.5 baths \u00b7 Parking options vary by home",
+          "price": "$550,000–$575,000",
+          "specs": "2 beds · 1.5 baths · Parking options vary by home",
           "image_placement": "compare-60-division-street-riccarton-christchurch-image",
           "text_placement": "compare-60-division-street-riccarton-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-60-division-street-riccarton-christchurch&\")]/following-sibling::p[2]",
@@ -8980,17 +8980,17 @@
       "financial_metrics": [
         [
           "Expected weekly rent",
-          "$550\u2013$700",
+          "$550–$700",
           "Rental appraisal range"
         ],
         [
           "Gross yield",
-          "4.69%\u20135.17%",
+          "4.69%–5.17%",
           "Before ownership costs"
         ],
         [
           "Weekly cash flow",
-          "\u2212$183 to \u2212$123",
+          "−$183 to −$123",
           "Estimated weekly shortfall"
         ],
         [
@@ -9002,8 +9002,8 @@
       "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold",
       "current_body_read_run": "20261207T133457Z",
       "latest_external_version_preserved": true,
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current"
     },
     {
@@ -9027,7 +9027,7 @@
       "layouts": [
         {
           "label": "2-bedroom homes",
-          "bathrooms": "1\u20132 bathrooms",
+          "bathrooms": "1–2 bathrooms",
           "parking": "1 car park",
           "description": "Compare the individual plans and home pricing."
         }
@@ -9039,8 +9039,8 @@
           "city": "Auckland",
           "suburb": "Mangere Bridge, Auckland",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08b6cd70d0cb11b10d16d0_6b08b44aaa4360eb8810e877_114-coronation-road-mangere-bridge-auckland-thumb.jpeg",
-          "price": "$589,000\u2013$879,000",
-          "specs": "2\u20134 beds \u00b7 1.5\u20133 baths \u00b7 Parking options vary by home",
+          "price": "$589,000–$879,000",
+          "specs": "2–4 beds · 1.5–3 baths · Parking options vary by home",
           "image_placement": "compare-114-coronation-road-mangere-bridge-auckland-image",
           "text_placement": "compare-114-coronation-road-mangere-bridge-auckland",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-114-coronation-road-mangere-bridge-auckland&\")]/following-sibling::p[2]",
@@ -9053,8 +9053,8 @@
           "city": "Auckland",
           "suburb": "Manurewa, Auckland",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08d453a3cd4aa5bd25ba6b_6b08d379d71a5d5d7229ea0b_6-8-lyndon-place-manurewa-auckland-hero.jpeg",
-          "price": "$559,000\u2013$699,000",
-          "specs": "2\u20133 beds \u00b7 2\u20132.5 baths \u00b7 Parking options vary by home",
+          "price": "$559,000–$699,000",
+          "specs": "2–3 beds · 2–2.5 baths · Parking options vary by home",
           "image_placement": "compare-6-8-lyndon-place-manurewa-auckland-image",
           "text_placement": "compare-6-8-lyndon-place-manurewa-auckland",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-6-8-lyndon-place-manurewa-auckland&\")]/following-sibling::p[2]",
@@ -9068,7 +9068,7 @@
           "suburb": "Beach Haven, Auckland",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6afe50f473836ad81b4beaf2_22%20Lancaster_1.jpg",
           "price": "$789,000",
-          "specs": "3 beds \u00b7 2 baths \u00b7 1 car park",
+          "specs": "3 beds · 2 baths · 1 car park",
           "image_placement": "compare-22-lancaster-road-beach-haven-auckland-image",
           "text_placement": "compare-22-lancaster-road-beach-haven-auckland",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-22-lancaster-road-beach-haven-auckland&\")]/following-sibling::p[2]",
@@ -9091,17 +9091,17 @@
       "financial_metrics": [
         [
           "Expected weekly rent",
-          "$600\u2013$770",
+          "$600–$770",
           "Rental appraisal range"
         ],
         [
           "Gross yield",
-          "4.51%\u20135.11%",
+          "4.51%–5.11%",
           "Before ownership costs"
         ],
         [
           "Weekly cash flow",
-          "\u2212$292 to \u2212$194",
+          "−$292 to −$194",
           "Estimated weekly shortfall"
         ],
         [
@@ -9113,8 +9113,8 @@
       "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold",
       "current_body_read_run": "20261207T133457Z",
       "latest_external_version_preserved": true,
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current"
     },
     {
@@ -9138,7 +9138,7 @@
       "layouts": [
         {
           "label": "2-bedroom homes",
-          "bathrooms": "1\u20132 bathrooms",
+          "bathrooms": "1–2 bathrooms",
           "parking": "1 garage / 1 car park / No off-street parking",
           "description": "Compare the individual plans and home pricing."
         }
@@ -9150,8 +9150,8 @@
           "city": "Christchurch",
           "suburb": "Spreydon, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08b6cd70d0cb11b10d16d8_6b08b44a90b5cfb1659fc8b4_47-49-wychbury-street-spreydon-christchurch-thumb.jpeg",
-          "price": "$659,000\u2013$759,000",
-          "specs": "2\u20133 beds \u00b7 2 baths \u00b7 Parking options vary by home",
+          "price": "$659,000–$759,000",
+          "specs": "2–3 beds · 2 baths · Parking options vary by home",
           "image_placement": "compare-47-49-wychbury-street-spreydon-christchurch-image",
           "text_placement": "compare-47-49-wychbury-street-spreydon-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-47-49-wychbury-street-spreydon-christchurch&\")]/following-sibling::p[2]",
@@ -9164,8 +9164,8 @@
           "city": "Christchurch",
           "suburb": "Christchurch Central, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62945ffd9dfc37795c1_email-300-310-manchester-street-christchurch-central-christchurch-226b7c8d.jpg",
-          "price": "$599,000\u2013$1,199,000",
-          "specs": "2\u20134 beds \u00b7 2\u20133 baths \u00b7 Parking options vary by home",
+          "price": "$599,000–$1,199,000",
+          "specs": "2–4 beds · 2–3 baths · Parking options vary by home",
           "image_placement": "compare-300-310-manchester-street-christchurch-central-christchurch-image",
           "text_placement": "compare-300-310-manchester-street-christchurch-central-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-300-310-manchester-street-christchurch-central-christchurch&\")]/following-sibling::p[2]",
@@ -9178,8 +9178,8 @@
           "city": "Christchurch",
           "suburb": "Riccarton, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c6293e98251897c0a89c_email-27-29-kilmarnock-street-riccarton-christchurch-5014a1e3.jpg",
-          "price": "$599,000\u2013$999,000",
-          "specs": "2\u20133 beds \u00b7 2 baths \u00b7 Parking options vary by home",
+          "price": "$599,000–$999,000",
+          "specs": "2–3 beds · 2 baths · Parking options vary by home",
           "image_placement": "compare-27-29-kilmarnock-street-riccarton-christchurch-image",
           "text_placement": "compare-27-29-kilmarnock-street-riccarton-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-27-29-kilmarnock-street-riccarton-christchurch&\")]/following-sibling::p[2]",
@@ -9202,17 +9202,17 @@
       "financial_metrics": [
         [
           "Expected weekly rent",
-          "$490\u2013$570",
+          "$490–$570",
           "Rental appraisal range"
         ],
         [
           "Gross yield",
-          "3.64%\u20134.45%",
+          "3.64%–4.45%",
           "Before ownership costs"
         ],
         [
           "Weekly cash flow",
-          "\u2212$337 to \u2212$202",
+          "−$337 to −$202",
           "Estimated weekly shortfall"
         ],
         [
@@ -9224,8 +9224,8 @@
       "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold",
       "current_body_read_run": "20261207T133457Z",
       "latest_external_version_preserved": true,
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current"
     },
     {
@@ -9267,8 +9267,8 @@
           "city": "Dunedin",
           "suburb": "Dunedin Central, Dunedin",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08b6cd70d0cb11b10d16f9_6b08b44a6f8be13faa18fe54_204-high-street-dunedin-central-dunedin-thumb.jpeg",
-          "price": "$410,000\u2013$570,000",
-          "specs": "1\u20132 beds \u00b7 1 baths \u00b7 Parking options vary by home",
+          "price": "$410,000–$570,000",
+          "specs": "1–2 beds · 1 baths · Parking options vary by home",
           "image_placement": "compare-204-high-street-dunedin-central-dunedin-image",
           "text_placement": "compare-204-high-street-dunedin-central-dunedin",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-204-high-street-dunedin-central-dunedin&\")]/following-sibling::p[2]",
@@ -9281,8 +9281,8 @@
           "city": "Cambridge",
           "suburb": "Leamington, Cambridge",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6ab1eb5a5909de0e6d4b038e_01.jpg",
-          "price": "$629,000\u2013$769,000",
-          "specs": "2\u20133 beds \u00b7 2\u20132.5 baths \u00b7 Parking options vary by home",
+          "price": "$629,000–$769,000",
+          "specs": "2–3 beds · 2–2.5 baths · Parking options vary by home",
           "image_placement": "compare-296-shakespeare-street-leamington-cambridge-image",
           "text_placement": "compare-296-shakespeare-street-leamington-cambridge",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-296-shakespeare-street-leamington-cambridge&\")]/following-sibling::p[2]",
@@ -9295,8 +9295,8 @@
           "city": "Christchurch",
           "suburb": "Christchurch Central, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62a733ede0f57729d3b_email-332-oxford-terrace-christchurch-central-christchurch-df84f57e.jpg",
-          "price": "$629,000\u2013$829,000",
-          "specs": "2 beds \u00b7 1\u20132 baths \u00b7 Parking options vary by home",
+          "price": "$629,000–$829,000",
+          "specs": "2 beds · 1–2 baths · Parking options vary by home",
           "image_placement": "compare-332-oxford-terrace-christchurch-central-christchurch-image",
           "text_placement": "compare-332-oxford-terrace-christchurch-central-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-332-oxford-terrace-christchurch-central-christchurch&\")]/following-sibling::p[2]",
@@ -9319,17 +9319,17 @@
       "financial_metrics": [
         [
           "Expected weekly rent",
-          "$620\u2013$770",
+          "$620–$770",
           "Rental appraisal range"
         ],
         [
           "Gross yield",
-          "5.13%\u20135.51%",
+          "5.13%–5.51%",
           "Before ownership costs"
         ],
         [
           "Weekly cash flow",
-          "\u2212$130 to \u2212$83",
+          "−$130 to −$83",
           "Estimated weekly shortfall"
         ],
         [
@@ -9341,8 +9341,8 @@
       "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold",
       "current_body_read_run": "20261207T133457Z",
       "latest_external_version_preserved": true,
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current"
     },
     {
@@ -9397,7 +9397,7 @@
           "suburb": "Spreydon, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c6281224c9bc7a0b1ceb_email-138-simeon-street-spreydon-christchurch-11e8a38c.jpg",
           "price": "$699,000",
-          "specs": "3 beds \u00b7 2 baths \u00b7 1 garage",
+          "specs": "3 beds · 2 baths · 1 garage",
           "image_placement": "compare-138-simeon-street-spreydon-christchurch-image",
           "text_placement": "compare-138-simeon-street-spreydon-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-138-simeon-street-spreydon-christchurch&\")]/following-sibling::p[2]",
@@ -9410,8 +9410,8 @@
           "city": "Christchurch",
           "suburb": "Spreydon, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08b6cd70d0cb11b10d16d8_6b08b44a90b5cfb1659fc8b4_47-49-wychbury-street-spreydon-christchurch-thumb.jpeg",
-          "price": "$659,000\u2013$759,000",
-          "specs": "2\u20133 beds \u00b7 2 baths \u00b7 Parking options vary by home",
+          "price": "$659,000–$759,000",
+          "specs": "2–3 beds · 2 baths · Parking options vary by home",
           "image_placement": "compare-47-49-wychbury-street-spreydon-christchurch-image",
           "text_placement": "compare-47-49-wychbury-street-spreydon-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-47-49-wychbury-street-spreydon-christchurch&\")]/following-sibling::p[2]",
@@ -9424,8 +9424,8 @@
           "city": "Christchurch",
           "suburb": "Christchurch Central, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62a733ede0f57729d3b_email-332-oxford-terrace-christchurch-central-christchurch-df84f57e.jpg",
-          "price": "$629,000\u2013$829,000",
-          "specs": "2 beds \u00b7 1\u20132 baths \u00b7 Parking options vary by home",
+          "price": "$629,000–$829,000",
+          "specs": "2 beds · 1–2 baths · Parking options vary by home",
           "image_placement": "compare-332-oxford-terrace-christchurch-central-christchurch-image",
           "text_placement": "compare-332-oxford-terrace-christchurch-central-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-332-oxford-terrace-christchurch-central-christchurch&\")]/following-sibling::p[2]",
@@ -9448,17 +9448,17 @@
       "financial_metrics": [
         [
           "Expected weekly rent",
-          "$500\u2013$1060",
+          "$500–$1060",
           "Rental appraisal range"
         ],
         [
           "Gross yield",
-          "3.6%\u20134.78%",
+          "3.6%–4.78%",
           "Before ownership costs"
         ],
         [
           "Weekly cash flow",
-          "\u2212$358 to \u2212$225",
+          "−$358 to −$225",
           "Estimated weekly shortfall"
         ],
         [
@@ -9470,8 +9470,8 @@
       "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold",
       "current_body_read_run": "20261207T133457Z",
       "latest_external_version_preserved": true,
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current"
     },
     {
@@ -9508,7 +9508,7 @@
           "suburb": "Tuakau, Auckland",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6aebd7c40b5c8516bbaa831e_Lot%2017,%20main%20image.jpg",
           "price": "$824,000",
-          "specs": "3 beds \u00b7 2 baths \u00b7 2 garage",
+          "specs": "3 beds · 2 baths · 2 garage",
           "image_placement": "compare-lot-17-aarts-estate-tuakau-auckland-image",
           "text_placement": "compare-lot-17-aarts-estate-tuakau-auckland",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-lot-17-aarts-estate-tuakau-auckland&\")]/following-sibling::p[2]",
@@ -9522,7 +9522,7 @@
           "suburb": "Tuakau, Auckland",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6aebd7e5148acc377b20cff8_Lot%2018,%20main%20image.jpg",
           "price": "$860,000",
-          "specs": "4 beds \u00b7 2 baths \u00b7 1 garage",
+          "specs": "4 beds · 2 baths · 1 garage",
           "image_placement": "compare-lot-18-aarts-estate-tuakau-auckland-image",
           "text_placement": "compare-lot-18-aarts-estate-tuakau-auckland",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-lot-18-aarts-estate-tuakau-auckland&\")]/following-sibling::p[2]",
@@ -9536,7 +9536,7 @@
           "suburb": "Tuakau, Auckland",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6aed21cc0c1f71787a75b9ce_Lot%2016,%206%20Taiporutu%20Crescent,%20Tuakau.jpg",
           "price": "$866,000",
-          "specs": "4 beds \u00b7 2 baths \u00b7 2 garage",
+          "specs": "4 beds · 2 baths · 2 garage",
           "image_placement": "compare-lot-16-aarts-estate-tuakau-auckland-image",
           "text_placement": "compare-lot-16-aarts-estate-tuakau-auckland",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-lot-16-aarts-estate-tuakau-auckland&\")]/following-sibling::p[2]",
@@ -9559,17 +9559,17 @@
       "financial_metrics": [
         [
           "Expected weekly rent",
-          "$500\u2013$780",
+          "$500–$780",
           "Rental appraisal range"
         ],
         [
           "Gross yield",
-          "4.1%\u20134.5%",
+          "4.1%–4.5%",
           "Before ownership costs"
         ],
         [
           "Weekly cash flow",
-          "\u2212$327 to \u2212$217",
+          "−$327 to −$217",
           "Estimated weekly shortfall"
         ],
         [
@@ -9581,14 +9581,14 @@
       "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold",
       "current_body_read_run": "20261207T133457Z",
       "latest_external_version_preserved": true,
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current"
     },
     {
       "id": "3992739000252749042",
       "name": "Enquiry - 2 Eversley Street - FHB and Owner-Occupier",
-      "subject": "2 Eversley Street, Timaru \u2014 Brochure & Availability.",
+      "subject": "2 Eversley Street, Timaru — Brochure & Availability.",
       "folder": {
         "name": "Dans Folder",
         "id": "3992739000110561098"
@@ -9618,8 +9618,8 @@
           "city": "Christchurch",
           "suburb": "Halswell, Christchurch",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c62b45ffd9dfc377960a_email-4-oakridge-street-halswell-christchurch-5f1a57a0.jpg",
-          "price": "$579,000\u2013$629,000",
-          "specs": "2 beds \u00b7 1 baths \u00b7 Parking options vary by home",
+          "price": "$579,000–$629,000",
+          "specs": "2 beds · 1 baths · Parking options vary by home",
           "image_placement": "compare-4-oakridge-street-halswell-christchurch-image",
           "text_placement": "compare-4-oakridge-street-halswell-christchurch",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-4-oakridge-street-halswell-christchurch&\")]/following-sibling::p[2]",
@@ -9632,8 +9632,8 @@
           "city": "Christchurch",
           "suburb": "Shirley",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b187840a97d30c609077a48_6b18782d8fc8b62143d77628_25-shirley-road-shirley-christchurch-thumb.jpeg",
-          "price": "$485,000\u2013$625,000",
-          "specs": "2\u20133 beds \u00b7 1\u20132 baths \u00b7 1 off-street car park",
+          "price": "$485,000–$625,000",
+          "specs": "2–3 beds · 1–2 baths · 1 off-street car park",
           "image_placement": "compare-shirley-image",
           "text_placement": "compare-shirley",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-shirley&\")]/following-sibling::p[2]",
@@ -9709,7 +9709,7 @@
           "suburb": "Fenton Park, Rotorua",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6ab598c1353882066ce16d9a_Render-1-Lower-Res-scaled.jpg",
           "price": "$565,000",
-          "specs": "2 beds \u00b7 1 baths \u00b7 1 car park",
+          "specs": "2 beds · 1 baths · 1 car park",
           "image_placement": "compare-11-kain-avenue-fenton-park-rotorua-image",
           "text_placement": "compare-11-kain-avenue-fenton-park-rotorua",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-11-kain-avenue-fenton-park-rotorua&\")]/following-sibling::p[2]",
@@ -9731,15 +9731,15 @@
       "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold",
       "current_body_read_run": "20261207T133457Z",
       "latest_external_version_preserved": true,
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current",
       "last_comparison_swap_run": "20261210-warrington-shirley"
     },
     {
       "id": "3992739000252983010",
       "name": "Enquiry - 54 Rutherford Street - FHB and Owner-Occupier",
-      "subject": "54 Rutherford Street, Hamilton \u2014 Brochure & Availability.",
+      "subject": "54 Rutherford Street, Hamilton — Brochure & Availability.",
       "folder": {
         "name": "Dans Folder",
         "id": "3992739000110561098"
@@ -9771,7 +9771,7 @@
           "suburb": "Fairview Downs",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6abaf9400bec50990d5f1378__1_of_5_Render_1.jpg",
           "price": "$599,000",
-          "specs": "2 beds \u00b7 1 bath \u00b7 1 off-street car park",
+          "specs": "2 beds · 1 bath · 1 off-street car park",
           "image_placement": "compare-raymond-image",
           "text_placement": "compare-raymond",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-raymond&\")]/following-sibling::p[2]",
@@ -9784,8 +9784,8 @@
           "city": "Hamilton",
           "suburb": "Forest Lake",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6af15d7b4a099cb198161fe2_EXT_1.jpg",
-          "price": "$599,000\u2013$699,000",
-          "specs": "2\u20133 beds \u00b7 2 baths1 off-street car park",
+          "price": "$599,000–$699,000",
+          "specs": "2–3 beds · 2 baths1 off-street car park",
           "image_placement": "compare-storey-image",
           "text_placement": "compare-storey",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-storey&\")]/following-sibling::p[2]",
@@ -9798,8 +9798,8 @@
           "city": "Hamilton",
           "suburb": "Maeroa",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08d454dca8643b64e97aa3_6b08d3a985746393c2344bff_11-hobson-street-maeroa-hamilton-hero.jpeg",
-          "price": "$599,000\u2013$629,000",
-          "specs": "2 beds \u00b7 2 baths \u00b7 1 off-street car park",
+          "price": "$599,000–$629,000",
+          "specs": "2 beds · 2 baths · 1 off-street car park",
           "image_placement": "compare-hobson-image",
           "text_placement": "compare-hobson",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-hobson&\")]/following-sibling::p[2]",
@@ -9824,14 +9824,14 @@
       "mobile_photo_layout": "full_width_above_details_at_620px",
       "source_review": "runs/20261208T222624Z-enquiry-coverage/rutherford-owner-fact-review.json",
       "purpose": "listing_enquiry",
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current"
     },
     {
       "key": "owner",
       "name": "Enquiry - Vines Estate - FHB and Owner-Occupier",
-      "subject": "Vines Estate, Auckland \u2014 Brochure & Availability.",
+      "subject": "Vines Estate, Auckland — Brochure & Availability.",
       "preheader": "Completed two- and four-bedroom homes in Swanson, with allocated parking and a choice of layouts.",
       "primary_url": "https://www.thepropertyfactory.co.nz/property/vines-estate-swanson-auckland",
       "primary_slug": "vines-estate-swanson-auckland",
@@ -9846,15 +9846,15 @@
           "beds": 2,
           "baths": "1.5",
           "parking": 1,
-          "area": "79\u201388",
-          "copy": "79\u201388m\u00b2 of internal floor area, depending on the home."
+          "area": "79–88",
+          "copy": "79–88m² of internal floor area, depending on the home."
         },
         {
           "beds": 4,
           "baths": "2.5",
           "parking": 2,
-          "area": "134\u2013135",
-          "copy": "134\u2013135m\u00b2 of internal floor area, depending on the home."
+          "area": "134–135",
+          "copy": "134–135m² of internal floor area, depending on the home."
         }
       ],
       "comparisons": [
@@ -9865,8 +9865,8 @@
           "suburb": "Mangere Bridge",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08b6cd70d0cb11b10d16d0_6b08b44aaa4360eb8810e877_114-coronation-road-mangere-bridge-auckland-thumb.jpeg",
           "photo_evidence": "Existing approved Auckland generic exact-property JPEG copy; current live listing image identity retained",
-          "price": "$589,000\u2013$879,000",
-          "specs": "2\u20134 beds \u00b7 1.5\u20133 baths \u00b7 Parking varies by home",
+          "price": "$589,000–$879,000",
+          "specs": "2–4 beds · 1.5–3 baths · Parking varies by home",
           "image_placement": "compare-114-coronation-road-mangere-bridge-auckland-image",
           "text_placement": "compare-114-coronation-road-mangere-bridge-auckland",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-114-coronation-road-mangere-bridge-auckland&\")]/following-sibling::p[2]",
@@ -9879,8 +9879,8 @@
           "suburb": "Manurewa",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11d4e4626083d026e2664f_email-2-william-avenue-cole-place-manurewa-auckland-c50e6457.jpg",
           "photo_evidence": "Existing approved Auckland generic exact-property JPEG copy; current live listing image identity retained",
-          "price": "$539,000\u2013$579,000",
-          "specs": "2 beds \u00b7 1.5 baths \u00b7 1 car park",
+          "price": "$539,000–$579,000",
+          "specs": "2 beds · 1.5 baths · 1 car park",
           "image_placement": "compare-2-william-avenue-cole-place-manurewa-auckland-image",
           "text_placement": "compare-2-william-avenue-cole-place-manurewa-auckland",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-2-william-avenue-cole-place-manurewa-auckland&\")]/following-sibling::p[2]",
@@ -9893,8 +9893,8 @@
           "suburb": "Beach Haven",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11d4e45fdc478024aefcd2_email-82-beach-haven-road-beach-haven-auckland-cf61cb5f.jpg",
           "photo_evidence": "Existing approved Auckland generic exact-property JPEG copy; current live listing image identity retained",
-          "price": "$699,000\u2013$849,000",
-          "specs": "2\u20133 beds \u00b7 2\u20133 baths \u00b7 1 car park",
+          "price": "$699,000–$849,000",
+          "specs": "2–3 beds · 2–3 baths · 1 car park",
           "image_placement": "compare-82-beach-haven-road-beach-haven-auckland-image",
           "text_placement": "compare-82-beach-haven-road-beach-haven-auckland",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-82-beach-haven-road-beach-haven-auckland&\")]/following-sibling::p[2]",
@@ -9924,8 +9924,8 @@
       "source_review": "runs/20261209T021937Z-jess-request/fact-and-copy-review.json",
       "purpose": "listing_enquiry",
       "financial_source": null,
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current"
     },
     {
@@ -9946,15 +9946,15 @@
           "beds": 2,
           "baths": "1.5",
           "parking": 1,
-          "area": "79\u201388",
-          "copy": "79\u201388m\u00b2 of internal floor area, depending on the home."
+          "area": "79–88",
+          "copy": "79–88m² of internal floor area, depending on the home."
         },
         {
           "beds": 4,
           "baths": "2.5",
           "parking": 2,
-          "area": "134\u2013135",
-          "copy": "134\u2013135m\u00b2 of internal floor area, depending on the home."
+          "area": "134–135",
+          "copy": "134–135m² of internal floor area, depending on the home."
         }
       ],
       "comparisons": [
@@ -9965,8 +9965,8 @@
           "suburb": "Mangere Bridge",
           "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6b08b6cd70d0cb11b10d16d0_6b08b44aaa4360eb8810e877_114-coronation-road-mangere-bridge-auckland-thumb.jpeg",
           "photo_evidence": "Existing approved Auckland generic exact-property JPEG copy; current live listing image identity retained",
-          "price": "$589,000\u2013$879,000",
-          "specs": "2\u20134 beds \u00b7 1.5\u20133 baths \u00b7 Parking varies by home",
+          "price": "$589,000–$879,000",
+          "specs": "2–4 beds · 1.5–3 baths · Parking varies by home",
           "image_placement": "compare-114-coronation-road-mangere-bridge-auckland-image",
           "text_placement": "compare-114-coronation-road-mangere-bridge-auckland",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-114-coronation-road-mangere-bridge-auckland&\")]/following-sibling::p[2]",
@@ -9979,8 +9979,8 @@
           "suburb": "Manurewa",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11d4e4626083d026e2664f_email-2-william-avenue-cole-place-manurewa-auckland-c50e6457.jpg",
           "photo_evidence": "Existing approved Auckland generic exact-property JPEG copy; current live listing image identity retained",
-          "price": "$539,000\u2013$579,000",
-          "specs": "2 beds \u00b7 1.5 baths \u00b7 1 car park",
+          "price": "$539,000–$579,000",
+          "specs": "2 beds · 1.5 baths · 1 car park",
           "image_placement": "compare-2-william-avenue-cole-place-manurewa-auckland-image",
           "text_placement": "compare-2-william-avenue-cole-place-manurewa-auckland",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-2-william-avenue-cole-place-manurewa-auckland&\")]/following-sibling::p[2]",
@@ -9993,8 +9993,8 @@
           "suburb": "Beach Haven",
           "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11d4e45fdc478024aefcd2_email-82-beach-haven-road-beach-haven-auckland-cf61cb5f.jpg",
           "photo_evidence": "Existing approved Auckland generic exact-property JPEG copy; current live listing image identity retained",
-          "price": "$699,000\u2013$849,000",
-          "specs": "2\u20133 beds \u00b7 2\u20133 baths \u00b7 1 car park",
+          "price": "$699,000–$849,000",
+          "specs": "2–3 beds · 2–3 baths · 1 car park",
           "image_placement": "compare-82-beach-haven-road-beach-haven-auckland-image",
           "text_placement": "compare-82-beach-haven-road-beach-haven-auckland",
           "price_xpath": "//a[contains(@href,\"utm_content=compare-82-beach-haven-road-beach-haven-auckland&\")]/following-sibling::p[2]",
@@ -10024,8 +10024,8 @@
       "source_review": "runs/20261209T021937Z-jess-request/fact-and-copy-review.json",
       "purpose": "listing_enquiry",
       "financial_source": "No financial metrics published; request details panel only",
-      "last_price_check_run": "20261215T020051Z",
-      "last_price_checked_at": "2026-12-15T02:05:50.483791+00:00",
+      "last_price_check_run": "20261216T193030Z",
+      "last_price_checked_at": "2026-12-16T19:37:56.714259+00:00",
       "last_price_check_state": "verified_current"
     }
   ],

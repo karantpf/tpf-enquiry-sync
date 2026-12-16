@@ -1,0 +1,57 @@
+{
+  "mail_content": "<div class=\"zppage-container\">\n<table class=\"contentOuter\" id=\"contentOuter\" cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"width:100%;border:0px;font-family:Arial, Helvetica, sans-serif;color:rgb(17, 17, 17);font-size:13px;border-collapse:collapse;letter-spacing:normal;text-rendering: optimizeLegibility;background-color:rgb(240, 240, 240);\">\n<tbody>\n<tr>\n<td align=\"center\" class=\"contentmaintd\" style=\"border:0px;padding-top:10px;padding-bottom:20px;\">\n<table class=\"contentInner\" id=\"contentInner\" cellpadding=\"0\" cellspacing=\"0\" width=\"600px\" style=\"width:600px;border:0px;border-collapse:collapse;table-layout:fixed;background-color:rgb(255, 255, 255);\">\n<tbody>\n<tr>\n<td valign=\"top\" style=\"border:0px;word-wrap:break-word;word-break:break-word;\">\n<div class=\"zpcontent-wrapper\" id=\"page-container\">\n<table cellspacing=\"0\" cellpadding=\"0\" style=\"min-width:100%;max-width:100%;table-layout:fixed;border:0px;border-collapse:collapse;\" width=\"100%\">\n<tbody>\n<tr>\n<td class=\"txtsize\" valign=\"top\" style=\"border:0px;\">\n<div class=\"zpelement-wrapper text\">\n<table title=\"\" cellspacing=\"0\" cellpadding=\"0\" style=\"text-rendering: optimizeLegibility;font-size:13px;letter-spacing:normal;font-family:Arial, Helvetica, sans-serif;min-width:100%;max-width:100%;table-layout:fixed;border:0px;border-collapse:collapse;background-color:rgba(0, 0, 0, 0);\" width=\"100%\">\n<tbody>\n<tr>\n<td style=\"word-wrap:break-word;word-break:break-word;border:0px;padding:6px 16px;border-top:0px none rgb(17, 17, 17);border-bottom:0px none rgb(17, 17, 17) ;font-family:Arial, Helvetica, sans-serif\">\n<p style=\"padding: 0px; margin: 0px\"><font size=\"2\">Hi ${!Deals.Contact_Name.First_Name},</font></p><p style=\"padding: 0px; margin: 0px\"><font size=\"2\"><br/></font></p><p style=\"padding: 0px; margin: 0px\"><font size=\"2\">If you require a certificate of insurance, please</font><span style=\"padding: 0px; margin: 0px\">&nbsp;email the insurance broker directly on </span><a href=\"mailto:auckland@ajg.co.nz\" target=\"_blank\" style=\"padding: 0px; margin: 0px; text-decoration: none\">auckland@ajg.co.nz</a>, with<span style=\"padding: 0px; margin: 0px\">&nbsp;“</span><span style=\"padding: 0px; margin: 0px\"><a href=\"https://www.google.com/maps/search/382+Colombo+Street?entry=gmail&amp;source=g\" style=\"padding: 0px; margin: 0px; text-decoration: none\">382 Colombo Street</a> Residents Association” as the reference.</span><font></font></p><p style=\"padding: 0px; margin: 0px\"><span style=\"padding: 0px; margin: 0px\"><br/></span></p><p style=\"padding: 0px; margin: 0px\"><span style=\"padding: 0px; margin: 0px\">I have also attached the Code Compliance Certificate for your reference.&nbsp;</span></p><p style=\"padding: 0px; margin: 0px\"><span style=\"padding: 0px; margin: 0px\"><br/></span></p><p style=\"padding: 0px; margin: 0px\"><span style=\"padding: 0px; margin: 0px\">Please let me know if you have any questions.&nbsp;</span><font></font></p><p style=\"padding: 0px; margin: 0px\"><span style=\"padding: 0px; margin: 0px\"><br/></span></p><p style=\"padding: 0px; margin: 0px\"><span style=\"padding: 0px; margin: 0px\">Kind regards,&nbsp;</span><font></font></p><p style=\"padding: 0px; margin: 0px\"><span style=\"padding: 0px; margin: 0px\"><br/></span></p><p style=\"padding: 0px; margin: 0px\"><span style=\"padding: 0px; margin: 0px\">${!userSignature}</span><font></font></p>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n</td>\n</tr>\n</tbody>\n</table>\n</td>\n</tr>\n</tbody>\n</table>\n</div>",
+  "created_time": "2026-12-14T03:46:43.238Z",
+  "masking": false,
+  "attachments": [
+    {
+      "details": {
+        "file_name": "BCN20256624 - Code Compliance Certificate - APPROVED.PDF",
+        "file_id": "b2f5a0003eff6fe426fc3d2fe7887fefbe6ed9d75dfc704cd511e70ac631f0366277ff7f13d078b7221f99aa38fb3698",
+        "file_size": "308577"
+      },
+      "source": "upload",
+      "type": "static"
+    }
+  ],
+  "subject": "382 Colombo Street - Certificate of Insurance",
+  "inline_images": [],
+  "current_version": 1,
+  "rid": "90741f90-efd5-4bb5-bd1b-65326b8adf0d",
+  "created_by": {
+    "name": "Sadie Hance",
+    "id": "3992739000225603033",
+    "rid": "ada741be-561e-4176-ac79-8d65f4f67ccd"
+  },
+  "content": "{\"contentInnerfontfamily\":\"Arial, Helvetica, sans-serif\",\"isresponsive\":\"true\",\"elemArrays\":[\"wrapper1\"],\"elements\":{\"wrapper1\":{\"bordertopColor\":\"rgb(17, 17, 17)\",\"backgroundColor\":\"rgba(0, 0, 0, 0)\",\"unique_id\":\"243221\",\"classname\":\"text\",\"bordertopStyle\":\"none\",\"borderbottomWidth\":\"0px\",\"html\":\"<p style=\\\"padding: 0px; margin: 0px\\\"><font size=\\\"2\\\">Hi ${!Deals.Contact_Name.First_Name},<\\/font><\\/p><p style=\\\"padding: 0px; margin: 0px\\\"><font size=\\\"2\\\"><br/><\\/font><\\/p><p style=\\\"padding: 0px; margin: 0px\\\"><font size=\\\"2\\\">If you require a certificate of insurance, please<\\/font><span style=\\\"padding: 0px; margin: 0px\\\">&nbsp;email the insurance broker directly on <\\/span><a href=\\\"mailto:auckland@ajg.co.nz\\\" target=\\\"_blank\\\" style=\\\"padding: 0px; margin: 0px; text-decoration: none\\\">auckland@ajg.co.nz<\\/a>, with<span style=\\\"padding: 0px; margin: 0px\\\">&nbsp;\\u201c<\\/span><span style=\\\"padding: 0px; margin: 0px\\\"><a href=\\\"https://www.google.com/maps/search/382+Colombo+Street?entry=gmail&amp;source=g\\\" style=\\\"padding: 0px; margin: 0px; text-decoration: none\\\">382 Colombo Street<\\/a> Residents Association\\u201d as the reference.<\\/span><font><\\/font><\\/p><p style=\\\"padding: 0px; margin: 0px\\\"><span style=\\\"padding: 0px; margin: 0px\\\"><br/><\\/span><\\/p><p style=\\\"padding: 0px; margin: 0px\\\"><span style=\\\"padding: 0px; margin: 0px\\\">I have also attached the Code Compliance Certificate for your reference.&nbsp;<\\/span><\\/p><p style=\\\"padding: 0px; margin: 0px\\\"><span style=\\\"padding: 0px; margin: 0px\\\"><br/><\\/span><\\/p><p style=\\\"padding: 0px; margin: 0px\\\"><span style=\\\"padding: 0px; margin: 0px\\\">Please let me know if you have any questions.&nbsp;<\\/span><font><\\/font><\\/p><p style=\\\"padding: 0px; margin: 0px\\\"><span style=\\\"padding: 0px; margin: 0px\\\"><br/><\\/span><\\/p><p style=\\\"padding: 0px; margin: 0px\\\"><span style=\\\"padding: 0px; margin: 0px\\\">Kind regards,&nbsp;<\\/span><font><\\/font><\\/p><p style=\\\"padding: 0px; margin: 0px\\\"><span style=\\\"padding: 0px; margin: 0px\\\"><br/><\\/span><\\/p><p style=\\\"padding: 0px; margin: 0px\\\"><span style=\\\"padding: 0px; margin: 0px\\\">${!userSignature}<\\/span><font><\\/font><\\/p>\",\"style\":\"padding: 6px 30px; overflow-wrap: break-word; word-break: break-word;\",\"type\":\"text\",\"bordertopWidth\":\"0px\",\"borderbottomStyle\":\"none\",\"borderbottomColor\":\"rgb(17, 17, 17)\"}},\"contentInnerbg\":\"rgb(255, 255, 255)\",\"contentOuterbg\":\"rgb(240, 240, 240)\"}",
+  "modified_time": "2026-12-14T03:46:43.239Z",
+  "folder": {
+    "name": "Sadie Hance's Templates",
+    "id": "3992739000229370017",
+    "rid": "820b1b49-23c8-41ac-baf8-9160ad5ca613"
+  },
+  "content_type": "drag_and_drop_json",
+  "name": "382 Colombo Street - Certificate of Insurance",
+  "last_used_time": "2026-12-14T03:46:58.643Z",
+  "modified_by": {
+    "name": "Sadie Hance",
+    "id": "3992739000225603033",
+    "rid": "ada741be-561e-4176-ac79-8d65f4f67ccd"
+  },
+  "secondary_module": null,
+  "links_present": {
+    "consent_form": false,
+    "unsubscribe": false,
+    "zoho_survey": false,
+    "double_opt_in": false,
+    "data_request": false,
+    "zoho_forms": false,
+    "webinar": false
+  },
+  "id": "3992739000253496262",
+  "category": "static",
+  "primary_module": {
+    "api_name": "Deals",
+    "id": "3992739000000002181"
+  },
+  "favorite": false
+}
