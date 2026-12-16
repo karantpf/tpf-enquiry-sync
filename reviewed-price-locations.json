@@ -137,10 +137,10 @@
       "reviewed_replacements": [
         {
           "field": "content",
-          "before": "$529,000 \u2013 $569,000",
+          "before": "$529,000 – $569,000",
           "count": 1,
           "source_aggregation": "range",
-          "current_quote": "$529,000 \u2013 $569,000"
+          "current_quote": "$529,000 – $569,000"
         },
         {
           "field": "content",
@@ -163,10 +163,10 @@
       "reviewed_replacements": [
         {
           "field": "content",
-          "before": "$509,000 \u2013 $529,000",
+          "before": "$509,000 – $529,000",
           "count": 1,
           "source_aggregation": "range",
-          "current_quote": "$509,000 \u2013 $529,000"
+          "current_quote": "$509,000 – $529,000"
         },
         {
           "field": "content",
@@ -192,7 +192,7 @@
     },
     {
       "id": "3992739000236557083",
-      "scope": "development-wide one-bedroom From price;440\u2013500weekly rental appraisal preserved",
+      "scope": "development-wide one-bedroom From price;440–500weekly rental appraisal preserved",
       "source": "https://www.thepropertyfactory.co.nz/property/300-hereford-street-christchurch-central-christchurch",
       "source_filter": {
         "Status": "unsold (including Under Contract until Sold)"
@@ -244,7 +244,7 @@
     },
     {
       "id": "3992739000246688277",
-      "scope": "Armagh Mews/328\u2013330Armagh: unsold (including Under Contract until Sold) three-bedroom/two-bathroom/garage From price",
+      "scope": "Armagh Mews/328–330Armagh: unsold (including Under Contract until Sold) three-bedroom/two-bathroom/garage From price",
       "source": "https://www.thepropertyfactory.co.nz/property/328-330-armagh-street-christchurch-central-christchurch",
       "source_filter": {
         "Status": "unsold (including Under Contract until Sold)"
@@ -263,7 +263,7 @@
     },
     {
       "id": "3992739000246455089",
-      "scope": "Armagh Mews/328\u2013330Armagh: unsold (including Under Contract until Sold) three-bedroom/two-bathroom/garage From price",
+      "scope": "Armagh Mews/328–330Armagh: unsold (including Under Contract until Sold) three-bedroom/two-bathroom/garage From price",
       "source": "https://www.thepropertyfactory.co.nz/property/328-330-armagh-street-christchurch-central-christchurch",
       "source_filter": {
         "Status": "unsold (including Under Contract until Sold)"
@@ -363,14 +363,14 @@
         {
           "field": "content",
           "current_quote": "$559,000",
-          "context_prefix": "\u2022 Price range: ",
+          "context_prefix": "• Price range: ",
           "count": 1,
           "source_aggregation": "min"
         },
         {
           "field": "content",
           "current_quote": "$769,000",
-          "context_prefix": " \u2013 ",
+          "context_prefix": " – ",
           "count": 1,
           "source_aggregation": "max"
         },
@@ -453,7 +453,7 @@
           "current_quote": "$579,000",
           "source_aggregation": "max",
           "count": 1,
-          "context_prefix": "\u2013",
+          "context_prefix": "–",
           "source_stage": "Stage Two",
           "source_beds": 2
         },
@@ -471,7 +471,7 @@
           "current_quote": "$689,000",
           "source_aggregation": "max",
           "count": 1,
-          "context_prefix": "\u2013",
+          "context_prefix": "–",
           "source_stage": "Stage Two",
           "source_beds": 3
         },
@@ -489,7 +489,7 @@
           "current_quote": "$769,000",
           "source_aggregation": "max",
           "count": 1,
-          "context_prefix": "\u2013",
+          "context_prefix": "–",
           "source_stage": "Stage Two",
           "source_beds": 4
         }
@@ -499,7 +499,7 @@
     },
     {
       "id": "3992739000248248002",
-      "scope": "Featured Homes1\u20133 only,not development699000minimum",
+      "scope": "Featured Homes1–3 only,not development699000minimum",
       "source": "https://www.thepropertyfactory.co.nz/property/245-grange-road-otumoetai-tauranga",
       "editor_capability": "HTML current native design",
       "quotes_are_current_asking_not_rent_or_history": true,
@@ -913,7 +913,7 @@
       "id": "3992739000228627024",
       "scope": "Same exact live property and offered configurations;under-contract prices retained untilSold;non-asking amounts preserved",
       "source": "https://www.thepropertyfactory.co.nz/property/25-cornwall-street-st-albans-christchurch",
-      "editor_capability": "Existing native editor;no conversion or clone permitted;capability to be verified if correction needed",
+      "editor_capability": "blocked NOT_SUPPORTED; fresh native content write rejected and unchanged body verified on 16 December 2026",
       "quotes_are_current_asking_not_rent_or_history": true,
       "reviewed_replacements": [
         {
@@ -1244,6 +1244,33 @@
       ],
       "reviewed_server_modified_time": "2026-12-14T19:32:06.733Z",
       "review_evidence": "runs/20261214T192903Z/haverstock-qa.json"
+    },
+    {
+      "id": "3992739000254028038",
+      "name": "Sam Brooks - Mountain View Update 16.12",
+      "scope": "Exact Stage One Unit 9 asking price and Stage Two three-bedroom comparison",
+      "source": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+      "reviewed_server_modified_time": "2026-12-15T20:43:47.652Z",
+      "review_evidence": "runs/20261216T013133Z/mountain-view-availability.json",
+      "quotes_are_current_asking_not_rent_or_history": true,
+      "reviewed_replacements": [
+        {
+          "field": "content",
+          "current_quote": "$1,050,000",
+          "source_unit": "9",
+          "source_unit_stage": "Stage One",
+          "source_aggregation": "min",
+          "count": 1
+        },
+        {
+          "field": "content",
+          "current_quote": "$1,099,000",
+          "source_stage": "Stage Two",
+          "source_beds": 3,
+          "source_aggregation": "min",
+          "count": 1
+        }
+      ]
     }
   ]
 }
