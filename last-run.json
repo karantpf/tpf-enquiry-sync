@@ -1,18 +1,19 @@
 {
-  "run_id": "20261216T020105Z",
+  "run_id": "20261216T023033Z",
   "run_kind": "slack_reply_check",
   "status": "completed",
-  "checked_at": "2026-12-16T02:01:45.367617+00:00",
+  "checked_at": "2026-12-16T02:31:26.774090+00:00",
   "full_price_audit_performed": false,
   "threads_checked": 12,
   "recent_dm_messages_checked": 30,
-  "canonical_task_comments_checked": 25,
+  "canonical_task_comments_checked": 26,
   "new_verified_replies": 0,
   "edited_verified_replies": 0,
+  "new_task_comments_reviewed": 1,
   "affected_template_ids": [],
   "template_bodies_read": 0,
   "live_sources_checked": 0,
   "template_updates_applied": 0,
   "notification_delivery": [],
-  "review_path": "runs/20261216T020105Z/slack-reply-review.json"
+  "review_path": "runs/20261216T023033Z/slack-reply-review.json"
 }
