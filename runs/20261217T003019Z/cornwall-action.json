@@ -1,0 +1,37 @@
+{
+  "price_template_id": "3992739000228627024",
+  "availability_copy_hold_ids": [
+    "3992739000254028038",
+    "3992739000253005213",
+    "3992739000253554234"
+  ],
+  "prior_range": "$649k–$899k",
+  "verified_live_range": "$649k–$799k",
+  "source_evidence": "runs/20261217T003019Z/cornwall-live.json",
+  "status": "pending_compatible_editor",
+  "snapshot_commit": "03211bd5d72914f6ba4cd3c2045274088fdeb808",
+  "save_response": {
+    "data": {
+      "email_templates": [
+        {
+          "code": "NOT_SUPPORTED",
+          "details": {
+            "api_name": "content_type",
+            "json_path": "$.email_templates[0].content_type"
+          },
+          "message": "api not supported in this version",
+          "status": "error"
+        }
+      ]
+    },
+    "headers": {
+      "content-length": "195",
+      "content-type": "application/json;charset=UTF-8"
+    },
+    "status": "failure",
+    "error_code": "INVALID_ARGUMENT"
+  },
+  "browser_result": "Cloud browser initialization failed before Zoho opened",
+  "unchanged_after_readback": true,
+  "qa_performed": false
+}
