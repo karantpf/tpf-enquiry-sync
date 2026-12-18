@@ -23,7 +23,7 @@
       "property": "2, 4 & 6 Jane Marie Lane, Halswell, Christchurch",
       "checked_at": "2026-12-18T00:22:39.261785+00:00",
       "anchor_verification": "Native XLSX threaded-comment export matched by timestamp and assignee. Re-read row identity and Email Template header in the live sheet.",
-      "state": "awaiting_purpose_confirmation",
+      "state": "saved_and_shared_for_review",
       "audiences": [
         "first-home buyer and owner-occupier",
         "investor"
@@ -31,11 +31,16 @@
       "source": "https://wolfbrook.co.nz/current-projects/2-6-jane-marie-lane-halswell-christchurch",
       "tpf_listing_verified": false,
       "deduplication": "No matching Jane Marie Lane or 678 Cashmere name in prior full metadata inventory, fresh recently modified Zoho templates or fresh draft view.",
-      "zoho_templates_created": [],
+      "zoho_templates_created": [
+        "3992739000253997188",
+        "3992739000253983127"
+      ],
       "sheet_checkbox_value": false,
       "sheet_cells_changed": [],
-      "next_decision": "Confirm enquiry replies or manual salesperson property spotlights.",
-      "evidence": "runs/20261218T002238Z-jane-marie-intake/creation-intake.json"
+      "next_decision": "Confirm the TPF listing and asking price before ticking the sheet or using the drafts.",
+      "evidence": "runs/20261218T002238Z-jane-marie-intake/creation-intake.json",
+      "slack_preview_receipt": "runs/20261218T002452Z-jane-marie-save/slack-preview-receipt.json",
+      "zoho_verification": "runs/20261218T002452Z-jane-marie-save/saved-qa.json"
     }
   }
 }
