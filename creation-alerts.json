@@ -12,6 +12,30 @@
       "report": "deliverables/eversley-rutherford-enquiries/enquiry-coverage-audit.md",
       "updated_at": "2026-12-08T22:44:17.377122+00:00",
       "scope": "Creation/enquiry-purpose coverage only; do not re-alert as price discrepancies"
+    },
+    "doco.orJ46fHBsDi3ci2VajWb7A": {
+      "comment_id": "doco.orJ46fHBsDi3ci2VajWb7A",
+      "comment_modified_at": "2026-12-18T00:18:44.972Z",
+      "author": "Jessica Bielski",
+      "assignee": "karan@thepropertyfactory.co.nz",
+      "spreadsheet_id": "1wDpSazl_W_rFImfKkO4Lp-yyCsxDpjasukpNbZR-B4w",
+      "cell": "Sheet1!K10",
+      "property": "2, 4 & 6 Jane Marie Lane, Halswell, Christchurch",
+      "checked_at": "2026-12-18T00:22:39.261785+00:00",
+      "anchor_verification": "Native XLSX threaded-comment export matched by timestamp and assignee. Re-read row identity and Email Template header in the live sheet.",
+      "state": "awaiting_purpose_confirmation",
+      "audiences": [
+        "first-home buyer and owner-occupier",
+        "investor"
+      ],
+      "source": "https://wolfbrook.co.nz/current-projects/2-6-jane-marie-lane-halswell-christchurch",
+      "tpf_listing_verified": false,
+      "deduplication": "No matching Jane Marie Lane or 678 Cashmere name in prior full metadata inventory, fresh recently modified Zoho templates or fresh draft view.",
+      "zoho_templates_created": [],
+      "sheet_checkbox_value": false,
+      "sheet_cells_changed": [],
+      "next_decision": "Confirm enquiry replies or manual salesperson property spotlights.",
+      "evidence": "runs/20261218T002238Z-jane-marie-intake/creation-intake.json"
     }
   }
 }
