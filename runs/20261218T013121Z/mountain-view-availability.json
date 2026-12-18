@@ -1,0 +1,195 @@
+{
+  "source": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+  "source_checked_at": "2026-12-18T01:32:24.558487+00:00",
+  "stages": {
+    "Stage One": {
+      "published_statuses": {
+        "Available": 2,
+        "Under Contract": 7,
+        "Sold": 14
+      },
+      "unsold": 9,
+      "available_rows": [
+        {
+          "Status": "Available",
+          "External": 131,
+          "Block": "Duplex E - Type 1",
+          "Car Park": "1 Gar + 1 Car",
+          "Baths": "2 BA",
+          "Price": 1050000,
+          "Stage": "Stage One",
+          "Beds": "3 BR",
+          "Unit/Lot": "3",
+          "Internal": 126.25
+        },
+        {
+          "Status": "Available",
+          "External": 65,
+          "Block": "Block E - Type 3",
+          "Car Park": "1 Car",
+          "Baths": "2.5 BA",
+          "Price": 759000,
+          "Stage": "Stage One",
+          "Beds": "2 BR",
+          "Unit/Lot": "29",
+          "Internal": 78.16
+        }
+      ]
+    },
+    "Stage Two": {
+      "published_statuses": {
+        "Available": 11,
+        "Reserved": 4,
+        "Under Contract": 2,
+        "Sold": 3
+      },
+      "unsold": 17,
+      "available_rows": [
+        {
+          "Status": "Available",
+          "External": 93,
+          "Block": "Block J - Type 1",
+          "Car Park": "1 Car",
+          "Baths": "2.5 BA",
+          "Price": 779000,
+          "Stage": "Stage Two",
+          "Beds": "2 BR",
+          "Unit/Lot": "50",
+          "Internal": 75.76
+        },
+        {
+          "Status": "Available",
+          "External": 68,
+          "Block": "Block J - Type 1",
+          "Car Park": "1 Car",
+          "Baths": "2.5 BA",
+          "Price": 769000,
+          "Stage": "Stage Two",
+          "Beds": "2 BR",
+          "Unit/Lot": "51",
+          "Internal": 76.76
+        },
+        {
+          "Status": "Available",
+          "External": 68,
+          "Block": "Block J - Type 1",
+          "Car Park": "1 Car",
+          "Baths": "2.5 BA",
+          "Price": 769000,
+          "Stage": "Stage Two",
+          "Beds": "2 BR",
+          "Unit/Lot": "52",
+          "Internal": 76.76
+        },
+        {
+          "Status": "Available",
+          "External": 68,
+          "Block": "Block K - Type 3",
+          "Car Park": "1 Car",
+          "Baths": "2.5 BA",
+          "Price": 769000,
+          "Stage": "Stage Two",
+          "Beds": "2 BR",
+          "Unit/Lot": "55",
+          "Internal": 76.79
+        },
+        {
+          "Status": "Available",
+          "External": 68,
+          "Block": "Block K - Type 3",
+          "Car Park": "1 Car",
+          "Baths": "2.5 BA",
+          "Price": 769000,
+          "Stage": "Stage Two",
+          "Beds": "2 BR",
+          "Unit/Lot": "56",
+          "Internal": 76.79
+        },
+        {
+          "Status": "Available",
+          "External": 129,
+          "Block": "Duplex A - Type 1",
+          "Car Park": "1 Gar + 1 Car",
+          "Baths": "2 BA",
+          "Price": 1099000,
+          "Stage": "Stage Two",
+          "Beds": "3 BR",
+          "Unit/Lot": "61",
+          "Internal": 125.6
+        },
+        {
+          "Status": "Available",
+          "External": 131,
+          "Block": "Duplex A - Type 1",
+          "Car Park": "1 Gar + 1 Car",
+          "Baths": "2 BA",
+          "Price": 1099000,
+          "Stage": "Stage Two",
+          "Beds": "3 BR",
+          "Unit/Lot": "62",
+          "Internal": 125.6
+        },
+        {
+          "Status": "Available",
+          "External": 131,
+          "Block": "Duplex B - Type 2",
+          "Car Park": "1 Gar + 1 Car",
+          "Baths": "2 BA",
+          "Price": 1099000,
+          "Stage": "Stage Two",
+          "Beds": "3 BR",
+          "Unit/Lot": "63",
+          "Internal": 126.25
+        },
+        {
+          "Status": "Available",
+          "External": 131,
+          "Block": "Duplex B - Type 2",
+          "Car Park": "1 Gar + 1 Car",
+          "Baths": "2 BA",
+          "Price": 1099000,
+          "Stage": "Stage Two",
+          "Beds": "3 BR",
+          "Unit/Lot": "64",
+          "Internal": 126.25
+        },
+        {
+          "Status": "Available",
+          "External": 131,
+          "Block": "Duplex C - Type 1",
+          "Car Park": "1 Gar + 1 Car",
+          "Baths": "2 BA",
+          "Price": 1099000,
+          "Stage": "Stage Two",
+          "Beds": "3 BR",
+          "Unit/Lot": "65",
+          "Internal": 125.6
+        },
+        {
+          "Status": "Available",
+          "External": 127,
+          "Block": "Duplex C - Type 1",
+          "Car Park": "1 Gar + 1 Car",
+          "Baths": "2 BA",
+          "Price": 1099000,
+          "Stage": "Stage Two",
+          "Beds": "3 BR",
+          "Unit/Lot": "66",
+          "Internal": 125.6
+        }
+      ]
+    }
+  },
+  "featured_units": {
+    "3": "Available",
+    "1": "Under Contract",
+    "9": "Under Contract",
+    "25": "Under Contract"
+  },
+  "status_changes": {
+    "Stage One Unit 15": "Under Contract → Sold",
+    "Stage One Unit 29": "Reserved → Available",
+    "Stage Two Unit 54": "Available → Reserved"
+  },
+  "disposition": "Material stock movement recorded. Previously flagged promoted units and prices are unchanged. Existing availability decisions and edit holds remain applicable. No new template-specific discrepancy."
+}
