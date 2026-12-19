@@ -1,0 +1,20 @@
+[
+  {
+    "alert_key": "link-target-404:89-upton-exclusive-look:2-allright-place",
+    "task": {
+      "list_id": "F0CJN2VCK63",
+      "record_id": "Rec0CPR5UT932",
+      "comment_ts": "1797687319.725159",
+      "verified": true
+    },
+    "dm": {
+      "channel_id": "D0BEDN27RV2",
+      "parent_ts": "1797194242.002539",
+      "message_ts": "1797687323.271709",
+      "message_link": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1797687323271709?thread_ts=1797194242.002539&cid=D0BEDN27RV2",
+      "verified": true,
+      "verification": "Formatted Slack thread read-back includes the native table, mentions and canonical task reference."
+    },
+    "notice": "89 Upton Street’s Exclusive Look template has two images that open a missing 2 Allright Place page. Which listing should those two images open?\n\n| Template | Version | Zoho | Affected section | Existing → proposed destination | Status |\n|---|---|---|---|---|---|\n| 89 Upton St - Wanaka | Exclusive Look | [Open Zoho](https://crm.zoho.com/crm/org689609262/settings/templates?type=email&templateId=3992739000254287370) | Supporting images | [2 Allright Place](https://www.thepropertyfactory.co.nz/property/2-allright-place-mount-wellington-auckland) → not yet selected | Missing page, needs destination confirmation |\n| 3 Mountain View Drive - Wanaka VA Tease | VA Tease | [Open Zoho](https://crm.zoho.com/crm/org689609262/settings/templates?type=email&templateId=3992739000245699007) | Primary images | [2 Allright Place](https://www.thepropertyfactory.co.nz/property/2-allright-place-mount-wellington-auckland) → [Mountain View](https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka) | Previously flagged, proposed destination |\n| 3 Mountain View Drive - Wanaka - Last chance to secure Stage 1 | Stage 1 personal | [Open Zoho](https://crm.zoho.com/crm/org689609262/settings/templates?type=email&templateId=3992739000253005213) | Primary images | [2 Allright Place](https://www.thepropertyfactory.co.nz/property/2-allright-place-mount-wellington-auckland) → [Mountain View](https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka) | Older version held, corrected HTML version available |\n\nhttps://thepropertyfactory.slack.com/lists/TFNM2DMFE/F0CJN2VCK63"
+  }
+]

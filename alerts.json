@@ -692,9 +692,29 @@
       "review_table_required": true,
       "evidence": "runs/20261216T193030Z/candidate-scope-review.json",
       "delivery_receipt": "runs/20261216T193030Z/notification-delivery.json"
+    },
+    "link-target-404:89-upton-exclusive-look:2-allright-place": {
+      "status": "decision_needed",
+      "parent_ts": "1797194242.002539",
+      "template_ids": [
+        "3992739000254287370",
+        "3992739000245699007",
+        "3992739000253005213"
+      ],
+      "source": "https://www.thepropertyfactory.co.nz/property/2-allright-place-mount-wellington-auckland",
+      "source_status": "HTTP 404",
+      "evidence": "runs/20261219T133040Z/upton-link-exception.json",
+      "delivery_receipt": "runs/20261219T133040Z/notification-delivery.json",
+      "task_comment_ts": "1797687319.725159",
+      "task_readback_verified": true,
+      "dm_message_ts": "1797687323.271709",
+      "dm_link": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1797687323271709?thread_ts=1797194242.002539&cid=D0BEDN27RV2",
+      "dm_readback_verified": true,
+      "remote_edit_made": false,
+      "review_table_required": true
     }
   },
-  "last_successful_update_at": "2026-12-13T13:35:43.454283+00:00",
+  "last_successful_update_at": "2026-12-19T13:37:27.832771+00:00",
   "delivery_verified": true,
   "method": "One short new FitzgeraldStageTwo price decision in canonical task+sharedDM;bothreadback;keep-as-is repliesprocessed andoldissuesnotrealerted",
   "last_content_hash": "fb0ad3965df579638816ac478702c2ccb05a892e5b659686a3d97d643a35a8d1",
@@ -1146,7 +1166,7 @@
   "historical_global_baseline_alert_retired": true,
   "current_scope_evidence": "active-price-scope.json",
   "creation_reconciliation": "runs/active-scope-2026-12-04/creation-requests.json",
-  "last_scope_run_id": "20261219T012939Z",
+  "last_scope_run_id": "20261219T133040Z",
   "resolved": {
     "false-price-discrepancy:coe-available-only": {
       "reason": "Karan clarified retain Under Contract until Sold; Lot47 is Under Contract at939000; website upper price939000 matches existing template",
@@ -1279,7 +1299,7 @@
         "author": "Jonathan Glass",
         "reply": "Please keep as is :)",
         "confirmed_by_user_in_chat": true,
-        "last_checked_at": "2026-12-19T13:01:00.886447+00:00"
+        "last_checked_at": "2026-12-19T13:31:47.592720+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1288,7 +1308,7 @@
         "confirmed_by_user_in_chat": true,
         "exact_reply_ts": "1796868203.319539",
         "last_processed_reply_ts": "1796868203.319539",
-        "last_checked_at": "2026-12-19T13:01:00.886447+00:00"
+        "last_checked_at": "2026-12-19T13:31:47.592720+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1296,7 +1316,7 @@
         "last_processed_reply_ts": "1797125970.565859",
         "no_replies_as_of": "2026-12-13T01:38:23.751122+00:00",
         "state": "Accepted/deferred:Jonathan explicitly said leave FitzgeraldLane1as-is;hold retained,not factually fixed",
-        "last_checked_at": "2026-12-19T13:01:00.886447+00:00"
+        "last_checked_at": "2026-12-19T13:31:47.592720+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1309,7 +1329,7 @@
           "image-verification:3992739000248248002:wolfbrook-interior"
         ],
         "no_replies_as_of": "2026-12-13T01:38:23.751122+00:00",
-        "last_checked_at": "2026-12-19T13:01:00.886447+00:00"
+        "last_checked_at": "2026-12-19T13:31:47.592720+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1319,7 +1339,7 @@
           "availability-copy:3992739000241939047:unsold-home-status"
         ],
         "state": "Approved availability correction saved/verified;completion read back",
-        "last_checked_at": "2026-12-19T13:01:00.886447+00:00"
+        "last_checked_at": "2026-12-19T13:31:47.592720+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1331,7 +1351,7 @@
           "link-target-404:https://www.thepropertyfactory.co.nz/property/2-allright-place-mount-wellington-auckland"
         ],
         "no_replies_as_of": "2026-12-13T22:31:35.519548+00:00",
-        "last_checked_at": "2026-12-19T13:01:00.886447+00:00"
+        "last_checked_at": "2026-12-19T13:37:27.832771+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1339,7 +1359,7 @@
         "last_processed_reply_ts": null,
         "state": "Corrected review-link index;await signed-in confirmation;no template change authorized by index",
         "no_replies_as_of": "2026-12-13T23:27:34.340826+00:00",
-        "last_checked_at": "2026-12-19T13:01:00.886447+00:00"
+        "last_checked_at": "2026-12-19T13:31:47.592720+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1349,7 +1369,7 @@
         "alert_keys": [
           "availability-copy:3992739000243933044:all-22-still-available"
         ],
-        "last_checked_at": "2026-12-19T13:01:00.886447+00:00"
+        "last_checked_at": "2026-12-19T13:31:47.592720+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1359,7 +1379,7 @@
         "alert_keys": [
           "availability-copy:mountain-view-stage-one:unit3-available"
         ],
-        "last_checked_at": "2026-12-19T13:01:00.886447+00:00"
+        "last_checked_at": "2026-12-19T13:31:47.592720+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1369,26 +1389,26 @@
         "alert_keys": [
           "asking-price:3992739000222582317:haverstock-native-editor"
         ],
-        "last_checked_at": "2026-12-19T13:01:00.886447+00:00"
+        "last_checked_at": "2026-12-19T13:31:47.592720+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
         "parent_ts": "1796847258.393069",
         "last_processed_reply_ts": null,
-        "last_checked_at": "2026-12-19T13:01:00.886447+00:00"
+        "last_checked_at": "2026-12-19T13:31:47.592720+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
         "parent_ts": "1797385001.025699",
         "last_processed_reply_ts": "1797466172.280149",
-        "last_checked_at": "2026-12-19T13:01:00.886447+00:00"
+        "last_checked_at": "2026-12-19T13:31:47.592720+00:00"
       }
     ],
     "recorded_at": "2026-12-10T19:33:40.328284+00:00",
     "do_not_repeat_accepted_deferred_alerts": true,
-    "last_checked_at": "2026-12-19T13:01:00.886447+00:00",
-    "checked_in_run": "20261219T130009Z",
-    "latest_record_comment_check": "runs/20261219T130009Z/slack-reply-review.json",
+    "last_checked_at": "2026-12-19T13:31:47.592720+00:00",
+    "checked_in_run": "20261219T133040Z",
+    "latest_record_comment_check": "runs/20261219T133040Z/slack-reply-review.json",
     "last_decisions_reconfirmed": "Tracked alert replies and task comments matched their prior records.",
     "new_decisions": [],
     "manual_review_run": "20261213T224541Z-manual-link-action",
@@ -1414,14 +1434,8 @@
     },
     "last_review_result": "No new or edited instructions in the tracked Slack threads or canonical task."
   },
-  "last_routine_check_at": "2026-12-19T13:01:00.886447+00:00",
-  "last_run_notification": {
-    "path": "runs/20261216T193030Z/notification-delivery.json",
-    "issues": [
-      "mountain_view_stage_one_unit_9_reserved",
-      "mountain_view_va_tease_image_links"
-    ]
-  },
+  "last_routine_check_at": "2026-12-19T13:31:47.592720+00:00",
+  "last_run_notification": "runs/20261219T133040Z/notification-delivery.json",
   "processed_slack_replies": {
     "D0BEDN27RV2:1796910031.556659:1796924415.977689": {
       "sender_id": "U01FGBW8CG2",
@@ -1727,6 +1741,17 @@
       "text_sha256": "4062652574fb0eeddb1d511c80f6d51414cf9044dd41ef6cd400d5fa72114e9b",
       "status": "unrelated_conversation_ignored",
       "affected_template_ids": []
+    },
+    "D0BEDN27RV2:1797194242.002539:1797687323.271709": {
+      "sender_id": "U0BEDN1UV4L",
+      "text_sha256": "69338d16c3d6ccd48d8768da5849c877c0570cafd4f25f46d3e6d6176d8bdd54",
+      "decision": "Assistant notification, verified on read-back. No inbound authorization.",
+      "status": "assistant_notice_verified",
+      "affected_template_ids": [
+        "3992739000254287370",
+        "3992739000245699007",
+        "3992739000253005213"
+      ]
     }
   },
   "slack_review_link_policy": {
