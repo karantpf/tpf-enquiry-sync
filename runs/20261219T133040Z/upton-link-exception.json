@@ -1,0 +1,38 @@
+{
+  "key": "link-target-404:89-upton-exclusive-look:2-allright-place",
+  "state": "decision_needed",
+  "source": "https://www.thepropertyfactory.co.nz/property/2-allright-place-mount-wellington-auckland",
+  "source_status": "HTTP 404",
+  "source_evidence": "runs/20261219T133040Z/candidate-live.json",
+  "affected": [
+    {
+      "id": "3992739000254287370",
+      "name": "89 Upton St - Wanaka",
+      "folder": "Hardings Templates",
+      "images_with_target": 2,
+      "template_version": "2026-12-19T04:12:32.757Z",
+      "zoho_review_url": "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&templateId=3992739000254287370"
+    },
+    {
+      "id": "3992739000245699007",
+      "name": "3 Mountain View Drive - Wanaka VA Tease",
+      "folder": "Sales Team Templates",
+      "images_with_target": 2,
+      "template_version": "2026-12-09T02:14:53.394Z",
+      "zoho_review_url": "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&templateId=3992739000245699007"
+    },
+    {
+      "id": "3992739000253005213",
+      "name": "3 Mountain View Drive - Wanaka -   Last chance to secure Stage 1",
+      "folder": "Bianca's Templates",
+      "images_with_target": 2,
+      "template_version": "2026-12-09T02:46:30.181Z",
+      "zoho_review_url": "https://crm.zoho.com/crm/org689609262/settings/templates?type=email&templateId=3992739000253005213"
+    }
+  ],
+  "primary_offer_note": "89 Upton is a pre-release offer. Sheet1 N4 is FALSE and no exact Upton listing is published in the sitemap. Current use is confirmed by metadata; published asking price remains unverified.",
+  "old_alert_ids_excluded_from_new_scope": [
+    "3992739000253554234"
+  ],
+  "remote_edits": 0
+}
