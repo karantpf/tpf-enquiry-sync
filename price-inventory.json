@@ -746,7 +746,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T15:56:34+13:00",
+      "last_used_time": "2026-12-20T13:26:47+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -782,7 +782,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T16:17:00+13:00",
+      "last_used_time": "2026-12-20T14:38:13+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -854,7 +854,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T10:13:40+13:00",
+      "last_used_time": "2026-12-20T14:06:43+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -1237,14 +1237,14 @@
       "price_scope_evidence": "Exact live active offer plus actual Zoho use/association and complete current body review",
       "price_scope_review": "runs/20261212T132748Z/additional-live-candidate-review.json",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -1455,14 +1455,14 @@
       "price_scope_evidence": "Exact live active offer plus actual Zoho use/association and complete current body review",
       "price_scope_review": "runs/20261212T132748Z/additional-live-candidate-review.json",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -1795,14 +1795,14 @@
       "price_scope_evidence": "Exact live active offer plus actual Zoho use/association and complete current body review",
       "price_scope_review": "runs/20261212T132748Z/additional-live-candidate-review.json",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -1912,15 +1912,15 @@
       "price_scope_evidence": "Exact live active offer plus actual Zoho use/association and complete current body review",
       "price_scope_review": "runs/20261212T132748Z/additional-live-candidate-review.json",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_price_difference_legacy_editor_hold",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "verified_html_version_id": "3992739000253756045",
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_price_difference_legacy_editor_hold"
       }
     },
@@ -2181,10 +2181,10 @@
       "last_used_time": "2026-12-13T14:26:13+13:00",
       "discovered_in_current_run": true,
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "availability_audit": {
         "state": "saved_and_verified",
@@ -2194,8 +2194,8 @@
         "complete_link_image_render_qa": true
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -2281,10 +2281,10 @@
       "discovered_in_current_run": true,
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;7Dec2026 complete Investment Picks investor rollout",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_design_update": {
         "run": "20261207T001523Z-investment-picks-complete",
@@ -2292,8 +2292,8 @@
         "mobile_full_width_photos": true
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -3077,10 +3077,10 @@
       "discovered_in_current_run": true,
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;7Dec2026 complete Investment Picks investor rollout",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_design_update": {
         "run": "20261207T001523Z-investment-picks-complete",
@@ -3095,8 +3095,8 @@
         "caption": "Estimated weekly shortfall, assuming 100% borrowing"
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -3574,14 +3574,14 @@
       "price_scope_evidence": "Exact live active offer plus actual Zoho use/association and complete current body review",
       "price_scope_review": "runs/20261212T132748Z/additional-live-candidate-review.json",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -3687,14 +3687,14 @@
       "price_scope_evidence": "Exact live active offer plus actual Zoho use/association and complete current body review",
       "price_scope_review": "runs/20261212T132748Z/additional-live-candidate-review.json",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -4751,10 +4751,10 @@
         "price_scope_review": "current Oxford offer: development-wide From price;187Fitzgerald is historical referral copy and316million is preserved"
       },
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_price_difference_legacy_editor_hold",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "discovered_in_current_run": true,
       "pending_link_correction": {
@@ -4766,8 +4766,8 @@
         "replacement_id": "3992739000253532319"
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_price_difference_legacy_editor_hold"
       }
     },
@@ -5018,14 +5018,14 @@
       "price_scope_evidence": "Exact live active offer plus actual Zoho use/association and complete current body review",
       "price_scope_review": "runs/20261212T132748Z/additional-live-candidate-review.json",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -7140,14 +7140,14 @@
       "price_scope_evidence": "Exact live active offer plus actual Zoho use/association and complete current body review",
       "price_scope_review": "runs/20261212T132748Z/additional-live-candidate-review.json",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -7233,14 +7233,14 @@
       "price_scope_evidence": "Exact live active offer plus actual Zoho use/association and complete current body review",
       "price_scope_review": "runs/20261212T132748Z/additional-live-candidate-review.json",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_price_difference_legacy_editor_hold",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_price_difference_legacy_editor_hold"
       }
     },
@@ -8172,15 +8172,15 @@
         "price_scope_review": "subject From price;659k struck-through historical body amount intentionally retained"
       },
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_price_difference_legacy_editor_hold",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "discovered_in_current_run": true,
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_price_difference_legacy_editor_hold"
       }
     },
@@ -9297,14 +9297,14 @@
       "price_scope_evidence": "Exact live active offer plus actual Zoho use/association and complete current body review",
       "price_scope_review": "runs/20261212T132748Z/additional-live-candidate-review.json",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -9442,14 +9442,14 @@
       "price_scope_evidence": "Exact live active offer plus actual Zoho use/association and complete current body review",
       "price_scope_review": "runs/20261212T132748Z/additional-live-candidate-review.json",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -9786,14 +9786,14 @@
       "price_scope_evidence": "Exact live active offer plus actual Zoho use/association and complete current body review",
       "price_scope_review": "runs/20261212T132748Z/additional-live-candidate-review.json",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -10255,14 +10255,14 @@
       },
       "price_scope_evidence": "Actual current use;complete changed body exactly identifies FitzgeraldLane,StageTwo intro,development header and four namedunits;remote edit hold retained",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_price_difference_user_edit_hold",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_price_difference_user_edit_hold"
       }
     },
@@ -10485,7 +10485,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": false,
-      "last_used_time": "2026-12-19T08:17:40+13:00",
+      "last_used_time": "2026-12-20T12:18:55+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -11077,7 +11077,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T14:34:24+13:00",
+      "last_used_time": "2026-12-20T13:41:27+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -11113,7 +11113,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T14:31:44+13:00",
+      "last_used_time": "2026-12-20T13:43:59+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -11185,7 +11185,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-18T12:46:20+13:00",
+      "last_used_time": "2026-12-20T14:05:21+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -11807,15 +11807,15 @@
         "price_scope_review": "development-wide Available From asking price; no named unit restriction"
       },
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_price_difference_legacy_editor_hold",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "discovered_in_current_run": true,
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_price_difference_legacy_editor_hold"
       }
     },
@@ -11962,7 +11962,7 @@
       "price_scope_state": "eligible",
       "active": true,
       "associated": false,
-      "last_used_time": "2026-12-16T15:15:42+13:00",
+      "last_used_time": "2026-12-20T08:27:30+13:00",
       "price_scope_evidence": {
         "use": "recent actual Zoho use; no active/unused inference solely from metadata flag",
         "last_used_time": "2026-12-03T13:15:35+13:00",
@@ -11971,15 +11971,15 @@
         "scope_review": "development-wide one-bedroom From price;440–500weekly rental appraisal preserved"
       },
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "discovered_in_current_run": true,
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -12236,10 +12236,10 @@
         "price_scope_review": "Available2/3-bedroom whole-development range; all599k/765k occurrences are current asking-price fields"
       },
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_price_difference_legacy_editor_hold",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "discovered_in_current_run": true,
       "pending_link_correction": {
@@ -12251,8 +12251,8 @@
         "replacement_id": "3992739000253557327"
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_price_difference_legacy_editor_hold"
       }
     },
@@ -12576,10 +12576,10 @@
       "price_scope_evidence": "Exact live active offer plus actual Zoho use/association and complete current body review",
       "price_scope_review": "runs/20261212T132748Z/additional-live-candidate-review.json",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_price_difference_user_edit_hold",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "remote_edit_hold": {
         "state": "user_keep_as_is",
@@ -12606,8 +12606,8 @@
         "replacement_id": "3992739000253410200"
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_price_difference_user_edit_hold"
       }
     },
@@ -12893,7 +12893,7 @@
       "price_scope_state": "excluded_historical_sold_unit_offer",
       "active": true,
       "associated": false,
-      "last_used_time": "2026-12-17T15:23:04+13:00",
+      "last_used_time": "2026-12-20T08:26:20+13:00",
       "discovered_in_current_run": true,
       "scope_review_exclusion": {
         "id": "3992739000190938584",
@@ -14474,7 +14474,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-18T11:51:19+13:00",
+      "last_used_time": "2026-12-20T13:09:53+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -14510,7 +14510,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T12:25:45+13:00",
+      "last_used_time": "2026-12-20T13:15:48+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -14546,7 +14546,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T12:02:58+13:00",
+      "last_used_time": "2026-12-20T13:19:10+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -14618,7 +14618,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T13:40:56+13:00",
+      "last_used_time": "2026-12-20T13:14:30+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -15939,10 +15939,10 @@
       "last_used_time": "2026-10-28T16:15:27+13:00",
       "discovered_in_current_run": true,
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_subject_update": {
         "run": "20261206T214146Z-subject-formula",
@@ -15957,8 +15957,8 @@
       },
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;7Dec2026 investor batch",
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -16171,15 +16171,15 @@
         "price_scope_review": "Available development-wide current asking price; single remaining price collapses old range;45k comparison/yield preserved"
       },
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_price_difference_legacy_editor_hold",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "discovered_in_current_run": true,
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_price_difference_legacy_editor_hold"
       }
     },
@@ -16427,10 +16427,10 @@
         "price_scope_review": "Available2-bedroom/2-bathroom current From price;10k cashback claim preserved separately"
       },
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_price_difference_legacy_editor_hold",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "discovered_in_current_run": true,
       "pending_link_correction": {
@@ -16442,8 +16442,8 @@
         "replacement_id": "3992739000253540137"
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_price_difference_legacy_editor_hold"
       }
     },
@@ -16597,15 +16597,15 @@
         "scope_review": "Available two/three-bedroom development range, plus two-bedroom From price"
       },
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "discovered_in_current_run": true,
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -18218,14 +18218,14 @@
       "price_scope_evidence": "Exact live active offer plus actual Zoho use/association and complete current body review",
       "price_scope_review": "runs/20261212T132748Z/additional-live-candidate-review.json",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -18609,13 +18609,13 @@
       "price_scope_state": "eligible",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-16T16:45:08+13:00",
+      "last_used_time": "2026-12-20T12:19:50+13:00",
       "discovered_in_current_run": true,
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_subject_update": {
         "run": "20261206T214146Z-subject-formula",
@@ -18630,8 +18630,8 @@
       },
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;7Dec2026 investor batch",
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -19037,14 +19037,14 @@
       "price_scope_evidence": "Exact live active offer plus actual Zoho use/association and complete current body review",
       "price_scope_review": "runs/20261212T132748Z/additional-live-candidate-review.json",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -19418,7 +19418,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T14:34:55+13:00",
+      "last_used_time": "2026-12-20T13:45:27+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -19454,7 +19454,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-15T08:36:19+13:00",
+      "last_used_time": "2026-12-20T13:16:51+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -20250,14 +20250,14 @@
       "price_scope_evidence": "Exact live active offer plus actual Zoho use/association and complete current body review",
       "price_scope_review": "runs/20261212T132748Z/additional-live-candidate-review.json",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -20320,14 +20320,14 @@
       "price_scope_evidence": "Exact live active offer plus actual Zoho use/association and complete current body review",
       "price_scope_review": "runs/20261212T132748Z/additional-live-candidate-review.json",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -20721,15 +20721,15 @@
         "price_scope_review": "Available2-bedroom single-level current asking price; single remaining price collapses old range"
       },
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_price_difference_legacy_editor_hold",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "discovered_in_current_run": true,
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_price_difference_legacy_editor_hold"
       }
     },
@@ -22562,18 +22562,18 @@
       "price_scope_state": "eligible",
       "active": true,
       "associated": false,
-      "last_used_time": "2026-12-14T08:08:40+13:00",
+      "last_used_time": "2026-12-20T08:22:02+13:00",
       "discovered_in_current_run": true,
       "price_scope_evidence": "Fresh Zoho actual use 2026-12-06T15:49:00+13:00; active template; exact named property sections and full body verified at current server version",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "partially_source_verified_legacy_sold_card_hold",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "partially_source_verified_legacy_sold_card_hold"
       }
     },
@@ -23345,15 +23345,15 @@
         "scope_review": "Armagh Mews/328–330Armagh: Available three-bedroom/two-bathroom/garage From price"
       },
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "discovered_in_current_run": true,
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -23405,15 +23405,15 @@
         "scope_review": "Armagh Mews/328–330Armagh: Available three-bedroom/two-bathroom/garage From price"
       },
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "discovered_in_current_run": true,
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -24720,7 +24720,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-20T01:23:57+13:00",
+      "last_used_time": "2026-12-20T14:57:07+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -30157,7 +30157,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T12:33:53+13:00",
+      "last_used_time": "2026-12-20T10:22:21+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -30506,7 +30506,7 @@
       "price_scope_state": "reviewed_no_current_asking_price",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T18:12:14+13:00",
+      "last_used_time": "2026-12-20T14:44:44+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -30542,7 +30542,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-18T19:54:38+13:00",
+      "last_used_time": "2026-12-20T14:50:50+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -31111,7 +31111,7 @@
       "price_scope_state": "reviewed_no_current_asking_price",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T17:08:16+13:00",
+      "last_used_time": "2026-12-20T13:05:07+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -31147,7 +31147,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-18T12:57:26+13:00",
+      "last_used_time": "2026-12-20T13:03:06+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -31219,7 +31219,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-15T13:50:23+13:00",
+      "last_used_time": "2026-12-20T13:46:48+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -31794,7 +31794,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T14:58:18+13:00",
+      "last_used_time": "2026-12-20T13:23:24+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -31830,7 +31830,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-18T15:37:03+13:00",
+      "last_used_time": "2026-12-20T14:10:11+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -32163,7 +32163,7 @@
       "price_scope_state": "reviewed_no_current_asking_price",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T18:02:18+13:00",
+      "last_used_time": "2026-12-20T14:58:59+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -32270,7 +32270,7 @@
       "price_scope_state": "reviewed_no_current_asking_price",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T17:41:50+13:00",
+      "last_used_time": "2026-12-20T13:35:37+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -32306,7 +32306,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T16:41:07+13:00",
+      "last_used_time": "2026-12-20T14:15:16+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -32342,7 +32342,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T18:25:27+13:00",
+      "last_used_time": "2026-12-20T13:51:53+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -32378,7 +32378,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T19:02:45+13:00",
+      "last_used_time": "2026-12-20T12:49:51+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -32414,7 +32414,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T18:47:49+13:00",
+      "last_used_time": "2026-12-20T11:56:58+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -32450,7 +32450,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-18T18:17:17+13:00",
+      "last_used_time": "2026-12-20T11:25:27+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -32486,7 +32486,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-17T17:15:45+13:00",
+      "last_used_time": "2026-12-20T14:49:50+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -32558,7 +32558,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T17:49:58+13:00",
+      "last_used_time": "2026-12-20T14:42:45+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -32594,7 +32594,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T16:17:43+13:00",
+      "last_used_time": "2026-12-20T11:53:55+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -32630,7 +32630,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T15:57:16+13:00",
+      "last_used_time": "2026-12-20T14:56:57+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -32666,7 +32666,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-17T11:24:26+13:00",
+      "last_used_time": "2026-12-20T12:34:36+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -32738,7 +32738,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-13T17:05:30+13:00",
+      "last_used_time": "2026-12-20T11:44:46+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -32774,7 +32774,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T17:07:15+13:00",
+      "last_used_time": "2026-12-20T14:51:51+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -32846,7 +32846,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T17:34:45+13:00",
+      "last_used_time": "2026-12-20T13:35:37+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -32893,7 +32893,7 @@
       "price_scope_state": "reviewed_no_current_asking_price",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T12:25:46+13:00",
+      "last_used_time": "2026-12-20T14:40:43+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -32972,7 +32972,7 @@
       "price_scope_state": "reviewed_no_current_asking_price",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T18:06:08+13:00",
+      "last_used_time": "2026-12-20T14:44:46+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -33008,7 +33008,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T15:09:29+13:00",
+      "last_used_time": "2026-12-20T14:45:47+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -33044,7 +33044,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T15:38:58+13:00",
+      "last_used_time": "2026-12-20T14:13:13+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -33135,7 +33135,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T16:12:38+13:00",
+      "last_used_time": "2026-12-20T14:35:36+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -33171,7 +33171,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-18T15:22:49+13:00",
+      "last_used_time": "2026-12-20T13:25:27+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -33207,7 +33207,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T17:53:01+13:00",
+      "last_used_time": "2026-12-20T13:23:25+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -33294,7 +33294,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T18:20:22+13:00",
+      "last_used_time": "2026-12-20T13:45:47+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -33330,7 +33330,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T17:23:32+13:00",
+      "last_used_time": "2026-12-20T14:48:49+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -33366,7 +33366,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T16:35:01+13:00",
+      "last_used_time": "2026-12-20T12:40:45+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -33402,7 +33402,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T18:03:05+13:00",
+      "last_used_time": "2026-12-20T14:54:55+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -33505,7 +33505,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-18T15:25:52+13:00",
+      "last_used_time": "2026-12-20T14:24:25+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -33793,7 +33793,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T19:30:07+13:00",
+      "last_used_time": "2026-12-20T14:41:44+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -33829,7 +33829,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T15:02:22+13:00",
+      "last_used_time": "2026-12-20T12:32:34+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -33865,7 +33865,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T18:50:52+13:00",
+      "last_used_time": "2026-12-20T14:43:46+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -33901,7 +33901,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T18:56:58+13:00",
+      "last_used_time": "2026-12-20T14:57:58+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -33937,7 +33937,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T18:45:48+13:00",
+      "last_used_time": "2026-12-20T14:42:44+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -33973,7 +33973,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T19:49:25+13:00",
+      "last_used_time": "2026-12-20T14:18:19+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -34009,7 +34009,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T15:47:06+13:00",
+      "last_used_time": "2026-12-20T13:02:04+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -34045,7 +34045,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T17:49:58+13:00",
+      "last_used_time": "2026-12-20T14:56:57+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -36131,15 +36131,15 @@
         "price_scope_review": "current Available development-wide2/3-bedroom asking-price range; both939k quotes are current upper bounds"
       },
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "discovered_in_current_run": true,
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -36770,7 +36770,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T15:01:21+13:00",
+      "last_used_time": "2026-12-20T12:20:22+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -38081,7 +38081,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T17:19:04+13:00",
+      "last_used_time": "2026-12-20T13:41:05+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -38172,10 +38172,10 @@
       "price_scope_state": "eligible",
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan in this task; route activation is separately gated",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "active": true,
       "associated": true,
@@ -38194,8 +38194,8 @@
         "prices_preserved": true
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -38277,10 +38277,10 @@
       "price_scope_state": "eligible",
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan in this task; route activation is separately gated",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "active": true,
       "associated": true,
@@ -38299,8 +38299,8 @@
         "prices_preserved": true
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -38370,10 +38370,10 @@
       "price_scope_state": "eligible",
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan in this task; route activation is separately gated",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "active": true,
       "associated": true,
@@ -38386,8 +38386,8 @@
         "prices_preserved": true
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -38473,10 +38473,10 @@
       "price_scope_state": "eligible",
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;7Dec2026 complete Investment Picks investor rollout",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "active": true,
       "associated": true,
@@ -38496,8 +38496,8 @@
         "saved_qa": "runs/20261210-warrington-shirley/saved-qa.json"
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -38559,10 +38559,10 @@
       "price_scope_state": "eligible",
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan in this task; route activation is separately gated",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "active": true,
       "associated": true,
@@ -38575,8 +38575,8 @@
         "prices_preserved": true
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -38658,10 +38658,10 @@
       "price_scope_state": "eligible",
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;7Dec2026 complete Investment Picks investor rollout",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "active": true,
       "associated": true,
@@ -38673,8 +38673,8 @@
         "mobile_full_width_photos": true
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -38744,14 +38744,14 @@
       "price_scope_state": "eligible",
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan in this task; route activation is separately gated",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T21:16:24+13:00",
+      "last_used_time": "2026-12-20T13:28:37+13:00",
       "discovered_in_current_run": true,
       "last_design_update": {
         "run": "20261206T234935Z-mobile-photos",
@@ -38760,8 +38760,8 @@
         "prices_preserved": true
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -38847,10 +38847,10 @@
       "price_scope_state": "eligible",
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;7Dec2026 complete Investment Picks investor rollout",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "active": true,
       "associated": true,
@@ -38862,8 +38862,8 @@
         "mobile_full_width_photos": true
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -38925,14 +38925,14 @@
       "price_scope_state": "eligible",
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan in this task; route activation is separately gated",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T20:46:51+13:00",
+      "last_used_time": "2026-12-20T12:10:52+13:00",
       "discovered_in_current_run": true,
       "last_design_update": {
         "run": "20261206T234935Z-mobile-photos",
@@ -38941,8 +38941,8 @@
         "prices_preserved": true
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -39028,10 +39028,10 @@
       "price_scope_state": "eligible",
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;7Dec2026 complete Investment Picks investor rollout",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "active": true,
       "associated": true,
@@ -39051,8 +39051,8 @@
         "saved_qa": "runs/20261210-warrington-shirley/saved-qa.json"
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -39123,14 +39123,14 @@
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan in this task; route activation is separately gated",
       "metadata_reconciled_from_newer_full_read": true,
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T15:37:48+13:00",
+      "last_used_time": "2026-12-20T06:58:44+13:00",
       "discovered_in_current_run": true,
       "last_design_update": {
         "run": "20261206T234935Z-mobile-photos",
@@ -39147,8 +39147,8 @@
         "saved_qa": "runs/20261210-warrington-shirley/saved-qa.json"
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -39226,10 +39226,10 @@
       "price_scope_state": "eligible",
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;7Dec2026 complete Investment Picks investor rollout",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "active": true,
       "associated": true,
@@ -39241,8 +39241,8 @@
         "mobile_full_width_photos": true
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -39309,14 +39309,14 @@
       "price_scope_state": "eligible",
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan in this task; route activation is separately gated",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-17T16:28:54+13:00",
+      "last_used_time": "2026-12-20T12:32:31+13:00",
       "discovered_in_current_run": true,
       "last_design_update": {
         "run": "20261206T234935Z-mobile-photos",
@@ -39325,8 +39325,8 @@
         "prices_preserved": true
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -39408,10 +39408,10 @@
       "price_scope_state": "eligible",
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;7Dec2026 complete Investment Picks investor rollout",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "active": true,
       "associated": true,
@@ -39423,8 +39423,8 @@
         "mobile_full_width_photos": true
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -39494,10 +39494,10 @@
       "price_scope_state": "eligible",
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan in this task; route activation is separately gated",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "active": true,
       "associated": true,
@@ -39510,8 +39510,8 @@
         "prices_preserved": true
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -39597,14 +39597,14 @@
       "price_scope_state": "eligible",
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;7Dec2026 complete Investment Picks investor rollout",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-09T09:54:28+13:00",
+      "last_used_time": "2026-12-20T08:10:57+13:00",
       "discovered_in_current_run": true,
       "last_design_update": {
         "run": "20261207T001523Z-investment-picks-complete",
@@ -39612,8 +39612,8 @@
         "mobile_full_width_photos": true
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -39691,10 +39691,10 @@
       "price_scope_state": "eligible",
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan in this task; route activation is separately gated",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "active": true,
       "associated": true,
@@ -39712,8 +39712,8 @@
         "prices_preserved": true
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -39774,14 +39774,14 @@
       "price_scope_state": "eligible",
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan in this task; route activation is separately gated",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T21:57:07+13:00",
+      "last_used_time": "2026-12-20T05:35:52+13:00",
       "metadata_reconciled_from_newer_full_read": true,
       "discovered_in_current_run": true,
       "last_subject_update": {
@@ -39796,8 +39796,8 @@
         "prices_preserved": true
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -39867,14 +39867,14 @@
       "price_scope_state": "eligible",
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan in this task; route activation is separately gated",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T23:45:14+13:00",
+      "last_used_time": "2026-12-20T14:05:04+13:00",
       "discovered_in_current_run": true,
       "last_subject_update": {
         "run": "20261206T214146Z-subject-formula",
@@ -39888,8 +39888,8 @@
         "prices_preserved": true
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -40862,20 +40862,20 @@
       "price_scope_state": "eligible",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T19:47:08+13:00",
+      "last_used_time": "2026-12-20T14:49:17+13:00",
       "body_cache": "runs/20261207T001523Z-investment-picks-complete/3992739000249035025-candidate.json",
       "discovered_in_current_run": true,
       "price_scope_evidence": "Exact live active offer plus actual Zoho use/association and complete current body review",
       "price_scope_review": "runs/20261212T132748Z/additional-live-candidate-review.json",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -41142,10 +41142,10 @@
       "price_scope_evidence": "Exact live active offer plus actual Zoho use/association and complete current body review",
       "price_scope_review": "runs/20261212T132748Z/additional-live-candidate-review.json",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_price_difference_user_edit_hold",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "remote_edit_hold": {
         "state": "user_keep_as_is",
@@ -41172,8 +41172,8 @@
         "replacement_id": "3992739000253407063"
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_price_difference_user_edit_hold"
       }
     },
@@ -43522,7 +43522,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T13:56:30+13:00",
+      "last_used_time": "2026-12-20T09:12:58+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -45931,15 +45931,15 @@
         "prices_preserved": false
       },
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;7Dec2026 investor batch",
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -45995,14 +45995,14 @@
       "price_scope_evidence": "Exact live active offer plus actual Zoho use/association and complete current body review",
       "price_scope_review": "runs/20261212T132748Z/additional-live-candidate-review.json",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -46076,10 +46076,10 @@
       "body_cache": "price-cache/3992739000246883031.json",
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;7Dec2026 complete Investment Picks investor rollout",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_design_update": {
         "run": "20261207T001523Z-investment-picks-complete",
@@ -46087,8 +46087,8 @@
         "mobile_full_width_photos": true
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -46144,14 +46144,14 @@
       "price_scope_evidence": "Exact live active offer plus actual Zoho use/association and complete current body review",
       "price_scope_review": "runs/20261212T132748Z/additional-live-candidate-review.json",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -46238,15 +46238,15 @@
         "prices_preserved": false
       },
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;7Dec2026 investor batch",
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -51606,7 +51606,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": false,
-      "last_used_time": "2026-12-19T19:00:13+13:00",
+      "last_used_time": "2026-12-20T08:12:23+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -61658,7 +61658,7 @@
       "price_scope_state": "needs_live_and_use_reconciliation",
       "active": true,
       "associated": true,
-      "last_used_time": "2026-12-19T23:42:21+13:00",
+      "last_used_time": "2026-12-20T12:58:52+13:00",
       "discovered_in_current_run": true
     },
     {
@@ -63147,10 +63147,10 @@
       "price_check_enabled": true,
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;7Dec2026 complete Investment Picks investor rollout",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_design_update": {
         "run": "20261207T001523Z-investment-picks-complete",
@@ -63162,8 +63162,8 @@
       "last_used_time": null,
       "discovered_in_current_run": true,
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -63245,10 +63245,10 @@
       "price_check_enabled": true,
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;7Dec2026 complete Investment Picks investor rollout",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_design_update": {
         "run": "20261207T001523Z-investment-picks-complete",
@@ -63268,8 +63268,8 @@
         "saved_qa": "runs/20261210-warrington-shirley/saved-qa.json"
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -63355,10 +63355,10 @@
       "price_check_enabled": true,
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;7Dec2026 complete Investment Picks investor rollout",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_design_update": {
         "run": "20261207T001523Z-investment-picks-complete",
@@ -63370,8 +63370,8 @@
       "last_used_time": null,
       "discovered_in_current_run": true,
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -63457,10 +63457,10 @@
       "price_check_enabled": true,
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;7Dec2026 complete Investment Picks investor rollout",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_design_update": {
         "run": "20261207T001523Z-investment-picks-complete",
@@ -63472,8 +63472,8 @@
       "last_used_time": null,
       "discovered_in_current_run": true,
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       },
       "metadata_reconciled_from_newer_full_read": true
@@ -63560,10 +63560,10 @@
       "price_check_enabled": true,
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;7Dec2026 complete Investment Picks investor rollout",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_design_update": {
         "run": "20261207T001523Z-investment-picks-complete",
@@ -63583,8 +63583,8 @@
         "saved_qa": "runs/20261210-warrington-shirley/saved-qa.json"
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -63662,10 +63662,10 @@
       "price_check_enabled": true,
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;7Dec2026 complete Investment Picks investor rollout",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_design_update": {
         "run": "20261207T001523Z-investment-picks-complete",
@@ -63677,8 +63677,8 @@
       "last_used_time": null,
       "discovered_in_current_run": true,
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -63764,10 +63764,10 @@
       "price_check_enabled": true,
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;7Dec2026 complete Investment Picks investor rollout",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_design_update": {
         "run": "20261207T001523Z-investment-picks-complete",
@@ -63779,8 +63779,8 @@
       "last_used_time": null,
       "discovered_in_current_run": true,
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -63862,10 +63862,10 @@
       "price_check_enabled": true,
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;7Dec2026 complete Investment Picks investor rollout",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_design_update": {
         "run": "20261207T001523Z-investment-picks-complete",
@@ -63877,8 +63877,8 @@
       "last_used_time": null,
       "discovered_in_current_run": true,
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       },
       "metadata_reconciled_from_newer_full_read": true
@@ -63957,10 +63957,10 @@
       "price_check_enabled": true,
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;7Dec2026 complete Investment Picks investor rollout",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_design_update": {
         "run": "20261207T001523Z-investment-picks-complete",
@@ -63972,8 +63972,8 @@
       "last_used_time": null,
       "discovered_in_current_run": true,
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -64051,10 +64051,10 @@
       "price_check_enabled": true,
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;7Dec2026 complete Investment Picks investor rollout",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_design_update": {
         "run": "20261207T001523Z-investment-picks-complete",
@@ -64074,8 +64074,8 @@
         "saved_qa": "runs/20261210-warrington-shirley/saved-qa.json"
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -64149,10 +64149,10 @@
       "price_check_enabled": true,
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;7Dec2026 complete Investment Picks investor rollout",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_design_update": {
         "run": "20261207T001523Z-investment-picks-complete",
@@ -64164,8 +64164,8 @@
       "last_used_time": null,
       "discovered_in_current_run": true,
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -64353,10 +64353,10 @@
       "price_check_enabled": true,
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;7Dec2026 complete Investment Picks investor rollout",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_design_update": {
         "run": "20261207T001523Z-investment-picks-complete",
@@ -64368,8 +64368,8 @@
       "last_used_time": null,
       "discovered_in_current_run": true,
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -64455,10 +64455,10 @@
       "price_check_enabled": true,
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;7Dec2026 complete Investment Picks investor rollout",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_design_update": {
         "run": "20261207T001523Z-investment-picks-complete",
@@ -64478,8 +64478,8 @@
         "saved_qa": "runs/20261210-warrington-shirley/saved-qa.json"
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -64565,10 +64565,10 @@
       "price_check_enabled": true,
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;7Dec2026 complete Investment Picks investor rollout",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_design_update": {
         "run": "20261207T001523Z-investment-picks-complete",
@@ -64588,8 +64588,8 @@
         "saved_qa": "runs/20261210-warrington-shirley/saved-qa.json"
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -64675,10 +64675,10 @@
       "price_check_enabled": true,
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;7Dec2026 complete Investment Picks investor rollout",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_design_update": {
         "run": "20261207T001523Z-investment-picks-complete",
@@ -64690,8 +64690,8 @@
       "last_used_time": null,
       "discovered_in_current_run": true,
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -64773,10 +64773,10 @@
       "price_check_enabled": true,
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;7Dec2026 complete Investment Picks investor rollout",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_design_update": {
         "run": "20261207T001523Z-investment-picks-complete",
@@ -64788,8 +64788,8 @@
       "last_used_time": null,
       "discovered_in_current_run": true,
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -64875,10 +64875,10 @@
       "price_check_enabled": true,
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;7Dec2026 complete Investment Picks investor rollout",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_design_update": {
         "run": "20261207T001523Z-investment-picks-complete",
@@ -64890,8 +64890,8 @@
       "last_used_time": null,
       "discovered_in_current_run": true,
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -64973,10 +64973,10 @@
       "price_check_enabled": true,
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;7Dec2026 complete Investment Picks investor rollout",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_design_update": {
         "run": "20261207T001523Z-investment-picks-complete",
@@ -64988,8 +64988,8 @@
       "last_used_time": null,
       "discovered_in_current_run": true,
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       },
       "metadata_reconciled_from_newer_full_read": true
@@ -65064,10 +65064,10 @@
       "price_check_enabled": true,
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;7Dec2026 complete Investment Picks investor rollout",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_design_update": {
         "run": "20261207T001523Z-investment-picks-complete",
@@ -65079,8 +65079,8 @@
       "last_used_time": null,
       "discovered_in_current_run": true,
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -65150,10 +65150,10 @@
       "price_check_enabled": true,
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;8Dec2026 requested Eversley/Rutherford buyer and investor versions",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "active": true,
       "associated": true,
@@ -65168,8 +65168,8 @@
         "saved_qa": "runs/20261210-warrington-shirley/saved-qa.json"
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -65225,14 +65225,14 @@
       },
       "price_scope_evidence": "explicit current enquiry portfolio selected/approved by Karan;8Dec2026 requested Eversley/Rutherford buyer and investor versions",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -65306,14 +65306,14 @@
       "associated": true,
       "last_used_time": "2026-12-19T18:07:26+13:00",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -65382,10 +65382,10 @@
       },
       "price_scope_evidence": "Fresh actual Zoho use9Dec2026; exact named StageOne Units25 and1 confirmed against current public stock rows",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "remote_edit_hold": {
         "state": "user_keep_as_is",
@@ -65413,8 +65413,8 @@
         "replacement_id": "3992739000253554234"
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -65488,14 +65488,14 @@
       "associated": false,
       "last_used_time": null,
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -65569,14 +65569,14 @@
       "associated": false,
       "last_used_time": null,
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -65651,14 +65651,14 @@
       "price_scope_evidence": "Actual current use plus exact named Unit18 and canonical source; reviewed full native body",
       "price_scope_review": "runs/20261210T133207Z/new-oxford-unit-review.json",
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -65722,14 +65722,14 @@
         "classification": "price_contexts_need_asking_price_scope_review"
       },
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -65783,14 +65783,14 @@
         "classification": "price_contexts_need_asking_price_scope_review"
       },
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -65860,14 +65860,14 @@
         "classification": "price_contexts_need_asking_price_scope_review"
       },
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_price_difference_user_edit_hold",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_price_difference_user_edit_hold"
       }
     },
@@ -65955,14 +65955,14 @@
         "classification": "price_contexts_need_asking_price_scope_review"
       },
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_price_difference_user_edit_hold",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_price_difference_user_edit_hold"
       }
     },
@@ -66016,14 +66016,14 @@
         "classification": "price_contexts_need_asking_price_scope_review"
       },
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -66111,14 +66111,14 @@
         "classification": "price_contexts_need_asking_price_scope_review"
       },
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -66208,16 +66208,16 @@
         "classification": "price_contexts_need_asking_price_scope_review"
       },
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       },
       "active": true,
       "discovered_in_current_run": true,
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       }
     },
@@ -66481,15 +66481,15 @@
       },
       "body_cache": "price-cache/3992739000254028038.json",
       "last_price_check": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current"
       },
       "price_audit": {
-        "run_id": "20261219T133040Z",
-        "checked_at": "2026-12-19T13:37:27.832771+00:00",
+        "run_id": "20261220T020010Z",
+        "checked_at": "2026-12-20T02:02:27.379731+00:00",
         "state": "verified_current",
-        "source_evidence": "runs/20261219T133040Z/live.json"
+        "source_evidence": "runs/20261220T020010Z/live.json"
       }
     },
     {
@@ -68925,6 +68925,6 @@
   ],
   "reviewed_price_locations": "reviewed-price-locations.json",
   "price_edit_capabilities": "price-edit-capabilities.json",
-  "last_metadata_discovery_run": "20261219T133040Z",
-  "last_scope_run": "20261219T133040Z"
+  "last_metadata_discovery_run": "20261220T020010Z",
+  "last_scope_run": "20261220T020010Z"
 }
