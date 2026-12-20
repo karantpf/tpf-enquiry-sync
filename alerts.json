@@ -1299,7 +1299,7 @@
         "author": "Jonathan Glass",
         "reply": "Please keep as is :)",
         "confirmed_by_user_in_chat": true,
-        "last_checked_at": "2026-12-20T07:02:15.917094+00:00"
+        "last_checked_at": "2026-12-20T07:30:36.740177+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1308,7 +1308,7 @@
         "confirmed_by_user_in_chat": true,
         "exact_reply_ts": "1796868203.319539",
         "last_processed_reply_ts": "1796868203.319539",
-        "last_checked_at": "2026-12-20T07:02:15.917094+00:00"
+        "last_checked_at": "2026-12-20T07:30:36.740177+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1316,7 +1316,7 @@
         "last_processed_reply_ts": "1797125970.565859",
         "no_replies_as_of": "2026-12-13T01:38:23.751122+00:00",
         "state": "Accepted/deferred:Jonathan explicitly said leave FitzgeraldLane1as-is;hold retained,not factually fixed",
-        "last_checked_at": "2026-12-20T07:02:15.917094+00:00"
+        "last_checked_at": "2026-12-20T07:30:36.740177+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1329,7 +1329,7 @@
           "image-verification:3992739000248248002:wolfbrook-interior"
         ],
         "no_replies_as_of": "2026-12-13T01:38:23.751122+00:00",
-        "last_checked_at": "2026-12-20T07:02:15.917094+00:00"
+        "last_checked_at": "2026-12-20T07:30:36.740177+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1339,7 +1339,7 @@
           "availability-copy:3992739000241939047:unsold-home-status"
         ],
         "state": "Approved availability correction saved/verified;completion read back",
-        "last_checked_at": "2026-12-20T07:02:15.917094+00:00"
+        "last_checked_at": "2026-12-20T07:30:36.740177+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1351,7 +1351,7 @@
           "link-target-404:https://www.thepropertyfactory.co.nz/property/2-allright-place-mount-wellington-auckland"
         ],
         "no_replies_as_of": "2026-12-13T22:31:35.519548+00:00",
-        "last_checked_at": "2026-12-20T07:02:15.917094+00:00"
+        "last_checked_at": "2026-12-20T07:30:36.740177+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1359,7 +1359,7 @@
         "last_processed_reply_ts": null,
         "state": "Corrected review-link index;await signed-in confirmation;no template change authorized by index",
         "no_replies_as_of": "2026-12-13T23:27:34.340826+00:00",
-        "last_checked_at": "2026-12-20T07:02:15.917094+00:00"
+        "last_checked_at": "2026-12-20T07:30:36.740177+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1369,7 +1369,7 @@
         "alert_keys": [
           "availability-copy:3992739000243933044:all-22-still-available"
         ],
-        "last_checked_at": "2026-12-20T07:02:15.917094+00:00"
+        "last_checked_at": "2026-12-20T07:30:36.740177+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1379,7 +1379,7 @@
         "alert_keys": [
           "availability-copy:mountain-view-stage-one:unit3-available"
         ],
-        "last_checked_at": "2026-12-20T07:02:15.917094+00:00"
+        "last_checked_at": "2026-12-20T07:30:36.740177+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
@@ -1389,26 +1389,26 @@
         "alert_keys": [
           "asking-price:3992739000222582317:haverstock-native-editor"
         ],
-        "last_checked_at": "2026-12-20T07:02:15.917094+00:00"
+        "last_checked_at": "2026-12-20T07:30:36.740177+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
         "parent_ts": "1796847258.393069",
         "last_processed_reply_ts": null,
-        "last_checked_at": "2026-12-20T07:02:15.917094+00:00"
+        "last_checked_at": "2026-12-20T07:30:36.740177+00:00"
       },
       {
         "channel_id": "D0BEDN27RV2",
         "parent_ts": "1797385001.025699",
         "last_processed_reply_ts": "1797466172.280149",
-        "last_checked_at": "2026-12-20T07:02:15.917094+00:00"
+        "last_checked_at": "2026-12-20T07:30:36.740177+00:00"
       }
     ],
     "recorded_at": "2026-12-10T19:33:40.328284+00:00",
     "do_not_repeat_accepted_deferred_alerts": true,
-    "last_checked_at": "2026-12-20T07:02:15.917094+00:00",
-    "checked_in_run": "20261220T070145Z",
-    "latest_record_comment_check": "runs/20261220T070145Z/slack-reply-review.json",
+    "last_checked_at": "2026-12-20T07:30:36.740177+00:00",
+    "checked_in_run": "20261220T073007Z",
+    "latest_record_comment_check": "runs/20261220T073007Z/slack-reply-review.json",
     "last_decisions_reconfirmed": "Tracked alert replies and task comments matched their prior records.",
     "new_decisions": [],
     "manual_review_run": "20261213T224541Z-manual-link-action",
@@ -1434,7 +1434,7 @@
     },
     "last_review_result": "No new or edited instructions in the tracked Slack threads or canonical task."
   },
-  "last_routine_check_at": "2026-12-20T07:02:15.917094+00:00",
+  "last_routine_check_at": "2026-12-20T07:30:36.740177+00:00",
   "last_run_notification": "runs/20261219T133040Z/notification-delivery.json",
   "processed_slack_replies": {
     "D0BEDN27RV2:1796910031.556659:1796924415.977689": {
