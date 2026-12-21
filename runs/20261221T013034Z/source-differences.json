@@ -1,0 +1,147 @@
+[
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/25-shirley-road-shirley-christchurch",
+    "checked_at": "2026-12-21T01:31:19.181413+00:00",
+    "published_unsold_price_range": [
+      485000,
+      625000
+    ],
+    "status_counts": {
+      "Sold": 15,
+      "Available": 6,
+      "Under Contract": 1
+    },
+    "changed_units": [
+      {
+        "unit": "5",
+        "before": {
+          "Car Park": "1 Carpark",
+          "Baths": "1 BA",
+          "Price": 485000,
+          "Beds": "2 BR",
+          "Lot": 71,
+          "Unit/Lot": "5",
+          "Internal": 73.5,
+          "Status": "Available"
+        },
+        "after": {
+          "Car Park": "1 Carpark",
+          "Baths": "1 BA",
+          "Price": 485000,
+          "Beds": "2 BR",
+          "Lot": 71,
+          "Unit/Lot": "5",
+          "Internal": 73.5,
+          "Status": "Under Contract"
+        }
+      },
+      {
+        "unit": "15",
+        "before": {
+          "Car Park": "1 Carpark",
+          "Baths": "2 BA",
+          "Price": 535000,
+          "Beds": "2 BR",
+          "Lot": 77,
+          "Unit/Lot": "15",
+          "Internal": 77,
+          "Status": "Sold"
+        },
+        "after": {
+          "Car Park": "1 Carpark",
+          "Baths": "2 BA",
+          "Price": 489000,
+          "Beds": "2 BR",
+          "Lot": 77,
+          "Unit/Lot": "15",
+          "Internal": 77,
+          "Status": "Available"
+        }
+      },
+      {
+        "unit": "4",
+        "before": {
+          "Car Park": "1 Carpark",
+          "Baths": "1 BA",
+          "Price": 505000,
+          "Beds": "2 BR",
+          "Lot": 91,
+          "Unit/Lot": "4",
+          "Internal": 73.5,
+          "Status": "Under Contract"
+        },
+        "after": {
+          "Car Park": "1 Carpark",
+          "Baths": "1 BA",
+          "Price": 505000,
+          "Beds": "2 BR",
+          "Lot": 91,
+          "Unit/Lot": "4",
+          "Internal": 73.5,
+          "Status": "Sold"
+        }
+      },
+      {
+        "unit": "2",
+        "before": {
+          "Car Park": "1 Carpark",
+          "Baths": "1 BA",
+          "Price": 519000,
+          "Beds": "2 BR",
+          "Lot": 71,
+          "Unit/Lot": "2",
+          "Internal": 73.5,
+          "Status": "Sold"
+        },
+        "after": {
+          "Car Park": "1 Carpark",
+          "Baths": "1 BA",
+          "Price": 489000,
+          "Beds": "2 BR",
+          "Lot": 71,
+          "Unit/Lot": "2",
+          "Internal": 73.5,
+          "Status": "Available"
+        }
+      }
+    ],
+    "disposition": "Published unit rows changed. Maintained price and availability copy still match the advertised scope."
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/328-330-armagh-street-christchurch-central-christchurch",
+    "checked_at": "2026-12-21T01:31:21.171112+00:00",
+    "published_unsold_price_range": [
+      899000,
+      919000
+    ],
+    "status_counts": {
+      "Reserved": 2,
+      "Sold": 3,
+      "Available": 9
+    },
+    "changed_units": [
+      {
+        "unit": "13",
+        "before": {
+          "Price": 915000,
+          "Internal": 133,
+          "Status": "Under Contract",
+          "Car Park": "1 Gar",
+          "Baths": "2 BA",
+          "Beds": "3 BR",
+          "Unit/Lot": "13"
+        },
+        "after": {
+          "Price": 915000,
+          "Internal": 133,
+          "Status": "Sold",
+          "Car Park": "1 Gar",
+          "Baths": "2 BA",
+          "Beds": "3 BR",
+          "Unit/Lot": "13"
+        }
+      }
+    ],
+    "disposition": "Published unit rows changed. Maintained price and availability copy still match the advertised scope."
+  }
+]
