@@ -1,0 +1,138 @@
+[
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/104-north-parade-richmond-christchurch",
+    "checked_at": "2026-12-21T13:32:02.400038+00:00",
+    "headline_price": {
+      "low": 599000,
+      "high": 659000
+    },
+    "status_counts": {
+      "Available": 7,
+      "Under Contract": 1
+    },
+    "changed_units": [
+      {
+        "unit": "8",
+        "before": {
+          "Beds": "2 BR",
+          "Baths": "2 BA",
+          "Price": 659000,
+          "Lot": 162,
+          "Unit/Lot": "8",
+          "Internal": 87,
+          "Status": "Available",
+          "Car Park": "1 Gar"
+        },
+        "after": {
+          "Beds": "2 BR",
+          "Baths": "2 BA",
+          "Price": 659000,
+          "Lot": 162,
+          "Unit/Lot": "8",
+          "Internal": 87,
+          "Status": "Under Contract",
+          "Car Park": "1 Gar"
+        }
+      }
+    ],
+    "disposition": "Availability wording corrected and verified for the Generic template."
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+    "checked_at": "2026-12-21T13:32:08.068285+00:00",
+    "headline_price": {
+      "low": 759000,
+      "high": 1099000
+    },
+    "status_counts": {
+      "Available": 11,
+      "Reserved": 3,
+      "Under Contract": 12,
+      "Sold": 17
+    },
+    "changed_units": [
+      {
+        "unit": "33",
+        "before": {
+          "Status": "Reserved",
+          "External": 88,
+          "Block": "Block F - Type 1",
+          "Car Park": "1 Car",
+          "Baths": "2.5 BA",
+          "Price": 779000,
+          "Stage": "Stage Two",
+          "Beds": "2 BR",
+          "Unit/Lot": "33",
+          "Internal": 78.32
+        },
+        "after": {
+          "Status": "Available",
+          "External": 88,
+          "Block": "Block F - Type 1",
+          "Car Park": "1 Car",
+          "Baths": "2.5 BA",
+          "Price": 779000,
+          "Stage": "Stage Two",
+          "Beds": "2 BR",
+          "Unit/Lot": "33",
+          "Internal": 78.32
+        }
+      },
+      {
+        "unit": "51",
+        "before": {
+          "Status": "Available",
+          "External": 68,
+          "Block": "Block J - Type 1",
+          "Car Park": "1 Car",
+          "Baths": "2.5 BA",
+          "Price": 769000,
+          "Stage": "Stage Two",
+          "Beds": "2 BR",
+          "Unit/Lot": "51",
+          "Internal": 76.76
+        },
+        "after": {
+          "Status": "Under Contract",
+          "External": 68,
+          "Block": "Block J - Type 1",
+          "Car Park": "1 Car",
+          "Baths": "2.5 BA",
+          "Price": 769000,
+          "Stage": "Stage Two",
+          "Beds": "2 BR",
+          "Unit/Lot": "51",
+          "Internal": 76.76
+        }
+      },
+      {
+        "unit": "66",
+        "before": {
+          "Status": "Available",
+          "External": 127,
+          "Block": "Duplex C - Type 1",
+          "Car Park": "1 Gar + 1 Car",
+          "Baths": "2 BA",
+          "Price": 1099000,
+          "Stage": "Stage Two",
+          "Beds": "3 BR",
+          "Unit/Lot": "66",
+          "Internal": 125.6
+        },
+        "after": {
+          "Status": "Reserved",
+          "External": 127,
+          "Block": "Duplex C - Type 1",
+          "Car Park": "1 Gar + 1 Car",
+          "Baths": "2 BA",
+          "Price": 1099000,
+          "Stage": "Stage Two",
+          "Beds": "3 BR",
+          "Unit/Lot": "66",
+          "Internal": 125.6
+        }
+      }
+    ],
+    "disposition": "Stage Two status changes. No change to mapped asking prices or the advertised Stage One groups. Existing edit holds retained."
+  }
+]
