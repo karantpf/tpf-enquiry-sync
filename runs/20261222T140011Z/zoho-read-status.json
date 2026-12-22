@@ -1,0 +1,8 @@
+{
+  "status": "incomplete",
+  "schemas_retrieved": true,
+  "metadata_records": 200,
+  "metadata_record_count_basis": "Persisted and normalized first page only. Page 3 also returned but was not available for reconciliation when pagination was stopped.",
+  "failure": "Automatic permission review timed out on metadata pages 2 and 7 and on both attempts to retrieve the Draft view. Remaining pending pagination was stopped after the Draft retry failed.",
+  "writes_attempted": 0
+}
