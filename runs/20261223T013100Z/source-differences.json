@@ -1,0 +1,75 @@
+[
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/2-william-avenue-cole-place-manurewa-auckland",
+    "checked_at": "2026-12-23T01:31:48.142856+00:00",
+    "changed_fields": [
+      "stock_rows"
+    ],
+    "changed_units": [
+      {
+        "unit": "2",
+        "stage": null,
+        "before_status": "Available",
+        "current_status": "Under Contract",
+        "asking_price": 539000
+      },
+      {
+        "unit": "3",
+        "stage": null,
+        "before_status": "Under Contract",
+        "current_status": "Sold",
+        "asking_price": 539000
+      }
+    ],
+    "published_status_counts": {
+      "Sold": 4,
+      "Available": 1,
+      "Under Contract": 1
+    },
+    "disposition": "Stock status changed. The listing remains active and the mapped asking prices did not change."
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+    "checked_at": "2026-12-23T01:31:55.072536+00:00",
+    "changed_fields": [
+      "stock_rows"
+    ],
+    "changed_units": [
+      {
+        "unit": "60",
+        "stage": "Stage Two",
+        "before_status": "Under Contract",
+        "current_status": "Sold",
+        "asking_price": 889000
+      }
+    ],
+    "published_status_counts": {
+      "Available": 11,
+      "Reserved": 2,
+      "Under Contract": 9,
+      "Sold": 21
+    },
+    "disposition": "Stock status changed. The listing remains active and the mapped asking prices did not change."
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
+    "checked_at": "2026-12-23T01:31:57.400510+00:00",
+    "changed_fields": [
+      "stock_rows"
+    ],
+    "changed_units": [
+      {
+        "unit": "23",
+        "stage": null,
+        "before_status": "Sold",
+        "current_status": "Available",
+        "asking_price": 629000
+      }
+    ],
+    "published_status_counts": {
+      "Sold": 29,
+      "Available": 9
+    },
+    "disposition": "Stock status changed. The listing remains active and the mapped asking prices did not change."
+  }
+]
