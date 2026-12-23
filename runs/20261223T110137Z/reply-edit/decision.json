@@ -1,0 +1,61 @@
+{
+  "sender_id": "U01FGBW8CG2",
+  "text": "Fix all of the above",
+  "text_sha256": "2de4b2b9308901d9f00e59339d84c41252ce508add70f2a2cbe8c39080677df8",
+  "decision": "Repair the two pending image-link issues in the tracked thread. Mountain View VA Tease destination confirmed by the referenced proposal and current live page. 89 Upton destination unspecified. Existing hold and already verified HTML corrections preserved.",
+  "status": "pending_compatible_editor_and_destination",
+  "affected_template_ids": [
+    "3992739000245699007",
+    "3992739000254287370",
+    "3992739000253005213"
+  ],
+  "actions": [
+    {
+      "id": "3992739000245699007",
+      "status": "pending_compatible_editor",
+      "source": "https://www.thepropertyfactory.co.nz/property/2-allright-place-mount-wellington-auckland",
+      "destination": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+      "destination_http": 200,
+      "image_links": 2,
+      "changed_fields": [
+        "image anchor href and link titles"
+      ],
+      "snapshot_commit": "9607c9aeba6863cf8118f0ecf573802cf6027acf",
+      "save_response": {
+        "email_templates": [
+          {
+            "code": "NOT_SUPPORTED",
+            "details": {
+              "api_name": "content_type",
+              "json_path": "$.email_templates[0].content_type"
+            },
+            "message": "api not supported in this version",
+            "status": "error"
+          }
+        ]
+      },
+      "readback_unchanged": true,
+      "readback_modified_time": "2026-12-09T02:14:53.394Z",
+      "browser_editor": "Cloud browser could not initialize: gaas-browser node_repl sandbox cannot be disabled"
+    },
+    {
+      "id": "3992739000254287370",
+      "status": "needs_destination",
+      "image_links": 2
+    },
+    {
+      "id": "3992739000253005213",
+      "status": "karan_edit_hold",
+      "verified_html_id": "3992739000253554234",
+      "evidence": "deliverables/legacy-editor-recovery/replacements.json"
+    }
+  ],
+  "decision_notice": {
+    "thread_ts": "1797194242.002539",
+    "message_ts": "1798023887.432469",
+    "message_link": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1798023887432469?thread_ts=1797194242.002539&cid=D0BEDN27RV2",
+    "message_readback_verified": true,
+    "task_comment_ts": "1798023883.890989",
+    "task_comment_readback_verified": true
+  }
+}
