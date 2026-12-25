@@ -1,0 +1,26 @@
+{
+  "issue": "missing-public-listings:89-upton-and-pembroke-associated-enquiry",
+  "template_ids": [
+    "3992739000254785202",
+    "3992739000254915006",
+    "3992739000254596113",
+    "3992739000254809058",
+    "3992739000254923006"
+  ],
+  "task_text": "89 Upton Street and Pembroke Terraces have enquiry templates associated in Zoho, and Upcoming Listings still shows both websites unchecked. Can you confirm the public listing links or whether these properties are being marketed without a TPF listing?\n\n| Property | Version | Zoho template | Section | Status |\n|---|---|---|---|---|\n| 89 Upton Street | Investor | [Open Zoho](https://crm.zoho.com/crm/org689609262/settings/templates?type=email&templateId=3992739000254785202) | Primary | Public listing unverified |\n| 89 Upton Street | FHB and owner-occupier | [Open Zoho](https://crm.zoho.com/crm/org689609262/settings/templates?type=email&templateId=3992739000254915006) | Primary | Public listing unverified |\n| 89 Upton Street | Generic | [Open Zoho](https://crm.zoho.com/crm/org689609262/settings/templates?type=email&templateId=3992739000254596113) | Primary | Public listing unverified |\n| Pembroke Terraces | Investor | [Open Zoho](https://crm.zoho.com/crm/org689609262/settings/templates?type=email&templateId=3992739000254809058) | Primary | Public listing unverified |\n| Pembroke Terraces | FHB and owner-occupier | [Open Zoho](https://crm.zoho.com/crm/org689609262/settings/templates?type=email&templateId=3992739000254923006) | Primary | Public listing unverified |",
+  "dm_text": "<@U01FGBW8CG2> <@U0BEDN1UV4L> 89 Upton Street and Pembroke Terraces have enquiry templates associated in Zoho, and Upcoming Listings still shows both websites unchecked. Can you confirm the public listing links or whether these properties are being marketed without a TPF listing?\n\n• 89 Upton Street — <https://crm.zoho.com/crm/org689609262/settings/templates?type=email&amp;templateId=3992739000254785202|Investor>\n• 89 Upton Street — <https://crm.zoho.com/crm/org689609262/settings/templates?type=email&amp;templateId=3992739000254915006|FHB and owner-occupier>\n• 89 Upton Street — <https://crm.zoho.com/crm/org689609262/settings/templates?type=email&amp;templateId=3992739000254596113|Generic>\n• Pembroke Terraces — <https://crm.zoho.com/crm/org689609262/settings/templates?type=email&amp;templateId=3992739000254809058|Investor>\n• Pembroke Terraces — <https://crm.zoho.com/crm/org689609262/settings/templates?type=email&amp;templateId=3992739000254923006|FHB and owner-occupier>\n\n<https://thepropertyfactory.slack.com/lists/TFNM2DMFE/F0CJN2VCK63|Tracking task>",
+  "task": {
+    "status": "verified",
+    "comment_ts": "1798239866.515129",
+    "list_id": "F0CJN2VCK63",
+    "record_id": "Rec0CPR5UT932",
+    "readback_sha256": "93eb3ccb0e371112ea40d6f96ee2f5d9f8650c48435e158728fe5f595e7f4ca6"
+  },
+  "dm": {
+    "status": "verified",
+    "message_ts": "1798239862.033299",
+    "link": "https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1798239862033299",
+    "channel_id": "D0BEDN27RV2",
+    "readback_sha256": "7a646b5d8b5ca4137785d0794dc5f29ef53dc0f8f7090a54f0f064fd8c315309"
+  }
+}
