@@ -1,0 +1,15 @@
+[
+  {
+    "stage": "exact_source_transport",
+    "checked_at": "2026-12-29T01:32:55.115658+00:00",
+    "connect_status": 403,
+    "origin_status": null,
+    "scope": "website access",
+    "issue": "The managed cloud proxy returned HTTP 403 when opening the TPF site. The alternate public page extract lacked the published unit-by-unit stock table.",
+    "alternate_page_extract": {
+      "url": "https://www.thepropertyfactory.co.nz/property/1-mangahoe-road-mount-wellington-auckland",
+      "acquired_at": "2026-12-28T00:00:00Z",
+      "published_unit_rows_returned": false
+    }
+  }
+]
