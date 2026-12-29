@@ -1,11 +1,11 @@
 {
-  "run_id": "20261229T042934Z",
-  "checked_at": "2026-12-29T04:30:08.544045+00:00",
+  "run_id": "20261229T045900Z",
+  "checked_at": "2026-12-29T05:31:00.859903+00:00",
   "threads_checked": 14,
   "recent_dm_messages_checked": 49,
   "canonical_task_comments_checked": 32,
-  "review_path": "runs/20261229T042934Z/slack-reply-review.json",
-  "creation_intake_path": "runs/20261229T042934Z/creation-intake.json",
+  "review_path": "runs/20261229T045900Z/slack-reply-review.json",
+  "creation_intake_path": "runs/20261229T045900Z/creation-intake.json",
   "run_kind": "slack_reply_check",
   "status": "completed",
   "full_price_audit_performed": false,
@@ -18,5 +18,6 @@
   "live_sources_checked": 0,
   "template_updates_applied": 0,
   "new_templates_created": 0,
-  "notification_delivery": []
+  "notification_delivery": [],
+  "resumed_after_workspace_interruption": true
 }
