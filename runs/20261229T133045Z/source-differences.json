@@ -1,0 +1,66 @@
+[
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/138-simeon-street-spreydon-christchurch",
+    "changed_fields": [
+      "category",
+      "headline_price"
+    ],
+    "previous_status": "sold_out",
+    "current_status": "sold_out",
+    "checked_at": "2026-12-29T13:31:50.958846+00:00"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/25-shirley-road-shirley-christchurch",
+    "changed_fields": [
+      "stock_rows"
+    ],
+    "previous_status": "active",
+    "current_status": "active",
+    "checked_at": "2026-12-29T13:31:52.611059+00:00"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/82-beach-haven-road-beach-haven-auckland",
+    "changed_fields": [
+      "headline_price"
+    ],
+    "previous_status": "active",
+    "current_status": "active",
+    "checked_at": "2026-12-29T13:31:56.625578+00:00"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/pembroke-terraces-wanaka",
+    "changed_fields": [
+      "status",
+      "category",
+      "title",
+      "headline_price",
+      "stock_rows"
+    ],
+    "previous_status": null,
+    "current_status": "active",
+    "checked_at": "2026-12-29T13:34:35.314276+00:00"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/89-upton-street-wanaka",
+    "changed_fields": [
+      "status",
+      "category",
+      "title",
+      "headline_price",
+      "stock_rows"
+    ],
+    "previous_status": null,
+    "current_status": "active",
+    "checked_at": "2026-12-29T13:34:35.315030+00:00"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/266-kilmore-street-christchurch-central-christchurch",
+    "changed_fields": [
+      "status",
+      "error"
+    ],
+    "previous_status": null,
+    "current_status": "exception",
+    "checked_at": "2026-12-29T13:34:35.316257+00:00"
+  }
+]
