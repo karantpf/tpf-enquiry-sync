@@ -730,7 +730,7 @@
       ],
       "related_urls": [
         "https://www.thepropertyfactory.co.nz/property/34-hillier-place-spreydon-christchurch",
-        "https://www.thepropertyfactory.co.nz/property/138-simeon-street-spreydon-christchurch",
+        "https://www.thepropertyfactory.co.nz/property/52-creekside-drive-halswell-christchurch",
         "https://www.thepropertyfactory.co.nz/property/9-forsyth-street-spreydon-christchurch"
       ],
       "route_key": "46–48 Rosebery Street",
@@ -783,10 +783,10 @@
           "price_hold": false
         },
         {
-          "url": "https://www.thepropertyfactory.co.nz/property/138-simeon-street-spreydon-christchurch",
+          "url": "https://www.thepropertyfactory.co.nz/property/52-creekside-drive-halswell-christchurch",
           "published_price": {
-            "low": "699,000",
-            "high": ""
+            "low": "735,000",
+            "high": "765,000"
           },
           "price_hold": false
         },
@@ -799,8 +799,8 @@
           "price_hold": false
         }
       ],
-      "current_snapshot": "runs/20261217T133016Z/price-edits/3992739000251807006-saved.html",
-      "current_sha256": "e83df6c146713339361846dea0be8f55954460badef61ea882dd7905a428efb8",
+      "current_snapshot": "runs/20261229T020059Z/3992739000251807006-saved.html",
+      "current_sha256": "f7683e4a7413222bad281e0f8f6d05c2602680fb17372eac35858febe0741660",
       "related_links_verified": true,
       "sync_enabled": true,
       "last_checked_at": "2026-12-03T01:18:39.034038+00:00",
@@ -812,11 +812,11 @@
       "exclusion_reason": null,
       "design_changes_authorized": true,
       "price_scope_state": "eligible",
-      "saved_html": "runs/20261217T133016Z/price-edits/3992739000251807006-saved.html",
+      "saved_html": "runs/20261229T020059Z/3992739000251807006-saved.html",
       "last_verified_at": "2026-12-17T13:36:40.832560+00:00",
       "mobile_photo_layout": "full_width_above_details_at_620px",
-      "last_price_check_run": "20261217T133016Z",
-      "last_price_checked_at": "2026-12-17T13:36:40.832560+00:00",
+      "last_price_check_run": "20261229T020059Z",
+      "last_price_checked_at": "2026-12-29T02:12:48.966551+00:00",
       "last_price_check_state": "verified_current"
     },
     {
@@ -4000,7 +4000,7 @@
       "content_type": "html",
       "folder_id": "3992739000110561098",
       "snapshot": "runs/generic-equal-weight-pilot/saved.html",
-      "current_snapshot": "runs/20261207T012816Z/price-edits/3992739000252046032-saved.html",
+      "current_snapshot": "runs/20261229T020059Z/3992739000252046032-saved.html",
       "primary_url": null,
       "primary_match": "generic campaign / collection",
       "related_urls": [
@@ -4059,12 +4059,12 @@
       "design_changes_authorized": false,
       "price_scope_state": "eligible",
       "subject_verified_at": "2026-12-06T21:47:10.291435+00:00",
-      "saved_html": "runs/20261207T012816Z/price-edits/3992739000252046032-saved.html",
-      "current_sha256": "b7a8a1a0bfb25e7bb75fb8b92a32f43b96f26ba00c5e5584752d1bf2f621c7f7",
+      "saved_html": "runs/20261229T020059Z/3992739000252046032-saved.html",
+      "current_sha256": "70ee9bb06022ff568e93987eb07925e425fd7b05a4fd541d9403dbab4713e40d",
       "last_verified_at": "2026-12-07T01:38:02.543902+00:00",
       "mobile_photo_layout": "full_width_above_details_at_620px",
-      "last_price_check_run": "20261217T133016Z",
-      "last_price_checked_at": "2026-12-17T13:36:40.832560+00:00",
+      "last_price_check_run": "20261229T020059Z",
+      "last_price_checked_at": "2026-12-29T02:12:48.966551+00:00",
       "last_price_check_state": "verified_current"
     },
     {
@@ -4402,9 +4402,9 @@
       "scope": "listing_enquiry",
       "audience": "investor",
       "route_key": null,
-      "sync_enabled": true,
-      "price_check_enabled": true,
-      "price_scope_state": "eligible",
+      "sync_enabled": false,
+      "price_check_enabled": false,
+      "price_scope_state": "confirmed_sold_primary_no_registered_route",
       "design_manifest": "design-manifests.json",
       "saved_html": "runs/20261217T133016Z/price-edits/3992739000252409211-saved.html",
       "current_snapshot": "runs/20261217T133016Z/price-edits/3992739000252409211-saved.html",
@@ -4521,7 +4521,7 @@
       "primary_url": "https://www.thepropertyfactory.co.nz/property/47-49-wychbury-street-spreydon-christchurch",
       "related_urls": [
         "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch",
-        "https://www.thepropertyfactory.co.nz/property/138-simeon-street-spreydon-christchurch",
+        "https://www.thepropertyfactory.co.nz/property/52-creekside-drive-halswell-christchurch",
         "https://www.thepropertyfactory.co.nz/property/canopy-55-deans-avenue-addington-christchurch"
       ],
       "scope": "listing_enquiry",
@@ -4531,15 +4531,15 @@
       "price_check_enabled": true,
       "price_scope_state": "eligible",
       "design_manifest": "design-manifests.json",
-      "saved_html": "runs/20261217T133016Z/price-edits/3992739000252396133-saved.html",
-      "current_snapshot": "runs/20261217T133016Z/price-edits/3992739000252396133-saved.html",
-      "current_sha256": "a1b63605c876c4de40f114fa4cd6218e968c2273f9f036afae76cb6fcd1e7721",
+      "saved_html": "runs/20261229T020059Z/3992739000252396133-saved.html",
+      "current_snapshot": "runs/20261229T020059Z/3992739000252396133-saved.html",
+      "current_sha256": "4c2c181b37d8691125f8d9a25bd17c3e6866ab55e29d3b8437019f6cdeb3509d",
       "last_verified_at": "2026-12-17T13:36:40.832560+00:00",
       "design_status": "approved_batch_saved_verified",
       "mobile_photo_layout": "full_width_above_details_at_620px",
       "price_locations": [],
-      "last_price_check_run": "20261217T133016Z",
-      "last_price_checked_at": "2026-12-17T13:36:40.832560+00:00",
+      "last_price_check_run": "20261229T020059Z",
+      "last_price_checked_at": "2026-12-29T02:12:48.966551+00:00",
       "last_price_check_state": "verified_current"
     },
     {
@@ -4871,7 +4871,7 @@
       "content_type": "html",
       "primary_url": "https://www.thepropertyfactory.co.nz/property/canopy-55-deans-avenue-addington-christchurch",
       "related_urls": [
-        "https://www.thepropertyfactory.co.nz/property/138-simeon-street-spreydon-christchurch",
+        "https://www.thepropertyfactory.co.nz/property/52-creekside-drive-halswell-christchurch",
         "https://www.thepropertyfactory.co.nz/property/47-49-wychbury-street-spreydon-christchurch",
         "https://www.thepropertyfactory.co.nz/property/332-oxford-terrace-christchurch-central-christchurch"
       ],
@@ -4882,15 +4882,15 @@
       "price_check_enabled": true,
       "price_scope_state": "eligible",
       "design_manifest": "design-manifests.json",
-      "saved_html": "runs/20261217T133016Z/price-edits/3992739000252335183-saved.html",
-      "current_snapshot": "runs/20261217T133016Z/price-edits/3992739000252335183-saved.html",
-      "current_sha256": "8ef10987ff963e728f1ac3e28e79608c49b9182ecc2507bad229dfc23a25dcb0",
+      "saved_html": "runs/20261229T020059Z/3992739000252335183-saved.html",
+      "current_snapshot": "runs/20261229T020059Z/3992739000252335183-saved.html",
+      "current_sha256": "70d089ae6fce4042f46a0744028fb69611ca988468fc3ef006269449b29b5d32",
       "last_verified_at": "2026-12-17T13:36:40.832560+00:00",
       "design_status": "approved_batch_saved_verified",
       "mobile_photo_layout": "full_width_above_details_at_620px",
       "price_locations": [],
-      "last_price_check_run": "20261217T133016Z",
-      "last_price_checked_at": "2026-12-17T13:36:40.832560+00:00",
+      "last_price_check_run": "20261229T020059Z",
+      "last_price_checked_at": "2026-12-29T02:12:48.966551+00:00",
       "last_price_check_state": "verified_current"
     },
     {

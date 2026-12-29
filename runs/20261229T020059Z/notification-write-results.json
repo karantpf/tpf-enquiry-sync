@@ -1,0 +1,28 @@
+[
+  {
+    "status": "fulfilled",
+    "value": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"message_link\":\"https://thepropertyfactory.slack.com/archives/D0BEDN27RV2/p1798510386636459\",\"message_context\":{\"message_ts\":\"1798510386.636459\",\"channel_id\":\"D0BEDN27RV2\"}}"
+        }
+      ],
+      "structuredContent": null,
+      "isError": false
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"result\":\"Comment added successfully!\\n\\n**Record ID**: Rec0CPR5UT932\\n**comment_ts**: 1798510381.719659\\n\"}"
+        }
+      ],
+      "structuredContent": null,
+      "isError": false
+    }
+  }
+]

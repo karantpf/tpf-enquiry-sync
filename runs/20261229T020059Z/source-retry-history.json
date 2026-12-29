@@ -1,0 +1,92 @@
+[
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/15-picton-avenue-riccarton-christchurch",
+    "checked_at": "2026-12-29T02:02:32.170946+00:00",
+    "status": "exception",
+    "error": "HTTP 403 from source"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/2-138-fitzgerald-avenue-christchurch-central-christchurch",
+    "checked_at": "2026-12-29T02:02:32.224261+00:00",
+    "status": "exception",
+    "error": "HTTP 403 from source"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/2-eversley-street-waimataitai-timaru",
+    "checked_at": "2026-12-29T02:02:32.308794+00:00",
+    "status": "exception",
+    "error": "HTTP 403 from source"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/296-shakespeare-street-leamington-cambridge",
+    "checked_at": "2026-12-29T02:03:02.374526+00:00",
+    "status": "exception",
+    "error": "Source transport failed: curl: (56) CONNECT tunnel failed, response 403\n"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+    "checked_at": "2026-12-29T02:03:02.396662+00:00",
+    "status": "exception",
+    "error": "Source transport failed: curl: (56) CONNECT tunnel failed, response 403\n"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/30-seon-place-birkdale-auckland",
+    "checked_at": "2026-12-29T02:03:02.437240+00:00",
+    "status": "exception",
+    "error": "Source transport failed: curl: (56) CONNECT tunnel failed, response 403\n"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/44-golf-links-road-shirley-christchurch",
+    "checked_at": "2026-12-29T02:03:27.260341+00:00",
+    "status": "exception",
+    "error": "Source transport failed: curl: (56) CONNECT tunnel failed, response 403\n"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/46-48-rosebery-street-spreydon-christchurch",
+    "checked_at": "2026-12-29T02:03:27.315380+00:00",
+    "status": "exception",
+    "error": "Source transport failed: curl: (56) CONNECT tunnel failed, response 403\n"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/47-49-wychbury-street-spreydon-christchurch",
+    "checked_at": "2026-12-29T02:03:27.378428+00:00",
+    "status": "exception",
+    "error": "Source transport failed: curl: (56) CONNECT tunnel failed, response 403\n"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/52-creekside-drive-halswell-christchurch",
+    "checked_at": "2026-12-29T02:03:49.112769+00:00",
+    "status": "exception",
+    "error": "Source transport failed: curl: (56) CONNECT tunnel failed, response 403\n"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/54-rutherford-street-chedworth-hamilton",
+    "checked_at": "2026-12-29T02:03:49.113943+00:00",
+    "status": "exception",
+    "error": "Source transport failed: curl: (56) CONNECT tunnel failed, response 403\n"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/584-worcester-street-linwood-christchurch",
+    "checked_at": "2026-12-29T02:03:49.114103+00:00",
+    "status": "exception",
+    "error": "Source transport failed: curl: (56) CONNECT tunnel failed, response 403\n"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/6-8-lyndon-place-manurewa-auckland",
+    "checked_at": "2026-12-29T02:04:06.860678+00:00",
+    "status": "exception",
+    "error": "Source transport failed: curl: (56) CONNECT tunnel failed, response 403\n"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/60-division-street-riccarton-christchurch",
+    "checked_at": "2026-12-29T02:04:06.862681+00:00",
+    "status": "exception",
+    "error": "Source transport failed: curl: (56) CONNECT tunnel failed, response 403\n"
+  },
+  {
+    "url": "https://www.thepropertyfactory.co.nz/property/68-storey-avenue-forest-lake-hamilton",
+    "checked_at": "2026-12-29T02:04:06.864064+00:00",
+    "status": "exception",
+    "error": "Source transport failed: curl: (56) CONNECT tunnel failed, response 403\n"
+  }
+]

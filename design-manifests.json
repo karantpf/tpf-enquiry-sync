@@ -1462,37 +1462,157 @@
           "last_price_source_checked_at": "2026-12-10T01:37:25.033077+00:00"
         },
         {
-          "slug": "138-simeon-street-spreydon-christchurch",
-          "url": "https://www.thepropertyfactory.co.nz/property/138-simeon-street-spreydon-christchurch",
+          "slug": "52-creekside-drive-halswell-christchurch",
+          "url": "https://www.thepropertyfactory.co.nz/property/52-creekside-drive-halswell-christchurch",
           "city": "Christchurch",
-          "suburb": "Spreydon",
-          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c6281224c9bc7a0b1ceb_email-138-simeon-street-spreydon-christchurch-11e8a38c.jpg",
-          "price": "$699,000",
+          "suburb": "Halswell",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6ad6fc80819877ec5d7a0061_Single%20block4.jpg",
+          "price": "$735,000–$765,000",
           "specs": "3 beds · 2 baths · 1 garage",
-          "image_placement": "compare-simeon-image",
-          "text_placement": "compare-simeon",
-          "price_xpath": "//a[contains(@href,\"utm_content=compare-simeon&\")]/following-sibling::p[2]",
-          "source_checked_at": "2026-12-05T13:34:44.751226+00:00",
+          "image_placement": "compare-52-creekside-drive-halswell-christchurch-image",
+          "text_placement": "compare-52-creekside-drive-halswell-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-52-creekside-drive-halswell-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-29T02:05:17.724498+00:00",
           "stock_rows": [
             {
-              "Car Park": "1 Garage",
-              "Baths": "2 BA",
-              "Price": 699000,
-              "Beds": "3 BR",
-              "Unit/Lot": "3",
-              "Internal": 119,
               "Status": "Available",
-              "External": 147
+              "Beds": "3 BR",
+              "Lot": 186,
+              "Unit/Lot": "1",
+              "Internal": 152,
+              "Car Park": "1 Gar",
+              "Baths": "2 BA",
+              "Price": 765000
             },
             {
-              "Car Park": "1 Garage",
-              "Baths": "2 BA",
-              "Price": 699000,
+              "Status": "Under Contract",
               "Beds": "3 BR",
-              "Unit/Lot": "6",
-              "Internal": 115,
+              "Lot": 239,
+              "Unit/Lot": "10",
+              "Internal": 134,
+              "Car Park": "1 Gar",
+              "Baths": "2 BA",
+              "Price": 735000
+            },
+            {
+              "Status": "Under Contract",
+              "Beds": "3 BR",
+              "Lot": 246,
+              "Unit/Lot": "14",
+              "Internal": 131,
+              "Car Park": "1 Gar",
+              "Baths": "2 BA",
+              "Price": 735000
+            },
+            {
               "Status": "Available",
-              "External": 147
+              "Beds": "3 BR",
+              "Lot": 128,
+              "Unit/Lot": "2",
+              "Internal": 151,
+              "Car Park": "1 Gar",
+              "Baths": "2 BA",
+              "Price": 759000
+            },
+            {
+              "Status": "Available",
+              "Beds": "3 BR",
+              "Lot": 128,
+              "Unit/Lot": "3",
+              "Internal": 151,
+              "Car Park": "1 Gar",
+              "Baths": "2 BA",
+              "Price": 759000
+            },
+            {
+              "Status": "Available",
+              "Beds": "3 BR",
+              "Lot": 207,
+              "Unit/Lot": "4",
+              "Internal": 151,
+              "Car Park": "1 Gar",
+              "Baths": "2 BA",
+              "Price": 765000
+            },
+            {
+              "Status": "Under Contract",
+              "Beds": "3 BR",
+              "Lot": 264,
+              "Unit/Lot": "9",
+              "Internal": 132,
+              "Car Park": "1 Gar",
+              "Baths": "2 BA",
+              "Price": 735000
+            },
+            {
+              "Status": "Available",
+              "Beds": "3 BR",
+              "Lot": 239,
+              "Unit/Lot": "11",
+              "Internal": 134,
+              "Car Park": "1 Gar",
+              "Baths": "2 BA",
+              "Price": 735000
+            },
+            {
+              "Status": "Available",
+              "Beds": "3 BR",
+              "Lot": 210,
+              "Unit/Lot": "8",
+              "Internal": 151,
+              "Car Park": "1 Gar",
+              "Baths": "2 BA",
+              "Price": 765000
+            },
+            {
+              "Status": "Available",
+              "Beds": "3 BR",
+              "Lot": 239,
+              "Unit/Lot": "12",
+              "Internal": 134,
+              "Car Park": "1 Gar",
+              "Baths": "2 BA",
+              "Price": 735000
+            },
+            {
+              "Status": "Available",
+              "Beds": "3 BR",
+              "Lot": 127,
+              "Unit/Lot": "7",
+              "Internal": 151,
+              "Car Park": "1 Gar",
+              "Baths": "2 BA",
+              "Price": 759000
+            },
+            {
+              "Status": "Available",
+              "Beds": "3 BR",
+              "Lot": 239,
+              "Unit/Lot": "13",
+              "Internal": 134,
+              "Car Park": "1 Gar",
+              "Baths": "2 BA",
+              "Price": 735000
+            },
+            {
+              "Status": "Available",
+              "Beds": "3 BR",
+              "Lot": 128,
+              "Unit/Lot": "6",
+              "Internal": 151,
+              "Car Park": "1 Gar",
+              "Baths": "2 BA",
+              "Price": 759000
+            },
+            {
+              "Status": "Available",
+              "Beds": "3 BR",
+              "Lot": 206,
+              "Unit/Lot": "5",
+              "Internal": 151,
+              "Car Park": "1 Gar",
+              "Baths": "2 BA",
+              "Price": 765000
             }
           ],
           "last_price_source_checked_at": "2026-12-10T01:37:23.136938+00:00"
@@ -1547,8 +1667,8 @@
       "campaign": "enquiry-46-48-rosebery-street-spreydon-christchurch-home",
       "generic_price_scope": null,
       "saved": true,
-      "verified_at": "2026-12-07T01:38:02.543902+00:00",
-      "saved_html": "runs/20261217T133016Z/price-edits/3992739000251807006-saved.html",
+      "verified_at": "2026-12-29T02:12:48.966551+00:00",
+      "saved_html": "runs/20261229T020059Z/3992739000251807006-saved.html",
       "sha256": "54d0d0046ad10a81f19908da00b84a5a12bf64a0781d9216635c552fc3d074ee",
       "link_check": "runs/20261207T012816Z/price-edits/3992739000251807006-links.json",
       "renders": [
@@ -1558,10 +1678,11 @@
       "mso_wrapper_retained": false,
       "mso_properties_retained": false,
       "mobile_photo_layout": "full_width_above_details_at_620px",
-      "last_price_check_run": "20261217T133016Z",
-      "last_price_checked_at": "2026-12-17T13:36:40.832560+00:00",
+      "last_price_check_run": "20261229T020059Z",
+      "last_price_checked_at": "2026-12-29T02:12:48.966551+00:00",
       "last_price_check_state": "verified_current",
-      "last_verified_at": "2026-12-17T13:36:40.832560+00:00"
+      "last_verified_at": "2026-12-17T13:36:40.832560+00:00",
+      "saved_sha256": "f7683e4a7413222bad281e0f8f6d05c2602680fb17372eac35858febe0741660"
     },
     {
       "id": "3992739000251782039",
@@ -5181,8 +5302,8 @@
           "url": "https://www.thepropertyfactory.co.nz/property/82-beach-haven-road-beach-haven-auckland",
           "city": "Auckland",
           "area": "Beach Haven",
-          "price": "$699,000–$849,000",
-          "price_scope": "minimum and maximum of explicit Available stock rows",
+          "price": "$675,000–$849,000",
+          "price_scope": "Minimum and maximum of explicitly unsold published stock",
           "stock_rows": [
             {
               "Car Park": "1 Carpark",
@@ -5211,7 +5332,7 @@
               "Unit/Lot": "11",
               "Internal": 70,
               "Status": "Available",
-              "Price": 699000,
+              "Price": 675000,
               "Beds": "2 BR"
             },
             {
@@ -5301,7 +5422,7 @@
           "image_placement": "compare-beachhaven-image",
           "price_xpath": "//table[contains(@class,\"property-card\")][.//a[contains(@href,\"utm_content=compare-beachhaven&\")]]//p[@class=\"home-price\"]",
           "button_placement": "compare-beachhaven-cta",
-          "source_checked_at": "2026-12-05T13:34:49.024986+00:00",
+          "source_checked_at": "2026-12-29T02:04:20.234670+00:00",
           "last_price_source_checked_at": "2026-12-10T01:37:26.431895+00:00"
         }
       ],
@@ -5327,8 +5448,8 @@
       "saved": true,
       "id": "3992739000252046032",
       "saved_at": "2026-12-03T20:57:42.283314+00:00",
-      "saved_html": "runs/20261207T012816Z/price-edits/3992739000252046032-saved.html",
-      "saved_sha256": "0983be98524f28b8077a7c6d55490b9f2df09f7974ffa34e58fbd3c0dd32e82f",
+      "saved_html": "runs/20261229T020059Z/3992739000252046032-saved.html",
+      "saved_sha256": "70ee9bb06022ff568e93987eb07925e425fd7b05a4fd541d9403dbab4713e40d",
       "sync_enabled": true,
       "sync_pending_reason": "Karan confirmed the other ChatGPT job has NOT excluded these IDs yet; keep this cloud sync pending until ownership is confirmed.",
       "browser_ui_verified": false,
@@ -5337,15 +5458,15 @@
       "pilot_manifest": "runs/generic-equal-weight-pilot/manifest.json",
       "subject_verified_at": "2026-12-06T21:47:10.291435+00:00",
       "sha256": "b7a8a1a0bfb25e7bb75fb8b92a32f43b96f26ba00c5e5584752d1bf2f621c7f7",
-      "verified_at": "2026-12-07T01:38:02.543902+00:00",
+      "verified_at": "2026-12-29T02:12:48.966551+00:00",
       "mobile_photo_layout": "full_width_above_details_at_620px",
       "link_check": "runs/20261207T012816Z/price-edits/3992739000252046032-links.json",
       "renders": [
         "runs/20261207T012816Z/price-edits/3992739000252046032-800.png",
         "runs/20261207T012816Z/price-edits/3992739000252046032-375.png"
       ],
-      "last_price_check_run": "20261217T133016Z",
-      "last_price_checked_at": "2026-12-17T13:36:40.832560+00:00",
+      "last_price_check_run": "20261229T020059Z",
+      "last_price_checked_at": "2026-12-29T02:12:48.966551+00:00",
       "last_price_check_state": "verified_current"
     },
     {
@@ -7245,18 +7366,160 @@
           "last_price_source_checked_at": "2026-12-10T01:37:24.934122+00:00"
         },
         {
-          "url": "https://www.thepropertyfactory.co.nz/property/138-simeon-street-spreydon-christchurch",
-          "slug": "138-simeon-street-spreydon-christchurch",
+          "url": "https://www.thepropertyfactory.co.nz/property/52-creekside-drive-halswell-christchurch",
+          "slug": "52-creekside-drive-halswell-christchurch",
           "city": "Christchurch",
-          "suburb": "Spreydon, Christchurch",
-          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c6281224c9bc7a0b1ceb_email-138-simeon-street-spreydon-christchurch-11e8a38c.jpg",
-          "price": "$699,000",
+          "suburb": "Halswell",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6ad6fc80819877ec5d7a0061_Single%20block4.jpg",
+          "price": "$735,000–$765,000",
           "specs": "3 beds · 2 baths · 1 garage",
-          "image_placement": "compare-138-simeon-street-spreydon-christchurch-image",
-          "text_placement": "compare-138-simeon-street-spreydon-christchurch",
-          "price_xpath": "//a[contains(@href,\"utm_content=compare-138-simeon-street-spreydon-christchurch&\")]/following-sibling::p[2]",
-          "source_checked_at": "2026-12-07T00:15:28.872981+00:00",
-          "last_price_source_checked_at": "2026-12-10T01:37:23.136938+00:00"
+          "image_placement": "compare-52-creekside-drive-halswell-christchurch-image",
+          "text_placement": "compare-52-creekside-drive-halswell-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-52-creekside-drive-halswell-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-29T02:05:17.724498+00:00",
+          "last_price_source_checked_at": "2026-12-10T01:37:23.136938+00:00",
+          "stock_rows": [
+            {
+              "Status": "Available",
+              "Beds": "3 BR",
+              "Lot": 186,
+              "Unit/Lot": "1",
+              "Internal": 152,
+              "Car Park": "1 Gar",
+              "Baths": "2 BA",
+              "Price": 765000
+            },
+            {
+              "Status": "Under Contract",
+              "Beds": "3 BR",
+              "Lot": 239,
+              "Unit/Lot": "10",
+              "Internal": 134,
+              "Car Park": "1 Gar",
+              "Baths": "2 BA",
+              "Price": 735000
+            },
+            {
+              "Status": "Under Contract",
+              "Beds": "3 BR",
+              "Lot": 246,
+              "Unit/Lot": "14",
+              "Internal": 131,
+              "Car Park": "1 Gar",
+              "Baths": "2 BA",
+              "Price": 735000
+            },
+            {
+              "Status": "Available",
+              "Beds": "3 BR",
+              "Lot": 128,
+              "Unit/Lot": "2",
+              "Internal": 151,
+              "Car Park": "1 Gar",
+              "Baths": "2 BA",
+              "Price": 759000
+            },
+            {
+              "Status": "Available",
+              "Beds": "3 BR",
+              "Lot": 128,
+              "Unit/Lot": "3",
+              "Internal": 151,
+              "Car Park": "1 Gar",
+              "Baths": "2 BA",
+              "Price": 759000
+            },
+            {
+              "Status": "Available",
+              "Beds": "3 BR",
+              "Lot": 207,
+              "Unit/Lot": "4",
+              "Internal": 151,
+              "Car Park": "1 Gar",
+              "Baths": "2 BA",
+              "Price": 765000
+            },
+            {
+              "Status": "Under Contract",
+              "Beds": "3 BR",
+              "Lot": 264,
+              "Unit/Lot": "9",
+              "Internal": 132,
+              "Car Park": "1 Gar",
+              "Baths": "2 BA",
+              "Price": 735000
+            },
+            {
+              "Status": "Available",
+              "Beds": "3 BR",
+              "Lot": 239,
+              "Unit/Lot": "11",
+              "Internal": 134,
+              "Car Park": "1 Gar",
+              "Baths": "2 BA",
+              "Price": 735000
+            },
+            {
+              "Status": "Available",
+              "Beds": "3 BR",
+              "Lot": 210,
+              "Unit/Lot": "8",
+              "Internal": 151,
+              "Car Park": "1 Gar",
+              "Baths": "2 BA",
+              "Price": 765000
+            },
+            {
+              "Status": "Available",
+              "Beds": "3 BR",
+              "Lot": 239,
+              "Unit/Lot": "12",
+              "Internal": 134,
+              "Car Park": "1 Gar",
+              "Baths": "2 BA",
+              "Price": 735000
+            },
+            {
+              "Status": "Available",
+              "Beds": "3 BR",
+              "Lot": 127,
+              "Unit/Lot": "7",
+              "Internal": 151,
+              "Car Park": "1 Gar",
+              "Baths": "2 BA",
+              "Price": 759000
+            },
+            {
+              "Status": "Available",
+              "Beds": "3 BR",
+              "Lot": 239,
+              "Unit/Lot": "13",
+              "Internal": 134,
+              "Car Park": "1 Gar",
+              "Baths": "2 BA",
+              "Price": 735000
+            },
+            {
+              "Status": "Available",
+              "Beds": "3 BR",
+              "Lot": 128,
+              "Unit/Lot": "6",
+              "Internal": 151,
+              "Car Park": "1 Gar",
+              "Baths": "2 BA",
+              "Price": 759000
+            },
+            {
+              "Status": "Available",
+              "Beds": "3 BR",
+              "Lot": 206,
+              "Unit/Lot": "5",
+              "Internal": 151,
+              "Car Park": "1 Gar",
+              "Baths": "2 BA",
+              "Price": 765000
+            }
+          ]
         },
         {
           "url": "https://www.thepropertyfactory.co.nz/property/canopy-55-deans-avenue-addington-christchurch",
@@ -7274,8 +7537,8 @@
         }
       ],
       "saved": true,
-      "verified_at": "2026-12-07T13:46:26.749075+00:00",
-      "saved_html": "runs/20261217T133016Z/price-edits/3992739000252396133-saved.html",
+      "verified_at": "2026-12-29T02:12:48.966551+00:00",
+      "saved_html": "runs/20261229T020059Z/3992739000252396133-saved.html",
       "sha256": "1e1f6ee855eea00737934fbc7f7e337ec8deeaa54e6b3227c9556a46ae8315be",
       "mobile_photo_layout": "full_width_above_details_at_620px",
       "link_check": "runs/20261207T001523Z-investment-picks-complete/saved-link-checks.json",
@@ -7310,10 +7573,11 @@
       "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold",
       "current_body_read_run": "20261207T133457Z",
       "latest_external_version_preserved": true,
-      "last_price_check_run": "20261217T133016Z",
-      "last_price_checked_at": "2026-12-17T13:36:40.832560+00:00",
+      "last_price_check_run": "20261229T020059Z",
+      "last_price_checked_at": "2026-12-29T02:12:48.966551+00:00",
       "last_price_check_state": "verified_current",
-      "last_verified_at": "2026-12-17T13:36:40.832560+00:00"
+      "last_verified_at": "2026-12-17T13:36:40.832560+00:00",
+      "saved_sha256": "4c2c181b37d8691125f8d9a25bd17c3e6866ab55e29d3b8437019f6cdeb3509d"
     },
     {
       "id": "3992739000252340153",
@@ -9394,18 +9658,160 @@
       ],
       "comparisons": [
         {
-          "url": "https://www.thepropertyfactory.co.nz/property/138-simeon-street-spreydon-christchurch",
-          "slug": "138-simeon-street-spreydon-christchurch",
+          "url": "https://www.thepropertyfactory.co.nz/property/52-creekside-drive-halswell-christchurch",
+          "slug": "52-creekside-drive-halswell-christchurch",
           "city": "Christchurch",
-          "suburb": "Spreydon, Christchurch",
-          "photo": "https://cdn.prod.website-files.com/6909bb1c8f634168cba143a6/6b11c6281224c9bc7a0b1ceb_email-138-simeon-street-spreydon-christchurch-11e8a38c.jpg",
-          "price": "$699,000",
+          "suburb": "Halswell",
+          "photo": "https://cdn.prod.website-files.com/6909cf2af329db1b34712d1c/6ad6fc80819877ec5d7a0061_Single%20block4.jpg",
+          "price": "$735,000–$765,000",
           "specs": "3 beds · 2 baths · 1 garage",
-          "image_placement": "compare-138-simeon-street-spreydon-christchurch-image",
-          "text_placement": "compare-138-simeon-street-spreydon-christchurch",
-          "price_xpath": "//a[contains(@href,\"utm_content=compare-138-simeon-street-spreydon-christchurch&\")]/following-sibling::p[2]",
-          "source_checked_at": "2026-12-07T00:15:28.872981+00:00",
-          "last_price_source_checked_at": "2026-12-10T01:37:23.136938+00:00"
+          "image_placement": "compare-52-creekside-drive-halswell-christchurch-image",
+          "text_placement": "compare-52-creekside-drive-halswell-christchurch",
+          "price_xpath": "//a[contains(@href,\"utm_content=compare-52-creekside-drive-halswell-christchurch&\")]/following-sibling::p[2]",
+          "source_checked_at": "2026-12-29T02:05:17.724498+00:00",
+          "last_price_source_checked_at": "2026-12-10T01:37:23.136938+00:00",
+          "stock_rows": [
+            {
+              "Status": "Available",
+              "Beds": "3 BR",
+              "Lot": 186,
+              "Unit/Lot": "1",
+              "Internal": 152,
+              "Car Park": "1 Gar",
+              "Baths": "2 BA",
+              "Price": 765000
+            },
+            {
+              "Status": "Under Contract",
+              "Beds": "3 BR",
+              "Lot": 239,
+              "Unit/Lot": "10",
+              "Internal": 134,
+              "Car Park": "1 Gar",
+              "Baths": "2 BA",
+              "Price": 735000
+            },
+            {
+              "Status": "Under Contract",
+              "Beds": "3 BR",
+              "Lot": 246,
+              "Unit/Lot": "14",
+              "Internal": 131,
+              "Car Park": "1 Gar",
+              "Baths": "2 BA",
+              "Price": 735000
+            },
+            {
+              "Status": "Available",
+              "Beds": "3 BR",
+              "Lot": 128,
+              "Unit/Lot": "2",
+              "Internal": 151,
+              "Car Park": "1 Gar",
+              "Baths": "2 BA",
+              "Price": 759000
+            },
+            {
+              "Status": "Available",
+              "Beds": "3 BR",
+              "Lot": 128,
+              "Unit/Lot": "3",
+              "Internal": 151,
+              "Car Park": "1 Gar",
+              "Baths": "2 BA",
+              "Price": 759000
+            },
+            {
+              "Status": "Available",
+              "Beds": "3 BR",
+              "Lot": 207,
+              "Unit/Lot": "4",
+              "Internal": 151,
+              "Car Park": "1 Gar",
+              "Baths": "2 BA",
+              "Price": 765000
+            },
+            {
+              "Status": "Under Contract",
+              "Beds": "3 BR",
+              "Lot": 264,
+              "Unit/Lot": "9",
+              "Internal": 132,
+              "Car Park": "1 Gar",
+              "Baths": "2 BA",
+              "Price": 735000
+            },
+            {
+              "Status": "Available",
+              "Beds": "3 BR",
+              "Lot": 239,
+              "Unit/Lot": "11",
+              "Internal": 134,
+              "Car Park": "1 Gar",
+              "Baths": "2 BA",
+              "Price": 735000
+            },
+            {
+              "Status": "Available",
+              "Beds": "3 BR",
+              "Lot": 210,
+              "Unit/Lot": "8",
+              "Internal": 151,
+              "Car Park": "1 Gar",
+              "Baths": "2 BA",
+              "Price": 765000
+            },
+            {
+              "Status": "Available",
+              "Beds": "3 BR",
+              "Lot": 239,
+              "Unit/Lot": "12",
+              "Internal": 134,
+              "Car Park": "1 Gar",
+              "Baths": "2 BA",
+              "Price": 735000
+            },
+            {
+              "Status": "Available",
+              "Beds": "3 BR",
+              "Lot": 127,
+              "Unit/Lot": "7",
+              "Internal": 151,
+              "Car Park": "1 Gar",
+              "Baths": "2 BA",
+              "Price": 759000
+            },
+            {
+              "Status": "Available",
+              "Beds": "3 BR",
+              "Lot": 239,
+              "Unit/Lot": "13",
+              "Internal": 134,
+              "Car Park": "1 Gar",
+              "Baths": "2 BA",
+              "Price": 735000
+            },
+            {
+              "Status": "Available",
+              "Beds": "3 BR",
+              "Lot": 128,
+              "Unit/Lot": "6",
+              "Internal": 151,
+              "Car Park": "1 Gar",
+              "Baths": "2 BA",
+              "Price": 759000
+            },
+            {
+              "Status": "Available",
+              "Beds": "3 BR",
+              "Lot": 206,
+              "Unit/Lot": "5",
+              "Internal": 151,
+              "Car Park": "1 Gar",
+              "Baths": "2 BA",
+              "Price": 765000
+            }
+          ]
         },
         {
           "url": "https://www.thepropertyfactory.co.nz/property/47-49-wychbury-street-spreydon-christchurch",
@@ -9437,8 +9843,8 @@
         }
       ],
       "saved": true,
-      "verified_at": "2026-12-07T13:46:26.749075+00:00",
-      "saved_html": "runs/20261217T133016Z/price-edits/3992739000252335183-saved.html",
+      "verified_at": "2026-12-29T02:12:48.966551+00:00",
+      "saved_html": "runs/20261229T020059Z/3992739000252335183-saved.html",
       "sha256": "77fdc453efa1c2fb8eadb1c728132aadc132f7b1a5919faf7f11207299dc78c8",
       "mobile_photo_layout": "full_width_above_details_at_620px",
       "link_check": "runs/20261207T001523Z-investment-picks-complete/saved-link-checks.json",
@@ -9473,10 +9879,11 @@
       "price_scope": "Exact advertised development headline; non-Sold unit stock, including Under Contract until Sold",
       "current_body_read_run": "20261207T133457Z",
       "latest_external_version_preserved": true,
-      "last_price_check_run": "20261217T133016Z",
-      "last_price_checked_at": "2026-12-17T13:36:40.832560+00:00",
+      "last_price_check_run": "20261229T020059Z",
+      "last_price_checked_at": "2026-12-29T02:12:48.966551+00:00",
       "last_price_check_state": "verified_current",
-      "last_verified_at": "2026-12-17T13:36:40.832560+00:00"
+      "last_verified_at": "2026-12-17T13:36:40.832560+00:00",
+      "saved_sha256": "70d089ae6fce4042f46a0744028fb69611ca988468fc3ef006269449b29b5d32"
     },
     {
       "id": "3992739000252348215",
