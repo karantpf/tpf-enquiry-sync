@@ -1290,6 +1290,23 @@
           "count": 2
         }
       ]
+    },
+    {
+      "id": "3992739000241225013",
+      "name": "6/121 Tenby Street, Wanaka, Central Otago",
+      "scope": "6/121 Tenby Street, Wanaka, unit 6 asking price in the primary offer card",
+      "source": "https://www.thepropertyfactory.co.nz/property/121-tenby-street-wanaka",
+      "reviewed_server_modified_time": "2026-12-02T13:43:27+13:00",
+      "review_evidence": "runs/20261231T133105Z/3992739000241225013-scope-read.json",
+      "quotes_are_current_asking_not_rent_or_history": true,
+      "reviewed_replacements": [
+        {
+          "field": "content",
+          "current_quote": "$1,200,000",
+          "source_unit": "6",
+          "count": 1
+        }
+      ]
     }
   ]
 }
