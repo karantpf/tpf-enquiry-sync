@@ -1,0 +1,325 @@
+[
+  {
+    "id": "3992739000189776338",
+    "name": "11 Hobson Street, Hamilton - Marketing Email_",
+    "state": "eligible",
+    "primary_url": "https://www.thepropertyfactory.co.nz/property/11-hobson-street-maeroa-hamilton",
+    "related_urls": [
+      "https://www.thepropertyfactory.co.nz/property/266-kilmore-street-christchurch-central-christchurch"
+    ],
+    "asking_prices": [
+      {
+        "url": "https://www.thepropertyfactory.co.nz/property/11-hobson-street-maeroa-hamilton",
+        "verified_price": "$599,000",
+        "scope": "Development-wide advertised minimum",
+        "checked_at": "2027-01-01T01:32:09.388791+00:00"
+      }
+    ],
+    "link_exception": "Hobson primary image links to 266 Kilmore Street on the old domain; HTTP 404",
+    "body": "runs/20261229T133045Z/3992739000189776338-scope-read.json",
+    "zoho_usage": {
+      "active": true,
+      "associated": false,
+      "last_used_time": "2026-12-29T16:26:22+13:00"
+    },
+    "checked_at": "2027-01-01T01:33:08.028302+00:00"
+  },
+  {
+    "id": "3992739000254157307",
+    "state": "pre_release_preview_no_asking_price",
+    "basis": "Full current body is an exclusive pre-release preview with no static asking price and no exact public primary link. No edit.",
+    "checked_at": "2027-01-01T01:33:08.028302+00:00"
+  },
+  {
+    "id": "3992739000254287370",
+    "name": "89 Upton St - Wanaka",
+    "state": "eligible",
+    "primary_url": "https://www.thepropertyfactory.co.nz/property/89-upton-street-wanaka",
+    "related_urls": [
+      "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+      "https://www.thepropertyfactory.co.nz/property/2-allright-place-mount-wellington-auckland"
+    ],
+    "asking_prices": [
+      {
+        "url": "https://www.thepropertyfactory.co.nz/property/89-upton-street-wanaka",
+        "verified_price": "$1,150,000 - $1,490,000",
+        "scope": "Development-wide headline range, repeated in body",
+        "checked_at": "2027-01-01T01:32:20.765421+00:00"
+      }
+    ],
+    "link_exception": "Previously reported Allright image-link exception; exclusive-look copy retained",
+    "body": "runs/20261229T133045Z/3992739000254287370-scope-read.json",
+    "zoho_usage": {
+      "active": true,
+      "associated": false,
+      "last_used_time": "2026-12-19T17:18:43+13:00"
+    },
+    "checked_at": "2027-01-01T01:33:08.028302+00:00"
+  },
+  {
+    "id": "3992739000254537109",
+    "name": "Pembroke Terraces, Wānaka - Generic",
+    "state": "eligible",
+    "primary_url": "https://www.thepropertyfactory.co.nz/property/pembroke-terraces-wanaka",
+    "related_urls": [
+      "https://www.thepropertyfactory.co.nz/property/89-upton-street-wanaka",
+      "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka"
+    ],
+    "asking_prices": [
+      {
+        "url": "https://www.thepropertyfactory.co.nz/property/pembroke-terraces-wanaka",
+        "verified_price": "$1,100,000",
+        "scope": "Primary development-wide starting price",
+        "checked_at": "2027-01-01T01:32:22.045779+00:00"
+      },
+      {
+        "url": "https://www.thepropertyfactory.co.nz/property/89-upton-street-wanaka",
+        "verified_price": "$1,150,000",
+        "scope": "Comparison development-wide starting price",
+        "checked_at": "2027-01-01T01:32:20.765421+00:00"
+      },
+      {
+        "url": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+        "verified_price": "$759,000",
+        "scope": "Comparison development-wide starting price",
+        "checked_at": "2027-01-01T01:32:17.176142+00:00"
+      }
+    ],
+    "link_exception": null,
+    "body": "runs/20261229T133045Z/3992739000254537109-scope-read.json",
+    "zoho_usage": {
+      "active": true,
+      "associated": false,
+      "last_used_time": "2027-01-01T10:54:10+13:00"
+    },
+    "checked_at": "2027-01-01T01:33:08.028302+00:00"
+  },
+  {
+    "id": "3992739000254596113",
+    "name": "89 Upton Street, Wānaka - Generic",
+    "state": "eligible",
+    "primary_url": "https://www.thepropertyfactory.co.nz/property/89-upton-street-wanaka",
+    "related_urls": [
+      "https://www.thepropertyfactory.co.nz/property/pembroke-terraces-wanaka",
+      "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka"
+    ],
+    "asking_prices": [
+      {
+        "url": "https://www.thepropertyfactory.co.nz/property/89-upton-street-wanaka",
+        "verified_price": "$1,150,000",
+        "scope": "Primary development-wide starting price",
+        "checked_at": "2027-01-01T01:32:20.765421+00:00"
+      },
+      {
+        "url": "https://www.thepropertyfactory.co.nz/property/pembroke-terraces-wanaka",
+        "verified_price": "$1,100,000",
+        "scope": "Comparison development-wide starting price",
+        "checked_at": "2027-01-01T01:32:22.045779+00:00"
+      },
+      {
+        "url": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+        "verified_price": "$759,000",
+        "scope": "Comparison development-wide starting price",
+        "checked_at": "2027-01-01T01:32:17.176142+00:00"
+      }
+    ],
+    "link_exception": null,
+    "body": "runs/20261229T133045Z/3992739000254596113-scope-read.json",
+    "zoho_usage": {
+      "active": true,
+      "associated": false,
+      "last_used_time": "2026-12-31T19:52:13+13:00"
+    },
+    "checked_at": "2027-01-01T01:33:08.028302+00:00"
+  },
+  {
+    "id": "3992739000254785202",
+    "name": "Enquiry - 89 Upton Street - Investor",
+    "state": "eligible",
+    "primary_url": "https://www.thepropertyfactory.co.nz/property/89-upton-street-wanaka",
+    "related_urls": [
+      "https://www.thepropertyfactory.co.nz/property/pembroke-terraces-wanaka",
+      "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka"
+    ],
+    "asking_prices": [
+      {
+        "url": "https://www.thepropertyfactory.co.nz/property/89-upton-street-wanaka",
+        "verified_price": "$1,150,000",
+        "scope": "Primary development-wide starting price",
+        "checked_at": "2027-01-01T01:32:20.765421+00:00"
+      },
+      {
+        "url": "https://www.thepropertyfactory.co.nz/property/pembroke-terraces-wanaka",
+        "verified_price": "$1,100,000",
+        "scope": "Comparison development-wide starting price",
+        "checked_at": "2027-01-01T01:32:22.045779+00:00"
+      },
+      {
+        "url": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+        "verified_price": "$759,000",
+        "scope": "Comparison development-wide starting price",
+        "checked_at": "2027-01-01T01:32:17.176142+00:00"
+      }
+    ],
+    "link_exception": null,
+    "body": "runs/20261229T133045Z/3992739000254785202-scope-read.json",
+    "zoho_usage": {
+      "active": true,
+      "associated": true,
+      "last_used_time": "2026-12-29T14:44:04+13:00"
+    },
+    "checked_at": "2027-01-01T01:33:08.028302+00:00"
+  },
+  {
+    "id": "3992739000254803229",
+    "name": "Sam Brooks Pembroke Terraces, Wānaka - Generic_Cloned",
+    "state": "eligible",
+    "primary_url": "https://www.thepropertyfactory.co.nz/property/pembroke-terraces-wanaka",
+    "related_urls": [
+      "https://www.thepropertyfactory.co.nz/property/89-upton-street-wanaka",
+      "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka"
+    ],
+    "asking_prices": [
+      {
+        "url": "https://www.thepropertyfactory.co.nz/property/pembroke-terraces-wanaka",
+        "verified_price": "$1,100,000",
+        "scope": "Primary development-wide starting price",
+        "checked_at": "2027-01-01T01:32:22.045779+00:00"
+      },
+      {
+        "url": "https://www.thepropertyfactory.co.nz/property/89-upton-street-wanaka",
+        "verified_price": "$1,150,000",
+        "scope": "Comparison development-wide starting price",
+        "checked_at": "2027-01-01T01:32:20.765421+00:00"
+      },
+      {
+        "url": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+        "verified_price": "$759,000",
+        "scope": "Comparison development-wide starting price",
+        "checked_at": "2027-01-01T01:32:17.176142+00:00"
+      }
+    ],
+    "link_exception": null,
+    "body": "runs/20261229T133045Z/price-edits/3992739000254803229-saved.json",
+    "zoho_usage": {
+      "active": true,
+      "associated": false,
+      "last_used_time": "2026-12-29T16:28:38+13:00"
+    },
+    "checked_at": "2027-01-01T01:33:08.028302+00:00"
+  },
+  {
+    "id": "3992739000254809058",
+    "name": "Enquiry - Pembroke Terraces - Investor",
+    "state": "eligible",
+    "primary_url": "https://www.thepropertyfactory.co.nz/property/pembroke-terraces-wanaka",
+    "related_urls": [
+      "https://www.thepropertyfactory.co.nz/property/89-upton-street-wanaka",
+      "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka"
+    ],
+    "asking_prices": [
+      {
+        "url": "https://www.thepropertyfactory.co.nz/property/pembroke-terraces-wanaka",
+        "verified_price": "$1,100,000",
+        "scope": "Primary development-wide starting price",
+        "checked_at": "2027-01-01T01:32:22.045779+00:00"
+      },
+      {
+        "url": "https://www.thepropertyfactory.co.nz/property/89-upton-street-wanaka",
+        "verified_price": "$1,150,000",
+        "scope": "Comparison development-wide starting price",
+        "checked_at": "2027-01-01T01:32:20.765421+00:00"
+      },
+      {
+        "url": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+        "verified_price": "$759,000",
+        "scope": "Comparison development-wide starting price",
+        "checked_at": "2027-01-01T01:32:17.176142+00:00"
+      }
+    ],
+    "link_exception": null,
+    "body": "runs/20261229T133045Z/3992739000254809058-scope-read.json",
+    "zoho_usage": {
+      "active": true,
+      "associated": true,
+      "last_used_time": null
+    },
+    "checked_at": "2027-01-01T01:33:08.028302+00:00"
+  },
+  {
+    "id": "3992739000254915006",
+    "name": "Enquiry - 89 Upton Street - FHB and Owner-Occupier",
+    "state": "eligible",
+    "primary_url": "https://www.thepropertyfactory.co.nz/property/89-upton-street-wanaka",
+    "related_urls": [
+      "https://www.thepropertyfactory.co.nz/property/pembroke-terraces-wanaka",
+      "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka"
+    ],
+    "asking_prices": [
+      {
+        "url": "https://www.thepropertyfactory.co.nz/property/89-upton-street-wanaka",
+        "verified_price": "$1,150,000",
+        "scope": "Primary development-wide starting price",
+        "checked_at": "2027-01-01T01:32:20.765421+00:00"
+      },
+      {
+        "url": "https://www.thepropertyfactory.co.nz/property/pembroke-terraces-wanaka",
+        "verified_price": "$1,100,000",
+        "scope": "Comparison development-wide starting price",
+        "checked_at": "2027-01-01T01:32:22.045779+00:00"
+      },
+      {
+        "url": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+        "verified_price": "$759,000",
+        "scope": "Comparison development-wide starting price",
+        "checked_at": "2027-01-01T01:32:17.176142+00:00"
+      }
+    ],
+    "link_exception": null,
+    "body": "runs/20261229T133045Z/3992739000254915006-scope-read.json",
+    "zoho_usage": {
+      "active": true,
+      "associated": true,
+      "last_used_time": null
+    },
+    "checked_at": "2027-01-01T01:33:08.028302+00:00"
+  },
+  {
+    "id": "3992739000254923006",
+    "name": "Enquiry - Pembroke Terraces - FHB and Owner-Occupier",
+    "state": "eligible",
+    "primary_url": "https://www.thepropertyfactory.co.nz/property/pembroke-terraces-wanaka",
+    "related_urls": [
+      "https://www.thepropertyfactory.co.nz/property/89-upton-street-wanaka",
+      "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka"
+    ],
+    "asking_prices": [
+      {
+        "url": "https://www.thepropertyfactory.co.nz/property/pembroke-terraces-wanaka",
+        "verified_price": "$1,100,000",
+        "scope": "Primary development-wide starting price",
+        "checked_at": "2027-01-01T01:32:22.045779+00:00"
+      },
+      {
+        "url": "https://www.thepropertyfactory.co.nz/property/89-upton-street-wanaka",
+        "verified_price": "$1,150,000",
+        "scope": "Comparison development-wide starting price",
+        "checked_at": "2027-01-01T01:32:20.765421+00:00"
+      },
+      {
+        "url": "https://www.thepropertyfactory.co.nz/property/3-mountain-view-drive-wanaka",
+        "verified_price": "$759,000",
+        "scope": "Comparison development-wide starting price",
+        "checked_at": "2027-01-01T01:32:17.176142+00:00"
+      }
+    ],
+    "link_exception": null,
+    "body": "runs/20261229T133045Z/3992739000254923006-scope-read.json",
+    "zoho_usage": {
+      "active": true,
+      "associated": true,
+      "last_used_time": "2026-12-28T15:09:52+13:00"
+    },
+    "checked_at": "2027-01-01T01:33:08.028302+00:00"
+  }
+]
